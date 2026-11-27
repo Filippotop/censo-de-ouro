@@ -1,0 +1,277 @@
+
+=== PÁGINA 23 ===
+23
+
+Orientações de navegação para
+o trabalho em campo
+
+Ao iniciar o trabalho de coleta, o Recenseador receberá o Mapa do
+Setor Censitário e o Descritivo do Setor, que apresenta a descrição
+textual do perímetro da sua área de atuação. Esses instrumentos
+são fundamentais para orientar o deslocamento em campo e
+auxiliar na identificação correta dos limites do setor.
+
+A navegação em áreas rurais exige atenção especial, pois envolve
+grandes distâncias, baixa densidade de ocupação e, muitas vezes,
+caminhos de difícil acesso ou deslocamentos imprevisíveis.
+Por esse motivo, o uso adequado do mapa do setor censitário é
+essencial para a localização em campo e para a realização correta
+da coleta.
+
+Durante todo o trabalho de campo, o Recenseador deve utilizar
+o mapa do setor e o descritivo para confirmar sua localização,
+reconhecer os limites da área sob sua responsabilidade e planejar
+seus deslocamentos com segurança.
+
+Antes de interpretar o mapa, é importante conhecer alguns
+conceitos e elementos básicos que auxiliam sua leitura e utilização,
+como legenda, escala, imagem de satélite e descritivo do setor.
+Esses elementos ajudam o Recenseador a compreender melhor o
+território, localizar acessos e identificar referências importantes
+para a cobertura completa do setor censitário.
+
+Elementos do mapa
+
+Legenda
+
+Apresenta símbolos ou referências a elementos que serão
+encontrados no mapa por meio de cores e estilos de representação
+gráfica.
+
+Ela permite identificar os diferentes elementos representados,
+como estradas, rios, áreas de vegetação e construções.
+
+=== PÁGINA 24 ===
+Conhecimentos básicos para o 12o Censo Agropecuário, Florestal e Aquícola 24
+
+Nunca interprete um símbolo no mapa sem antes
+consultar a legenda.
+
+Escala
+
+É a relação de proporção entre a distância representada no mapa e
+a distância real no terreno.
+
+Por exemplo: Isso significa que:
+Escala 1:50.000 1 cm no mapa corresponde a 50.000 cm na realidade (500 m).
+
+=== PÁGINA 25 ===
+Conhecimentos básicos para o 12o Censo Agropecuário, Florestal e Aquícola 25
+
+Exemplo prático:
+Imagine que a distância entre dois pontos no mapa seja de 3 cm.
+
+Passo 1: Calcular na mesma unidade de medida (centímetros):
+3 cm × 50.000 = 150.000 cm na realidade
+
+Passo 2: Converter para metros:
+100 cm = 1 m > Então: 150.000 cm ÷ 100 = 1.500 metros
+
+Passo 3: Converter para quilômetros:
+1.000 metros = 1 km > Então: 1.500 metros = 1,5 km
+
+Portanto, 3 cm no mapa correspondem a 1.500 metros (ou 1,5 km)
+no terreno.
+
+Ou seja, não está “logo ali”. Trata-se de um deslocamento que pode
+levar cerca de 20 minutos de caminhada ou mais, dependendo das
+condições do terreno.
+
+Outra forma rápida de usar a escala gráfica é medir a distância com
+os dedos (polegar e indicador) diretamente na escala e transferir
+essa mesma medida para o trecho que deseja medir. Assim, é
+possível estimar a distância em metros entre dois pontos.
+
+=== PÁGINA 26 ===
+Conhecimentos básicos para o 12o Censo Agropecuário, Florestal e Aquícola 26
+
+ Antes de sair para o trabalho de
+ campo, observe sempre a escala do mapa
+ para planejar o seu deslocamento. Isso será
+ muito útil para calcular distancias a serem
+ percorridas, principalmente nos deslocamentos
+ a pé em setores rurais.
+
+Imagem de satélite ou orbital
+
+É a imagem real do terreno vista de cima. Ajuda a reconhecer
+elementos do terreno, como rios, estradas, plantações, galpões e
+áreas de vegetação. Comparar constantemente o que aparece na
+imagem com o que é observado no campo ajuda na orientação em
+campo.
+
+ Como interpretar imagens de satélite
+
+ Ao observar imagens de satélite, fique atento às seguintes
+ características dos elementos representados:
+
+| Forma
+ Alguns elementos possuem formas características. Por
+ exemplo, rotatórias são observadas como círculos nas imagens;
+
+| Tamanho
+ Grandes construções ou galpões possuem dimensões maiores que
+ casas ou árvores;
+
+=== PÁGINA 27 ===
+Conhecimentos básicos para o 12o Censo Agropecuário, Florestal e Aquícola 27
+
+| Localização
+ Observe a relação entre os elementos. Estradas podem
+ acompanhar rios ou ligar diferentes propriedades
+
+| Cores
+ Algumas cores ajudam na identificação dos elementos.
+ Pastagem: tons de verde; telhados nas cores vermelho, laranja,
+ cinza ou branco.
+
+ Em algumas situações, pode ocorrer de um endereço não estar na
+ lista de endereços, mas ser identificado por meio da observação da
+ imagem ou durante o trabalho em campo. 
+
+ Nesse caso, certifique-se de que essas novas unidades
+ identificadas sejam devidamente visitadas e registradas no DMC.
+
+ Descritivo do setor
+
+ O mapa do setor é acompanhado pelo Descritivo do Setor, um texto
+ que define detalhadamente os limites da área onde o recenseador
+ irá atuar.
+
+ Essa descrição delimita com precisão a área de trabalho do
+ recenseador e orienta a cobertura correta do setor.
+
+ Descritivo de setor
+ rural
+
+=== PÁGINA 28 ===
+Conhecimentos básicos para o 12o Censo Agropecuário, Florestal e Aquícola 28
+
+ O descritivo do setor censitário é composto de cinco partes: Setor censitário
+ rural
+1. Ponto Inicial e Ponto Final
+
+ Indicam, de forma sucinta, a referência utilizada para iniciar e
+ encerrar o percurso do setor.
+
+ O ponto inicial geralmente corresponde a um local de fácil
+ acesso. Caso não seja possível, o recenseador pode adotar um
+ outro ponto, de mais fácil acesso, para iniciar o trabalho.
+
+ Nessa situação, comunique sempre o Supervisor, para que ele
+ avalie as mudanças e oriente sobre o percurso.
+
+2. Descrição do Perímetro
+
+ É o texto que descreve todo o limite do setor censitário definido a
+ partir das linhas que limitam suas bordas.
+
+ Esses limites são definidos por elementos facilmente identificáveis
+ em campo, como rios e córregos, estradas etc.
+
+ A seguir, observe no mapa alguns exemplos de elementos
+ utilizados para definir os limites do setor censitário.
+
+=== PÁGINA 29 ===
+Conhecimentos básicos para o 12o Censo Agropecuário, Florestal e Aquícola 29
+
+O exemplo da figura ilustra distintas formas utilizadas para as
+definições dos limites do setor e que poderão ser encontradas por
+você:
+
+ A. Os Setores Censitários rurais são frequentemente limitados por corpos
+ hídricos (rios, córregos, riachos, igarapés, arroios, lagos, lagoas, mar etc.) e
+ sua existência facilita a identificação do limite entre um setor que está sendo
+ trabalhado por você e um outro que esteja sob a responsabilidade de outro
+ Recenseador.
+
+ B. Outro delimitador bastante frequente são as rodovias, estradas e ferrovias,
+ sejam elas federais, estaduais ou municipais e independentemente do tipo
+ do pavimento (asfaltadas ou não), no caso das rodovias e estradas. Sua
+ identificação é bastante simples e facilita a distinção entre diferentes setores
+ censitários.
+
+ C. Assim como as anteriores, os caminhos, ramais, acessos ou estradas
+ secundárias também são utilizados como delimitadores de setores por
+ permitirem uma fácil identificação em campo. Geralmente menores que as
+ rodovias e estradas principais, estes tendem a não possuir nenhum tipo
+ de pavimentação, por vezes demandando a utilização de veículos maiores
+ (tracionados) ou menores (motocicletas), dependendo das condições de tráfego,
+ para que possam ser percorridos.
+
+ D. Fora as situações já descritas, ainda é possível encontrar outra categoria de
+ limite setorial, que são as linhas secas, retas que definem um limite, mas que não
+ estão materializadas no terreno e podem conectar um ponto de referência visível
+ a outro ou representar distância fixa a partir de um elemento visível no terreno
+ (uma faixa de 10 km ao norte de um Rio).
+
+Esses elementos facilitam a identificação dos limites entre setores
+durante o trabalho de campo, sendo importante conhecê-los para
+interpretar corretamente o perímetro do setor e garantir que toda a
+área sob sua responsabilidade seja percorrida.
+
+Sempre utilize o mapa e o descritivo do setor para confirmar os
+limites da sua área de trabalho.
+
+Por diversos motivos, como mudanças naturais na paisagem,
+surgimento de novas construções ou alterações legais, alguns
+limites podem ser difíceis de identificar em campo.
+
+=== PÁGINA 30 ===
+Conhecimentos básicos para o 12o Censo Agropecuário, Florestal e Aquícola 30
+
+Se encontrar inconsistências ou dificuldades para identificar o Setor censitário
+limite, comunique imediatamente à supervisão. contendo setores
+ a serem excluídos
+A correta observação do perímetro do setor passa a ser a garantia
+de que você não invada a área de coleta de outro setor ou omita
+parte do setor com área sob sua responsabilidade.
+
+Importante lembrar que o recenseador não pode alterar o perímetro
+do setor em hipótese alguma.
+
+3. Setores a serem excluídos
+
+Em alguns casos, podem existir outros setores localizados dentro
+do seu setor, como por exemplo um setor urbano dentro de uma
+área rural.
+
+O item “Setores a serem excluídos” indica se há setores que
+estão contidos dentro do perímetro do seu setor e que devem
+ser excluídos do seu trabalho, pois não fazem parte de sua
+responsabilidade.
+
+Nesses locais, o Recenseador não deve realizar a coleta de
+informações, pois outro Recenseador será o responsável por isso.
+
+=== PÁGINA 31 ===
+Conhecimentos básicos para o 12o Censo Agropecuário, Florestal e Aquícola 31
+
+4.Estruturas territoriais não setorizadas
+
+Dentro do setor censitário do Recenseador, podem existir
+agrupamentos humanos, como aglomerados rurais e localidades
+indígenas, que não foram separados especificamente em um
+setor censitário destacado por não conter a quantidade mínima de
+domicílios para formar um setor.
+
+Nesse caso, esses aglomerados devem ser recenseados 
+normalmente no setor, mas exigindo uma atenção especial quanto
+ao acesso e à abordagem.
+
+5. Acessibilidade e Observações
+
+Este item indica o registro de informações sobre o acesso e o
+percurso dos setores.
+
+Por exemplo:
+
+RESTRIÇÃO DE ACESSO:
+ACESSO FLUVIAL A PARTIR DO POLO BASE DO “BAIXO CATRIMANI”
+
+Isso indica que o acesso ao setor é feito por um rio, ou seja, pode
+haver a necessidade do uso de uma embarcação e o tempo de
+deslocamento será maior.
+
+Situações assim exigem planejamento logístico prévio junto à
+supervisão.

@@ -1,0 +1,356 @@
+
+=== PÁGINA 59 ===
+59
+
+Situações especiais
+
+Durante a coleta do Censo Agropecuário, Florestal e Aquícola, o
+Recenseador poderá encontrar situações que exigem atenção
+especial para definir corretamente o que deve ser recenseado,
+como registrar as informações e quando acionar a supervisão.
+
+Aqui apresentamos orientações para casos envolvendo
+estabelecimentos vinculados a indústrias, propriedades rurais
+com diferentes formas de exploração, áreas localizadas em mais
+de um setor ou município, estabelecimentos em partilha ou litígio,
+estabelecimentos novos ou sem produção e formas de exploração
+comunitária.
+
+Estabelecimentos agropecuários
+pertencentes a indústrias
+
+Ao encontrar estabelecimentos agropecuários pertencentes a
+indústrias, cuja atividade principal seja a própria indústria e não a
+atividade agropecuária, florestal e aquícola, o Censo Agropecuário
+deverá investigar somente a parte diretamente ligada à atividade
+agropecuária, florestal e aquícola.
+
+Os dados referentes à atividade industrial, como produção, venda,
+trabalhadores, salários, entre outros, serão coletados por outras
+pesquisas do IBGE.
+
+Confinamento de gado (boitel)
+
+As unidades especializadas em confinamento de gado só
+serão consideradas estabelecimentos agropecuários se
+possuírem animais próprios ou se desenvolverem outra atividade
+agropecuária.
+
+Os animais pertencentes a terceiros deverão ser contados nos
+estabelecimentos dos respectivos proprietários.
+
+=== PÁGINA 60 ===
+Conhecimentos básicos para o 12o Censo Agropecuário, Florestal e Aquícola 60
+
+Diferença entre propriedade rural e
+estabelecimento agropecuário
+
+Propriedade rural e estabelecimento agropecuário não são a
+mesma coisa. Entender essa diferença é fundamental para o
+correto preenchimento do questionário.
+
+ Nem toda propriedade rural é um
+ estabelecimento agropecuário.
+
+Há propriedades rurais que não exercem atividade agropecuária,
+florestal ou aquícola que deva ser recenseada, como, por exemplo,
+sítios de lazer ou unidades produtoras de vacinas.
+
+Nesses casos, a propriedade rural não deve ser considerada
+estabelecimento agropecuário.
+
+ Uma única propriedade rural pode ter mais de
+ um estabelecimento agropecuário.
+
+Isso acontece quando, dentro da mesma propriedade, diferentes
+produtores exploram partes distintas da área, cada um com sua
+própria produção.
+
+Nesse caso, cada exploração poderá corresponder a um
+estabelecimento agropecuário diferente.
+
+ Mais de uma propriedade rural pode formar um
+ único estabelecimento agropecuário.
+
+Isso ocorre quando um mesmo produtor explora as áreas de
+diferentes proprietários, seja por aluguel, parceria, comodato ou
+outra forma de acesso à terra.
+
+Nessa situação, as áreas poderão compor um único
+estabelecimento agropecuário, desde que atendam às condições
+necessárias para serem consideradas uma mesma unidade de
+produção ou exploração.
+
+=== PÁGINA 61 ===
+Conhecimentos básicos para o 12o Censo Agropecuário, Florestal e Aquícola 61
+
+ Estabelecimentos em mais de
+ um setor censitário
+
+ Antes de compreender como recensear estabelecimentos
+ localizados em mais de um setor censitário, é importante conhecer
+ o conceito de sede. Este conceito vai ajudá-lo a determinar o
+ número de estabelecimentos a serem recenseados e em que setor
+ ele deve ser recenseado.
+
+ Sede é o local destinado à administração dos trabalhos do
+ estabelecimento, desde que esteja localizada na área do
+ estabelecimento. Em muitos casos a Sede é a residência do produtor.
+
+ O estabelecimento, cuja área se estenda por mais de um setor
+ censitário, será recenseado no setor onde estiver localizada a sua
+ Sede.
+
+ No caso de serem setores de municípios distintos, toda a produção
+ será computada no município onde estiver a Sede.
+
+ Na inexistência da Sede, o estabelecimento será recenseado no
+ setor em que estiver localizada a maior parte de suas terras. 
+
+ Estabelecimentos com áreas não
+ contínuas
+
+ Durante a coleta, podem ser encontrados estabelecimentos
+ agropecuários que possuem áreas não contínuas, ou seja, áreas
+ separadas entre si, mas exploradas por um mesmo produtor.
+
+ Essas áreas podem ser consideradas um único estabelecimento,
+ desde que atendam simultaneamente às quatro condições a seguir:
+
+1. Estar situadas no mesmo município
+2. Utilizar os mesmos recursos técnicos, como máquinas,
+
+ implementos, instrumentos agrários ou animais de trabalho
+3. Utilizar os mesmos recursos humanos, ou seja, o mesmo pessoal
+4. Estar subordinadas a uma única administração, do produtor ou de
+
+ um administrador
+
+=== PÁGINA 62 ===
+Conhecimentos básicos para o 12o Censo Agropecuário, Florestal e Aquícola 62
+
+ Se qualquer uma dessas quatro condições não
+ for atendida, a área deve ser considerada como
+ outro estabelecimento agropecuário.
+
+Elementos como rios, estradas ou ferrovias, cortando as terras
+dos estabelecimentos agropecuários não caracterizam a
+descontinuidade de sua área.
+
+Áreas não contínuas em municípios
+diferentes
+
+Quando as áreas não contínuas estiverem localizadas em
+municípios distintos, devem ser observadas as seguintes regras:
+
+Situação 1 — Áreas totalmente localizadas em
+municípios diferentes
+
+Se as áreas estiverem totalmente localizadas em municípios
+distintos, cada uma será considerada um estabelecimento
+agropecuário diferente.
+
+Nessa situação, o Recenseador deve ter cuidado para não registrar
+as mesmas informações em mais de um estabelecimento.
+
+Deve-se ter cuidado para não registrar as mesmas informações em
+mais de um estabelecimento.
+
+ Nessas situações, o Recenseador deve contatar
+ o supervisor.
+
+Situação 2 — Área atravessando mais de um
+município
+
+Quando pelo menos uma área estiver situada em mais de
+um município, cada área deve ser analisada individualmente,
+considerando:
+▪ a localização da sede, ou
+▪ na ausência da sede, a maior parte das terras
+
+=== PÁGINA 63 ===
+Conhecimentos básicos para o 12o Censo Agropecuário, Florestal e Aquícola 63
+
+ As áreas não contínuas que estiverem dentro do mesmo município
+ podem ser consideradas um único estabelecimento, desde que
+ atendam às condições estabelecidas anteriormente.
+
+ Caso alguma área esteja em outro município, ela deverá ser
+ investigada como outro estabelecimento agropecuário.
+
+ Nessas situações, o Recenseador deve contatar
+ o supervisor.
+
+ Exemplos de áreas contínuas e não
+ contínuas que compõem o estabelecimento:
+
+ Exemplo 1 - Áreas contínuas
+
+ Um estabelecimento pode possuir áreas com diferentes formas de
+ posse da terra, como terras próprias e arrendadas.
+
+ Exemplo:
+▪ 15,5 ha de terras próprias
+▪ 4,5 ha de terras arrendadas
+
+ Total = 20 ha
+
+ Nesse caso, deve-se considerar como um único estabelecimento
+ agropecuário, informando que sua área total é de 20 ha.
+
+=== PÁGINA 64 ===
+Conhecimentos básicos para o 12o Censo Agropecuário, Florestal e Aquícola 64
+
+ Exemplo 2 - Áreas não contínuas
+
+ O Produtor é proprietário de áreas não contínuas obedecendo às
+ quatro condições apresentadas anteriormente com a seguinte
+ descrição:
+
+▪ Área A: 20 ha
+▪ Área B: 25 ha 
+▪ Área C: 10 ha 
+▪ Área D: 5 ha 
+▪ Área E: 15 ha
+
+ Total = 75 ha
+
+ Nesse caso, deve-se considerar como um único estabelecimento
+ agropecuário, informando que sua área total é de 75 ha.
+
+ Estabelecimentos em sucessão,
+ partilha ou litígio
+
+ Como recensear estabelecimento em partilha ou litígio?
+
+ Alguns estabelecimentos podem estar em processo de sucessão,
+ partilha ou litígio. Para orientar o correto registro dessas situações,
+ é importante compreender o significado desses termos.
+
+| Sucessão
+ Transmissão de direitos, obrigações e bens de uma pessoa para
+ outra após a sua morte.
+
+=== PÁGINA 65 ===
+Conhecimentos básicos para o 12o Censo Agropecuário, Florestal e Aquícola 65
+
+| Partilha
+ Divisão de bens, de herança ou de lucros.
+
+| Litígio
+ Disputa, pendência, questão judicial. 
+
+ Situação 1 - Existe consenso entre herdeiros
+
+ O estabelecimento agropecuário, em processo de sucessão
+ ou em fase de partilha, deve ser recenseado como um único
+ estabelecimento quando houver consenso entre os herdeiros.
+
+ Nesse caso, caberá ao inventariante, ao seu representante legal ou
+ ao condômino responsável prestar as informações.
+
+ Situação 2 — Cada herdeiro ocupa uma parte
+
+ Quando cada herdeiro ocupa uma parte do terreno, cada parte será
+ considerada um estabelecimento diferente.
+
+ Quando houver disputa judicial, o estabelecimento deve ser
+ recenseado considerando como produtor a pessoa que, na data de
+ referência, era responsável economicamente pela exploração.
+
+ Estabelecimentos novos ou
+ sem produção
+
+ O estabelecimento novo ou sem produção no período de referência
+ deve ser recenseado?
+
+ Sim. Devem ser recenseados também os estabelecimentos
+ existentes na data de referência, mesmo que:
+ ▪ não tenham tido produção durante o período de referência ou
+ ▪ tenham iniciado a exploração neste período, ou
+ ▪ ainda não tinham lavouras permanentes ou silvicultura em
+
+ produção.
+
+ Devem ser recenseados:
+▪ Estabelecimento novo apresentando pés novos, ou seja, pés em
+
+ idade não produtiva;
+▪ Estabelecimento com perda de produção por razões climáticas.
+
+=== PÁGINA 66 ===
+Conhecimentos básicos para o 12o Censo Agropecuário, Florestal e Aquícola 66
+
+Nessas situações, deve-se registrar no campo Observações
+do DMC o motivo da ausência de produção.
+
+Exploração comunitária
+
+A exploração comunitária ocorre quando uma mesma área é
+utilizada coletivamente por diferentes produtores, que realizam
+atividades produtivas em conjunto.
+
+Esse tipo de exploração pode ocorrer, por exemplo, em terras
+indígenas, reservas indígenas3 e reservas extrativistas4, onde o
+uso da terra e dos recursos naturais pode estar associado às
+formas coletivas de organização social, econômica e cultural das
+comunidades.
+
+Nas áreas de exploração comunitária, a produção pode ocorrer de
+diferentes formas de organização da produção.
+
+Situação 1 — Produção coletiva
+
+Ocorre quando as famílias trabalham juntas numa mesma área
+e dividem a produção entre si. Neste caso, deve-se preencher apenas
+um questionário.
+
+Situação 2 — Produção individual
+
+Ocorre quando cada família decide o que produzir e qual será o
+destino da produção. Neste caso, a coleta deve considerar a forma
+individualizada de exploração e deve-se preencher um questionário
+para cada família.
+
+ 3. São áreas tradicionalmente
+ ocupadas por povos indígenas no
+ Brasil, utilizadas de forma permanente
+ para suas atividades produtivas e
+ essenciais para a preservação dos
+ recursos naturais necessários ao seu
+ modo de vida, cultura e tradições.
+
+ 4. São áreas utilizadas por
+ populações tradicionais cuja
+ subsistência se baseia principalmente
+ no extrativismo, complementado por
+ agricultura de subsistência e criação
+ de animais de pequeno porte. Essas
+ áreas têm como objetivo proteger os
+ meios de vida dessas populações
+ e garantir o uso sustentável dos
+ recursos naturais.
+
+=== PÁGINA 67 ===
+Encerramento 67
+
+Neste material, foram apresentados conceitos e informações
+considerados relevantes pelo IBGE para garantir a qualidade da
+operação censitária.
+
+Esse conteúdo será objeto de avaliação no Processo Seletivo
+Simplificado e, posteriormente, será aprofundado no treinamento
+presencial.
+
+Por isso, é muito importante que você revise os temas estudados
+e esteja preparado para desempenhar seu trabalho com
+profissionalismo, responsabilidade e segurança.
+
+Boa sorte!
+
+=== PÁGINA 68 ===
+Esta apostila de conhecimentos básicos é a primeira unidade da
+trilha de capacitações para o 12º Censo Agropecuário, Florestal e
+Aquícola e tem como objetivo apoiar a preparação dos candidatos
+aos Processos Seletivos Simplificados de pessoal temporário
+censitário.

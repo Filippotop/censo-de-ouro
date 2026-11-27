@@ -1,0 +1,375 @@
+
+=== PÁGINA 32 ===
+32
+
+Divisão político-administrativa
+do Brasil
+
+Para entender adequadamente a operação do Censo Agropecuário,
+é necessário que você conheça a geografia que serve de referência
+aos levantamentos estatísticos, ou seja, as divisões do País.
+
+O Brasil está dividido, em seu aspecto político-administrativo, nas
+seguintes unidades territoriais:
+
+Unidades da Federação (UFs)
+
+São os 26 estados, o Distrito Federal e os municípios.
+
+Estados
+
+São as unidades federativas autônomas de maior abrangência
+territorial na organização político-administrativa do Brasil, enquanto
+o Distrito Federal é a UF (Unidade Federativa) brasileira onde se
+localiza a sede do Governo Federal.
+
+Municípios
+
+São unidades federativas autônomas de caráter local que dividem
+integralmente os estados em áreas menores, criados, incorporados,
+fundidos ou desmembrados por lei estadual. Ao total, são 5.569 os
+municípios brasileiros.
+
+Distritos
+
+Dividem integralmente os municípios em áreas menores. São
+criados por legislação municipal para organizar a administração e
+o planejamento do território. Os distritos não possuem autonomia
+administrativa, pois estão subordinados ao governo municipal.
+Há municípios que possuem apenas um distrito (distrito único) e
+outros cujo território é subdividido em vários distritos.
+
+=== PÁGINA 33 ===
+Conhecimentos básicos para o 12o Censo Agropecuário, Florestal e Aquícola 33
+
+Subdistritos
+
+Geralmente, são estabelecidos apenas nas grandes cidades para
+subdividir distritos de grande população ou extensão. Existem
+aproximadamente 645 subdistritos no Brasil, a maior parte dos
+municípios brasileiros não possui subdistritos.
+
+A figura a seguir apresenta essas unidades e o número de cada
+uma delas no país em 2025.
+
+Para estudos estatísticos, o IBGE subdivide as áreas em unidades
+ainda menores, chamadas de setor censitário.
+
+Divisão político-administrativa do Brasil
+
+Setor censitário
+
+A extensão territorial e o número de estabelecimentos agropecuários
+do setor censitário influenciam na carga de trabalho do Recenseador.
+Por isso, os setores são planejados para que possuam dimensões
+adequadas ao trabalho das pesquisas do IBGE, além de respeitarem
+a divisão político-administrativa brasileira.
+
+A imagem a seguir exemplifica um setor censitário, com seus
+limites assinalados em cor branca, delimitando a área de coleta.
+Isto é, não devem ser realizados registros de endereços de
+estabelecimentos agropecuários e entrevistas fora da área no qual
+o Recenseador foi designado.
+
+=== PÁGINA 34 ===
+Conhecimentos básicos para o 12o Censo Agropecuário, Florestal e Aquícola 34
+
+ Setor rural de
+ ocupação dispersa
+
+Geocódigo do Setor Censitário
+
+Todos os setores censitários recebem um geocódigo, que é o
+código usado para identificá-los de forma única. Esse código reúne
+informações como Unidade da Federação, município, distrito,
+subdistrito e número do setor.
+
+A tabela a seguir mostra um exemplo de geocódigo do setor
+número 51 04104 05 00 0016:
+
+ Geocódigo
+
+Além de constar no título e rodapé dos mapas, essa numeração
+também aparece no canto superior direito do Descritivo do Setor.
+
+=== PÁGINA 35 ===
+35
+
+Estruturas Territoriais
+
+ O trabalho de coleta do Censo Agropecuário ocorrerá
+ principalmente em setores censitários com características
+ rurais.
+
+ Propriedade rural
+
+ Os setores são classificados por dois códigos: situação e tipo. A
+ situação está associada à classificação dos setores entre urbanos
+ e rurais, segundo suas formas de ocupação do espaço geográfico.
+ O tipo está associado a características específicas do território,
+ considerando eventuais restrições de acesso e/ou procedimentos
+ diferenciados em campo, categorizando suas especificidades.
+ Os setores mais trabalhados são:
+▪ Áreas rurais de ocupação dispersa;
+▪ Aglomerados rurais (povoados, núcleos e lugarejos);
+▪ Áreas urbanas de baixa densidade de edificações, que podem
+ conter presença de estabelecimentos agropecuários.
+ Em algumas realidades, podem existir estabelecimentos
+ agropecuários também em áreas urbanas de alta densidade de
+ edificações, núcleos urbanos, entre outros.
+ O quadro a seguir indica resumidamente as classificações dos
+ setores censitários em situações rurais e urbanas:
+
+=== PÁGINA 36 ===
+Conhecimentos básicos para o 12o Censo Agropecuário, Florestal e Aquícola 36
+
+Categoria Classificações Definições
+Área rural
+ Aglomerado rural Caracteriza-se pelo caráter aglomerado
+Área urbana de domicílios, normalmente distantes
+ Área rural entre si não mais que 50m, e
+ (excluindo separados de franja das cidades e vilas
+ aglomerados) por mais de 1km, com exceção dos
+ núcleos urbanos.
+ Área urbana de
+ alta densidade de Áreas de uso rural caracterizadas
+ edificações pela dispersão de domicílios e pela
+ presença usual de estabelecimentos
+ Área urbana de agropecuários.
+ baixa densidade
+ de edificações Área urbana com alta densidade de
+ edificações.
+
+ Área urbana com baixa densidade de
+ edificações, processos de expansão
+ urbana, áreas verdes desabitadas, entre
+ outras.
+
+ Núcleo urbano Aglomerações urbanas separadas
+ das cidades e vilas por menos de 1km
+ ou que, superando essa distância,
+ apresentem características urbanas
+ (loteamentos, conjuntos habitacionais
+ e condomínios).
+
+Os setores também podem ser classificados como massa d'água.
+Elas são grandes porções de água interiores ou costeiras que,
+embora não sejam áreas de coleta, podem interferir na sua
+operação.
+
+Tipos de setores censitários
+
+Os tipos são categorias especiais de setores censitários que, em
+geral, exigem uma pré-abordagem específica com um informante
+ou responsável pelo local.
+
+Esses tipos se encaixam dentro da classificação que o IBGE faz
+dos setores censitários, quando divide o território para fins de
+coleta de dados.
+
+Estes setores só serão visitados no Censo Agropecuário se tiverem
+produção agropecuária, florestal ou aquícola.
+
+=== PÁGINA 37 ===
+Conhecimentos básicos para o 12o Censo Agropecuário, Florestal e Aquícola 37
+
+A seguir, são apresentados os principais tipos de setores
+censitários.
+
+a) Não especial
+
+Setor censitário que não se enquadra em nenhuma outra
+classificação em tipo.
+
+b) Quartel e Base Militar:
+
+Setor censitário de instalação administrada por um comando das forças
+armadas, assim considerado caso a instalação possua pelo menos 50
+habitantes permanentes residindo há mais de um ano no local.
+
+c) Alojamento/Acampamento:
+
+O alojamento é um domicílio coletivo geralmente vinculado a
+alguma instituição, como universidades ou empresas, destinado a
+oferecer moradia por período temporário.
+
+O acampamento é entendido como instalação improvisada
+composta normalmente por barracas, tendas ou outras estruturas
+rústicas. Devem possuir no mínimo 50 habitantes residindo há
+mais de um ano.
+
+d) Setor com Baixo Patamar Domiciliar:
+
+Setor censitário que abrange baixa quantidade de domicílios, ou
+onde não foi identificada a presença de domicílios.
+
+e) Agrupamento Indígena:
+
+Setor censitário composto por 15 ou mais indivíduos indígenas
+residentes em uma ou mais moradias contíguas espacialmente e
+por vínculos familiares ou comunitários.
+
+f) Unidade prisional:
+
+Setor censitário relacionado às unidades prisionais que abrigam
+mais de 50 presos permanentes.
+
+g) Convento / Hospital / ILPI / IACA:
+
+É o setor censitário dos domicílios coletivos relacionados ao
+acolhimento de crianças ou idosos, aos conventos e aos hospitais
+
+=== PÁGINA 38 ===
+Conhecimentos básicos para o 12o Censo Agropecuário, Florestal e Aquícola 38
+
+que contenham, cada um, mais de 50 habitantes permanentes
+residindo há mais de um ano no local.
+
+ Os termos asilo e orfanato, embora ainda sejam
+ de uso popular, deixaram de ser adotados
+ pelas instituições e políticas públicas. Foram
+ substituídos, respectivamente, por Instituição de
+ Longa Permanência para Idosos (ILPI) e Instituição
+ de Acolhimento de Crianças e Adolescentes (IACA).
+
+h) Agrovila:
+
+Setor censitário com mais de 50 domicílios que se encontram
+associados a Projetos de Assentamento.
+São localidades de habitação e produção agrícola, caracterizadas
+pelo adensamento e pela concentração de domicílios de famílias
+de determinado assentamento rural.
+São setores censitários muito importantes para o Censo Agro, com
+concentração de estabelecimentos agropecuários.
+
+i) Agrupamento Quilombola:
+
+Setor censitário composto por 15 ou mais indivíduos
+autodeclarados quilombolas residentes em uma ou mais moradias
+contíguas espacialmente e por vínculos familiares ou comunitários.
+
+=== PÁGINA 39 ===
+39
+
+Estruturas territoriais de Povos e
+Comunidades Tradicionais (PCTs)
+
+O IBGE também realiza censos e pesquisas em Terras
+Indígenas, Territórios Quilombolas e outras áreas habitadas por
+povos e comunidades tradicionais.
+
+ Crianças
+ indígenas
+
+Os Povos e Comunidades Tradicionais são grupos culturalmente
+diferenciados e que se reconhecem como tais, que possuem formas
+próprias de organização social, que ocupam e usam territórios e
+recursos naturais como condição para sua reprodução cultural,
+social, religiosa, ancestral e econômica, utilizando conhecimentos,
+inovações e práticas gerados e transmitidos pela tradição.
+
+Setores censitários de Povos e
+Comunidades Tradicionais (PCTs)
+
+O Brasil possui grande diversidade de povos e comunidades
+tradicionais. Entre eles, podemos citar:
+
+▪ Indígenas ▪ Extrativistas (Raizeiros, Quebradeiras de Coco-
+▪ Quilombolas de-babaçu, Apanhadores de flores Sempre-
+▪ Povos Ciganos vivas, Catadores de Mangaba, Cipozeiros,
+▪ Pescadores Artesanais Andirobeiras…)
+
+=== PÁGINA 40 ===
+Conhecimentos básicos para o 12o Censo Agropecuário, Florestal e Aquícola 40
+
+▪ Caiçaras ▪ Retireiros
+▪ Caatingueiros ▪ Morroquianos
+▪ Vazanteiros ▪ Fundos e Fechos de Pasto
+▪ Pantaneiros
+
+Esses grupos estão distribuídos por diferentes regiões do país
+e possuem histórias, formas de vida e relações com o território
+bastante diversas. Conhecer essa diversidade é um passo
+essencial para compreender melhor a realidade do setor em que a
+coleta será realizada.
+
+Multiplicidade de Identidades
+
+Ao trabalhar com povos e comunidades tradicionais, é importante
+compreender que a identidade de uma pessoa ou de um grupo nem
+sempre se limita a apenas um pertencimento. Em muitos casos,
+uma mesma pessoa pode se reconhecer como pertencente a mais
+de uma comunidade tradicional.
+
+Por isso, o recenseador deve estar atento ao fato de que
+o pertencimento étnico é autodeclaratório. Isso significa que
+a identificação deve ser registrada com base na declaração
+do próprio informante, sem questionamentos, julgamentos ou
+tentativas de correção.
+
+As áreas de Povos e Comunidades Tradicionais podem ser
+organizadas em três categorias:
+
+Categoria O que inclui
+
+Territórios oficialmente ▪ Terras Indígenas oficialmente delimitadas
+reconhecidos pelo Estado ▪ Territórios Quilombolas oficialmente
+Brasileiro
+ delimitados
+ ▪ Unidades de Conservação e
+ ▪ Parte dos Projetos de Assentamento
+
+Agrupamentos identificados ▪ Agrupamentos Indígenas
+pelo IBGE ▪ Agrupamentos Quilombolas
+
+Áreas delimitadas para fins da ▪ Áreas de Interesse Operacional (AIO) de
+operação censitária Povos e Comunidades Tradicionais
+
+=== PÁGINA 41 ===
+Conhecimentos básicos para o 12o Censo Agropecuário, Florestal e Aquícola 41
+ Terras indígenas
+Áreas de Interesse Operacional (AIOs)
+
+Além dos setores censitários, para realizar a coleta do Censo
+Agropecuário, Florestal e Aquícola você precisa conhecer as
+Áreas de Interesse Operacional. São recortes diferenciados,
+independentes dos setores censitários, que indicam a presença
+efetiva ou potencial de povos e comunidades tradicionais no setor
+censitário.
+
+Caso o setor censitário pertença total ou parcialmente a
+uma AIO de algum povo ou comunidade tradicional, essa área
+será automaticamente carregada no mapa do setor digital e as
+entrevistas contarão com perguntas especificas que, também,
+serão automaticamente apresentadas no DMC.
+
+É importante reforçar que as AIOs não seguem a setorização
+proposta pelo IBGE, logo, pode ser menor ou maior que um setor,
+podendo cobrir até mesmo um município inteiro.
+
+Acesso aos setores de PCTs
+
+Nessas áreas, as condições de acesso e deslocamento são
+previamente negociadas com as lideranças comunitárias,
+associações e com os órgãos que atuam em parceria com
+o IBGE na realização do Censo Agropecuário.
+
+=== PÁGINA 42 ===
+Conhecimentos básicos para o 12o Censo Agropecuário, Florestal e Aquícola 42
+
+Essa prática é assegurada pelo direito internacional, conforme
+estabelecido na Convenção nº 169 da Organização Internacional
+do Trabalho (OIT), que determina a obrigatoriedade de consulta
+aos povos e comunidades tradicionais mediante procedimentos
+apropriados e, particularmente, através de suas instituições
+representativas, sempre que forem previstas ações que possam
+afetá-los diretamente — como é o caso das pesquisas realizadas
+pelo IBGE.
+
+De acordo com o Censo Demográfico 2022, apenas 67,1% dos
+indígenas residentes em terras indígenas falam português
+no domicílio. Para realizar a coleta de dados nessas áreas, o
+Recenseador precisa muitas vezes estar acompanhado por um guia
+institucional e/ou guia-intérprete. A indicação desta pessoa é feita
+com apoio da Fundação Nacional dos Povos Indígenas (FUNAI) e
+da Secretaria Especial de Saúde Indígena (SESAI).

@@ -1,0 +1,219 @@
+
+=== PÁGINA 43 ===
+43
+
+Endereço
+
+O endereço é um texto que permite identificar de forma
+adequada uma unidade construída ou em construção
+dentro de um município, seja ela uma casa, um prédio, um
+estabelecimento etc.
+
+Para o IBGE, um registro deve sempre seguir o padrão de
+endereçamento do Cadastro Nacional de Endereços para Fins
+Estatísticos (CNEFE), optando prioritariamente por registrar o
+endereço formal e, na sua ausência, utilizar referências localmente
+reconhecidas que permitam a individualização da unidade e a sua
+posterior localização.
+De acordo com esse padrão, o endereço é registrado através dos
+seguintes componentes:
+
+A seguir, veremos detalhadamente a forma de registro de cada
+componente de um endereço e suas possibilidades.
+
+Logradouro
+
+O primeiro componente é o logradouro, que consiste em uma
+área pública de circulação de pessoas, veículos e mercadorias,
+reconhecida pela comunidade.
+
+=== PÁGINA 44 ===
+Conhecimentos básicos para o 12o Censo Agropecuário, Florestal e Aquícola 44
+
+O logradouro é, na maioria das vezes, associado a um nome de Placa municipal
+conhecimento geral e, nas áreas rurais, esse conhecimento precisa de Beberibe - CE
+ser explorado pelo Recenseador durante o percurso no setor, e ao
+abordar os moradores ou trabalhadores da região. Ele pode ser
+uma estrada, rodovia, travessa, acesso ou até mesmo um rio.
+
+Em seu registro, deve-se denominá-lo preferencialmente segundo
+a forma oficial reconhecida pela prefeitura, sem omissão de
+termos e sem abreviações. Caso um logradouro não possua um
+nome oficial ou não seja possível identificar este nome, deve-se,
+prioritariamente, utilizar o nome localmente reconhecido.
+
+Exemplos: Estrada Buriti, Rodovia BR 101, Travessa Santa Inês, Rio
+Imperador, Acesso para Lavras.
+
+Localidade
+
+É o nome pelo qual é conhecido o local ou a região onde está situado
+o endereço que está sendo registrado. Nas áreas rurais ela indica
+o nome dos povoados, lugarejos, assentamentos, comunidades
+quilombolas etc. Nas áreas urbanas assemelha-se ao bairro.
+
+Em seu registro, é importante não utilizar expressões genéricas
+que não permitem identificar, de fato, a localidade.
+
+Recomenda-se que o nome da localidade seja perguntado à
+população local sempre que possível.
+
+=== PÁGINA 45 ===
+Conhecimentos básicos para o 12o Censo Agropecuário, Florestal e Aquícola 45
+
+São exemplos de localidade: "Ilha de Santo Antônio", "Serra das Recenseador em
+Flores", "Assentamento Chico Mendes", "Agrovila do Flexal", campo
+"Comunidade Quilombola do Campinho", "Faxinal dos Ribeiros" etc. 
+
+CEP
+
+O Código de Endereçamento Postal (CEP) é um cadastro de áreas
+de endereçamento mantido pela Empresa Brasileira de Correios e
+Telégrafos (ECT). Ele é um conjunto numérico constituído de oito
+dígitos que é atribuído a uma área de endereçamento.
+
+Em áreas de alta demanda postal, um CEP pode estar associado
+somente a uma localidade (bairro, povoado, assentamento etc.),
+um logradouro, um trecho do logradouro ou, em casos muito
+particulares, a uma única edificação.
+
+Número e modificador
+
+Tendo registrado o logradouro, a localidade e o CEP do endereço
+que está sendo trabalhado, é necessário então registrar os
+componentes que vão individualizá-lo e distingui-lo dos demais,
+sendo os primeiros o número e o modificador.
+
+=== PÁGINA 46 ===
+Conhecimentos básicos para o 12o Censo Agropecuário, Florestal e Aquícola 46
+
+| Número
+ É o valor numérico propriamente dito que indica a posição da
+ edificação no logradouro, sendo que ele pode existir ou não.
+
+| Modificador
+ Está associado à informação do número, sendo alfanumérico,
+ também podendo existir ou não. Ou seja, modifica o número quando
+ há necessidade de diferenciar mais de uma posição no logradouro
+ com a mesma numeração ou de adicionar informação a ela.
+
+Complemento
+
+É o componente do endereço que, propriamente, complementa
+a informação de número e modificador, permitindo diferenciar
+unidades com mesma posição no logradouro.
+
+Muitas vezes, ao chegar a um número em um logradouro,
+observamos a existência de várias unidades cujo acesso se dá pelo
+mesmo número. O complemento é utilizado para identificar cada
+uma nesses casos.
+
+São exemplos de complemento: lote, gleba, casa, frente, fundos,
+sobrado, sala, andar etc.
+
+Ponto de referência
+
+É uma informação descritiva de pontos fixos e estáveis, de
+fácil visualização, para auxiliar na localização dos endereços.
+Normalmente, é precedido de expressões que indicam a posição
+relativa ou a direção, como "ao lado do...", "em frente a...", "atrás
+da...", "próximo à..." etc.
+
+=== PÁGINA 47 ===
+Conhecimentos básicos para o 12o Censo Agropecuário, Florestal e Aquícola 47
+
+Seu uso é fundamental nos casos em que não é possível registrar
+adequadamente um endereço, sendo obrigatório nos casos em
+que o endereço não possui número ou complemento que permita
+sua localização no logradouro.   A necessidade de utilizar pontos
+de referência ocorre principalmente nos casos em áreas onde há
+fragilidades na formalização e/ou no registro dos endereços. Isto é
+bastante comum em áreas rurais.
+
+Apesar disso, o seu registro deve ser feito sempre que contribuir
+para a identificação e localização dos endereços, mas não deve ser
+utilizado de forma redundante ou desnecessária.
+
+Exemplos: Próximo à caixa d`água; Após a porteira da Fazenda Boa
+Vista em direção à área urbana do município; Primeira casa após a
+ponte do Rio Pedra Linda; Ao lado da Igreja Nossa Senhora Aparecida.
+
+ Não é permitido identificar pessoas nos
+ componentes dos endereços. Isso fere o sigilo
+ estatístico que o IBGE tem a obrigação legal de
+ preservar.
+
+Agora que você já conhece os componentes que formam um
+endereço, veja alguns exemplos para compreender melhor como
+eles se organizam na prática.
+
+=== PÁGINA 48 ===
+48
+
+Coordenadas Geográficas
+
+Para que cada ponto da superfície da Terra possa ser localizado
+em um mapa, foi criado um sistema de linhas imaginárias
+chamado de "Sistema de Coordenadas Geográficas". 
+
+As coordenadas geográficas consistem em um dos métodos mais
+eficientes de localização, pois permitem identificar qualquer ponto
+na superfície da Terra por meio de dois valores: latitude e longitude.
+
+Elas serão obtidas por meio de um receptor de sinais de satélites,
+como o GPS integrado ao DMC, e constituirão um importante
+recurso para associar os pontos de coordenadas aos endereços.
+
+Latitude Longitude
+É o afastamento, medido em graus, da É o afastamento, medido em graus, do
+linha do Equador a um ponto qualquer meridiano de Greenwich a um ponto
+da superfície terrestre. Ela vai de 0° a qualquer da superfície terrestre. Ela vai
+90° e pode ser Norte ou Sul. de 0° a 180° e pode ser Leste ou Oeste.
+
+Na grade de coordenadas a latitude pode ser captada pelo valor
+expresso na linha horizontal que corta o ponto, já a longitude pelo
+valor expresso na vertical que corta o ponto. A partir do cruzamento
+entre essas duas linhas é possível captar o par de coordenadas
+(latitude e longitude) de um ponto.
+
+ Coordenadas
+ geográficas
+
+=== PÁGINA 49 ===
+Conhecimentos básicos para o 12o Censo Agropecuário, Florestal e Aquícola 49
+
+ Uma vez conhecido o par de coordenadas de um ponto de interesse,
+ é possível visualizar ou planejar uma rota até ele utilizando o
+ computador do Posto Censitário. ​
+
+ No exemplo do mapa temos:
+▪ Latitude -22.326 (indica que o ponto está ao sul da linha do Equador)
+▪ Longitude -42.669 (indica que o ponto está à oeste de Greenwich)
+
+Nas áreas rurais, todas as capturas de coordenadas geográficas
+dos estabelecimentos deve ser realizada manualmente. Para isso,
+o Recenseador deve se posicionar com o DMC no local correto
+antes de permitir que o equipamento registre o ponto.
+
+Como componente do endereço, as coordenadas geográficas
+capturadas devem representar o ponto de acesso à unidade. Assim,
+o local ideal de captura do ponto de coordenadas é na entrada da
+edificação que representa a sede do estabelecimento, caso haja.
+
+Esse procedimento é importante tanto para a visualização correta
+dos endereços no DMC quanto para a qualificação das informações
+registradas nos bancos de dados do IBGE, que dependem da
+localização precisa dos endereços na superfície terrestre.
+
+=== PÁGINA 50 ===
+Conhecimentos básicos para o 12o Censo Agropecuário, Florestal e Aquícola 50
+
+Observe abaixo o exemplo de um setor censitário com suas Captura de tela de
+respectivas capturas de coordenadas, representando os endereços setor censitário
+de estabelecimentos agropecuários. com demarcação
+ de coordenadas
+
+Confiar exclusivamente no GPS ou deixar de utilizar
+o mapa em papel são erros que devem ser evitados.
+A tecnologia auxilia o trabalho, mas a interpretação
+correta das informações depende do Recenseador.

@@ -1,0 +1,11 @@
+{
+  "name": "censo-de-ouro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node tests/merge.test.mjs && node tools/build-conteudo.mjs --check && node tests/smoke.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.65.1"
+  }
+}

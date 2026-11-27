@@ -1,0 +1,4 @@
+# Fontes
+- `apostila-12-censo-completa.txt` e `ct1..ct7.txt`: texto extraído da apostila oficial "Conhecimentos básicos para o Censo Agropecuário, Florestal e Aquícola" (IBGE/ENCE/CTA), https://ftp.ibge.gov.br/edital/PSS_Censo_Agro/2026_02/Edital_2_2026_AC_ACQ_Apostila_de_Estudo_dos_conhecimentos_tecnicos.pdf (68 páginas; a numeração das páginas aqui é a impressa no PDF). Figuras e capturas de tela não foram extraídas: só texto.
+- Edital nº 03/2026 (Recenseador, Fundação Cesgranrio): https://ftp.ibge.gov.br/edital/PSS_Censo_Agro/2026_03/EDITAL_03_2026_PSS_RECENSEADOR_IBGE.pdf (Anexo III = conteúdo programático; item 11 = aprovação).
+- NÃO confirmado: se a apostila acima é exatamente o documento "Estudo dos conhecimentos técnicos a serem aplicados no 12º Censo Agropecuário, Florestal e Aquícola" citado no Anexo III (a Cesgranrio hospeda o documento do edital; esta é a apostila oficial do IBGE sobre o mesmo censo).

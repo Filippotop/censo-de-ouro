@@ -1,0 +1,102 @@
+/* Visual e movimento do Censo de Ouro. A ideia: o mapa das linhas é um circuito; estação concluída acende e a
+   corrente percorre a linha da missão de hoje. O movimento fica em js/motion.js e desliga com data-fx="off"
+   (preferência "animações" em Aa, ou "reduzir movimento" do aparelho). O que está fora de [data-fx] é desenho parado. */
+
+/* Papel de esquema: pontos discretos atrás das telas. */
+body{background-image:radial-gradient(color-mix(in srgb,var(--ink) 9%,transparent) 1px,transparent 1.4px);background-size:22px 22px}
+
+/* Próximo passo: a cor da linha entra pelo canto e pela borda. */
+.next{position:relative;overflow:hidden;
+  background:radial-gradient(60% 130% at 100% 0,color-mix(in srgb,var(--lc,var(--gold)) 50%,transparent),transparent 70%),var(--ink)}
+.next .cta svg{transition:transform .2s var(--ease)}
+.next:hover .cta svg,.next:focus-visible .cta svg{transform:translateX(4px)}
+
+/* Estação concluída fica acesa (as que têm anel de acerto ou erro mantêm o anel). */
+.st.done:not(.weak):not(.strong) .c{box-shadow:0 0 0 4px color-mix(in srgb,var(--lc) 26%,transparent),0 0 14px color-mix(in srgb,var(--lc) 55%,transparent)}
+
+/* A linha é desenhada da esquerda para a direita (js/motion.js anima --draw). */
+.stations::before{transform-origin:left center;transform:scaleX(var(--draw,1))}
+
+/* Corrente na linha da missão de hoje: um pulso claro que percorre o trilho. */
+html[data-fx="full"] .line.live .stations::after{content:"";position:absolute;top:21px;left:44px;width:56px;height:8px;border-radius:4px;pointer-events:none;
+  background:linear-gradient(90deg,transparent,color-mix(in srgb,#fff 80%,var(--lc)),transparent);animation:cdo-flow 4.5s cubic-bezier(.5,0,.5,1) infinite}
+@keyframes cdo-flow{0%{left:44px;opacity:0}8%{opacity:.95}55%{left:calc(100% - 100px);opacity:.95}62%,100%{left:calc(100% - 100px);opacity:0}}
+
+/* (o brilho periódico do "de Ouro" no cabeçalho saiu: movimento sustentado na única área sempre visível) */
+html[data-fx="never"] .brand em{background:linear-gradient(110deg,var(--gold) 35%,color-mix(in srgb,var(--gold) 35%,#fff) 50%,var(--gold) 65%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:cdo-shine 6s ease-in-out infinite}
+@keyframes cdo-shine{0%,60%{background-position:120% 0}100%{background-position:-120% 0}}
+
+/* Números de largura fixa (não pulam quando mudam) e troca de aba com fusão nativa. */
+.stat .n,.countdown .big,#count,.aring b,.hoje small,.pr b{font-variant-numeric:tabular-nums}
+/* Troca de aba: só o miolo esmaece; cabeçalho e abas ficam parados (não piscam). */
+header.top{view-transition-name:cdo-top}
+::view-transition-group(cdo-top){animation:none}
+::view-transition-old(cdo-top){display:none}
+::view-transition-new(cdo-top){animation:none}
+@keyframes cdo-vt-out{to{opacity:0}}@keyframes cdo-vt-in{from{opacity:0;translate:0 6px}}
+::view-transition-old(root){animation:cdo-vt-out .12s var(--ease-out) both}
+::view-transition-new(root){animation:cdo-vt-in .2s var(--ease-out) both}
+@media (prefers-reduced-motion:reduce){::view-transition-old(root),::view-transition-new(root){animation:none}}
+
+/* Respostas ao toque. */
+html[data-fx]:not([data-fx="off"]) :is(.btn,.tabs button,.alt:not(:disabled)):active{transform:scale(.96)}
+html[data-fx]:not([data-fx="off"]) .tabs button[aria-current="true"] .ni{animation:cdo-pop .35s var(--ease)}
+@keyframes cdo-pop{0%{transform:scale(.8)}60%{transform:scale(1.15)}100%{transform:scale(1)}}
+html[data-fx]:not([data-fx="off"]) :is(.toast:not([hidden]),#pop:not([hidden])){animation:cdo-rise .28s var(--ease)}
+@keyframes cdo-rise{from{opacity:0;translate:0 8px}to{opacity:1;translate:0 0}}
+
+/* Luz que segue o ponteiro nos cartões. Só com mouse. */
+@media (hover:hover) and (pointer:fine){
+  html[data-fx]:not([data-fx="off"]) :is(.panel,.task,.stat,.line):hover{background-image:radial-gradient(260px circle at var(--mx,50%) var(--my,50%),color-mix(in srgb,var(--gold) 12%,transparent),transparent 70%)}
+}
+
+/* Fundo: manchas das cores das linhas à deriva, bem suaves (modo completo). */
+.cdo-aurora{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden;opacity:.14}
+.cdo-aurora i{position:absolute;width:55vmax;height:55vmax;border-radius:50%;background:radial-gradient(circle,var(--c) 0,transparent 65%)}
+.cdo-aurora i:nth-child(1){left:-15vmax;top:-15vmax}.cdo-aurora i:nth-child(2){right:-15vmax;top:5vh}
+.cdo-aurora i:nth-child(3){left:10vw;bottom:-25vmax}.cdo-aurora i:nth-child(4){right:-10vmax;bottom:-20vmax}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .cdo-aurora{opacity:.2}}
+:root[data-theme="dark"] .cdo-aurora{opacity:.2}
+html[data-fx="off"] .cdo-aurora{display:none}
+
+/* Faíscas do acerto de primeira. */
+.cdo-spark{position:fixed;z-index:30;width:6px;height:6px;border-radius:50%;pointer-events:none}
+
+/* Partículas douradas e fundo 3D (js/motion.js). */
+.cdo-fx,.cdo-gl{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+html[data-fx="off"] :is(.cdo-fx,.cdo-gl){display:none}
+@media (prefers-reduced-motion:reduce){.cdo-fx,.cdo-gl,.cdo-aurora{display:none}}
+html.lenis{scroll-behavior:auto!important}
+
+/* ---- Tokens e retorno de resposta (2026-11-25) ---- */
+:root{--ease-out:cubic-bezier(.23,1,.32,1);--ease-in-out:cubic-bezier(.77,0,.175,1);--ease-spring:cubic-bezier(.34,1.4,.64,1);--ease-spring:linear(0,.18 5%,.55 13%,.86 21%,1.04 30%,1.08 36%,1.06 43%,1.01 55%,.995 68%,1)}
+html{-webkit-tap-highlight-color:transparent}
+button,a,[role="button"],label{touch-action:manipulation}
+/* Resposta de questão: só na pintura nova (classe .novo, posta por pick()); marcar/riscar não repete nada. */
+@media (prefers-reduced-motion:no-preference){
+  html[data-fx]:not([data-fx="off"]) .alt.right.novo .L{animation:cdo-tick .18s var(--ease-out) both}
+  html[data-fx]:not([data-fx="off"]) .alt.wrong.novo{animation:cdo-nudge .2s var(--ease-out) both}
+  html[data-fx]:not([data-fx="off"]) .fb.novo{animation:cdo-in .2s var(--ease-out) both}
+  html[data-fx]:not([data-fx="off"]) #goalBtn.fire{animation:cdo-bump .32s var(--ease-spring)}
+  html[data-fx]:not([data-fx="off"]) #goalBtn.fire::after{content:"";position:absolute;inset:-1px;border-radius:inherit;pointer-events:none;box-shadow:0 0 0 2px var(--ok);animation:cdo-ring .7s var(--ease-out) both}
+  html[data-fx]:not([data-fx="off"]) .hoje.cdo-win .bar2::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,transparent,color-mix(in srgb,#fff 70%,var(--gold)) 50%,transparent);transform:translateX(-100%);animation:cdo-sheen .5s .45s var(--ease-in-out) both}
+  html[data-fx]:not([data-fx="off"]) .hoje.cdo-win .fechado{animation:cdo-pop2 .28s .5s var(--ease-spring) both}
+}
+@keyframes cdo-tick{from{transform:scale(.8)}}
+@keyframes cdo-nudge{from{transform:translateX(-3px)}}
+@keyframes cdo-in{from{opacity:.001;transform:translateY(4px)}}
+@keyframes cdo-bump{40%{transform:scale(1.06)}}
+@keyframes cdo-ring{from{opacity:.9;transform:scale(1)}to{opacity:0;transform:scale(1.35)}}
+@keyframes cdo-sheen{to{transform:translateX(100%)}}
+@keyframes cdo-pop2{from{opacity:.001;transform:scale(.97)}}
+#goalBtn{position:relative}
+.hoje .bar2{position:relative;overflow:hidden}
+/* Silêncio na leitura, na prova e no treino: sem partículas nem fundo animado onde se estuda. */
+body:is([data-view="mod"],[data-view="prova"],[data-view="papel"],[data-view="treino"]) :is(.cdo-fx,.cdo-aurora,.cdo-gl){display:none}
+/* Pista de "rola para o lado" (segue o dedo; sem suporte, fica como antes). */
+@property --fl{syntax:"<length>";inherits:false;initial-value:0px}
+@property --fr{syntax:"<length>";inherits:false;initial-value:0px}
+@supports (animation-timeline:scroll(self inline)){
+  .track,.subtabs{-webkit-mask-image:linear-gradient(90deg,transparent,#000 var(--fl),#000 calc(100% - var(--fr)),transparent);mask-image:linear-gradient(90deg,transparent,#000 var(--fl),#000 calc(100% - var(--fr)),transparent);animation:cdo-edge linear both;animation-timeline:scroll(self inline)}
+}
+@keyframes cdo-edge{0%{--fl:0px;--fr:28px}12%{--fl:28px}88%{--fr:28px}100%{--fl:28px;--fr:0px}}

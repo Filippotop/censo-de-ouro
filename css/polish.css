@@ -1,0 +1,110 @@
+/* Polimento v2 (Impeccable): neutros calmos, borda fina, uma só cor de marca (ouro), acabamento sem brilho.
+   Referências: Vercel (borda como anel de 1px, tinta quase preta), Linear (superfícies escuras em degraus,
+   bordas translúcidas), Notion (neutros quentes, bordas leves), Stripe (raio contido, sombra em camadas baixas).
+   Só tokens e acabamento: nenhum texto ou conteúdo muda. As cores das 7 linhas seguem as mesmas famílias, só mais sóbrias. */
+
+/* ---------- Tokens: claro ---------- */
+:root{
+  --bg:#F7F6F3; --surface:#FFFFFF; --sunk:#F0EEE9; --ink:#17181C; --muted:#5C606A; --rule:#E6E4DE;
+  --ring:rgba(23,24,28,.09);
+  --gold:#8A6000; --gold-soft:#F5EBD1; --gold-ink:#3A2A06; --gold-bright:#E3B84C;
+  --f:#2F4DB5; --h:#B3392F; --g:#1D7A52; --s:#7B3FA3; --rd:#0C727D; --l:#A62E64; --pg:#85580A;
+  --ok:#1D7A4A; --ok-soft:#E1F1E7; --bad:#B0281F; --bad-soft:#F8E1DE; --warn:#8A5200; --warn-soft:#FAEBD3;
+  --on-color:#fff;
+  --r:10px; --r-sm:8px; --r-lg:12px; --card-radius:10px;
+  --card-shadow:0 0 0 1px var(--ring),0 1px 2px rgba(23,24,28,.04),0 6px 16px -10px rgba(23,24,28,.10);
+  --shadow-1:var(--card-shadow); --shadow:var(--card-shadow);
+  --next-bg:#17181C; --next-ink:#F6F5F1; --next-sub:rgba(246,245,241,.72); --next-ring:rgba(255,255,255,.08);
+  color-scheme:light;
+}
+/* ---------- Tokens: escuro (degraus de superfície, bordas translúcidas) ---------- */
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0B0C0E; --surface:#141517; --sunk:#1B1D20; --ink:#EDEEF0; --muted:#9A9FA9; --rule:#24262A;
+  --ring:rgba(255,255,255,.08);
+  --gold:#D6A63C; --gold-soft:#2A2312; --gold-ink:#EBD79B; --gold-bright:#E3B84C;
+  --f:#8199F2; --h:#EE7A71; --g:#4CC38D; --s:#B98BE0; --rd:#4AC3CB; --l:#E97FB0; --pg:#DDB04A;
+  --ok:#4CC787; --ok-soft:#14301F; --bad:#FF7F75; --bad-soft:#3A1B1A; --warn:#EDA84A; --warn-soft:#35280F;
+  --on-color:#0B0C0E;
+  --card-shadow:0 0 0 1px var(--ring),0 1px 2px rgba(0,0,0,.4),0 8px 20px -12px rgba(0,0,0,.6);
+  --shadow-1:var(--card-shadow); --shadow:var(--card-shadow);
+  --next-bg:#1B1D20; --next-ink:#EDEEF0; --next-sub:rgba(237,238,240,.68); --next-ring:rgba(255,255,255,.09);
+  color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0B0C0E; --surface:#141517; --sunk:#1B1D20; --ink:#EDEEF0; --muted:#9A9FA9; --rule:#24262A;
+  --ring:rgba(255,255,255,.08);
+  --gold:#D6A63C; --gold-soft:#2A2312; --gold-ink:#EBD79B; --gold-bright:#E3B84C;
+  --f:#8199F2; --h:#EE7A71; --g:#4CC38D; --s:#B98BE0; --rd:#4AC3CB; --l:#E97FB0; --pg:#DDB04A;
+  --ok:#4CC787; --ok-soft:#14301F; --bad:#FF7F75; --bad-soft:#3A1B1A; --warn:#EDA84A; --warn-soft:#35280F;
+  --on-color:#0B0C0E;
+  --card-shadow:0 0 0 1px var(--ring),0 1px 2px rgba(0,0,0,.4),0 8px 20px -12px rgba(0,0,0,.6);
+  --shadow-1:var(--card-shadow); --shadow:var(--card-shadow);
+  --next-bg:#1B1D20; --next-ink:#EDEEF0; --next-sub:rgba(237,238,240,.68); --next-ring:rgba(255,255,255,.09);
+  color-scheme:dark}
+
+/* ---------- Superfícies: anel de 1px em vez de borda + sombra baixa ---------- */
+.panel,.stat,.line,.task,.excard,.game,.err,.fc,.aula{border-color:transparent;border-radius:var(--card-radius);box-shadow:var(--card-shadow)}
+.task.done{box-shadow:0 0 0 1px var(--ring);background:var(--sunk)}
+.btn,.chipbtn{border-radius:8px;border-color:var(--rule);transition:border-color .15s,background-color .15s,transform .1s}
+.btn:hover,.chipbtn:hover{border-color:color-mix(in srgb,var(--ink) 40%,var(--rule))}
+.btn:active,.chipbtn:active{transform:scale(.985)}
+.btn.gold{background:var(--gold);color:var(--surface);border-color:var(--gold)}
+:root[data-theme="dark"] .btn.gold{color:#17140A}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .btn.gold{color:#17140A}}
+.count{background:var(--sunk);border:0;box-shadow:0 0 0 1px var(--ring);color:var(--ink);font-weight:600}
+
+/* ---------- Missão e tarefas ---------- */
+.mission h2{letter-spacing:-.025em;line-height:1.06;font-weight:800}
+.mission p.lead{font-size:15.5px;line-height:1.55}
+.task{transition:box-shadow .16s,background-color .16s,transform .1s}
+.task:hover{transform:none;box-shadow:0 0 0 1px color-mix(in srgb,var(--lc,var(--gold)) 45%,var(--ring)),0 6px 16px -10px rgba(0,0,0,.18);background:var(--surface)}
+.task:active{transform:scale(.995)}
+.task .ic{width:32px;height:32px;background:color-mix(in srgb,var(--lc,var(--gold)) 13%,var(--surface));color:var(--lc,var(--gold));box-shadow:none}
+.task b{font-weight:700;letter-spacing:-.005em}
+
+/* ---------- Próximo passo: superfície chapada, sem brilho; ouro só na chamada ---------- */
+.next{background:var(--next-bg);color:var(--next-ink);box-shadow:0 0 0 1px var(--next-ring),0 8px 22px -14px rgba(0,0,0,.45);border:0;border-radius:var(--r-lg)}
+.next .eyebrow{color:var(--next-sub)}
+.next b{color:var(--next-ink);letter-spacing:-.015em}
+.next small{color:var(--next-sub);opacity:1}
+.next .cta{color:var(--gold-bright);font-weight:700}
+.next .cta svg,.next .cta .go{transition:transform .16s}
+.next:hover .cta svg,.next:hover .cta .go{transform:translateX(3px)}
+
+/* ---------- Abas: ativa em tom de superfície com marcador ouro, sem bloco preto ---------- */
+nav.tabs button{transition:background-color .15s,color .15s}
+nav.tabs button[aria-current="true"],nav.tabs button[aria-current="true"]:hover{background:var(--sunk);color:var(--ink);box-shadow:inset 0 -2px 0 var(--gold)}
+
+/* ---------- Detalhes de navegador e dados ---------- */
+::selection{background:color-mix(in srgb,var(--gold) 28%,transparent);color:inherit}
+input,textarea,select{caret-color:var(--gold);accent-color:var(--gold)}
+html{scrollbar-color:color-mix(in srgb,var(--muted) 45%,transparent) transparent}
+.mono,.stat .n,.count,.countdown .big,.pill,.chip{font-variant-numeric:tabular-nums}
+.cdo-aurora{opacity:.05!important}
+
+@media (prefers-reduced-motion:reduce){.task,.btn,.chipbtn,.next .cta svg,.next .cta .go,nav.tabs button{transition:none}}
+
+/* alvos de toque (revisão crítica 2026-11-24): .back 17 px, .tool 27 px, .chipbtn 24 px e a grade do simulado 34 px ficavam abaixo do mínimo para o dedo */
+.back{display:inline-flex;align-items:center;min-height:44px;padding:0 12px 0 0;margin-bottom:4px;font-size:13px}
+.tool{min-height:44px;min-width:44px;padding:6px 11px}
+.chipbtn{min-height:44px;padding:8px 12px;font-size:12px}
+.simnav button{width:40px;height:40px}
+
+/* ---- Uma linguagem de cartão (2026-11-25): anel de 1 px tingido no lugar das faixas laterais grossas ---- */
+.fb.trap,.fb.ok,.fb.no,.fechado,.verdict,.verdict.no,.box{border-left:0;border-radius:var(--r-sm);box-shadow:0 0 0 1px color-mix(in srgb,var(--tone) 38%,transparent)}
+.fb.trap{--tone:var(--warn)} .fb.ok,.fechado,.verdict{--tone:var(--ok)} .fb.no,.verdict.no{--tone:var(--bad)} .box{--tone:var(--bx)}
+.box{border-left-color:var(--bx)} /* largura 0, mas a cor do tipo continua legível ao teste e a leitores de estilo */
+.estacao .eq,.node .nb{border:1px solid color-mix(in srgb,var(--lc,var(--f)) 30%,var(--rule));border-radius:var(--r-sm)}
+.estacao .exq-g p{border-left:0;border-radius:var(--r-sm);box-shadow:0 0 0 1px color-mix(in srgb,var(--ok) 35%,transparent)}
+.estacao .exq.feita:not(.certa) .exq-g p{box-shadow:0 0 0 1px color-mix(in srgb,var(--bad) 35%,transparent)}
+.mod-head{border-left:0;padding-left:0}
+.mod-head::before{content:"";display:block;width:28px;height:4px;border-radius:2px;background:var(--lc);margin-bottom:8px}
+/* "Próximo passo" repete a 1ª tarefa do plano: vira atalho claro e discreto quando o plano de hoje existe. */
+.hoje ~ .next{--next-bg:var(--surface);--next-ink:var(--ink);--next-ring:color-mix(in srgb,var(--gold) 40%,var(--ring,var(--rule)));background:var(--surface);color:var(--ink);padding:14px 16px;box-shadow:0 0 0 1px color-mix(in srgb,var(--gold) 40%,var(--rule))}
+.hoje ~ .next .eyebrow{color:var(--gold)}
+.hoje ~ .next b{color:var(--ink);font-size:17px;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.hoje ~ .next small{color:var(--muted)}
+.hoje ~ .next .cta{color:var(--gold)}
+/* Plano: "abrir" leve (era o elemento mais pesado e mais repetido) e dia de hoje com contorno. */
+.ptask .chipbtn{background:transparent;color:var(--gold);box-shadow:0 0 0 1px color-mix(in srgb,var(--gold) 35%,var(--rule));border-color:transparent;min-height:44px;padding:0 14px;font-weight:600}
+.day.today{box-shadow:0 0 0 1px color-mix(in srgb,var(--gold) 35%,transparent)}
+.ptask input{width:22px;height:22px}

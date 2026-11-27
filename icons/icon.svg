@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Censo de Ouro: o mapa de linhas do o app de origem, com um raio no centro dourado. -->
+  <rect width="512" height="512" rx="112" fill="#141A2E"/>
+  <g fill="none" stroke-width="30" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M75 163H186l36 48" stroke="#3150C8"/>
+    <path d="M437 163H326l-36 48" stroke="#C33A33"/>
+    <path d="M75 348H186l36-48" stroke="#1F7F55"/>
+    <path d="M437 348H326l-36-48" stroke="#8A3BAE"/>
+  </g>
+  <circle cx="75" cy="163" r="24" fill="#3150C8"/><circle cx="437" cy="163" r="24" fill="#C33A33"/>
+  <circle cx="75" cy="348" r="24" fill="#1F7F55"/><circle cx="437" cy="348" r="24" fill="#8A3BAE"/>
+  <g fill="#fff"><circle cx="75" cy="163" r="10"/><circle cx="437" cy="163" r="10"/><circle cx="75" cy="348" r="10"/><circle cx="437" cy="348" r="10"/></g>
+  <circle cx="256" cy="256" r="78" fill="#E8B53E"/>
+  <path d="M268 196 230 264h28l-12 54 46-74h-28l18-48z" fill="#141A2E" stroke="#141A2E" stroke-width="6" stroke-linejoin="round"/>
+</svg>

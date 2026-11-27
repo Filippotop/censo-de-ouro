@@ -1,0 +1,11 @@
+{
+  "nome": "Censo de Ouro",
+  "slug": "censo-de-ouro",
+  "prefixo": "cdo",
+  "prova": "2027-01-31",
+  "banca": "Cesgranrio",
+  "cargo": "Recenseador",
+  "concurso": "IBGE",
+  "curto": "Censo",
+  "url": "https://seu-usuario.github.io/censo-de-ouro/"
+}
