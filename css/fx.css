@@ -1,0 +1,70 @@
+/* Efeitos extras (pesquisa em recent.design + microinteractions.dev + guia de plataforma do Chrome I/O 2026).
+   Regras: só transform/translate/scale/opacity/filter/cor; hover só com mouse; nada some por falta de script;
+   tudo sob prefers-reduced-motion:no-preference e data-fx != off; os mais vistosos só no modo "completo" (data-fx="full"). */
+
+/* 1. Pílula deslizante nas abas do desktop (js/pill.js) */
+.tabpill{display:none}
+@media (min-width:1100px){
+  nav.tabs{position:relative}
+  nav.tabs>button{position:relative;z-index:1}
+  nav.tabs.has-pill .tabpill{display:block;position:absolute;left:0;top:0;z-index:0;border-radius:999px;background:var(--ink);pointer-events:none;width:0;height:0}
+  nav.tabs.has-pill button[aria-current="true"],nav.tabs.has-pill button[aria-current="true"]:hover{background:transparent;color:var(--bg)}
+}
+/* o texto da aba que chega só escurece/clareia quando a pílula já está quase lá (evita texto claro sobre fundo claro no meio da troca) */
+@media (min-width:1100px) and (prefers-reduced-motion:no-preference){
+  html[data-fx]:not([data-fx="off"]) nav.tabs.has-pill button[aria-current="true"]{transition-delay:0s,0s,0s,0s,.16s}
+}
+@media (prefers-reduced-motion:no-preference){
+  html[data-fx]:not([data-fx="off"]) .tabpill.ready{transition:translate .32s cubic-bezier(.23,1,.32,1),width .32s cubic-bezier(.23,1,.32,1)}
+}
+
+/* 2. Revelar ao rolar (scroll-driven, só onde o navegador suporta): só sobe e assenta (translate/scale); a opacidade fica sempre em 1 para o axe não ler contraste reduzido */
+@supports (animation-timeline:view()){
+  @media (prefers-reduced-motion:no-preference){
+    html[data-fx]:not([data-fx="off"]) :is(.line,.sec-title,.legend,.panel.ritmo){
+      animation:fx-reveal linear both;animation-timeline:view();animation-range:entry 0% entry 55%}
+    @keyframes fx-reveal{from{translate:0 18px;scale:.985}to{translate:0 0;scale:1}}
+  }
+}
+
+/* 3. Brilho que varre o botão ao passar o mouse */
+.mission .next .cta,.btn.primary,.btn.gold{position:relative;overflow:hidden;isolation:isolate}
+@media (prefers-reduced-motion:no-preference){
+  html[data-fx]:not([data-fx="off"]) :is(.mission .next .cta,.btn.primary,.btn.gold)::after{
+    content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;translate:-120% 0;
+    background:linear-gradient(100deg,transparent 30%,color-mix(in srgb,var(--bg) 38%,transparent) 50%,transparent 70%)}
+}
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+  html[data-fx]:not([data-fx="off"]) :is(.mission .next:hover .cta,.btn.primary:hover,.btn.gold:hover)::after{
+    translate:120% 0;transition:translate .7s cubic-bezier(.23,1,.32,1)}
+}
+
+/* 4. Luz que segue o mouse: agora neutra, com a cor da linha quando o cartão tem uma; também no ladrilho da missão */
+@media (hover:hover) and (pointer:fine){
+  html[data-fx]:not([data-fx="off"]) :is(.panel,.task,.stat,.line,.mission .next):hover{
+    background-image:radial-gradient(300px circle at var(--mx,50%) var(--my,50%),color-mix(in srgb,var(--lc,var(--ink)) 9%,transparent),transparent 70%)}
+}
+
+/* 5. Estações: ponto cresce com mola curta, anel de pulso no hover, linha ao vivo respira */
+@media (prefers-reduced-motion:no-preference){
+  html[data-fx]:not([data-fx="off"]) .st .c{transition:scale .25s cubic-bezier(.34,1.4,.64,1),box-shadow .25s}
+  html[data-fx]:not([data-fx="off"]) .st:active .c{scale:.9}
+}
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+  html[data-fx]:not([data-fx="off"]) .st:not(.soon):hover .c{transform:none;scale:1.2;box-shadow:0 0 0 6px color-mix(in srgb,var(--lc) 22%,transparent)}
+  html[data-fx]:not([data-fx="off"]) .st:not(.soon):hover .t{color:var(--ink)}
+}
+
+/* 6. Modo completo: borda de luz girando no "Próximo passo" e ponto da marca respirando */
+@property --fx-ang{syntax:"<angle>";inherits:false;initial-value:0deg}
+@media (prefers-reduced-motion:no-preference){
+  html[data-fx="full"] .mission .next{position:relative}
+  html[data-fx="full"] .mission .next::before{
+    content:"";position:absolute;inset:0;border-radius:inherit;padding:1.5px;pointer-events:none;
+    background:conic-gradient(from var(--fx-ang),transparent 0 70%,color-mix(in srgb,var(--lc,var(--gold)) 85%,var(--ink)) 90%,transparent 100%);
+    -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;
+    animation:fx-spin 5s linear infinite}
+  @keyframes fx-spin{to{--fx-ang:360deg}}
+  html[data-fx="full"] .brand .dot{animation:fx-breathe 2.8s cubic-bezier(.45,0,.55,1) infinite}
+  @keyframes fx-breathe{50%{scale:1.25;opacity:.75}}
+}

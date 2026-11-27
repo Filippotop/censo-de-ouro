@@ -46,9 +46,9 @@
     app.querySelectorAll('.bar2 i').forEach((i,idx)=>{
       const w=parseFloat(i.style.width); if(isNaN(w)||w<=0) return; const f=mudou(key+'|bar'+idx,w); if(f==null||f>=w) return;
       gsap.fromTo(i,{clipPath:`inset(0 ${100-f/w*100}% 0 0)`},{clipPath:'inset(0 0% 0 0)',duration:.6,delay:.1,ease:'power2.out',clearProps:'clipPath'}); });
-    app.querySelectorAll('.stat .n').forEach(n=>{ // contagem: só inteiros no início do texto, e só quando o valor mudou
+    app.querySelectorAll('.stat .n,.countdown .big').forEach(n=>{ // contagem: só inteiros no início do texto, e só quando o valor mudou
       const tn=n.firstChild; if(!tn||tn.nodeType!==3) return; const m=tn.nodeValue.match(/^(\d+)(%?)$/); if(!m) return;
-      const lab=(n.parentElement.querySelector('.l')||{}).textContent||'', f=mudou(key+'|'+lab,+m[1]); if(f==null||f===+m[1]) return;
+      const lab=(n.parentElement.querySelector('.l')||{}).textContent||(n.classList.contains('big')?'countdown':''), f=mudou(key+'|'+lab,+m[1]); if(f==null||f===+m[1]) return;
       const o={v:f}; gsap.to(o,{v:+m[1],duration:.6,delay:.1,ease:'power2.out',onUpdate:()=>{tn.nodeValue=Math.round(o.v)+m[2];},onComplete:()=>{tn.nodeValue=m[1]+m[2];}});
     });
     try{ sessionStorage.setItem('cdo-nums',JSON.stringify(nums)); }catch(e){}
@@ -183,7 +183,7 @@
 
   // Luz que segue o ponteiro (ver css/motion.css). Só com mouse.
   if(fine.matches) document.addEventListener('pointermove',e=>{
-    if(cur==='off') return; const c=e.target.closest&&e.target.closest('.panel,.task,.stat,.line'); if(!c) return;
+    if(cur==='off') return; const c=e.target.closest&&e.target.closest('.panel,.task,.stat,.line,.mission .next'); if(!c) return;
     const r=c.getBoundingClientRect(); c.style.setProperty('--mx',(e.clientX-r.left)+'px'); c.style.setProperty('--my',(e.clientY-r.top)+'px');
   },{passive:true});
 
