@@ -1,0 +1,238 @@
+{
+  "id": "PT4",
+  "line": "P",
+  "vol": "PT",
+  "title": "Regência, verbos e pronomes",
+  "itens": "Anexo III: Português VII, VIII e IX",
+  "faixa": "A",
+  "note": "Regência, conjugação e pronomes são onde a prova separa quem decorou a regra de quem apenas leu; vozes e crase aparecem junto com eles.",
+  "html": "<section class=\"block\"><h2>Regência, verbos e pronomes</h2><p>Esta estação cobre os itens VII, VIII e IX de Língua Portuguesa do Anexo III do edital: regência nominal e verbal, emprego dos verbos regulares e irregulares, vozes dos verbos e emprego dos pronomes. Regência é a relação entre um termo e a preposição ou o complemento que ele exige. Na prova, ela costuma aparecer em alternativas com preposição trocada, crase indevida ou verbo mal conjugado.</p></section><section class=\"block\"><h2>Regência</h2><h3>Regência nominal</h3><p>Substantivos, adjetivos e advérbios também exigem preposição. “Fiel a”, “útil para”, “necessário a” e “atenção com” são exemplos. Cada termo tem a sua preposição, e é ela que deve ser usada, mesmo quando outra parece combinar melhor.</p><h3>Regência verbal</h3><p>Alguns verbos pedem complemento sem preposição (transitivos diretos); outros pedem preposição (transitivos indiretos). Exemplos: “assistir a”, no sentido de ver, pede a; “obedecer a” também pede a; “preferir X a Y” usa a na comparação; “chegar a” pede a e, com artigo feminino, forma crase: “chegou à fazenda”.</p></section><section class=\"block\"><h2>Verbos regulares e irregulares</h2><p>Os verbos regulares mantêm o radical e trocam só as terminações: estudar, estudei, estudou. Os irregulares mudam o radical ou as terminações, e por isso precisam ser decorados. Os mais cobrados no pretérito perfeito são:</p><ul><li><b>Fazer:</b> eu fiz, ele fez.</li><li><b>Ler:</b> eu li, ele leu.</li><li><b>Pôr:</b> eu pus, ele pôs (sem acento em pus).</li><li><b>Vir:</b> ele veio; no presente, eles vêm.</li><li><b>Ter:</b> eu tive, ele teve.</li></ul><p>Atenção: “pôs” é o verbo; “pós” é outra palavra, como em “pó”.</p><div class=\"box pegadinha\"><b class=\"box-t\">Pegadinha</b><p>Não existe “fazi”, “fizi” ou “ponhou” como forma padrão. Quem tem dúvida deve conjugar pelo pretérito perfeito de um verbo modelo, como fazer ou pôr.</p></div></section><section class=\"block\"><h2>Vozes do verbo</h2><p>Na voz ativa, o sujeito pratica a ação: “o recenseador entrevistou os moradores”. Na voz passiva, o sujeito sofre a ação. A passiva analítica usa o verbo ser seguido de particípio, e o agente aparece com por ou pelo: “os moradores foram entrevistados pelo recenseador”. Na passiva sintética, usa-se o pronome se com verbo transitivo direto, e o verbo concorda com o sujeito: “vendem-se casas”.</p><p>A voz reflexiva mostra que o sujeito pratica e recebe a ação: “o morador se apresentou”. Verbos intransitivos, como existir, não têm voz passiva.</p><div class=\"box exemplo\"><b class=\"box-t\">Exemplo</b><p>“A porta foi aberta pelo morador.” Abrir tem particípio irregular, aberto, que concorda com porta: aberta.</p></div></section><section class=\"block\"><h2>Pronomes</h2><p>Os pronomes oblíquos átonos são me, te, se, o, a, lhe, nos, vos, os, as e lhes. Os pronomes o, a, os e as funcionam como objeto direto; lhe e lhes, como objeto indireto de pessoa.</p><ul><li><b>Objeto direto:</b> “encontrei-o no caminho”.</li><li><b>Objeto indireto:</b> “entreguei-lhe o formulário”, “expliquei-lhe a pesquisa”.</li><li><b>Cujo:</b> concorda com o substantivo que vem depois dele, e não com o antecedente: “o morador, cuja casa fica no fim da estrada”.</li></ul><h3>Crase</h3><p>A crase é a fusão da preposição a com o artigo a (ou as feminino). Ela aparece quando o verbo ou o termo pede a e o termo seguinte admite artigo feminino: “vou à feira”, “chegou à fazenda”. Não há crase diante de pronome pessoal (“pediu-lhe”), de palavra masculina ou de palavra sem artigo (“referir-se a pessoas”).</p><div class=\"box pegadinha\"><b class=\"box-t\">Pegadinha</b><p>Em “dirigiu-se às famílias”, a contração é às, mas em “dirigiu-se a as famílias” a forma está errada. A + as formam sempre às.</p></div></section><section class=\"block\"><h2>Como revisar</h2><p>Antes de responder, identifique o verbo e o termo que ele rege. Se a alternativa traz uma preposição, confirme se ela é a que o termo exige. Para conjugar, use o pretérito perfeito de um verbo modelo. Para a voz, veja se o sujeito pratica ou sofre a ação. Para pronomes, pergunte se o termo é objeto direto ou indireto.</p></section>",
+  "resumo": [
+    ["Regência nominal", "<span>fiel a, útil para, necessário a: o termo pede a sua preposição.</span>"],
+    ["Regência verbal", "<span>assistir a (ver), obedecer a, preferir X a Y.</span>"],
+    ["Verbos irregulares", "<span>fazer: fiz; pôr: pôs; vir: vêm; ler: li.</span>"],
+    ["Voz passiva", "<span>ser + particípio, com o sujeito sofrendo a ação.</span>"],
+    ["Pronomes oblíquos", "<span>o, a, os, as: objeto direto; lhe, lhes: objeto indireto.</span>"],
+    ["Crase e cujo", "<span>a + a = à; cujo concorda com o substantivo seguinte.</span>"]
+  ],
+  "cartoes": [
+    {"q": "Qual a diferença entre objeto direto e indireto?", "a": "O direto complementa o verbo sem preposição; o indireto exige preposição, como a ou para."},
+    {"q": "O que é regência?", "a": "A relação entre um termo e a preposição ou o complemento que ele exige."},
+    {"q": "Que preposição pede o verbo assistir no sentido de ver?", "a": "A: assistir a um filme."},
+    {"q": "Qual é o pretérito perfeito de fazer com eu?", "a": "Fiz."},
+    {"q": "Qual é o pretérito perfeito de pôr com ele?", "a": "Pôs (sem confundir com pós, que é outra palavra)."},
+    {"q": "Quando a voz é passiva?", "a": "Quando o sujeito sofre a ação; forma-se com ser + particípio."},
+    {"q": "O que é voz passiva sintética?", "a": "Passiva com o pronome se apassivador, como em vendem-se casas."},
+    {"q": "Quando há crase?", "a": "Quando a preposição a encontra o artigo feminino a: à."},
+    {"q": "Qual pronome oblíquo é objeto indireto de pessoa?", "a": "Lhe (e lhes, no plural)."},
+    {"q": "Como concorda o pronome cujo?", "a": "Com o substantivo que vem depois: cuja casa."}
+  ],
+  "vf": [
+    {"s": "Em “Assisti ao filme”, o verbo assistir, no sentido de ver, exige a preposição a.", "v": true, "why": "No sentido de ver, assistir é transitivo indireto e pede a: assisti a um filme."},
+    {"s": "O pronome lhe é, em regra, objeto indireto.", "v": true, "why": "Lhe e lhes indicam, em regra, o objeto indireto de pessoa."},
+    {"s": "Na voz passiva analítica, o verbo auxiliar ser concorda com o sujeito.", "v": true, "why": "O auxiliar ser concorda com o sujeito, que sofre a ação; o particípio concorda também."},
+    {"s": "A forma vêm, do verbo vir, é usada no presente do indicativo com eles.", "v": true, "why": "Eles vêm é a forma correta no presente, com circunflexo."},
+    {"s": "O pretérito perfeito de pôr, na 3ª pessoa do singular, é pôs.", "v": true, "why": "Pôs é o pretérito perfeito de pôr; pós é outra palavra."},
+    {"s": "Em “Vou à feira”, há crase porque ir pede a preposição a e feira admite artigo feminino.", "v": true, "why": "A preposição a se funde com o artigo a de feira: à feira."},
+    {"s": "O particípio de abrir é abrido, por isso se diz foi abrido.", "v": false, "why": "O particípio irregular de abrir é aberto: a porta foi aberta."},
+    {"s": "O pronome cujo concorda com o substantivo que vem depois dele, não com o antecedente.", "v": true, "why": "Em cuja casa, cuja concorda com casa, o substantivo seguinte."},
+    {"s": "Em “Encontrei-o no caminho”, o pronome o é objeto indireto.", "v": false, "why": "O pronome o é objeto direto de encontrar; objeto indireto seria lhe."}
+  ],
+  "qs": [
+    {
+      "tag": "regência nominal",
+      "cmd": "Assinale a alternativa em que a regência nominal está correta.",
+      "alts": ["Ele é fiel aos princípios da pesquisa.", "Ele é fiel dos princípios da pesquisa.", "Ele é fiel com os princípios da pesquisa.", "Ele é fiel os princípios da pesquisa.", "Ele é fiel à os princípios da pesquisa."],
+      "ans": "A",
+      "ex": {
+        "A": "Fiel pede a preposição a: fiel a alguma coisa. A + os forma aos.",
+        "B": "O termo fiel pede a, e não de.",
+        "C": "Com não é a preposição que fiel rege.",
+        "D": "Falta a preposição regida por fiel.",
+        "E": "A + os forma aos; à os não é combinação correta."
+      },
+      "traps": {"B": "conteudo", "C": "conteudo", "D": "conteudo", "E": "formula"},
+      "src": ""
+    },
+    {
+      "tag": "verbos irregulares",
+      "cmd": "Assinale a alternativa em que o verbo está corretamente flexionado no pretérito perfeito do indicativo.",
+      "alts": ["Eu fiz a visita ontem.", "Eu fazi a visita ontem.", "Eu fizi a visita ontem.", "Eu faço a visita ontem.", "Eu fizeram a visita ontem."],
+      "ans": "A",
+      "ex": {
+        "A": "Fazer é irregular: eu fiz, no pretérito perfeito.",
+        "B": "Fazi não é forma da conjugação de fazer; a forma correta é fiz.",
+        "C": "Fizi também não existe; a forma correta é fiz.",
+        "D": "Faço é presente do indicativo, e a frase pede passado.",
+        "E": "Com eu, o verbo fica na 1ª pessoa do singular: fiz, e não fizeram."
+      },
+      "traps": {"B": "conteudo", "C": "conteudo", "D": "conteudo", "E": "formula"},
+      "src": ""
+    },
+    {
+      "tag": "voz passiva",
+      "cmd": "Assinale a alternativa em que o verbo está na voz passiva.",
+      "alts": ["O recenseador entrevistou os moradores.", "Os moradores foram entrevistados pelo recenseador.", "Os moradores se apresentaram ao recenseador.", "Ele chegou cedo e entrevistou todos.", "A pesquisa existe há anos."],
+      "ans": "B",
+      "ex": {
+        "A": "Verbo na voz ativa: o sujeito pratica a ação.",
+        "B": "Ser + particípio: o sujeito, os moradores, sofre a ação, e o agente vem com por ou pelo.",
+        "C": "Verbo pronominal: o sujeito pratica a ação e não a sofre, então não é passiva.",
+        "D": "Voz ativa: o sujeito pratica a ação.",
+        "E": "Existir é intransitivo e não tem voz passiva."
+      },
+      "traps": {"A": "oposto", "C": "conteudo", "D": "oposto", "E": "conteudo"},
+      "src": ""
+    },
+    {
+      "tag": "pronomes",
+      "cmd": "Assinale a alternativa em que o pronome oblíquo funciona como objeto direto.",
+      "alts": ["Entregou-lhe o formulário.", "Encontrei-o no caminho.", "Dei-lhe o crachá.", "Pedi-lhe a informação.", "Falei-lhe sobre a pesquisa."],
+      "ans": "B",
+      "ex": {
+        "A": "Lhe é objeto indireto, de entregar algo a alguém.",
+        "B": "O pronome o recebe a ação de encontrar sem preposição: é objeto direto.",
+        "C": "Lhe é objeto indireto, de dar algo a alguém.",
+        "D": "Lhe é objeto indireto, de pedir algo a alguém.",
+        "E": "Lhe é objeto indireto, de falar a alguém."
+      },
+      "traps": {"A": "conteudo", "C": "conteudo", "D": "conteudo", "E": "conteudo"},
+      "src": ""
+    },
+    {
+      "tag": "pronomes relativos",
+      "cmd": "Assinale a alternativa em que o pronome relativo cujo está corretamente empregado.",
+      "alts": ["O morador, cuja casa fica no fim da estrada, recebeu o recenseador.", "O morador, cujo casa fica no fim da estrada, recebeu o recenseador.", "O morador, cuja a casa fica no fim da estrada, recebeu o recenseador.", "O morador, que casa fica no fim da estrada, recebeu o recenseador.", "O morador, cuja casas fica no fim da estrada, recebeu o recenseador."],
+      "ans": "A",
+      "ex": {
+        "A": "Cujo concorda com o substantivo seguinte, casa, que é feminino singular.",
+        "B": "Cujo é masculino, mas casa é feminino: o certo é cuja.",
+        "C": "Cuja não pede artigo depois dela: o certo é cuja casa.",
+        "D": "Que sem determinante é erro; falta o pronome relativo cujo.",
+        "E": "Casas é plural, mas a casa do morador é uma só: o certo é cuja casa."
+      },
+      "traps": {"B": "formula", "C": "formula", "D": "conteudo", "E": "formula"},
+      "src": ""
+    },
+    {
+      "tag": "crase",
+      "cmd": "Assinale a alternativa em que o emprego da crase está correto.",
+      "alts": ["Chegou à fazenda ao meio-dia.", "Chegou a fazenda ao meio-dia.", "Refiro-me à pessoas da área.", "Dirigiu-se a as famílias.", "Pediu à ela o formulário."],
+      "ans": "A",
+      "ex": {
+        "A": "Chegar pede a; a + a fazenda, com artigo feminino, forma à.",
+        "B": "Falta a crase: chegar pede a, que se funde com o artigo a de fazenda.",
+        "C": "Referir-se pede a, mas pessoas não tem artigo aqui: sem crase.",
+        "D": "A + as se contraem em às; a forma a as está errada.",
+        "E": "Diante de pronome pessoal como ela, não há crase: pediu-lhe."
+      },
+      "traps": {"B": "formula", "C": "formula", "D": "formula", "E": "formula"},
+      "src": ""
+    },
+    {
+      "tag": "conjugação",
+      "cmd": "Assinale a alternativa em que o verbo vir está corretamente conjugado no presente do indicativo.",
+      "alts": ["Eles vêm cedo para a reunião.", "Eles vem cedo para a reunião.", "Eles veem cedo para a reunião.", "Eles vinhem cedo para a reunião.", "Eles vieram cedo para a reunião."],
+      "ans": "A",
+      "ex": {
+        "A": "Vir, no presente, para eles: vêm, com circunflexo.",
+        "B": "Vem é a forma de ele ou ela; para eles, a forma é vêm.",
+        "C": "Veem é forma do verbo ver, que tem outro sentido; a frase pede vir.",
+        "D": "Vinhem não é forma do presente; é erro de conjugação.",
+        "E": "Vieram é pretérito perfeito, e a frase pede presente."
+      },
+      "traps": {"B": "formula", "C": "conteudo", "D": "formula", "E": "conteudo"},
+      "src": ""
+    },
+    {
+      "tag": "verbo irregular",
+      "cmd": "Assinale a alternativa em que o verbo pôr está corretamente flexionado no pretérito perfeito do indicativo.",
+      "alts": ["Ela pôs o crachá sobre a mesa.", "Ela põe o crachá sobre a mesa.", "Ela pós o crachá sobre a mesa.", "Ela puseram o crachá sobre a mesa.", "Ela ponhou o crachá sobre a mesa."],
+      "ans": "A",
+      "ex": {
+        "A": "Pôr, no pretérito perfeito, na 3ª pessoa do singular: pôs.",
+        "B": "Põe é presente do indicativo; o tempo pedido é o pretérito perfeito.",
+        "C": "Pós é outra palavra; a forma verbal é pôs.",
+        "D": "Puseram concorda com sujeito plural; o sujeito aqui é ela.",
+        "E": "Ponhou não é a forma padrão do pretérito perfeito de pôr."
+      },
+      "traps": {"B": "conteudo", "C": "formula", "D": "formula", "E": "conteudo"},
+      "src": ""
+    },
+    {
+      "tag": "regência verbal",
+      "cmd": "Assinale a alternativa em que o verbo assistir está corretamente regido.",
+      "alts": ["Assistimos à palestra sobre o censo.", "Assistimos a palestra sobre o censo.", "Assistimos palestra sobre o censo.", "Assistimos da palestra sobre o censo.", "Assistimos pela palestra sobre o censo."],
+      "ans": "A",
+      "ex": {
+        "A": "No sentido de ver, assistir pede a; a + a palestra forma à palestra.",
+        "B": "Falta a crase, exigida pela combinação de a com a palestra.",
+        "C": "Falta a preposição a, que o verbo rege.",
+        "D": "De não é a preposição que assistir, no sentido de ver, rege.",
+        "E": "Pela não é a preposição regida pelo verbo."
+      },
+      "traps": {"B": "formula", "C": "conteudo", "D": "conteudo", "E": "conteudo"},
+      "src": ""
+    },
+    {
+      "tag": "regência verbal",
+      "cmd": "Assinale a alternativa em que a regência do verbo preferir está correta.",
+      "alts": ["Prefiro o trabalho de campo ao de escritório.", "Prefiro o trabalho de campo com o de escritório.", "Prefiro o trabalho de campo em o de escritório.", "Prefiro de o trabalho de campo ao de escritório.", "Prefiro o trabalho de campo pelo escritório."],
+      "ans": "A",
+      "ex": {
+        "A": "Preferir X a Y: o verbo pede a na comparação; a + o forma ao.",
+        "B": "Com não é a preposição que preferir rege.",
+        "C": "Em não é a preposição regida por preferir.",
+        "D": "De não tem função aqui; preferir pede a.",
+        "E": "Pelo não é a preposição regida; o verbo pede a."
+      },
+      "traps": {"B": "conteudo", "C": "conteudo", "D": "conteudo", "E": "conteudo"},
+      "src": ""
+    },
+    {
+      "tag": "pronomes oblíquos",
+      "cmd": "No relatório, o recenseador escreveu: “Expliquei ___ a importância da pesquisa.” Qual pronome completa corretamente a frase?",
+      "alts": ["lhe", "o", "os", "lhes", "se"],
+      "ans": "A",
+      "ex": {
+        "A": "Explicar pede objeto indireto de pessoa: explicar algo a alguém. O pronome é lhe.",
+        "B": "O é pronome de objeto direto; explicar pede objeto indireto de pessoa.",
+        "C": "Os é objeto direto plural; o morador é uma pessoa só.",
+        "D": "Lhes é plural; o morador é uma pessoa só.",
+        "E": "Se é reflexivo e não indica quem recebe a explicação."
+      },
+      "traps": {"B": "formula", "C": "formula", "D": "formula", "E": "conteudo"},
+      "src": ""
+    },
+    {
+      "tag": "particípio",
+      "cmd": "Assinale a alternativa em que o particípio está corretamente empregado na voz passiva.",
+      "alts": ["A porta foi aberta pelo morador.", "A porta foi abrida pelo morador.", "A porta foi abertado pelo morador.", "A porta foi abrido pelo morador.", "A porta foi abrindo pelo morador."],
+      "ans": "A",
+      "ex": {
+        "A": "O particípio irregular de abrir é aberto, que concorda com porta: aberta.",
+        "B": "Abrida não é o particípio do verbo abrir.",
+        "C": "Abertado mistura a raiz do particípio com o sufixo -ado; a forma é aberta.",
+        "D": "Abrido não é a forma correta do particípio.",
+        "E": "Abrindo é gerúndio, sem valor de particípio na passiva."
+      },
+      "traps": {"B": "formula", "C": "formula", "D": "conteudo", "E": "conteudo"},
+      "src": ""
+    },
+    {
+      "tag": "verbo irregular",
+      "cmd": "Assinale a alternativa em que o verbo ler está corretamente flexionado no pretérito perfeito do indicativo.",
+      "alts": ["Eu li o manual ontem.", "Eu lia o manual ontem.", "Eu leu o manual ontem.", "Eu lerei o manual ontem.", "Eu lera o manual ontem."],
+      "ans": "A",
+      "ex": {
+        "A": "Ler, no pretérito perfeito, na 1ª pessoa do singular: li.",
+        "B": "Lia é pretérito imperfeito, outro tempo verbal.",
+        "C": "Leu é 3ª pessoa do singular; com eu, o verbo é li.",
+        "D": "Lerei é futuro do presente, e a frase pede passado.",
+        "E": "Lera é mais-que-perfeito, outro tempo verbal."
+      },
+      "traps": {"B": "conteudo", "C": "formula", "D": "conteudo", "E": "conteudo"},
+      "src": ""
+    }
+  ]
+}

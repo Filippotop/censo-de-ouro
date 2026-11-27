@@ -1,3 +1,3 @@
 /* Gerado por tools/registra-estacoes.mjs. ESTIMATIVA (não oficial) de quantas questões da prova caem em cada estação. */
 window.DATA = window.DATA || {};
-window.DATA.mapa2023 = {"1":"CT1","2":"CT1","3":"CT1","4":"CT1"};
+window.DATA.mapa2023 = {"1":"CT1","2":"CT1","3":"CT1","4":"CT1","5":"CT2","6":"CT2","7":"CT2","8":"CT2","9":"CT2","10":"CT3","11":"CT3","12":"CT3","13":"CT3","14":"CT4","15":"CT4","16":"CT4","17":"CT4","18":"CT4","19":"CT5","20":"CT5","21":"CT5","22":"CT5","23":"CT6","24":"CT6","25":"CT6","26":"CT6","27":"CT7","28":"CT7","29":"CT7","30":"CT7","31":"PT1","32":"PT1","33":"PT1","34":"PT1","35":"PT1","36":"PT1","37":"PT1","38":"PT1","39":"PT2","40":"PT2","41":"PT3","42":"PT3","43":"PT4","44":"PT4","45":"PT4","46":"MT1","47":"MT1","48":"MT1","49":"MT1","50":"MT2","51":"MT2","52":"MT2","53":"MT2","54":"MT3","55":"MT3","56":"MT3","57":"MT4","58":"MT4","59":"MT5","60":"MT5"};

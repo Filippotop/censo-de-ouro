@@ -8,8 +8,8 @@ import { fileURLToPath } from 'node:url';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const ORDEM = ['CT1', 'CT2', 'CT3', 'CT4', 'CT5', 'CT6', 'CT7', 'PT1', 'PT2', 'PT3', 'PT4', 'MT1', 'MT2', 'MT3', 'MT4', 'MT5'];
 /* Estimativa, não oficial: Conhecimentos Técnicos (30 questões) proporcional às páginas da apostila; Português (15) e Matemática (15)
-   divididas pelos itens do Anexo III. O edital não informa quantas questões caem em cada assunto. */
-const PESO = { CT1: 4, CT2: 5, CT3: 4, CT4: 5, CT5: 4, CT6: 4, CT7: 4, PT1: 4, PT2: 4, PT3: 4, PT4: 3, MT1: 3, MT2: 3, MT3: 3, MT4: 3, MT5: 3 };
+   calibradas com as provas de 2010 e 2017 (docs/CALIBRACAO-PROVAS.md). O edital não informa quantas questões caem em cada assunto. */
+const PESO = { CT1: 4, CT2: 5, CT3: 4, CT4: 5, CT5: 4, CT6: 4, CT7: 4, PT1: 8, PT2: 2, PT3: 2, PT4: 3, MT1: 4, MT2: 4, MT3: 3, MT4: 2, MT5: 2 };
 
 const dir = path.join(ROOT, 'data', 'estacoes');
 const feitas = ORDEM.filter(id => fs.existsSync(path.join(dir, id + '.js')));

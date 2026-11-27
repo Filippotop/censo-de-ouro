@@ -3,7 +3,7 @@
    Caches com prefixo cdo-: o o app de origem (mesma origem github.io) usa hdo- e apaga só os dele. */
 const VER='1';
 const SHELL='cdo-shell-'+VER, IMGS='cdo-provas-v1', RUNTIME='cdo-runtime-v1';
-const SHELL_FILES=["./","css/estacao.css","css/motion.css","css/polish.css","css/tema.css","data/base.js","data/biblioteca.js","data/estacoes/CT1.js","data/peso.js","gist-sync.js","icons/apple-touch-icon.png","icons/icon-192.png","icons/icon-512.png","icons/icon-maskable-512.png","icons/icon.svg","index.html","js/calc.js","js/motion.js","manifest.webmanifest","merge.js","pwa.js","vendor/confetti.browser.min.js","vendor/gsap.min.js","vendor/lenis.min.js"];
+const SHELL_FILES=["./","css/estacao.css","css/motion.css","css/polish.css","css/tema.css","data/base.js","data/biblioteca.js","data/estacoes/CT1.js","data/estacoes/CT2.js","data/estacoes/CT3.js","data/estacoes/CT4.js","data/estacoes/CT5.js","data/estacoes/CT6.js","data/estacoes/CT7.js","data/estacoes/MT1.js","data/estacoes/MT2.js","data/estacoes/MT3.js","data/estacoes/MT4.js","data/estacoes/MT5.js","data/estacoes/PT1.js","data/estacoes/PT2.js","data/estacoes/PT3.js","data/estacoes/PT4.js","data/peso.js","gist-sync.js","icons/apple-touch-icon.png","icons/icon-192.png","icons/icon-512.png","icons/icon-maskable-512.png","icons/icon.svg","index.html","js/calc.js","js/motion.js","manifest.webmanifest","merge.js","pwa.js","vendor/confetti.browser.min.js","vendor/gsap.min.js","vendor/lenis.min.js"];
 /* A Bancada inteira, para abrir sem internet depois da primeira visita ao app. */
 const BANCADA_FILES=[];
 /* Imagens das provas (provas/<id>/...), baixadas só com consentimento (ver pwa.js), como no outro app: a prova de 2023
