@@ -166,10 +166,10 @@
    ],
    "ans": "E",
    "ex": {
-    "A": "Correto: a apostila define o município como unidade federativa autônoma de caráter local (p. 32).",
-    "B": "Correto: os municípios dividem integralmente os estados em áreas menores (p. 32).",
-    "C": "Correto: a criação, a incorporação, a fusão e o desmembramento de municípios são feitos por lei estadual (p. 32).",
-    "D": "Correto: a apostila informa 5.569 municípios no total (p. 32).",
+    "A": "Essa afirmação está correta: a apostila define o município como unidade federativa autônoma de caráter local (p. 32).",
+    "B": "Essa afirmação está correta: os municípios dividem integralmente os estados em áreas menores (p. 32).",
+    "C": "Essa afirmação está correta: a criação, a incorporação, a fusão e o desmembramento de municípios são feitos por lei estadual (p. 32).",
+    "D": "Essa afirmação está correta: a apostila informa 5.569 municípios no total (p. 32).",
     "E": "Esta é a afirmação incorreta: quem divide integralmente os municípios em áreas menores são os distritos, e não os municípios (p. 32)."
    },
    "traps": {
@@ -182,29 +182,29 @@
   },
   {
    "tag": "Rede do IBGE",
-   "cmd": "Das 27 Superintendências Estaduais (SES) do IBGE, quantas ficam no Distrito Federal?",
+   "cmd": "Segundo a apostila, quantos subdistritos existem aproximadamente no Brasil?",
    "alts": [
-    "0",
-    "1",
-    "2",
-    "26",
-    "566"
+    "27",
+    "645",
+    "5.569",
+    "6.450",
+    "64,5"
    ],
    "ans": "B",
    "ex": {
-    "A": "Zero ignora a SES do Distrito Federal, que a apostila informa existir (p. 5).",
-    "B": "Correto: são 27 SES, sendo 26 nas capitais e 1 no Distrito Federal (p. 5).",
-    "C": "2 não confere: a apostila informa 1 SES no Distrito Federal (p. 5).",
-    "D": "26 é o número de SES nas capitais, e não no Distrito Federal (p. 5).",
-    "E": "566 é o número de agências municipais, e não de Superintendências Estaduais (p. 5)."
+    "A": "27 são as Unidades da Federação (26 estados e o Distrito Federal), e não os subdistritos (p. 32).",
+    "B": "Correto: a apostila informa cerca de 645 subdistritos no Brasil; a maior parte dos municípios não os possui (p. 33).",
+    "C": "5.569 é o número de municípios, e não de subdistritos (p. 32).",
+    "D": "6.450 é dez vezes o valor da apostila: erro de casa decimal (p. 33).",
+    "E": "64,5 é dez vezes menor que o valor da apostila: erro de casa decimal (p. 33)."
    },
    "traps": {
     "A": "conteudo",
-    "C": "formula",
-    "D": "conteudo",
-    "E": "conteudo"
+    "C": "conteudo",
+    "D": "unidade",
+    "E": "unidade"
    },
-   "src": "apostila p. 5"
+   "src": "apostila p. 33"
   },
   {
    "tag": "Setor censitário",
@@ -218,11 +218,11 @@
    ],
    "ans": "D",
    "ex": {
-    "A": "Correto: depois dos subdistritos, o IBGE subdivide as áreas em unidades ainda menores, os setores censitários (p. 33).",
-    "B": "Correto: os limites do setor são a área de coleta do recenseador (p. 33).",
-    "C": "Correto: o geocódigo identifica cada setor de forma única (p. 34).",
+    "A": "Essa afirmação está correta: depois dos subdistritos, o IBGE subdivide as áreas em unidades ainda menores, os setores censitários (p. 33).",
+    "B": "Essa afirmação está correta: os limites do setor são a área de coleta do recenseador (p. 33).",
+    "C": "Essa afirmação está correta: o geocódigo identifica cada setor de forma única (p. 34).",
     "D": "Esta é a afirmação incorreta: não devem ser feitos registros de endereços nem entrevistas fora da área designada, mesmo em setor vizinho (p. 33).",
-    "E": "Correto: os setores são planejados com dimensões adequadas e respeitam a divisão político-administrativa (p. 33)."
+    "E": "Essa afirmação está correta: os setores são planejados com dimensões adequadas e respeitam a divisão político-administrativa (p. 33)."
    },
    "traps": {
     "A": "detalhe",
@@ -508,7 +508,7 @@
     "B": "Correto: a situação está associada à classificação dos setores entre urbanos e rurais, segundo a forma de ocupação do espaço (p. 35).",
     "C": "O geocódigo identifica o setor de forma única. Ele não é um dos dois códigos de classificação (p. 34).",
     "D": "Categoria de PCT é uma forma de organizar áreas de povos e comunidades tradicionais, e não um dos dois códigos dos setores (p. 40).",
-    "E": "Massa d'água é uma forma de classificar o setor, mas não é um dos dois códigos de classificação (p. 36)."
+    "E": "Massa d’água é uma classificação possível do setor (grande porção de água que não é área de coleta), e não um dos dois códigos, situação e tipo (p. 35 e 36)."
    },
    "traps": {
     "A": "conteudo",

@@ -403,7 +403,7 @@
     "A": "Correta: partilha é a divisão de bens, de herança ou de lucros (p. 65).",
     "B": "Essa é a definição de sucessão, e não de partilha (p. 64).",
     "C": "Essa é a definição de litígio, e não de partilha (p. 65).",
-    "D": "Arrendamento é uma forma de acesso à terra, e não o conceito de partilha (p. 60).",
+    "D": "Arrendamento é uma forma de acesso à terra (p. 57 e 63), e não o conceito de partilha.",
     "E": "Esse registro não tem relação com o conceito de partilha."
    },
    "traps": {
@@ -546,7 +546,7 @@
   },
   {
    "tag": "Estabelecimento x propriedade",
-   "cmd": "Uma única propriedade rural tem dois produtores explorando partes distintas, cada um com sua própria produção. Quantos estabelecimentos agropecuários ela pode abrigar?",
+   "cmd": "Uma única propriedade rural tem dois produtores explorando partes distintas, cada um com sua própria produção. Segundo a apostila, como esses estabelecimentos devem ser considerados?",
    "alts": [
     "Um só, porque a propriedade é única.",
     "Sempre um estabelecimento para cada hectare da propriedade.",
@@ -559,7 +559,7 @@
     "A": "Ideia contrária: cada exploração diferente pode corresponder a um estabelecimento próprio (p. 60).",
     "B": "Não há regra por hectare. O critério é a exploração de partes distintas por produtores diferentes (p. 60).",
     "C": "Correta: a apostila diz que cada exploração poderá corresponder a um estabelecimento diferente (p. 60).",
-    "D": "A afirmação é falsa para este caso. A apostila diz que propriedade e estabelecimento não são a mesma coisa, mas uma propriedade pode abrigar estabelecimentos (p. 60).",
+    "D": "Falsa: nem toda propriedade é estabelecimento, mas uma propriedade pode abrigar um ou mais estabelecimentos (p. 60).",
     "E": "O critério é a exploração, e não o registro de proprietário (p. 60)."
    },
    "traps": {

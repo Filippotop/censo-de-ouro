@@ -470,7 +470,7 @@
    "tag": "Exemplo de produtor sem área",
    "cmd": "Um apicultor instala colmeias na mata, em área que não é sua. Segundo a apostila, ele é:",
    "alts": [
-    "Criador de animais em estabelecimento sem registro.",
+    "Horticultor, pois o mel é produto de horta.",
     "Unidade não recenseável, por não ter terra própria.",
     "Lavoura permanente, pois as colmeias ficam no mesmo lugar.",
     "Pesque-pague sem criação de peixes.",
@@ -478,7 +478,7 @@
    ],
    "ans": "E",
    "ex": {
-    "A": "O caso não é de estabelecimento registrado. A apostila cita o produtor de mel que instala colmeias em matas como produtor sem área.",
+    "A": "Horticultura é a produção de legumes, verduras, plantas medicinais, condimentares e cogumelos (p. 56). O produtor de mel com colmeias em matas é exemplo de produtor sem área (p. 57).",
     "B": "Não ter terra própria não torna a unidade não recenseável. A produção de mel é atividade agropecuária.",
     "C": "Colmeias em mata não são lavoura permanente. O exemplo da apostila é produtor sem área.",
     "D": "Pesque-pague é outra atividade, que depende da criação e engorda de peixes.",

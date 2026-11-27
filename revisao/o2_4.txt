@@ -1,0 +1,44 @@
+Revisei as três estações e refiz todas as contas, inclusive as dos distratores. **Nenhum gabarito está errado:** em todas as questões, a alternativa indicada em "ans" é a única correta. Os problemas que achei são todos AJUSTE.
+
+**(a) Problemas**
+
+MT1 | questão 4 (alt. B) | AJUSTE | A explicação se contradiz: diz que 400 vem de dividir por 3 e ao mesmo tempo que "ignora o numerador 3". Texto novo: "400 divide 1 200 por 3, usando o numerador como divisor; o denominador 4 é que indica em quantas partes o terreno foi dividido, e o restante é 1/4."
+
+MT1 | questão 7 (alt. D) | AJUSTE | Nenhuma conta plausível chega a −24, e a explicação é vaga. Troque a alternativa por "-12" e use esta explicação: "−12 é só o produto 3 × (−4); a conta parou antes de fazer 12 − (−12)."
+
+MT1 | html (MMC) e cartão 3 | AJUSTE | O zero é múltiplo de qualquer número, e a própria estação ensina que zero é natural. Assim, "o menor número que os dois dividem" e "o menor número que é múltiplo dos dois" dariam 0. No html, use "o menor número positivo que é múltiplo dos dois"; no cartão 3, use "O menor número positivo (diferente de zero) que é múltiplo dos dois."
+
+MT2 | html (Proporção, 2º parágrafo) | AJUSTE | A definição de proporção inversa está incompleta. Texto novo: "quando, ao multiplicar uma por um número, a outra fica dividida por esse mesmo número."
+
+MT2 | questão 1 (alt. E) | AJUSTE | "2/3" não sai de nenhum erro e fere a regra de explicar o erro que leva a cada alternativa. Troque por "1/240", com a explicação: "1/240 põe 1 no numerador e esquece que são 6 recenseadores; o correto é 6/240 = 1/40."
+
+MT2 | questão 1 (alt. C) | AJUSTE | Explicação imprecisa. Texto novo: "1/246 soma recenseadores e domicílios (6 + 240) no denominador, como se a razão fosse com o total."
+
+MT2 | questão 2 (alt. C) | AJUSTE | "65" não corresponde a erro nenhum. Troque por "24", com a explicação: "24 divide 120 por 5 em vez de dividir pelo total de partes (3 + 5 = 8)."
+
+MT2 | questão 5 (alt. C) | AJUSTE | "150" não vem de conta nenhuma. Troque por "65", com a explicação: "65 é 10% de 650; o cálculo parou em 10% e esqueceu de dobrar para chegar a 20%."
+
+MT2 | questão 10 (alt. D) | AJUSTE | "R$ 210,00" vem de uma soma arbitrária. Troque por "R$ 840,00", com a explicação: "R$ 840,00 multiplica 120 por 7, tratando R$ 120,00 como o preço de um saco, e não de 3."
+
+MT3 | questão 1 (alt. C) | AJUSTE | "9" não tem relação com nenhum erro. Troque por "4,5", com a explicação: "4,5 divide 18 por 4 e ignora o −6; antes é preciso somar 6 aos dois lados."
+
+MT3 | questão 1 (alt. D) | AJUSTE | A explicação está confusa. Texto novo: "12 faz 18 − 6, passando o −6 sem trocar o sinal (4x = 12), e ainda esquece de dividir por 4."
+
+MT3 | questão 13 (alt. D) e vf 9 | AJUSTE | O litro mede volume (capacidade) de qualquer coisa, não só de líquidos. Explicação da alt. D: "Correta: o litro é unidade de volume (capacidade), e não de massa; 1 litro = 1 dm³." Justificativa da vf 9: "O litro mede volume (capacidade); 1 litro equivale a 1 dm³."
+
+MT3 | html (Equação do 1º grau) e vf 2 | AJUSTE | Erro de concordância. Troque "divide-se os dois lados" por "dividem-se os dois lados".
+
+MT3 | todas as questões ("src") | AJUSTE | O campo "src" está vazio em todas as questões, enquanto MT1 e MT2 citam o Anexo III. Preencha conforme o tema:
+- equações: "Anexo III do edital, Matemática IV (equações do 1º grau)"
+- medidas e tempo: "Anexo III do edital, Matemática V (sistema métrico decimal)"
+- tabela: "Anexo III do edital, Matemática VII (leitura de quadros)"
+
+MT3 | html, questões e cartões (formatação) | AJUSTE | MT3 separa milhares com ponto ("4.500"), MT1 e MT2 com espaço ("1 200"). Padronize nas três estações. Recomendo o ponto, que é o que a Cesgranrio usa.
+
+MT3 | html (seção "Problemas com equações") | AJUSTE | Essa seção usa `<h3>`, e todas as outras seções usam `<h2>`. Troque por `<h2>`.
+
+**(b) Resumo**
+
+ESTAÇÕES COM ERRO: nenhuma (MT1, MT2 e MT3 só têm AJUSTES).
+
+NÃO CONFERI: os códigos de "traps" (só vi se combinam com o erro descrito; não procurei incoerências de classificação) e as faixas de cada estação. Também não rodei o construtor nem o `npm test`, porque esta revisão é somente leitura. As fontes de CT não se aplicam a estas estações.

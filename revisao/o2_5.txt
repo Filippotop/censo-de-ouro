@@ -1,0 +1,18 @@
+Revisão das duas estações concluída. Refiz à mão todas as contas, inclusive as dos distratores, e conferi as unidades. Não encontrei gabarito errado nem duas alternativas corretas na mesma questão. Ficaram só ajustes.
+
+**(a) Problemas**
+
+- MT4 | questão 3 | AJUSTE | O enunciado não diz a unidade e as alternativas são números soltos. Trocar o enunciado por: "Um triângulo tem base de 10 m e altura de 8 m. Qual é a sua área, em m²?"
+- MT4 | questão 8, alternativa A | AJUSTE | A alternativa diz "4 cm³", mas a explicação começa por "4 cm²". Nova explicação: "4 é a área de uma face, 2 × 2 = 4 cm². O volume usa as três arestas: 2 × 2 × 2 = 8 cm³."
+- MT4 | questão 8, alternativa B | AJUSTE | A explicação chama 3 × 2 de "soma errada", mas 3 × 2 é um produto. Nova explicação: "6 cm³ soma as três arestas, 2 + 2 + 2, em vez de multiplicá-las. O volume é 2 × 2 × 2 = 8 cm³."
+- MT4 | questão 11, campo traps | AJUSTE | Na alternativa D (multiplicar por 100.000), o erro é de fator de conversão, mas está marcado como "formula". Trocar `"D": "formula"` por `"D": "unidade"`.
+- MT5 | html, seção "Média" | AJUSTE | O texto diz que a média "não é o valor do meio", mas na questão 12 a média, 120, é justamente o valor do meio de 90, 120 e 150. Novo texto: "A média de vários valores é a soma de todos dividida pelo número de valores. Em geral ela não é o maior valor, nem o menor, nem o valor do meio, embora possa coincidir com algum deles. Para conferir, some os valores de novo e confirme se a divisão bate."
+- MT5 | questão 1, alternativa D | AJUSTE | A explicação é vaga: não existe vírgula em 170 para "deslocar". Nova explicação: "1.700 acrescenta um zero indevido ao resultado; a conta correta é 250 − 80 = 170."
+- MT5 | cartão 1 | AJUSTE | Erro de concordância: "Soma-se todos os valores". Nova resposta: "Somam-se todos os valores e divide-se a soma pelo número de valores."
+- MT5 | vf 1 | AJUSTE | Mesmo erro de concordância. Nova afirmação: "Para calcular a média de n valores, somam-se todos e divide-se a soma por n."
+
+**(b) Resumo**
+
+ESTAÇÕES COM ERRO: nenhuma. Só há ajustes, em MT4 e MT5.
+
+NÃO CONFERI: a correspondência de "itens" com o Anexo III do edital original. Conferi só contra o resumo do edital em `docs/briefings/B10-MT5.md` (VI = áreas, perímetros e volumes; VII = tabelas e gráficos; VIII = mapas e croquis), e bate. Não comparei com as provas de calibração de 2010 e 2017. Como as questões de Matemática não têm fonte de apostila, também não houve confronto com `fontes/ct*.txt`. Não editei nenhum arquivo.

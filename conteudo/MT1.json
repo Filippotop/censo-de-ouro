@@ -219,7 +219,7 @@
    "ans": "A",
    "ex": {
     "A": "Correto: 3/4 de 1 200 é 900, então sobram 1 200 − 900 = 300 m² (o mesmo que 1/4 de 1 200).",
-    "B": "400 vem de dividir 1 200 por 3 e ignorar o numerador da fração, que é 3.",
+    "B": "400 divide 1 200 por 3, usando o numerador como divisor; é o denominador 4 que indica em quantas partes o terreno foi dividido.",
     "C": "600 usa a metade do terreno, como se a fração fosse 1/2.",
     "D": "900 é a área plantada, e não a que sobrou. Responde outra pergunta.",
     "E": "1 200 é o terreno inteiro. A conta esquece que a área plantada já foi tirada do total."

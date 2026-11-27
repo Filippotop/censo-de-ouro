@@ -177,7 +177,7 @@
   },
   {
    "tag": "área do triângulo",
-   "cmd": "Um triângulo tem base de 10 m e altura de 8 m. Qual é a sua área?",
+   "cmd": "Um triângulo tem base de 10 m e altura de 8 m. Qual é a sua área, em m²?",
    "alts": [
     "18",
     "20",
@@ -317,8 +317,8 @@
    ],
    "ans": "C",
    "ex": {
-    "A": "4 cm² é a área de uma face, 2 × 2. Não é o volume, que é em cm³ e usa três arestas.",
-    "B": "6 cm³ é uma soma errada, 3 × 2. O volume exige multiplicar as três arestas.",
+    "A": "4 é a área de uma face, 2 × 2 = 4 cm². O volume usa as três arestas: 2 × 2 × 2 = 8 cm³.",
+    "B": "6 cm³ soma as três arestas, 2 + 2 + 2, em vez de multiplicá-las. O volume é 2 × 2 × 2 = 8 cm³.",
     "C": "Correto: 2 × 2 × 2 = 8 cm³.",
     "D": "12 cm³ é o número de arestas do cubo, que não tem relação com o volume.",
     "E": "16 cm³ vem de 2 elevado a 4. A conta usou um expoente errado."
@@ -404,7 +404,7 @@
    "traps": {
     "A": "unidade",
     "B": "unidade",
-    "D": "formula",
+    "D": "unidade",
     "E": "conteudo"
    },
    "src": ""

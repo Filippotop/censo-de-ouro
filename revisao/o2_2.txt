@@ -1,0 +1,33 @@
+Fiz a conferência das três estações contra fontes/ct5.txt a ct7.txt. Não editei nenhum arquivo.
+
+**(a) Problemas encontrados**
+
+CT5 | questão 3, explicação C | AJUSTE | A apostila não diz que o complemento é "opcional". Texto novo: "O complemento diferencia unidades na mesma posição do logradouro; o enunciado já diz que a sede não tem complemento que a localize, então ele não resolve o caso."
+
+CT5 | questão 7, explicação B | AJUSTE | Diz "A palavra exceção", mas o que torna a alternativa incorreta é a expressão inteira. Texto novo: "A apostila diz que número e modificador podem não existir. A expressão 'sem exceção' torna a alternativa incorreta (p. 46)."
+
+CT5 | questão 16, explicação C | AJUSTE | Diz que a apostila "indica" planejar a rota, mas a fonte só fala em possibilidade ("é possível visualizar ou planejar uma rota"). Texto novo: "A apostila apresenta o planejamento da rota no computador do Posto como uma possibilidade (p. 49), e não como um erro."
+
+CT6 | questão 14, alternativa A | AJUSTE | "Criador de animais" é verdade para o apicultor, porque a apostila põe abelhas em criação de animais (p. 56). Só a parte "sem registro" torna a alternativa errada, e a explicação ("não é de estabelecimento registrado") confunde. Alternativa nova: "Horticultor, pois o mel é produto de horta." Explicação nova: "Horticultura é a produção de legumes, verduras, plantas medicinais, condimentares e cogumelos (p. 56). O produtor de mel com colmeias em matas é exemplo de produtor sem área (p. 57)." Trap: "conteudo".
+
+CT6 | html (seção Produtores sem área) | AJUSTE | A lista de terras omite "ocupadas", que está na fonte. Texto novo: "(próprias, arrendadas, em comodato, em parceria ou ocupadas)".
+
+CT7 | questão 11, explicação D | AJUSTE | A p. 60 fala em "aluguel, parceria, comodato", não em arrendamento; terras arrendadas aparecem nas p. 57 e 63. Texto novo: "Arrendamento é uma forma de acesso à terra (p. 57 e 63), e não o conceito de partilha."
+
+CT7 | questão 17, enunciado | AJUSTE | Pergunta "Quantos estabelecimentos…", mas a resposta certa não é um número. Texto novo: "Uma única propriedade rural tem dois produtores explorando partes distintas, cada um com sua própria produção. Segundo a apostila, como esses estabelecimentos devem ser considerados?"
+
+CT7 | questão 17, explicação D | AJUSTE | "Falsa para este caso" sugere que ela seria verdadeira em outros casos. Texto novo: "Falsa: nem toda propriedade é estabelecimento, mas uma propriedade pode abrigar um ou mais estabelecimentos (p. 60)."
+
+CT7 | html | AJUSTE | Falta a Situação 2 da p. 62: área que atravessa mais de um município. Acrescentar: "Quando pelo menos uma área estiver em mais de um município, cada área é analisada individualmente, pela localização da sede ou, sem sede, pela maior parte das terras; o recenseador deve contatar o supervisor (apostila p. 62 e 63)."
+
+Conferi todos os gabaritos das três estações. Em cada questão, a alternativa indicada em "ans" é a única defensável. As contas da CT7 também batem: q9 dá 65, 70, 75, 80 e 85 ha, e q10 dá 11, 19,5, 20, 15,5 e 4,5 ha.
+
+**(b)**
+
+ESTAÇÕES COM ERRO: nenhuma (só AJUSTES em CT5, CT6 e CT7).
+
+NÃO CONFERI:
+- Se a CT7 (q9 e q10) precisa de um campo `contas` recalculado por teste, como pede o AGENTS.md. O FORMATO-CONTEUDO.md não menciona esse campo e eu não li o validador.
+- As etiquetas "traps" contra uma lista de valores permitidos.
+- A lista de componentes do endereço da p. 43, que está numa figura ausente do texto da fonte. Confiei nas p. 43 a 47.
+- Não rodei `npm test`.

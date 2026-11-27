@@ -136,21 +136,21 @@
     "40",
     "1/246",
     "1/6",
-    "2/3"
+    "1/240"
    ],
    "ans": "A",
    "ex": {
     "A": "Correto: 6/240 = 1/40, dividindo numerador e denominador por 6.",
     "B": "40 é a razão inversa, de domicílios para recenseadores (240/6). Trocar a ordem é o erro.",
-    "C": "1/246 soma 6 com 240 no denominador, o que não corresponde à razão.",
+    "C": "1/246 soma recenseadores e domicílios (6 + 240) no denominador, como se a razão fosse com o total.",
     "D": "1/6 representa 1 recenseador para cada 6 domicílios, que é outra situação.",
-    "E": "2/3 não tem relação com os dados do setor."
+    "E": "1/240 põe 1 no numerador e esquece que são 6 recenseadores; o correto é 6/240 = 1/40."
    },
    "traps": {
     "B": "oposto",
     "C": "formula",
     "D": "formula",
-    "E": "conteudo"
+    "E": "formula"
    },
    "src": "Anexo III do edital, Matemática III (razão e proporção)"
   },
@@ -160,7 +160,7 @@
    "alts": [
     "45",
     "60",
-    "65",
+    "24",
     "75",
     "120"
    ],
@@ -168,14 +168,14 @@
    "ex": {
     "A": "45 é a parte da associação de 3 (3 partes de 15). Os papéis foram trocados.",
     "B": "60 divide o total ao meio, ignorando as proporções 3 e 5.",
-    "C": "65 não corresponde a nenhuma parte da divisão proporcional.",
+    "C": "24 divide 120 por 5 em vez de dividir pelo total de partes (3 + 5 = 8).",
     "D": "Correto: total de partes = 3 + 5 = 8. Cada parte vale 120 ÷ 8 = 15. A associação de 5 recebe 5 × 15 = 75 sacas.",
     "E": "120 é o total inteiro, e não a parte de uma das associações."
    },
    "traps": {
     "A": "formula",
     "B": "formula",
-    "C": "conteudo",
+    "C": "formula",
     "E": "conteudo"
    },
    "src": "Anexo III do edital, Matemática III (divisão proporcional)"
@@ -238,7 +238,7 @@
    "alts": [
     "13",
     "130",
-    "150",
+    "65",
     "325",
     "520"
    ],
@@ -246,7 +246,7 @@
    "ex": {
     "A": "13 confunde 20% com 2%, deslocando a vírgula do percentual.",
     "B": "Correto: 20% = 0,20 = 1/5. 650 ÷ 5 = 130.",
-    "C": "150 não sai de nenhuma conta com 20% de 650.",
+    "C": "65 é 10% de 650; o cálculo parou em 10% e esqueceu de dobrar para chegar a 20%.",
     "D": "325 é a metade de 650, o que corresponde a 50%.",
     "E": "520 é 80% de 650. Usou o complemento, que são os domicílios que não estavam vazios."
    },
@@ -369,7 +369,7 @@
     "R$ 240,00",
     "R$ 260,00",
     "R$ 280,00",
-    "R$ 210,00",
+    "R$ 840,00",
     "R$ 320,00"
    ],
    "ans": "C",
@@ -377,13 +377,13 @@
     "A": "R$ 240,00 é o preço de 6 sacos (2 × 120), e não de 7.",
     "B": "R$ 260,00 soma 140 ao preço de 120, sem usar o preço unitário.",
     "C": "Correto: preço de 1 saco = 120 ÷ 3 = 40. Para 7 sacos: 7 × 40 = 280.",
-    "D": "R$ 210,00 soma 120 com 90, sem nenhuma relação de proporção.",
+    "D": "R$ 840,00 multiplica 120 por 7, tratando R$ 120,00 como o preço de um saco, e não de 3.",
     "E": "R$ 320,00 soma 200 ao preço de 120, sem usar o preço por saco."
    },
    "traps": {
     "A": "formula",
     "B": "formula",
-    "D": "conteudo",
+    "D": "formula",
     "E": "formula"
    },
    "src": "Anexo III do edital, Matemática III (regra de três simples)"

@@ -1,0 +1,37 @@
+Revisão de CT1 a CT4 concluída: li cada estação inteira e a fonte correspondente, sem editar nenhum arquivo. Achei 1 erro (CT2) e alguns ajustes.
+
+**(a) Problemas**
+
+- CT2 | html (lista da equipe do posto), cartão 2 e vf 4 | ERRO | A sigla AOR está expandida como "Agente Operacional Regional". A fonte diz "Assistente Operacional Regional (AOR)" (p. 13 e 15). Trocar nos três lugares:
+  - html: "AOR (Assistente Operacional Regional)"
+  - cartão 2, a: "O AOR, Assistente Operacional Regional (p. 15)."
+  - vf 4, s: "O Agente Censitário Regional é subordinado ao Assistente Operacional Regional (AOR)."
+- CT2 | questão 3 (SES nas capitais) | AJUSTE | Está fora do escopo da estação (p. 11 a 22). Usa a p. 5, que é da CT1, e repete a CT1 questão 12. Substituir por:
+  - cmd: "Segundo a apostila, a que unidade o Centro Estadual de Qualidade (CEQ) é vinculado?"
+  - alts: "Às Superintendências Estaduais (SES)." (ans) / "À Sede do IBGE." / "Ao posto censitário." / "Ao CNQ, diretamente." / "À Presidência do IBGE, sem passar pelas SES."
+  - src: "apostila p. 13"
+  - Explicações: B, "quem é vinculado à Sede é o CNQ"; C, "o posto é base operacional, vinculado às SES e Agências"; D, "o CNQ orienta os CEQ, mas o CEQ é vinculado às SES"; E, "o CEQ é vinculado às SES (p. 13)".
+- CT2 | questão 11, explicação C | AJUSTE | Trocar por: "360 mil é dez vezes o número da apostila, que informa cerca de 36 mil (p. 11)."
+- CT2 | questão 11, explicação A | AJUSTE | Trocar por: "3,6 mil é dez vezes menor que o número da apostila, que informa cerca de 36 mil (p. 11)."
+- CT2 | questão 13, explicação E | AJUSTE | "Verdadeiro" não faz sentido, porque o Manual não é recurso do DMC. Trocar por: "O Manual do Recenseador é material de treinamento e consulta, não um recurso de mapa do DMC (p. 22)."
+- CT2 | html, item Mapa do Setor | AJUSTE | Concordância: "No verso constam a descrição dos limites" → "No verso consta a descrição dos limites".
+- CT3 | questão 2, explicação D | AJUSTE | A explicação é vaga sobre a conta que gera o erro. Trocar por: "Erro de unidade: 10.000 m sai de dividir 100.000 cm por 10 em vez de 100. O certo é 1.000 m."
+- CT4 | questão 3 (SES no DF) | AJUSTE | Fora do escopo (p. 32 a 42). É a terceira variação do mesmo fato da p. 5. Substituir por:
+  - cmd: "Segundo a apostila, quantos subdistritos existem aproximadamente no Brasil?"
+  - alts: "645" (ans) / "5.569" / "27" / "6.450" / "64,5"
+  - src: "apostila p. 33"
+  - Explicações: B, "5.569 é o número de municípios"; C, "27 são as UFs (26 estados + DF)"; D e E, "erro de casa decimal; a apostila informa cerca de 645 (p. 33)".
+- CT4 | questões 2 e 4, explicações das alternativas que não são o gabarito | AJUSTE | Nas questões de INCORRETA, as explicações começam com "Correto:". O aluno pode ler isso como se fosse o gabarito. Trocar "Correto:" por "Essa afirmação está correta:" (é o padrão da CT1 questão 2). São as explicações A, B, C, D da questão 2 e A, B, C, E da questão 4.
+- CT4 | questão 15, explicação E | AJUSTE | Trocar por: "Massa d'água é uma classificação possível do setor (grande porção de água que não é área de coleta), não um dos dois códigos, situação e tipo (p. 35 e 36)."
+- CT4 | html, item Alojamento/Acampamento | AJUSTE | A fonte põe "Devem possuir no mínimo 50 habitantes residindo há mais de um ano" logo depois do acampamento, no plural. Não fica claro se vale também para o alojamento. A questão 9 pergunta só do acampamento e continua certa. Para não afirmar o que a fonte não garante, acrescentar ao html: "<span class=\"confira\">A apostila não deixa claro se o mínimo de 50 habitantes vale também para o alojamento.</span>"
+
+Os quatro gabaritos de conta da CT3 estão certos, com as explicações das alternativas erradas conferidas: 2 cm = 1.000 m; 1 cm = 500 m dá 1:50.000; 4 cm = 2 km; 3 cm = 1,5 km.
+
+- CT1: sem problemas encontrados.
+- CT3: sem problemas encontrados além do ajuste da questão 2 acima.
+
+**(b)**
+
+ESTAÇÕES COM ERRO: CT2 (sigla AOR errada no html, no cartão 2 e no vf 4).
+
+NÃO CONFERI: se a ordem das alternativas depois de o construtor reordenar cria uma segunda correta por posição (não rodei o construtor nem o `npm test`). Também não conferi números fora da apostila (5.569 municípios, 645 subdistritos e 67,1%) em fonte externa ao IBGE; só confirmei que batem com a apostila.

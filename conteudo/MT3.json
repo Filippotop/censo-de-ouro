@@ -6,7 +6,7 @@
  "itens": "Anexo III: Matemática IV e V",
  "faixa": "B",
  "note": "Equações do 1º grau e conversões de medidas aparecem em problemas de campo: sacas, litros, hectares e distâncias. Errar a unidade é a causa mais comum de erro nessas questões.",
- "html": "<section class=\"block\"><h2>Equações do 1º grau e medidas</h2><p>Esta estação reúne dois assuntos que se encontram no campo: resolver equações do 1º grau em problemas simples e converter medidas de comprimento, superfície, volume, massa e tempo. O recenseador usa esses cálculos para conferir quantidades de sacas, litros, quilômetros e hectares que aparecem em formulários, tabelas de municípios e relatos de produtores. Na prova, esses temas vêm como problemas curtos, com números redondos e sem calculadora.</p></section><section class=\"block\"><h2>Equação do 1º grau</h2><p>Uma equação do 1º grau tem uma incógnita, geralmente x, com expoente 1 e nenhuma multiplicação entre incógnitas. Resolver significa descobrir o valor de x que torna a igualdade verdadeira. A regra básica é manter o equilíbrio: o que se faz de um lado da igualdade deve ser feito do outro.</p><ul><li>Ao passar um termo de um membro para o outro, troca-se o sinal dele. Em x + 5 = 12, o 5 passa subtraindo: x = 12 - 5 = 7.</li><li>Quando x está multiplicado por um número, divide-se os dois lados por esse número. Em 4x = 24, x = 24 ÷ 4 = 6.</li></ul><div class=\"box exemplo\"><b class=\"box-t\">Exemplo</b><p>Em 4x - 6 = 18, primeiro some 6 aos dois lados: 4x = 24. Depois divida por 4: x = 6. Para conferir, substitua na equação original: 4 × 6 - 6 = 24 - 6 = 18. Confere.</p></div></section><section class=\"block\"><h3>Problemas com equações</h3><p>No problema, o primeiro passo é chamar a quantidade desconhecida de x e montar a equação com os dados do texto. Se o enunciado diz que um valor é “o dobro” de outro, escreva 2x. Se diz que um valor é “12 a mais” que outro, escreva x + 12. Depois resolva e confira se a resposta faz sentido no contexto.</p><div class=\"box exemplo\"><b class=\"box-t\">Exemplo</b><p>Uma cooperativa recebeu 90 sacas, divididas entre duas unidades. A segunda recebeu o dobro da primeira. Chamando a primeira de x: x + 2x = 90, logo 3x = 90 e x = 30. A primeira recebeu 30 sacas e a segunda, 60.</p></div></section><section class=\"block\"><h2>Sistema métrico decimal</h2><p>No sistema métrico decimal, cada unidade se relaciona com a vizinha por potências de 10. Os múltiplos são maiores que a unidade básica (quilômetro, hectômetro, decâmetro) e os submúltiplos são menores (decímetro, centímetro, milímetro). Na conversão de comprimento, cada passo do quilômetro ao milímetro multiplica ou divide por 10.</p><p>Duas regras evitam quase todos os erros de conversão:</p><ol><li>Converta para a unidade pedida antes de comparar ou somar. Comparar 3 km com 2.500 m sem converter leva a conclusões erradas.</li><li>Para ir de uma unidade maior para uma menor, multiplica-se. Para ir de uma menor para uma maior, divide-se.</li></ol></section><section class=\"block\"><h2>Comprimento, superfície, volume e massa</h2><p>Quatro conversões aparecem com frequência em provas e no campo:</p><ul><li><b>Comprimento:</b> 1 km = 1.000 m; 1 m = 100 cm.</li><li><b>Superfície:</b> 1 hectare = 10.000 m²; 1 km² = 100 hectares.</li><li><b>Volume:</b> 1 m³ = 1.000 litros; 1 litro = 1 dm³.</li><li><b>Massa:</b> 1 tonelada = 1.000 kg; 1 kg = 1.000 g. A arroba, usada na pecuária, equivale a 15 kg.</li></ul><p>Para superfície, a conversão de hectare não é uma multiplicação por 100: 1 hectare são 10.000 m². Esse é o erro mais comum em problemas de terreno.</p><div class=\"box pegadinha\"><b class=\"box-t\">Pegadinha</b><p>Confundir hectare com metro quadrado, ou metro cúbico com litro, deixa a resposta 10.000 ou 1.000 vezes errada. Confira a unidade da resposta antes de marcá-la.</p></div></section><section class=\"block\"><h2>Tempo</h2><p>O tempo não segue a base 10. Uma hora tem 60 minutos e um minuto tem 60 segundos. Assim, 2 horas e 30 minutos equivalem a 2 × 60 + 30 = 150 minutos, e não a 230 minutos. Essa é outra pegadinha clássica.</p></section><section class=\"block\"><h2>Leitura de tabelas em texto</h2><p>Quando a prova apresenta uma tabela, leia primeiro o cabeçalho com as unidades. Numa tabela de municípios com distâncias em km e em m, converta tudo para a mesma unidade antes de comparar. A mesma atenção vale para litros e sacas.</p><div class=\"box exemplo\"><b class=\"box-t\">Exemplo</b><p>Município A: 3 km. Município B: 2.500 m. Município C: 4,2 km. Convertendo para metros: A = 3.000 m, B = 2.500 m, C = 4.200 m. O maior trajeto é o do Município C.</p></div></section>",
+ "html": "<section class=\"block\"><h2>Equações do 1º grau e medidas</h2><p>Esta estação reúne dois assuntos que se encontram no campo: resolver equações do 1º grau em problemas simples e converter medidas de comprimento, superfície, volume, massa e tempo. O recenseador usa esses cálculos para conferir quantidades de sacas, litros, quilômetros e hectares que aparecem em formulários, tabelas de municípios e relatos de produtores. Na prova, esses temas vêm como problemas curtos, com números redondos e sem calculadora.</p></section><section class=\"block\"><h2>Equação do 1º grau</h2><p>Uma equação do 1º grau tem uma incógnita, geralmente x, com expoente 1 e nenhuma multiplicação entre incógnitas. Resolver significa descobrir o valor de x que torna a igualdade verdadeira. A regra básica é manter o equilíbrio: o que se faz de um lado da igualdade deve ser feito do outro.</p><ul><li>Ao passar um termo de um membro para o outro, troca-se o sinal dele. Em x + 5 = 12, o 5 passa subtraindo: x = 12 - 5 = 7.</li><li>Quando x está multiplicado por um número, dividem-se os dois lados por esse número. Em 4x = 24, x = 24 ÷ 4 = 6.</li></ul><div class=\"box exemplo\"><b class=\"box-t\">Exemplo</b><p>Em 4x - 6 = 18, primeiro some 6 aos dois lados: 4x = 24. Depois divida por 4: x = 6. Para conferir, substitua na equação original: 4 × 6 - 6 = 24 - 6 = 18. Confere.</p></div></section><section class=\"block\"><h3>Problemas com equações</h3><p>No problema, o primeiro passo é chamar a quantidade desconhecida de x e montar a equação com os dados do texto. Se o enunciado diz que um valor é “o dobro” de outro, escreva 2x. Se diz que um valor é “12 a mais” que outro, escreva x + 12. Depois resolva e confira se a resposta faz sentido no contexto.</p><div class=\"box exemplo\"><b class=\"box-t\">Exemplo</b><p>Uma cooperativa recebeu 90 sacas, divididas entre duas unidades. A segunda recebeu o dobro da primeira. Chamando a primeira de x: x + 2x = 90, logo 3x = 90 e x = 30. A primeira recebeu 30 sacas e a segunda, 60.</p></div></section><section class=\"block\"><h2>Sistema métrico decimal</h2><p>No sistema métrico decimal, cada unidade se relaciona com a vizinha por potências de 10. Os múltiplos são maiores que a unidade básica (quilômetro, hectômetro, decâmetro) e os submúltiplos são menores (decímetro, centímetro, milímetro). Na conversão de comprimento, cada passo do quilômetro ao milímetro multiplica ou divide por 10.</p><p>Duas regras evitam quase todos os erros de conversão:</p><ol><li>Converta para a unidade pedida antes de comparar ou somar. Comparar 3 km com 2.500 m sem converter leva a conclusões erradas.</li><li>Para ir de uma unidade maior para uma menor, multiplica-se. Para ir de uma menor para uma maior, divide-se.</li></ol></section><section class=\"block\"><h2>Comprimento, superfície, volume e massa</h2><p>Quatro conversões aparecem com frequência em provas e no campo:</p><ul><li><b>Comprimento:</b> 1 km = 1.000 m; 1 m = 100 cm.</li><li><b>Superfície:</b> 1 hectare = 10.000 m²; 1 km² = 100 hectares.</li><li><b>Volume:</b> 1 m³ = 1.000 litros; 1 litro = 1 dm³.</li><li><b>Massa:</b> 1 tonelada = 1.000 kg; 1 kg = 1.000 g. A arroba, usada na pecuária, equivale a 15 kg.</li></ul><p>Para superfície, a conversão de hectare não é uma multiplicação por 100: 1 hectare são 10.000 m². Esse é o erro mais comum em problemas de terreno.</p><div class=\"box pegadinha\"><b class=\"box-t\">Pegadinha</b><p>Confundir hectare com metro quadrado, ou metro cúbico com litro, deixa a resposta 10.000 ou 1.000 vezes errada. Confira a unidade da resposta antes de marcá-la.</p></div></section><section class=\"block\"><h2>Tempo</h2><p>O tempo não segue a base 10. Uma hora tem 60 minutos e um minuto tem 60 segundos. Assim, 2 horas e 30 minutos equivalem a 2 × 60 + 30 = 150 minutos, e não a 230 minutos. Essa é outra pegadinha clássica.</p></section><section class=\"block\"><h2>Leitura de tabelas em texto</h2><p>Quando a prova apresenta uma tabela, leia primeiro o cabeçalho com as unidades. Numa tabela de municípios com distâncias em km e em m, converta tudo para a mesma unidade antes de comparar. A mesma atenção vale para litros e sacas.</p><div class=\"box exemplo\"><b class=\"box-t\">Exemplo</b><p>Município A: 3 km. Município B: 2.500 m. Município C: 4,2 km. Convertendo para metros: A = 3.000 m, B = 2.500 m, C = 4.200 m. O maior trajeto é o do Município C.</p></div></section>",
  "resumo": [
   [
    "Equação do 1º grau",
@@ -86,7 +86,7 @@
    "why": "No 1º grau, a incógnita tem expoente 1. Com expoente 2, a equação já é do 2º grau."
   },
   {
-   "s": "Para isolar x em 4x = 24, divide-se os dois lados por 4.",
+   "s": "Para isolar x em 4x = 24, dividem-se os dois lados por 4.",
    "v": true,
    "why": "Dividir os dois membros pelo número que multiplica x mantém a igualdade e dá x = 6."
   },
@@ -142,7 +142,7 @@
     "A": "O 3 vem de dividir 18 por 6, usando o número subtraído no lugar do coeficiente. A conta não resolve a equação.",
     "B": "Correto: 4x - 6 = 18, então 4x = 24 e x = 24 ÷ 4 = 6. Confere: 4 × 6 - 6 = 18.",
     "C": "O 9 vem de dividir 18 por 2, sem resolver a equação. Não há relação com o termo 4x.",
-    "D": "12 faz 18 − 6 (passa o −6 sem trocar o sinal) e ainda esquece de dividir por 4.",
+    "D": "12 faz 18 − 6, passando o −6 sem trocar o sinal (4x = 12), e ainda esquece de dividir por 4.",
     "E": "O 24 é o valor de 4x depois de somar 6. Falta dividir por 4 para achar x."
    },
    "traps": {
@@ -151,7 +151,7 @@
     "D": "formula",
     "E": "formula"
    },
-   "src": ""
+   "src": "Anexo III do edital, Matemática IV (equações do 1º grau)"
   },
   {
    "tag": "problema com equação",
@@ -177,7 +177,7 @@
     "C": "detalhe",
     "D": "formula"
    },
-   "src": ""
+   "src": "Anexo III do edital, Matemática V (sistema métrico decimal e tempo)"
   },
   {
    "tag": "conceito de equação",
@@ -203,7 +203,7 @@
     "D": "conteudo",
     "E": "conteudo"
    },
-   "src": ""
+   "src": "Anexo III do edital, Matemática IV (equações do 1º grau)"
   },
   {
    "tag": "conversão de comprimento",
@@ -229,7 +229,7 @@
     "D": "unidade",
     "E": "formula"
    },
-   "src": ""
+   "src": "Anexo III do edital, Matemática V (sistema métrico decimal e tempo)"
   },
   {
    "tag": "conversão de superfície",
@@ -255,7 +255,7 @@
     "D": "unidade",
     "E": "conteudo"
    },
-   "src": ""
+   "src": "Anexo III do edital, Matemática V (sistema métrico decimal e tempo)"
   },
   {
    "tag": "conversão de massa",
@@ -281,7 +281,7 @@
     "C": "unidade",
     "E": "formula"
    },
-   "src": ""
+   "src": "Anexo III do edital, Matemática V (sistema métrico decimal e tempo)"
   },
   {
    "tag": "conversão de volume",
@@ -307,7 +307,7 @@
     "D": "unidade",
     "E": "unidade"
    },
-   "src": ""
+   "src": "Anexo III do edital, Matemática V (sistema métrico decimal e tempo)"
   },
   {
    "tag": "grandeza por área",
@@ -333,7 +333,7 @@
     "D": "formula",
     "E": "formula"
    },
-   "src": ""
+   "src": "Anexo III do edital, Matemática V (sistema métrico decimal e tempo)"
   },
   {
    "tag": "tempo",
@@ -359,7 +359,7 @@
     "D": "detalhe",
     "E": "unidade"
    },
-   "src": ""
+   "src": "Anexo III do edital, Matemática V (sistema métrico decimal e tempo)"
   },
   {
    "tag": "sistema métrico",
@@ -385,7 +385,7 @@
     "C": "exagero",
     "E": "oposto"
    },
-   "src": ""
+   "src": "Anexo III do edital, Matemática V (sistema métrico decimal e tempo)"
   },
   {
    "tag": "leitura de tabela",
@@ -411,7 +411,7 @@
     "D": "conteudo",
     "E": "formula"
    },
-   "src": ""
+   "src": "Anexo III do edital, Matemática V (sistema métrico decimal e tempo)"
   },
   {
    "tag": "problema de divisão",
@@ -437,7 +437,7 @@
     "C": "formula",
     "D": "conteudo"
    },
-   "src": ""
+   "src": "Anexo III do edital, Matemática IV (equações do 1º grau)"
   },
   {
    "tag": "unidade de massa",
@@ -454,7 +454,7 @@
     "A": "O quilograma é a unidade básica de massa do sistema métrico. Por isso não é a resposta.",
     "B": "A tonelada mede massa, equivalente a 1.000 kg. Não é a resposta pedida.",
     "C": "O grama é submúltiplo do quilograma e mede massa. Não é a resposta.",
-    "D": "Correta: o litro mede volume de líquidos, e não massa.",
+    "D": "Correta: o litro mede volume (capacidade), e não massa.",
     "E": "A arroba é unidade de massa usada na pecuária, equivalente a 15 kg. Não é a resposta."
    },
    "traps": {
@@ -463,7 +463,7 @@
     "C": "conteudo",
     "E": "conteudo"
    },
-   "src": ""
+   "src": "Anexo III do edital, Matemática V (sistema métrico decimal e tempo)"
   },
   {
    "tag": "equação em situação de campo",
@@ -489,7 +489,7 @@
     "D": "formula",
     "E": "detalhe"
    },
-   "src": ""
+   "src": "Anexo III do edital, Matemática V (sistema métrico decimal e tempo)"
   }
  ]
 }

@@ -192,7 +192,7 @@
    ],
    "ans": "A",
    "ex": {
-    "A": "Informações é feminino plural, e o adjetivo que se refere a ela vai para o feminino plural: corretas.",
+    "A": "Informações é feminino plural, e o adjetivo que se refere a elas vai para o feminino plural: corretas.",
     "B": "Correto é singular e masculino; não concorda com informações, que é plural.",
     "C": "Corretos é masculino plural; informações é feminino.",
     "D": "Correta é feminina, mas singular; informações é plural.",
@@ -455,7 +455,7 @@
     "A": "Vacas e bezerros formam sujeito plural, e o verbo estavam está correto.",
     "B": "Muito é advérbio diante de adjetivo e fica invariável: a frase está correta.",
     "C": "Precisam concorda com o sujeito eles: a frase está correta.",
-    "D": "O sujeito muitas explicações é plural: verbo e adjetivo vão ao plural, eram necessárias muitas explicações.",
+    "D": "O sujeito, muitas explicações, é feminino plural: verbo e adjetivo vão ao plural, “Estavam necessárias muitas explicações”.",
     "E": "Houve é impessoal, no sentido de existir, e a frase está correta."
    },
    "traps": {

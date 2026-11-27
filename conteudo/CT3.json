@@ -169,7 +169,7 @@
     "A": "Erro de unidade: 2 cm × 50.000 = 100.000 cm, que é 1.000 m. O valor de 100 m está uma potência de dez abaixo.",
     "B": "Correta: 2 × 50.000 = 100.000 cm; dividindo por 100, temos 1.000 m, ou 1 km (p. 24 e 25).",
     "C": "500 m é o valor correspondente a 1 cm, e não a 2 cm. Faltou dobrar a distância.",
-    "D": "Erro de unidade: 10.000 m seria resultado de converter centímetros para metros de forma errada.",
+    "D": "Erro de unidade: 10.000 m sai de dividir 100.000 cm por 10 em vez de 100. O certo é 1.000 m.",
     "E": "Esse valor é o dobro do correto. A conta de 2 cm × 50.000 dá 1.000 m, ou seja, 1 km, e não 2 km."
    },
    "traps": {

@@ -194,7 +194,7 @@
    "ex": {
     "A": "O modificador só modifica um número existente, e pode não existir. Ele não é obrigatório nessa situação.",
     "B": "O CEP é um código de área postal. Não é o recurso exigido para localizar a sede sem número.",
-    "C": "O complemento é opcional e só ajuda quando há unidades na mesma posição. Não é o recurso obrigatório aqui.",
+    "C": "O complemento diferencia unidades na mesma posição do logradouro; o enunciado já diz que a sede não tem complemento que a localize, então ele não resolve o caso.",
     "D": "A apostila não dispensa a descrição. O ponto de referência é usado justamente quando falta número ou complemento.",
     "E": "Correto: o ponto de referência é obrigatório quando o endereço não tem número ou complemento que permita sua localização (p. 47)."
    },
@@ -297,7 +297,7 @@
    "ans": "C",
    "ex": {
     "A": "A apostila diz o contrário: o número é numérico e o modificador é alfanumérico.",
-    "B": "A apostila diz que número e modificador podem não existir. A palavra exceção torna a alternativa incorreta.",
+    "B": "A apostila diz que número e modificador podem não existir. A expressão “sem exceção” torna a alternativa incorreta (p. 46).",
     "C": "Correto: essa é a descrição dada pela apostila para número e modificador (p. 46).",
     "D": "Lote e gleba são exemplos de complemento. O CEP não é o número do imóvel.",
     "E": "Número e modificador são componentes distintos, descritos separadamente pela apostila."
@@ -532,7 +532,7 @@
    "ex": {
     "A": "Conferir o GPS com o mapa em papel é a prática recomendada, não um erro.",
     "B": "Correto: confiar exclusivamente no GPS e deixar de usar o mapa em papel são erros que devem ser evitados (p. 50).",
-    "C": "Planejar a rota antes de sair é uma prática indicada pela apostila, não um erro.",
+    "C": "A apostila apresenta o planejamento da rota no computador do Posto como uma possibilidade (p. 49), e não como um erro.",
     "D": "Essa é a ideia central da apostila: a tecnologia auxilia, mas a interpretação é do recenseador.",
     "E": "Essa é a captura manual indicada pela apostila (p. 49): prática correta, e não um erro."
    },

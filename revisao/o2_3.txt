@@ -1,0 +1,29 @@
+Estas são as conclusões da segunda rodada de revisão das estações PT1 a PT4. Não editei nenhum arquivo.
+
+**(a) Problemas**
+
+- PT1 | questão 8 | AJUSTE | O enunciado é ambíguo: "atrasou o trabalho de Seu Antônio" dá a entender que o trabalho atrasado era do morador. Texto novo do início: "A chuva forte impediu a visita à casa de Seu Antônio. O recenseador, então, voltou no dia seguinte, no fim da tarde, horário em que o morador estava em casa. (…)"
+- PT1 | questão 11 | AJUSTE | A alternativa E ("mais e mas") é contestável. No Brasil, "mas" é muito pronunciado [majs], o que torna os dois homófonos na fala comum, e a explicação "têm sons diferentes" fica discutível. Trocar a alternativa por "comprimento (extensão) e cumprimento (saudação)". Explicação E nova: "São parônimos: grafia e som parecidos, mas não iguais (com-/cum-). Não são homófonos."
+- PT2 | vf 10 | AJUSTE | A justificativa ("Por quê fica no fim da frase, em pergunta") contradiz o próprio html, que dá o exemplo afirmativo "Saiu e não disse por quê." Texto novo do "why": "Por quê aparece no fim da frase ou antes de pausa forte, em pergunta ou em afirmação ('Não disse por quê.'); no meio da frase, sem pausa, usa-se por que."
+- PT2 | questão 10 (ordem lógica, também no box Exemplo do html) | AJUSTE | Também dá para defender a ordem 2, 1, 4, 3: percorrer a área pode ser lido como a coleta e vir antes da frase (1), e a frase (4) não tem marca que a prenda antes da (1). A explicação C é circular. Correção da frase (4), no enunciado e no html: "(4) Em seguida, entrevista os moradores e preenche um questionário para cada domicílio." Explicação C nova: "Está errada: a frase 1 fala em 'depois da coleta', e a coleta (entrevistar e preencher os questionários) só é apresentada na frase 4."
+- PT2 | questão 2 | AJUSTE | A explicação E está incompleta. Texto novo: "Está errada: falta a vírgula do vocativo depois de 'Recenseador', e as vírgulas em torno de 'o manual' separam o verbo do seu complemento."
+- PT2 | html (paroxítonas) | AJUSTE | A lista de terminações omite "is" e "uns" (lápis, álbuns). Texto novo: "terminam em l, n, r, x, ps, ã(s), ão(s), i(s), us, um, uns e ditongo oral".
+- PT2 | cartão 7 | AJUSTE | A pergunta "Como se escreve o substantivo de exceção?" está mal formulada. Texto novo: "Como se escreve o substantivo ligado a excetuar: exceção ou excessão?" Resposta: "Exceção, com ç; ss é de excesso."
+- PT3 | html (concordância nominal) | AJUSTE | Como está, a regra vale para qualquer adjetivo, mas o adjunto adnominal posposto admite concordância atrativa ("casa e terreno anotado/anotados"). Texto novo: "Quando um adjetivo predicativo se refere a dois substantivos de gêneros diferentes, vai ao masculino plural: 'a casa e o terreno estavam anotados'." Assim o html fica igual ao resumo e ao cartão.
+- PT3 | questão 3 | AJUSTE | Na explicação A, "que se refere a ela" deve virar "que se refere a elas", porque "informações" é plural.
+- PT3 | questão 13 | AJUSTE | A explicação D corrige trocando o verbo da frase. Texto novo: "O sujeito, muitas explicações, é feminino plural: verbo e adjetivo vão ao plural, 'Estavam necessárias muitas explicações'."
+- PT4 | html (verbos irregulares), cartão 5, vf 5 e questão 8 (explicação C) | AJUSTE | "'pós' é outra palavra, como em 'pó'" é impreciso. Texto novo: "'pós' é o plural de pó ('os pós') ou o prefixo de 'pós-graduação'; a forma verbal é pôs." Nos demais lugares, trocar "pós é outra palavra" por "pós é o plural de pó ou prefixo".
+- PT4 | html (pegadinha da crase) | AJUSTE | "A + as formam sempre às" é absoluto demais: só há crase quando o "a" é preposição e o "as" é artigo. Texto novo: "Quando a preposição a encontra o artigo as, a forma é sempre às."
+- PT1: fora os itens acima, sem problemas encontrados. Conferi gabaritos, alternativas, html, resumo, cartões e vf.
+- PT3: fora os itens acima, sem problemas encontrados nos gabaritos. Nas 13 questões, a alternativa indicada é a única correta.
+- PT4: fora os itens acima, sem problemas encontrados nos gabaritos. Nas 13 questões, a alternativa indicada é a única correta.
+
+**(b)**
+
+ESTAÇÕES COM ERRO: nenhuma com ERRO (gabarito ou fato errado, ou duas corretas). PT1, PT2, PT3 e PT4 têm só AJUSTES. Os mais importantes são PT2 vf 10, que contradiz o html, e PT2 questão 10, onde a sequência 2-1-4-3 também é defensável.
+
+NÃO CONFERI:
+- **"Manga" = curral alongado (PT1 questão 12, alternativa C):** não confirmei essa acepção regional em dicionário. Pelo que sei, os dicionários registram algo como "pastagem cercada" ou "corredor de cerca para o gado". Se não for confirmada, vale trocar por "pastagem cercada" ou marcar com `<span class="confira">`.
+- **Cesta/sexta como homófonos (PT1 questão 5):** a pronúncia varia por região. O exemplo é clássico, mas não conferi em fonte.
+- **Revisões anteriores:** não li os arquivos revisao/*.txt nem comparei com a versão anterior das estações. Revisei o estado atual, completo.
+- **Testes:** não rodei `npm test`.
