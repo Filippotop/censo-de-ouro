@@ -13,7 +13,7 @@
 
   function build(host){
     const cv=host.querySelector('canvas'), ctx=cv.getContext('2d');
-    const S={host,cv,ctx,cols:0,rows:0,cell:13,mask:null,p:+host.dataset.p||0,mx:-99,my:-99,pulses:[],run:false,visible:true,last:0,raf:0,dpr:1};
+    const S={host,cv,ctx,cols:0,rows:0,cell:13,mask:null,p:+host.dataset.p||0,mx:-99,my:-99,pulses:[],quietUntil:0,run:false,visible:true,last:0,raf:0,dpr:1};
     function fit(){
       const w=host.clientWidth, h=host.clientHeight; if(!w||!h) return;
       S.dpr=Math.min(devicePixelRatio||1,1.75); cv.width=w*S.dpr; cv.height=h*S.dpr;
@@ -27,46 +27,56 @@
       frame(S.last||2000);
     }
     if(document.fonts&&document.fonts.load) document.fonts.load('700 10px "Geist Mono"').then(()=>{ if(S.host.isConnected) frame(S.last||2000); }).catch(()=>{});
+    /* Teclas pré-desenhadas (sprites): cada tecla é um drawImage de um bitmap pequeno em cache, em vez de montar strings rgba,
+       roundRect, fill, stroke e fillText por célula a cada quadro. Chave: tipo|glifo|nível de brilho. Cache invalida ao mudar tamanho/DPR. */
+    const KIND={
+      done:{f:[232,181,62],s:[232,181,62],i:[255,226,150]},
+      pink:{f:[242,123,180],s:[242,123,180],i:[255,170,210]},
+      blue:{f:[122,147,255],s:[122,147,255],i:[170,190,255]},
+      base:{f:[150,170,215],s:[170,190,230],i:[214,224,244]},
+      dust:{f:[150,170,215],s:[170,190,230],i:[214,224,244]}
+    };
+    const LV=[.35,.55,.78,1];
+    let cache=new Map(), cacheKey='';
+    function sprite(kind,ch,lvl){
+      const key=kind+'|'+ch+'|'+lvl, hit=cache.get(key); if(hit) return hit;
+      const px=Math.max(2,Math.round(S.cell*S.dpr)), c=document.createElement('canvas'); c.width=c.height=px; const g=c.getContext('2d');
+      const K=KIND[kind], a=LV[lvl], dust=kind==='dust', pad=px*.1, sz=px-pad*2;
+      const fa=dust?.04:(kind==='done'?.16+.1*lvl:(kind==='base'?.06+.05*lvl:.16)), sa=dust?.18:(kind==='done'?.55+.1*lvl:(kind==='base'?.24+.08*lvl:.5));
+      g.fillStyle='rgba('+K.f+','+fa+')'; g.strokeStyle='rgba('+K.s+','+sa+')'; g.lineWidth=Math.max(1,S.dpr);
+      g.beginPath(); if(g.roundRect) g.roundRect(pad,pad,sz,sz,sz*.22); else g.rect(pad,pad,sz,sz); g.fill(); g.stroke();
+      g.fillStyle='rgba('+K.i+','+(dust?.35:a)+')'; g.font='700 '+(px*.72)+'px "Geist Mono",ui-monospace,Menlo,monospace'; g.textAlign='center'; g.textBaseline='middle'; g.fillText(ch,px/2,px/2+.5);
+      cache.set(key,c); return c;
+    }
     function frame(ts){
       const t=ts/1000, cv=S.cv, ctx=S.ctx, cols=S.cols, rows=S.rows, cell=S.cell, mask=S.mask, dpr=S.dpr; if(!mask) return;
+      const ck=cell+'|'+dpr+'|'+(document.fonts&&document.fonts.check('700 10px "Geist Mono"')?1:0); if(ck!==cacheKey){ cache=new Map(); cacheKey=ck; }
       ctx.setTransform(1,0,0,1,0,0); ctx.clearRect(0,0,cv.width,cv.height); ctx.setTransform(dpr,0,0,dpr,0,0);
-      ctx.font='700 '+(cell*.72)+'px "Geist Mono",ui-monospace,Menlo,monospace'; ctx.textAlign='center'; ctx.textBaseline='middle';
       S.pulses=S.pulses.filter(p=>t-p.t<2.2);
-      const pad=cell*.1, sz=cell-pad*2, near=S.pulses.length>0||S.mx>-50;
+      const near=S.pulses.length>0||S.mx>-50, pr=S.p, mxp=S.mx, myp=S.my, R=cell*6;
       for(let r=0;r<rows;r++) for(let c=0;c<cols;c++){
         const m=mask[r*cols+c], hh=hash(c,r), cx=c*cell+cell/2, cy=r*cell+cell/2;
         if(m<.2&&!near&&hash(c,r,Math.floor(t*1.6+hh*9))>=.016) continue; /* fora do mapa e longe do mouse: só a poeira rara */
         let x=cx, y=cy, scale=1, glow=0;
-        /* onda diagonal de densidade (a "contagem") */
         const wave=.5+.5*Math.sin(c*.33-t*1.5+Math.sin(r*.41+t*.7)*1.6);
         let v=m*(.30+.70*wave);
-        /* tecla afundando: faixa que atravessa o mapa */
-        const press=Math.sin(c*.17+r*.11-t*2.1); if(press>.93){ scale*=.8; glow+=.25; }
-        /* ponteiro: afasta e afunda as teclas vizinhas */
-        const dx=cx-S.mx, dy=cy-S.my, dd=Math.hypot(dx,dy);
-        if(dd<cell*6){ const f=1-dd/(cell*6); x+=dx/(dd||1)*f*cell*.9; y+=dy/(dd||1)*f*cell*.9; scale*=1-.25*f; glow+=f*.8; v=Math.max(v,f*.9); }
-        /* clique/toque: onda circular */
-        for(const p of S.pulses){ const rr=(t-p.t)*cell*16, e=Math.abs(Math.hypot(cx-p.x,cy-p.y)-rr); if(e<cell*1.6){ const f=(1-e/(cell*1.6))*(1-(t-p.t)/2.2); scale*=1-.3*f; glow+=f; v=Math.max(v,f); } }
+        if(Math.sin(c*.17+r*.11-t*2.1)>.93){ scale*=.8; glow+=.25; }          /* tecla afundando: faixa que atravessa o mapa */
+        if(mxp>-50){ const dx=cx-mxp, dy=cy-myp, dd=Math.hypot(dx,dy);          /* ponteiro afasta e afunda as vizinhas */
+          if(dd<R){ const f=1-dd/R; x+=dx/(dd||1)*f*cell*.9; y+=dy/(dd||1)*f*cell*.9; scale*=1-.25*f; glow+=f*.8; v=Math.max(v,f*.9); } }
+        for(const p of S.pulses){ const rr=(t-p.t)*cell*16, e=Math.abs(Math.hypot(cx-p.x,cy-p.y)-rr);   /* clique: onda circular */
+          if(e<cell*1.6){ const f=(1-e/(cell*1.6))*(1-(t-p.t)/2.2); scale*=1-.3*f; glow+=f; v=Math.max(v,f); } }
         const show=v>.16&&m>.35; let poeira=false;
-        if(!show){ /* poeira: teclas soltas fora do mapa que piscam */
-          if(m<.2 && hash(c,r,Math.floor(t*1.6+hh*9))<.016){ poeira=true; } else if(glow<.3) continue;
-        }
-        const done=m>.35&&hh<S.p;
+        if(!show){ if(m<.2&&hash(c,r,Math.floor(t*1.6+hh*9))<.016) poeira=true; else if(glow<.3) continue; }
+        const done=m>.35&&hh<pr;
         const gi=poeira?Math.floor(hash(c,r,7)*3):Math.min(RAMP.length-1,Math.floor(Math.min(1,v+glow*.4)*RAMP.length));
-        const ch=poeira?'.o:'[gi]:RAMP[gi]; if(ch===' '&&!done) continue;
-        const a=poeira?.35:Math.min(1,.45+v*.6+glow*.4);
-        const sw=sz*scale, rx=x-sw/2, ry=y-sw/2;
-        let fill, stroke, ink;
-        if(done){ fill='rgba(232,181,62,'+(.20+.35*glow+.12*wave)+')'; stroke='rgba(232,181,62,'+(.55+.3*glow)+')'; ink='rgba(255,226,150,'+a+')'; }
-        else if(hh>.93&&!poeira){ fill='rgba(242,123,180,.16)'; stroke='rgba(242,123,180,.5)'; ink='rgba(255,170,210,'+a+')'; }
-        else if(hh>.86&&!poeira){ fill='rgba(122,147,255,.16)'; stroke='rgba(122,147,255,.5)'; ink='rgba(170,190,255,'+a+')'; }
-        else { fill='rgba(150,170,215,'+(poeira?.04:.08+.12*v+.1*glow)+')'; stroke='rgba(170,190,230,'+(poeira?.18:.28+.2*glow)+')'; ink='rgba(214,224,244,'+a+')'; }
-        ctx.fillStyle=fill; ctx.strokeStyle=stroke; ctx.lineWidth=1;
-        ctx.beginPath(); if(ctx.roundRect) ctx.roundRect(rx,ry,sw,sw,sw*.22); else ctx.rect(rx,ry,sw,sw); ctx.fill(); ctx.stroke();
-        ctx.fillStyle=ink; ctx.fillText(done&&ch===' '?'.':ch,x,y+.5);
+        let ch=poeira?'.o:'[gi]:RAMP[gi]; if(ch===' '){ if(!done) continue; ch='.'; }
+        const lvl=poeira?0:Math.min(3,Math.floor(Math.min(1,.45+v*.6+glow*.4)*4));
+        const kind=poeira?'dust':done?'done':hh>.93?'pink':hh>.86?'blue':'base';
+        const sw=cell*scale;
+        ctx.drawImage(sprite(kind,ch,lvl),x-sw/2,y-sw/2,sw,sw);
       }
     }
-    function loop(ts){ S.raf=requestAnimationFrame(loop); if(!S.host.isConnected){ destroy(); return; } if(!animated()){ stop(); frame(S.last||2000); return; } if(ts-S.last<33) return; S.last=ts; frame(ts); }
+    function loop(ts){ S.raf=requestAnimationFrame(loop); if(ts<S.quietUntil) return; if(!S.host.isConnected){ destroy(); return; } if(!animated()){ stop(); frame(S.last||2000); return; } if(ts-S.last<42) return; S.last=ts; frame(ts); }
     function start(){ if(S.run||!animated()||!S.visible||document.hidden) return; S.run=true; S.raf=requestAnimationFrame(loop); }
     function stop(){ S.run=false; cancelAnimationFrame(S.raf); }
     const ac=new AbortController(), sig={signal:ac.signal}; let io,ro;
@@ -77,6 +87,8 @@
     host.addEventListener('pointerleave',()=>{ S.mx=S.my=-99; },sig);
     host.addEventListener('pointerdown',e=>{ if(!animated()) return; const r=rect(); S.pulses.push({x:e.clientX-r.left,y:e.clientY-r.top,t:performance.now()/1000}); start(); },sig);
     io=new IntersectionObserver(es=>{ S.visible=es[0].isIntersecting; if(S.visible) start(); else stop(); }); io.observe(host);
+    /* rolando a página, o palco congela (sem custo de desenho); volta 160 ms depois de parar */
+    addEventListener('scroll',()=>{ S.quietUntil=performance.now()+160; },{passive:true,signal:ac.signal});
     document.addEventListener('visibilitychange',()=>{ if(document.hidden) stop(); else start(); },sig);
     /* animações ligadas/desligadas ou reduzir movimento mudam com o palco montado */
     const re=()=>{ if(animated()) start(); else { stop(); frame(S.last||2000); } };
@@ -100,6 +112,6 @@
     if(live&&live.destroy) live.destroy();
     live=build(host);
   }
-  new MutationObserver(()=>requestAnimationFrame(mount)).observe(app,{childList:true});
+  new MutationObserver(mount).observe(app,{childList:true}); /* síncrono: o palco já entra no mesmo quadro da tela (sem empurrar o conteúdo depois) */
   window.addEventListener('load',mount); mount();
 })();

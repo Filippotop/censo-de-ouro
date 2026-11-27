@@ -79,3 +79,6 @@ header.top::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1p
 
 /* respiro entre o rótulo e o título da missão */
 .mission>.eyebrow{display:block;margin-bottom:12px}
+
+/* cartões de linha: sem repintura do gradiente ao rolar sob o mouse (só o contorno muda) */
+html[data-fx]:not([data-fx="off"]) .line:hover{background-image:none}

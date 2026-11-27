@@ -34,8 +34,9 @@
     /* Só o que está na tela entra animado. Nada fica escondido à espera da rolagem: o axe lê texto com opacidade 0
        como contraste reprovado, e conteúdo invisível por falha de script seria pior que conteúdo sem animação. */
     const now=all.filter(e=>e.getBoundingClientRect().top<vh).slice(0,12);
+    const vtOn=!!root.dataset.vt; /* a própria transição de tela é a entrada: sem GSAP por cima dela */
     if(first){
-      if(now.length){
+      if(now.length&&!vtOn){
         /* Coluna da direita da Início: cortina (clip-path) de cima para baixo, em cascata; o resto sobe com desfoque curto */
         const side=now.filter(e=>e.closest('.side-home')), rest=now.filter(e=>!side.includes(e));
         if(rest.length) gsap.from(rest,{opacity:.001,y:12,filter:document.documentElement.dataset.fx==='full'?'blur(4px)':'blur(0px)',duration:.42,ease:'power3.out',stagger:{amount:Math.min(.42,now.length*.06)},clearProps:'opacity,transform,filter'});
@@ -188,7 +189,7 @@
 
   // Luz que segue o ponteiro (ver css/motion.css). Só com mouse.
   if(fine.matches) document.addEventListener('pointermove',e=>{
-    if(cur==='off') return; const c=e.target.closest&&e.target.closest('.panel,.task,.stat,.line,.mission .next'); if(!c) return;
+    if(cur==='off') return; const c=e.target.closest&&e.target.closest('.panel,.task,.stat,.mission .next'); if(!c) return;
     const r=c.getBoundingClientRect(); c.style.setProperty('--mx',(e.clientX-r.left)+'px'); c.style.setProperty('--my',(e.clientY-r.top)+'px');
   },{passive:true});
 

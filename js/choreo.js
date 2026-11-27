@@ -7,11 +7,40 @@
   const on=()=>{ const f=root.dataset.fx; return !!f&&f!=='off'&&!RM.matches; };
   const clear=()=>{ delete root.dataset.vt; };
 
+  /* Troca rápida de aba: só uma View Transition por vez. Uma nova encerra a anterior (que termina na hora) em vez de empilhar,
+     e as promessas rejeitadas por esse cancelamento são engolidas (senão viram erro no console). */
+  if(document.startViewTransition){
+    const orig=document.startViewTransition.bind(document); let active=null, lastVT=0;
+    document.startViewTransition=function(cb){
+      lastVT=performance.now();
+      if(active){ try{ active.skipTransition(); }catch(e){} }
+      const vt=orig(cb); active=vt;
+      const done=()=>{ lastVT=performance.now(); if(active===vt){ active=null; clear(); } };
+      vt.finished.then(done,done); vt.ready.catch(()=>{}); vt.updateCallbackDone.catch(()=>{});
+      return vt;
+    };
+    /* Enquanto a transição anima, o Chrome mira o mouse na raiz (<html>) e a página não recebe cliques: o clique rápido numa aba
+       era engolido. Se isso acontecer, encerra a transição e repassa o clique ao elemento que estava sob o ponteiro. */
+    let redo=false;
+    document.addEventListener('click',e=>{
+      if(redo||e.target!==root||e.detail===0||(!active&&performance.now()-lastVT>900)) return;
+      const x=e.clientX, y=e.clientY; try{ if(active) active.skipTransition(); }catch(_){}
+      let n=0;
+      (function tryClick(){ /* a camada da transição some alguns quadros depois de skipTransition: tenta por até ~20 quadros */
+        const el=document.elementFromPoint(x,y);
+        if(el&&el!==root&&el!==document.body){
+          const t=el.closest('button,a,input,label,summary,[role=button]')||el; /* SVG não tem .click(): sobe ao botão */
+          redo=true; try{ if(t.click) t.click(); else t.dispatchEvent(new MouseEvent('click',{bubbles:true,cancelable:true,view:window})); }finally{ redo=false; } return; }
+        if(++n<20) requestAnimationFrame(tryClick);
+      })();
+    },true);
+  }
+
   /* 1. Abas: a tela entra pelo lado para onde a aba está (esquerda→direita = avança). Só mouse/toque. */
   tabs.addEventListener('click',e=>{
     const b=e.target.closest('button'); if(!b||e.detail===0||!on()) return;
     const bs=[...tabs.querySelectorAll('button')], from=bs.findIndex(x=>x.getAttribute('aria-current')==='true'), to=bs.indexOf(b);
-    const v=to>from?'fwd':to<from?'back':''; root.dataset.vt=v; setTimeout(()=>{ if(root.dataset.vt===v) clear(); },900);
+    const v=to>from?'fwd':to<from?'back':''; if(v) root.dataset.vt=v; /* limpo no fim da própria transição (wrapper abaixo) */
   },true);
 
   /* 2. Abrir estação, tarefa ou "próximo passo": a nova tela se revela em círculo a partir do ponto tocado. */
@@ -45,6 +74,7 @@
   }
   function titles(){
     if(!on()||!window.gsap) return;
+    if(root.dataset.vt) return; /* durante a transição de tela, o título não anima por cima */
     const key=document.body.dataset.view||'';
     if(seen.has(key)) return;
     const hs=[...app.querySelectorAll('.mission h2,.pagehead h1')].slice(0,1); if(!hs.length) return;

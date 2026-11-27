@@ -41,7 +41,7 @@
 
 /* 4. Luz que segue o mouse: agora neutra, com a cor da linha quando o cartão tem uma; também no ladrilho da missão */
 @media (hover:hover) and (pointer:fine){
-  html[data-fx]:not([data-fx="off"]) :is(.panel,.task,.stat,.line,.mission .next):hover{
+  html[data-fx]:not([data-fx="off"]) :is(.panel,.task,.stat,.mission .next):hover{
     background-image:radial-gradient(300px circle at var(--mx,50%) var(--my,50%),color-mix(in srgb,var(--lc,var(--ink)) 9%,transparent),transparent 70%)}
 }
 
