@@ -1,0 +1,43 @@
+**ERROS (duas respostas defensáveis ou fato errado)**
+
+1. **PT2x q12** (verbos impessoais). O comando pede a frase com "concordância verbal correta". Em C, "Deve haver algum erros", o verbo está correto: o erro é de concordância nominal. Então C também atende ao comando, e a questão fica com duas respostas (C e D). -> Trocar C por "Devem haver alguns erros no cadastro da área, por isso a conferência é feita duas vezes." e a explicação de C por "Está errada: haver no sentido de existir é impessoal e passa a impessoalidade ao auxiliar; o certo é deve haver alguns erros."
+
+2. **PT3 q9** (sujeito posposto). Em C, "Chegou à fazenda, depois do almoço, um formulário e os mapas…", o sujeito composto vem depois do verbo. Nesse caso a norma aceita que o verbo concorde com o núcleo mais próximo, "um formulário" (Bechara, Cegalla). Logo C também está correta. -> Trocar C por "Chegou à fazenda, depois do almoço, os mapas e um formulário que a supervisora separou." e a explicação de C por "O núcleo mais próximo, os mapas, é plural; o verbo deveria ser chegaram."
+
+3. **PT3 q11** (classe de "os"). No texto, "os" retoma "o crachá e os documentos". A alternativa correta (A) e as explicações A e E falam em "formulários", que não aparecem no trecho. -> A: "pronome pessoal oblíquo átono, que retoma 'o crachá e os documentos' e funciona como objeto direto do verbo 'guardou'." Explicação A: "Os retoma o crachá e os documentos, objeto direto de guardou: é pronome oblíquo átono." Na alternativa E, trocar "formulários" por "documentos".
+
+**AJUSTES**
+
+4. **PT2 q1**. A alternativa D ("O morador respondeu as perguntas") tem um desvio de regência: na norma, "responder" pede "a". O comando também diz "Considerando o texto", mas as frases não estão no texto-base. -> D: "O morador respondeu às perguntas e o recenseador anotou tudo com cuidado." Comando: "Assinale a alternativa em que a pontuação está INCORRETA."
+
+5. **PT4 q8**, explicação C. Ela diz que "o correto seria à qual", o que sugere que "a que" está errado, e "a pesquisa a que ele se dedicou" é correto. -> "Está errada: que não admite artigo, por isso não há crase; o correto seria a que (ou à qual)."
+
+6. **PT1x q2**, explicação E. Ela diz que "Isso" retoma "a frase anterior inteira", mas essa frase inclui a chegada cedo, que a explicação C exclui. A explicação B também cita "escolheu", que o texto não diz. -> E: "'Isso' retoma o acompanhamento do administrador, que mostrou os galpões e os registros, o que facilitou o trabalho." B: "O texto não fala em escolha de registros; quem os mostrou foi o administrador."
+
+7. **PT5 q1**. No texto-base, "Por isso, a preparação é tão importante…" vem logo depois de "procure a unidade local do IBGE", e não decorre disso. A alternativa B fala em "o trabalho do dia atrasa", mas o texto diz que "a visita pode ser adiada". -> Pôr a frase "Por isso, a preparação é tão importante quanto a própria entrevista." logo depois de "Sem esses itens, a visita pode ser adiada." B: "A preparação antes da visita tem a mesma importância da entrevista, porque sem ela a visita pode ser adiada."
+
+8. **PT1 q11**, alternativa E. "Mais" e "mas" soam iguais na fala de muitos brasileiros, então a explicação "têm sons diferentes" é discutível. -> E: "O recenseador anotou o peso da saca e o preço do quilo na mesma folha." Explicação: "Peso e preço não têm o mesmo som nem a mesma grafia; não são homófonos."
+
+9. **PT1x q4**, alternativa D. "Passou a começar" é uma redundância estranha, que entrega a resposta pela forma. -> "Assim que o supervisor deu o sinal, o recenseador começou as visitas do setor."
+
+10. **PT3, html (concordância nominal)**. A regra "adjetivo com dois substantivos de gêneros diferentes vai ao masculino plural" vale para o predicativo. Para o adjunto anteposto, a concordância é com o mais próximo. -> "Quando um adjetivo predicativo se refere a dois substantivos de gêneros diferentes, vai ao masculino plural ('a casa e o terreno estavam anotados'); anteposto, o adjetivo concorda com o mais próximo ('velhas casas e terrenos')."
+
+11. **PT5, html (Passo 1)**. Manda ler a pergunta antes do texto, o contrário do que PT1 ensina ("Leia o texto inteiro antes das perguntas"). A frase "Mais da metade das questões…" não tem fonte. -> Passo 1: "Leia o enunciado da pergunta e depois o texto inteiro; saber o que se pede orienta a leitura, mas não substitui ler tudo." Envolver "Mais da metade das questões de Língua Portuguesa" em `<span class="confira">…</span>` ou tirar a frase.
+
+12. **PT2x q5**, explicação A. Diz que "aos é artigo masculino plural", mas "aos" é preposição + artigo. -> "Está errada: aos é a + os, com artigo masculino; normas é feminino e pede às."
+
+13. **PT3x q10**, explicação A. A conjunção integrante não se limita a verbos "de dizer ou de saber". -> "Integrante introduz oração que completa um termo e não retoma antecedente; aqui que retoma 'a casa'."
+
+14. **PT2 q6**. O comando fala em "preenche a lacuna", mas não há lacuna. -> "Assinale a alternativa em que a palavra destacada indica corretamente tempo passado."
+
+15. **PT1 q2**, alternativa E. A expressão "golpes de feiras" não aparece no texto. -> "provar à moradora que os golpes da região são comuns e que todos os vizinhos já foram enganados."
+
+16. **PT2, html**. Pontuação dobrada em "Saiu e não disse por quê.”." -> "Saiu e não disse por quê."
+
+17. **PT5 q10**. O texto é um aviso de visita, e o título A ignora isso. É fraco, mas continua sendo a melhor opção. -> A: "Aviso de visita: por que a coleta no campo exige mais tempo."
+
+**ESTAÇÕES COM ERRO:** PT2 (extra q12), PT3 (q9, q11).
+
+**sem problemas:** PT4x.
+
+**NÃO CONFERI:** nada ficou de fora em PT1–PT5 nem nos arquivos extra (qs, html, resumo, cartões e vf). Não abri os `.dificil.`, nem os `data/estacoes/*.js` gerados, nem o `docs/PADRAO-PROVA.md`. Também não comparei com o `git show HEAD`. Não há fonte CT para checar, porque são estações de Português. Não editei nenhum arquivo.

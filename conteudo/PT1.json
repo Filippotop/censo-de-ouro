@@ -120,125 +120,141 @@
  "qs": [
   {
    "tag": "ideia central",
-   "cmd": "Texto: O recenseador estuda o mapa da área que lhe foi designada antes de sair para o campo. Em cada propriedade, ele se apresenta ao responsável, explica o objetivo da pesquisa e pede licença para fazer as perguntas. O bom atendimento começa pela clareza: quem entende o que está sendo perguntado responde com mais segurança e precisão. Pergunta: qual é a ideia central do texto?",
+   "cmd": "Qual das alternativas expressa a ideia central do texto?",
    "alts": [
-    "O recenseador deve memorizar o mapa da área antes de qualquer visita.",
-    "A clareza na apresentação e na explicação favorece respostas mais seguras e precisas.",
-    "Os responsáveis pelas propriedades escolhem as perguntas da pesquisa.",
-    "O mapa da área é o principal instrumento do recenseador no campo.",
-    "A pesquisa de campo dispensa a licença de quem recebe o recenseador."
+    "Antes de sair para o campo, o recenseador deve estudar o mapa da área que lhe foi designada.",
+    "O bom atendimento depende da clareza, porque quem entende as perguntas responde com mais segurança.",
+    "A entrevista começa antes de o recenseador se apresentar e pedir licença ao responsável.",
+    "Todo morador que recebe o recenseador com desconfiança se recusa a responder às perguntas.",
+    "Os responsáveis pelas propriedades escolhem quais perguntas do questionário serão feitas."
    ],
    "ans": "B",
    "ex": {
-    "A": "O texto diz que o recenseador estuda o mapa, mas não manda decorá-lo. Tomar um detalhe como ideia central é o erro.",
-    "B": "Resume o texto inteiro: a apresentação clara e a explicação do objetivo ajudam o morador a responder com segurança. Esta é a ideia central.",
-    "C": "O texto não diz que o morador escolhe as perguntas; essa informação não existe no texto.",
-    "D": "O mapa aparece só como parte da preparação. Dizer que ele é o principal instrumento vai além do que o texto afirma.",
-    "E": "O texto afirma o contrário: o recenseador pede licença antes de fazer as perguntas."
+    "A": "É verdade no texto, mas trata de um passo da preparação, e não da ideia central.",
+    "B": "Resume o texto: a clareza na apresentação e na explicação leva o morador a responder com mais segurança.",
+    "C": "O texto diz o contrário: o recenseador se apresenta e pede licença antes de fazer qualquer pergunta.",
+    "D": "O texto fala de Dona Zélia, que estava desconfiada, mas não generaliza. Dizer que todo morador se recusa vai além do texto.",
+    "E": "O texto não diz que os moradores escolhem as perguntas; essa informação não aparece em nenhum trecho."
    },
    "traps": {
     "A": "detalhe",
-    "C": "conteudo",
+    "C": "oposto",
     "D": "exagero",
-    "E": "oposto"
+    "E": "conteudo"
    },
-   "src": ""
+   "src": "",
+   "dif": "difícil",
+   "base": [
+    "Antes de sair para o campo, o recenseador estuda o mapa da área que lhe foi designada. Em cada propriedade, ele se apresenta ao responsável, explica o objetivo da pesquisa e pede licença para fazer as perguntas. Dona Zélia recebeu o visitante com desconfiança, porque tinha ouvido falar de golpes na região. Ele não discutiu: mostrou o crachá, indicou o telefone da unidade do IBGE e deixou que ela confirmasse a informação antes da entrevista. O bom atendimento começa pela clareza, pois quem entende o que está sendo perguntado responde com mais segurança."
+   ]
   },
   {
    "tag": "inferência",
-   "cmd": "Texto: Dona Zélia recebeu o recenseador com desconfiança. Ela havia ouvido falar de golpes em feiras da região. O recenseador não discutiu. Mostrou o crachá, indicou o número de telefone da unidade do IBGE e deixou que ela confirmasse a informação antes de começar a entrevista. Pergunta: pelo texto, é possível concluir que o recenseador agiu assim para:",
+   "cmd": "Pelo texto, é possível concluir que o recenseador mostrou o crachá e indicou o telefone da unidade do IBGE para:",
    "alts": [
-    "convencer Dona Zélia a responder a todas as perguntas de uma vez.",
-    "transferir a Dona Zélia a responsabilidade pela pesquisa.",
-    "dar a Dona Zélia a chance de verificar a identidade dele antes de prosseguir.",
-    "encerrar a visita sem coletar nenhuma informação.",
-    "provar que os golpes da região são comuns."
+    "convencer Dona Zélia a responder a todas as perguntas de uma vez, sem esperar qualquer confirmação.",
+    "transferir a Dona Zélia a responsabilidade pelo resultado da pesquisa e pelos dados coletados.",
+    "encerrar a visita sem coletar nenhuma informação, já que a moradora havia ouvido falar de golpes.",
+    "dar a Dona Zélia a chance de confirmar a identidade dele antes de a entrevista começar.",
+    "provar à moradora que os golpes da região são comuns e que todos os vizinhos já foram enganados."
    ],
-   "ans": "C",
+   "ans": "D",
    "ex": {
-    "A": "O texto mostra o contrário: o recenseador deixou a moradora confirmar antes de começar, sem pressa para responder tudo de uma vez.",
+    "A": "O texto mostra o contrário: ele não apressou a moradora e esperou a confirmação antes de começar.",
     "B": "O texto não fala em transferir responsabilidade; essa ideia não aparece em nenhuma parte do relato.",
-    "C": "A conclusão decorre do comportamento descrito: ele mostrou o crachá, indicou um contato e esperou a confirmação antes da entrevista.",
-    "D": "O texto diz que a entrevista ia começar. Encerrar sem coletar nada é o oposto do que o recenseador fez.",
-    "E": "Os golpes são mencionados como motivo da desconfiança, mas o recenseador não quis provar nada sobre eles."
+    "D": "A conclusão decorre do comportamento descrito: ele mostrou o crachá, indicou um contato e deixou que ela confirmasse antes da entrevista.",
+    "C": "O texto diz que a entrevista ia começar. Encerrar sem coletar nada é o oposto do que o recenseador fez.",
+    "E": "O texto menciona os golpes como motivo da desconfiança, mas não diz que todos os vizinhos foram enganados, e o recenseador não quis provar nada."
    },
    "traps": {
     "A": "oposto",
     "B": "conteudo",
-    "D": "oposto",
-    "E": "detalhe"
+    "C": "oposto",
+    "E": "exagero"
    },
-   "src": ""
+   "src": "",
+   "dif": "difícil",
+   "base": [
+    "Antes de sair para o campo, o recenseador estuda o mapa da área que lhe foi designada. Em cada propriedade, ele se apresenta ao responsável, explica o objetivo da pesquisa e pede licença para fazer as perguntas. Dona Zélia recebeu o visitante com desconfiança, porque tinha ouvido falar de golpes na região. Ele não discutiu: mostrou o crachá, indicou o telefone da unidade do IBGE e deixou que ela confirmasse a informação antes da entrevista. O bom atendimento começa pela clareza, pois quem entende o que está sendo perguntado responde com mais segurança."
+   ]
   },
   {
    "tag": "sinônimo em contexto",
-   "cmd": "Texto: O recenseador deve ser diligente na conferência dos dados, pois um erro pequeno pode comprometer a análise de toda uma região. Pergunta: no texto, a palavra diligente tem sentido mais próximo de:",
+   "cmd": "No trecho, a palavra diligente tem sentido mais próximo de:",
    "alts": [
-    "desatento.",
-    "cuidadoso.",
-    "apressado.",
-    "preguiçoso.",
-    "indeciso."
+    "cuidadoso, que confere cada dado com atenção antes de registrá-lo.",
+    "desatento, sem cuidado com os detalhes que anota no formulário.",
+    "apressado, que termina a conferência o mais rápido possível, sem pausas para revisar.",
+    "preguiçoso, que evita o esforço necessário para fazer a conferência dos dados.",
+    "indeciso, que hesita diante de cada resposta e deixa de registrá-la."
    ],
-   "ans": "B",
+   "ans": "A",
    "ex": {
-    "A": "Desatento é o oposto de diligente. Escolhê-lo inverte o sentido da frase.",
-    "B": "Diligente significa aplicado, que faz o trabalho com atenção. Cuidadoso traz o mesmo sentido no contexto da conferência dos dados.",
-    "C": "Apressado fala de pressa, e não de atenção. A palavra não tem relação com velocidade no texto.",
-    "D": "Preguiçoso é o extremo oposto de diligente, pois sugere falta de esforço.",
+    "B": "Desatento é o oposto de diligente: quem escolhe esta alternativa inverte o sentido da frase.",
+    "C": "Apressado fala de pressa, e não de atenção. No texto, a conferência exige calma, e não velocidade.",
+    "A": "Diligente significa aplicado e atento ao que faz; cuidadoso traz o mesmo sentido na conferência dos dados.",
+    "D": "Preguiçoso é o extremo contrário de diligente, pois sugere falta de esforço.",
     "E": "Indeciso fala de hesitação, que não se relaciona com a conferência dos dados."
    },
    "traps": {
-    "A": "oposto",
+    "B": "oposto",
     "C": "conteudo",
     "D": "oposto",
     "E": "conteudo"
    },
-   "src": ""
+   "src": "",
+   "dif": "difícil",
+   "base": [
+    "Na entrevista, o recenseador precisa ser diligente na conferência dos dados, porque um erro pequeno pode comprometer a análise de toda uma região. Quando o morador já tem as informações da casa anotadas em um caderno, a conversa fica breve e o trabalho avança. Mesmo assim, cada resposta é conferida com calma antes de ser registrada."
+   ]
   },
   {
    "tag": "antônimo em contexto",
-   "cmd": "Texto: A entrevista foi breve, porque o morador já tinha as informações da casa anotadas em um caderno. Pergunta: na frase, a palavra breve está em sentido oposto ao de:",
+   "cmd": "Na frase 'a conversa fica breve', a palavra breve está em sentido oposto ao de:",
    "alts": [
-    "rápida.",
-    "curta.",
-    "demorada.",
-    "simples.",
-    "ligeira."
+    "rápida, com duração curta e pouco tempo de espera para o morador.",
+    "curta, com pouco tempo de conversa e sem qualquer demora.",
+    "simples, sem complicação nem detalhes para o morador registrar.",
+    "ligeira, feita em pouco tempo e sem atrasos durante a entrevista.",
+    "demorada, que se estende por muito tempo antes de chegar ao fim."
    ],
-   "ans": "C",
+   "ans": "E",
    "ex": {
-    "A": "Rápida é sinônimo de breve neste contexto. Quem confunde sinônimo com antônimo escolhe esta alternativa.",
-    "B": "Curta é sinônimo de breve. Não serve para uma pergunta sobre oposto.",
-    "C": "Breve indica pouco tempo; demorada indica o sentido contrário, por isso é o antônimo.",
-    "D": "Simples fala de facilidade ou de composição, não de tempo. Não é o oposto de breve.",
-    "E": "Ligeira tem o sentido de rápida, portanto é sinônimo e não antônimo de breve."
+    "A": "Rápida é sinônimo de breve neste contexto; quem confunde sinônimo com antônimo escolhe esta alternativa.",
+    "B": "Curta é sinônimo de breve e não serve para uma pergunta sobre oposto.",
+    "E": "Breve indica pouco tempo; demorada indica o sentido contrário, por isso é o antônimo.",
+    "C": "Simples fala de facilidade ou de composição, não de tempo; não é o oposto de breve.",
+    "D": "Ligeira tem o sentido de rápida, portanto é sinônimo e não antônimo de breve."
    },
    "traps": {
     "A": "conteudo",
     "B": "conteudo",
-    "D": "conteudo",
-    "E": "conteudo"
+    "C": "conteudo",
+    "D": "conteudo"
    },
-   "src": ""
+   "src": "",
+   "dif": "média",
+   "base": [
+    "Na entrevista, o recenseador precisa ser diligente na conferência dos dados, porque um erro pequeno pode comprometer a análise de toda uma região. Quando o morador já tem as informações da casa anotadas em um caderno, a conversa fica breve e o trabalho avança. Mesmo assim, cada resposta é conferida com calma antes de ser registrada."
+   ]
   },
   {
    "tag": "homônimos perfeitos",
-   "cmd": "Assinale a alternativa em que as duas palavras são homônimos perfeitos, ou seja, têm a mesma grafia, o mesmo som e sentidos diferentes.",
+   "cmd": "Assinale a alternativa em que a frase traz duas palavras que são homônimos perfeitos: mesma grafia, mesmo som e sentidos diferentes.",
    "alts": [
-    "sede (vontade de beber) e sede (centro administrativo)",
-    "emergir (vir à superfície) e imergir (mergulhar)",
-    "manga (fruta) e manga (parte da roupa)",
-    "cesta (para carregar coisas) e sexta (dia da semana)",
-    "casa (moradia) e caça (ato de perseguir animais)"
+    "O morador sentia muita sede, e a sede do município fica longe do bairro dele.",
+    "O mergulhador precisou imergir o equipamento e depois emergir do rio com segurança.",
+    "Na feira, ele comprou uma manga madura, e a manga da blusa rasgou quando se abaixou.",
+    "Na revisão do texto, o acento agudo foi marcado, e o assento da van estava quebrado.",
+    "A casa do morador fica perto da mata, onde há muita caça ao animal silvestre."
    ],
    "ans": "C",
    "ex": {
     "A": "Sede tem a mesma grafia, mas a pronúncia muda entre os dois sentidos. É homógrafo, não homônimo perfeito.",
     "B": "Emergir e imergir são parônimos: grafia e som parecidos, mas sentidos opostos. Parônimo não é homônimo.",
-    "C": "São homônimos perfeitos: a mesma grafia e o mesmo som, com sentidos diferentes (fruta e parte da roupa).",
-    "D": "Cesta e sexta têm o mesmo som, mas grafias diferentes. São homófonos, não homônimos perfeitos.",
-    "E": "Casa e caça não têm a mesma grafia nem o mesmo som, por isso não são homônimos."
+    "C": "Manga da fruta e manga da roupa têm a mesma grafia, o mesmo som e sentidos diferentes: são homônimos perfeitos.",
+    "D": "Acento e assento têm o mesmo som, mas grafias diferentes. São homófonos, e não homônimos perfeitos.",
+    "E": "Casa e caça não têm a mesma grafia nem o mesmo som; por isso não são homônimos."
    },
    "traps": {
     "A": "conteudo",
@@ -246,125 +262,142 @@
     "D": "conteudo",
     "E": "conteudo"
    },
-   "src": ""
+   "src": "",
+   "dif": "difícil"
   },
   {
    "tag": "antônimos",
    "cmd": "Assinale a alternativa em que as duas palavras são antônimas.",
    "alts": [
-    "compreender e entender",
-    "entrar e ingressar",
-    "casa e moradia",
-    "ausente e presente",
-    "frio e morno"
-   ],
-   "ans": "D",
-   "ex": {
-    "A": "Compreender e entender são sinônimos: ambos significam perceber o sentido de algo.",
-    "B": "Entrar e ingressar têm sentido semelhante, o de passar para dentro de um lugar ou de um grupo. São sinônimos.",
-    "C": "Casa e moradia são sinônimos no uso comum, pois designam o lugar onde se vive.",
-    "D": "Ausente significa que não está presente; é o oposto de presente. Por isso são antônimos.",
-    "E": "Morno fica entre frio e quente. A palavra não é o oposto de frio, e sim um grau intermediário."
-   },
-   "traps": {
-    "A": "conteudo",
-    "B": "conteudo",
-    "C": "conteudo",
-    "E": "detalhe"
-   },
-   "src": ""
-  },
-  {
-   "tag": "informação explícita",
-   "cmd": "Texto: Ao chegar à propriedade, o recenseador confere o endereço no cadastro. Se a casa mudou de número ou de nome, ele anota a alteração antes de iniciar a entrevista. Esse cuidado evita que um domicílio seja contado duas vezes ou deixado de fora. Pergunta: segundo o texto, para que serve conferir o endereço antes da entrevista?",
-   "alts": [
-    "Para escolher quais perguntas serão feitas ao morador.",
-    "Para evitar que um domicílio seja contado duas vezes ou fique de fora.",
-    "Para cobrar do morador a atualização do número da casa.",
-    "Para substituir a entrevista por uma visita rápida.",
-    "Para encerrar o trabalho na propriedade mais cedo."
+    "O recenseador soube compreender a dúvida do morador e entender o motivo da hesitação dele.",
+    "Na primeira visita, o morador estava ausente; na segunda, estava presente para responder.",
+    "Depois de a equipe entrar no setor, o supervisor pediu que o grupo ingressasse na pesquisa.",
+    "A casa da família fica na rua principal, e a moradia de cada vizinho é mais antiga.",
+    "O café estava frio pela manhã, e o chá da tarde ainda estava morno na xícara."
    ],
    "ans": "B",
    "ex": {
+    "A": "Compreender e entender são sinônimos: ambos significam perceber o sentido de algo.",
+    "C": "Entrar e ingressar têm sentido semelhante: passar para dentro de um lugar ou de um grupo.",
+    "D": "Casa e moradia são sinônimos no uso comum: designam o lugar onde se vive.",
+    "B": "Ausente significa que a pessoa não está no lugar; é o oposto de presente, por isso são antônimos.",
+    "E": "Morno fica entre frio e quente. Não é o oposto de frio, e sim um grau intermediário."
+   },
+   "traps": {
+    "A": "conteudo",
+    "C": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "",
+   "dif": "média",
+   "base": [
+    "Na primeira visita, o morador estava ausente, e a casa ficou fechada. Na segunda, ele estava presente e pôde responder às perguntas. Ao chegar à propriedade, o recenseador confere o endereço no cadastro. Se a casa mudou de número ou de nome, ele anota a alteração antes de iniciar a entrevista. Esse cuidado evita que um domicílio seja contado duas vezes ou deixado de fora."
+   ]
+  },
+  {
+   "tag": "informação explícita",
+   "cmd": "Segundo o texto, para que serve conferir o endereço antes da entrevista?",
+   "alts": [
+    "Para escolher quais perguntas serão feitas ao morador durante a visita.",
+    "Para cobrar do morador a atualização do número da casa no cadastro oficial.",
+    "Para substituir a entrevista por uma visita rápida, sem perguntas, em todas as casas.",
+    "Para evitar que um domicílio seja contado duas vezes ou fique de fora da pesquisa.",
+    "Para encerrar o trabalho na propriedade mais cedo, sem anotar nenhuma alteração do cadastro."
+   ],
+   "ans": "D",
+   "ex": {
     "A": "O texto não fala em escolher perguntas; a conferência do endereço serve a outro fim.",
-    "B": "É o que o texto diz: a conferência evita que um domicílio seja contado duas vezes ou deixado de fora.",
-    "C": "O texto fala em anotar a alteração, não em cobrar nada do morador.",
-    "D": "O texto não diz que a conferência substitui a entrevista; ela acontece antes dela, e não no lugar dela.",
+    "D": "É o que o texto diz: a conferência evita que um domicílio seja contado duas vezes ou deixado de fora.",
+    "B": "O texto fala em anotar a alteração, não em cobrar nada do morador.",
+    "C": "A conferência acontece antes da entrevista, e não no lugar dela; 'em todas as casas' vai além do texto.",
     "E": "Encerrar mais cedo é o oposto da ideia de cuidado do texto, que prepara a entrevista."
    },
    "traps": {
     "A": "conteudo",
-    "C": "conteudo",
-    "D": "exagero",
+    "B": "conteudo",
+    "C": "exagero",
     "E": "oposto"
    },
-   "src": ""
+   "src": "",
+   "dif": "difícil",
+   "base": [
+    "Na primeira visita, o morador estava ausente, e a casa ficou fechada. Na segunda, ele estava presente e pôde responder às perguntas. Ao chegar à propriedade, o recenseador confere o endereço no cadastro. Se a casa mudou de número ou de nome, ele anota a alteração antes de iniciar a entrevista. Esse cuidado evita que um domicílio seja contado duas vezes ou deixado de fora."
+   ]
   },
   {
    "tag": "inferência",
-   "cmd": "Texto: A chuva forte impediu a visita à casa de Seu Antônio. O recenseador, então, voltou no dia seguinte, no fim da tarde, horário em que o morador estava em casa. Ele não deixou de cumprir a tarefa; apenas mudou a estratégia. Pergunta: pela leitura, conclui-se que o recenseador:",
+   "cmd": "Pela leitura, conclui-se que o recenseador:",
    "alts": [
-    "desistiu da propriedade depois da chuva.",
-    "cumpriu a tarefa adaptando o horário da visita.",
-    "cobrou de Seu Antônio o atraso na entrevista.",
-    "concluiu a pesquisa naquele mesmo dia.",
-    "mudou de área de trabalho sem avisar a coordenação."
+    "cumpriu a tarefa adaptando o horário da visita ao período em que o morador estava em casa.",
+    "desistiu da propriedade depois da chuva e não voltou mais ao local da pesquisa.",
+    "cobrou de Seu Antônio o atraso na entrevista, lembrando-o da obrigação de responder.",
+    "concluiu a pesquisa naquele mesmo dia, antes de a chuva começar a cair sobre a casa.",
+    "mudou de área de trabalho sem avisar a coordenação, deixando a casa sem visita."
    ],
-   "ans": "B",
+   "ans": "A",
    "ex": {
-    "A": "O texto diz o contrário: ele não deixou de cumprir a tarefa e voltou para fazer a visita.",
-    "B": "A conclusão decorre do texto: ele voltou em outro horário, em que o morador estava em casa, e manteve a tarefa.",
+    "B": "O texto diz o contrário: ele não deixou de cumprir a tarefa e voltou para fazer a visita.",
+    "A": "A conclusão decorre do texto: ele voltou em outro horário, em que o morador estava em casa, e manteve a tarefa.",
     "C": "O texto não diz que houve cobrança; essa informação não existe no relato.",
     "D": "O texto diz que ele voltou no dia seguinte, e não no mesmo dia; a alternativa contraria o relato.",
     "E": "O texto não menciona mudança de área nem aviso à coordenação; é uma informação inventada."
    },
    "traps": {
-    "A": "oposto",
+    "B": "oposto",
     "C": "conteudo",
     "D": "oposto",
     "E": "conteudo"
    },
-   "src": ""
+   "src": "",
+   "dif": "difícil",
+   "base": [
+    "A chuva forte impediu a visita à casa de Seu Antônio, que foi adiada. O recenseador voltou no dia seguinte, no fim da tarde, horário em que o morador estava em casa. Ele não deixou de cumprir a tarefa; apenas mudou a estratégia. Ao registrar as respostas, precisa ser imparcial, sem influenciar o morador com a sua opinião."
+   ]
   },
   {
    "tag": "sinônimo em contexto",
-   "cmd": "Texto: O recenseador deve ser imparcial ao registrar as respostas, sem influenciar o morador com a sua opinião. Pergunta: no texto, a palavra imparcial tem sentido mais próximo de:",
+   "cmd": "No texto, a palavra imparcial tem sentido mais próximo de:",
    "alts": [
-    "neutro.",
-    "parcial.",
-    "tendencioso.",
-    "gentil.",
-    "apressado."
+    "parcial, que registra a resposta inclinando-se para um dos lados da conversa.",
+    "tendencioso, que registra a resposta de acordo com a sua própria preferência.",
+    "gentil, que trata o morador com educação durante toda a entrevista.",
+    "apressado, que registra as respostas o mais rápido possível, sem pausas.",
+    "neutro, que registra a resposta sem tomar partido do morador."
    ],
-   "ans": "A",
+   "ans": "E",
    "ex": {
-    "A": "Imparcial e neutro significam não tomar partido. Esse é o sentido que o texto exige: registrar sem influenciar.",
-    "B": "Parcial é o oposto de imparcial, pois indica que a pessoa toma partido.",
-    "C": "Tendencioso também é oposto de imparcial, já que aponta inclinação para um lado.",
-    "D": "Gentil fala de educação no trato, não de neutralidade ao registrar respostas.",
-    "E": "Apressado fala de pressa, o que não se relaciona com a neutralidade do registro."
+    "E": "Imparcial e neutro significam não tomar partido. É esse o sentido que o texto exige: registrar sem influenciar.",
+    "A": "Parcial é o oposto de imparcial, pois indica que a pessoa toma partido.",
+    "B": "Tendencioso também é oposto de imparcial, já que aponta inclinação para um lado.",
+    "C": "Gentil fala de educação no trato, não de neutralidade ao registrar as respostas.",
+    "D": "Apressado fala de pressa, o que não se relaciona com a neutralidade do registro."
    },
    "traps": {
+    "A": "oposto",
     "B": "oposto",
-    "C": "oposto",
-    "D": "conteudo",
-    "E": "conteudo"
+    "C": "conteudo",
+    "D": "conteudo"
    },
-   "src": ""
+   "src": "",
+   "dif": "difícil",
+   "base": [
+    "A chuva forte impediu a visita à casa de Seu Antônio, que foi adiada. O recenseador voltou no dia seguinte, no fim da tarde, horário em que o morador estava em casa. Ele não deixou de cumprir a tarefa; apenas mudou a estratégia. Ao registrar as respostas, precisa ser imparcial, sem influenciar o morador com a sua opinião."
+   ]
   },
   {
    "tag": "antônimo em contexto",
-   "cmd": "Texto: A visita foi adiada porque chovia forte. Pergunta: na frase, a palavra adiada tem sentido oposto ao de:",
+   "cmd": "No texto, a palavra adiada está em sentido oposto ao de:",
    "alts": [
-    "transferida.",
-    "postergada.",
-    "antecipada.",
-    "remarcada.",
-    "protelada."
+    "transferida, que passou para outro dia sem perder a visita original.",
+    "postergada, que foi deixada para um momento posterior ao previsto.",
+    "antecipada, que foi feita antes do dia previsto no cronograma.",
+    "remarcada, que ganhou nova data depois do dia previsto.",
+    "protelada, que foi empurrada para mais tarde, sem data fixa."
    ],
    "ans": "C",
    "ex": {
-    "A": "Transferida tem sentido próximo de adiada, pois a visita muda de data ou de lugar. Não é o oposto.",
+    "A": "Transferida tem sentido próximo de adiada: a visita muda de data. Não é o oposto.",
     "B": "Postergada significa deixada para depois, sinônimo de adiada.",
     "C": "Antecipar é fazer antes do previsto; é o contrário de adiar, por isso é o antônimo.",
     "D": "Remarcada indica nova data, sentido próximo de adiada, e não oposto.",
@@ -376,51 +409,29 @@
     "D": "conteudo",
     "E": "conteudo"
    },
-   "src": ""
+   "src": "",
+   "dif": "difícil",
+   "base": [
+    "A chuva forte impediu a visita à casa de Seu Antônio, que foi adiada. O recenseador voltou no dia seguinte, no fim da tarde, horário em que o morador estava em casa. Ele não deixou de cumprir a tarefa; apenas mudou a estratégia. Ao registrar as respostas, precisa ser imparcial, sem influenciar o morador com a sua opinião."
+   ]
   },
   {
    "tag": "homófonos",
    "cmd": "Assinale a alternativa em que as duas palavras são homófonas, ou seja, têm o mesmo som com grafia diferente.",
    "alts": [
-    "manga (fruta) e manga (parte da roupa)",
-    "sede (vontade de beber) e sede (centro administrativo)",
-    "acento (sinal gráfico) e assento (lugar para sentar)",
-    "emergir (vir à superfície) e imergir (mergulhar)",
-    "mais e mas"
-   ],
-   "ans": "C",
-   "ex": {
-    "A": "Têm a mesma grafia, por isso são homônimos perfeitos, e não homófonos.",
-    "B": "Têm a mesma grafia e sons diferentes. São homógrafos, não homófonos.",
-    "C": "Acento e assento têm o mesmo som, mas grafias diferentes. São homófonos.",
-    "D": "Emergir e imergir são parônimos: grafia e som parecidos, mas sentidos opostos. Não são homófonos.",
-    "E": "Mais e mas têm sons diferentes, por isso não são homófonos."
-   },
-   "traps": {
-    "A": "conteudo",
-    "B": "conteudo",
-    "D": "conteudo",
-    "E": "conteudo"
-   },
-   "src": ""
-  },
-  {
-   "tag": "sentido de palavra em contexto",
-   "cmd": "Assinale a alternativa em que a palavra manga tem o sentido de parte da roupa.",
-   "alts": [
-    "Na feira da cidade, comprou uma manga bem madura para o almoço.",
-    "A manga da blusa rasgou quando ele se abaixou para medir a cerca.",
-    "Os animais foram reunidos na manga, um curral alongado, antes da vacinação.",
-    "A lavoura de manga da região produz bastante no verão.",
-    "O recenseador anotou a palavra manga em seu caderno de estudos."
+    "Muitos moradores decidiram emigrar do interior, enquanto outros optaram por imigrar para a capital.",
+    "O técnico fez o conserto do gerador, e a família foi assistir a um concerto na praça.",
+    "O recenseador chegou cedo à fazenda, mas não cedo o lugar da equipe a ninguém.",
+    "O recenseador sentou-se no banco da praça e depois foi ao banco pagar a conta do almoço.",
+    "O recenseador anotou o peso da saca e o preço do quilo na mesma folha."
    ],
    "ans": "B",
    "ex": {
-    "A": "Aqui manga é a fruta, sentido diferente de parte da roupa.",
-    "B": "A manga da blusa é a parte da roupa que cobre o braço, o sentido pedido.",
-    "C": "Manga, nesse caso, é o curral alongado para reunir o gado. É outro sentido da mesma palavra, não o de roupa.",
-    "D": "Manga, aqui, é a fruta da mangueira, e não parte da roupa.",
-    "E": "A palavra aparece como exemplo escrito, sem sentido de roupa. A alternativa fala da palavra, não de seu sentido na frase."
+    "A": "Emigrar e imigrar são parônimos: grafia e som parecidos, mas sentidos opostos. Não são homófonos.",
+    "C": "Cedo, advérbio, e cedo, verbo, têm a mesma grafia e sons diferentes: são homógrafos, e não homófonos.",
+    "B": "Conserto e concerto têm o mesmo som, mas grafias diferentes e sentidos distintos: são homófonos.",
+    "D": "Banco de sentar e banco financeiro têm a mesma grafia e o mesmo som: são homônimos perfeitos, e não homófonos.",
+    "E": "Peso e preço não têm o mesmo som nem a mesma grafia; não são homófonos."
    },
    "traps": {
     "A": "conteudo",
@@ -428,7 +439,35 @@
     "D": "conteudo",
     "E": "conteudo"
    },
-   "src": ""
+   "src": "",
+   "dif": "média"
+  },
+  {
+   "tag": "sentido de palavra em contexto",
+   "cmd": "Assinale a alternativa em que a palavra manga tem o sentido de parte da roupa.",
+   "alts": [
+    "Na feira da cidade, o recenseador comprou uma manga bem madura para o almoço da equipe.",
+    "Os animais foram reunidos na manga, um curral alongado, antes da vacinação da tarde.",
+    "A lavoura de manga da região produz bastante no verão, e o censo registrou essa produção.",
+    "A manga da blusa rasgou quando ele se abaixou para medir a cerca do terreno.",
+    "O recenseador anotou a palavra manga em seu caderno de estudos, sem relacioná-la a nenhum sentido."
+   ],
+   "ans": "D",
+   "ex": {
+    "A": "Aqui manga é a fruta, sentido diferente de parte da roupa.",
+    "D": "A manga da blusa é a parte da roupa que cobre o braço, o sentido pedido.",
+    "B": "Manga, nesse caso, é um curral alongado para reunir o gado. É outro sentido da mesma palavra, não o de roupa.",
+    "C": "Manga, aqui, é a fruta da mangueira, e não parte da roupa.",
+    "E": "A palavra aparece como exemplo escrito, sem sentido de roupa. A alternativa fala da palavra, não de seu sentido na frase."
+   },
+   "traps": {
+    "A": "conteudo",
+    "B": "conteudo",
+    "C": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "",
+   "dif": "média"
   }
  ]
 }

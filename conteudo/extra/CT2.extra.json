@@ -2,99 +2,104 @@
  "qs": [
   {
    "tag": "Estrutura censitária",
-   "cmd": "Segundo a apostila, como se divide a estrutura organizacional censitária do 12º Censo Agropecuário?",
+   "dif": "difícil",
+   "cmd": "Um professor de estatística explica a organização do 12º Censo Agropecuário, Florestal e Aquícola a uma turma de recenseadores e faz três afirmações sobre essa estrutura. Segundo a apostila, analise:\nI. A estrutura organizacional censitária divide-se em níveis nacional, regional e municipal.\nII. A estrutura permanente do IBGE é ampliada com departamentos e funções adicionais de caráter temporário.\nIII. A estrutura permanente fica distribuída na Sede e nas Superintendências Estaduais (SES), ligadas à presidência do IBGE.\nQuais estão corretas?",
    "alts": [
-    "Em estrutura permanente e estrutura temporária.",
-    "Em estrutura federal e estrutura estadual.",
-    "Em estrutura nacional, regional e municipal, apenas.",
-    "Em estrutura apenas temporária, sem parte permanente.",
-    "Em estrutura administrativa e estrutura de informática."
+    "Apenas I.",
+    "Apenas II.",
+    "I e II.",
+    "II e III.",
+    "I, II e III."
    ],
-   "ans": "A",
+   "ans": "D",
+   "ordem": true,
    "ex": {
-    "A": "Correto: a estrutura censitária se divide em permanente e temporária (p. 11).",
-    "B": "Federal e estadual não são as divisões citadas. A apostila fala em estrutura permanente e temporária (p. 11).",
-    "C": "A palavra apenas restringe indevidamente a estrutura, e os níveis citados não formam sua divisão (p. 11).",
-    "D": "Diz o contrário: a estrutura permanente do IBGE continua existindo e é ampliada com funções temporárias (p. 11).",
-    "E": "Administrativa e informática são funções de agentes do posto, e não a divisão da estrutura (p. 11 e 15)."
+    "A": "A I é falsa: a estrutura censitária divide-se em permanente e temporária, e não em níveis nacional, regional e municipal (p. 11).",
+    "B": "A II está certa, mas a III também está, e a combinação precisa incluí-la (p. 11 e 12).",
+    "C": "A I é falsa, e por isso a combinação com ela não pode ser a correta (p. 11).",
+    "D": "Correto: II e III estão certas. A I é falsa, porque a divisão é em estrutura permanente e temporária (p. 11 e 12).",
+    "E": "A I é falsa, e por isso as três afirmativas juntas não podem estar corretas (p. 11)."
    },
    "traps": {
-    "B": "conteudo",
-    "C": "exagero",
-    "D": "oposto",
+    "A": "conteudo",
+    "B": "detalhe",
+    "C": "conteudo",
     "E": "conteudo"
    },
-   "src": "apostila p. 11"
+   "src": "apostila p. 11 e 12"
   },
   {
    "tag": "Gestão do posto",
-   "cmd": "Segundo a apostila, qual cargo é responsável por gerir o posto censitário e garantir o cumprimento das instruções operacionais, técnicas e administrativas?",
+   "dif": "difícil",
+   "cmd": "Uma SES abriu um posto censitário em um município do interior. Um novo servidor da equipe pergunta quem responde pela gestão do posto e pela garantia de que as instruções operacionais, técnicas e administrativas sejam observadas em todas as frentes de trabalho. Segundo a apostila, quem é esse agente?",
    "alts": [
-    "Agente Censitário Regional (ACR).",
-    "Agente Censitário Supervisor (ACS).",
-    "Assistente Operacional Regional (AOR).",
-    "Agente Censitário Administrativo (ACA).",
-    "Agente Censitário de Informática (ACI)."
+    "Agente Censitário Regional (ACR), que gerencia o trabalho dos ACS e responde pelo cumprimento de metas e prazos da equipe.",
+    "Agente Censitário Supervisor (ACS), que supervisiona o trabalho dos recenseadores e ministra a eles os treinamentos previstos.",
+    "Assistente Operacional Regional (AOR), que é responsável por gerir o posto censitário e garantir a observância das instruções.",
+    "Agente Censitário Administrativo (ACA), que apoia as atividades administrativas executadas pelo Assistente Operacional Regional no posto.",
+    "Agente Censitário de Informática (ACI), que presta apoio em questões de tecnologia da informação ao Assistente Operacional Regional."
    ],
    "ans": "C",
    "ex": {
-    "A": "O ACR coordena as atividades censitárias do posto, mas é subordinado ao AOR; quem gere o posto e garante a observância das instruções é o AOR (p. 15 e 16).",
-    "B": "O ACS supervisiona o trabalho dos recenseadores. Não é o cargo que gere o posto (p. 17).",
-    "C": "Correto: o AOR é o responsável por gerir o posto censitário e garantir que as instruções sejam observadas (p. 15).",
-    "D": "O ACA apoia as atividades administrativas executadas pelo AOR. Quem gere o posto é o próprio AOR (p. 15).",
-    "E": "O ACI presta apoio de tecnologia da informação ao AOR, e não gere o posto (p. 15)."
+    "A": "O ACR gerencia os ACS e responde pelas metas, mas é subordinado ao AOR, que gere o posto (p. 15 e 16).",
+    "B": "O ACS supervisiona recenseadores, mas não gere o posto (p. 17).",
+    "C": "Correto: o AOR gere o posto e garante que as instruções operacionais, técnicas e administrativas sejam observadas (p. 15).",
+    "D": "O ACA apoia as atividades administrativas do AOR, mas quem gere o posto é o próprio AOR (p. 15).",
+    "E": "O ACI apoia o AOR em tecnologia da informação e não gere o posto (p. 15)."
    },
    "traps": {
     "A": "conteudo",
     "B": "conteudo",
     "D": "detalhe",
-    "E": "conteudo"
+    "E": "detalhe"
    },
-   "src": "apostila p. 15"
+   "src": "apostila p. 15 a 17"
   },
   {
    "tag": "Lotação do recenseador",
-   "cmd": "Durante o trabalho de coleta de dados, em que local físico fica lotado o Recenseador?",
+   "dif": "média",
+   "cmd": "Um recenseador termina a rota do dia e precisa saber onde deve ficar lotado durante a coleta, quando não está visitando estabelecimentos. Ele quer a resposta segundo a apostila, que trata do local físico de trabalho do recenseador durante a coleta de dados. Em que local físico fica lotado o recenseador?",
    "alts": [
-    "Na Sede do IBGE.",
-    "No Centro Nacional de Qualidade (CNQ).",
-    "Em sua própria residência, com acesso ao DMC.",
-    "No Posto censitário, local físico sob responsabilidade do IBGE.",
-    "Na Superintendência Estadual, sempre."
+    "Na Sede do IBGE, onde estão as diretorias e as coordenações-gerais que organizam a operação censitária.",
+    "No Centro Nacional de Qualidade (CNQ), que monitora a qualidade dos dados coletados no Censo Agropecuário em nível nacional.",
+    "Em sua própria residência, com acesso ao DMC para registrar as entrevistas feitas na rota diária de coleta.",
+    "No Posto censitário, local físico sob responsabilidade do IBGE, criado temporariamente para dar suporte à operação censitária.",
+    "Na Superintendência Estadual, que funciona como sede física de cada posto e de sua equipe de recenseadores."
    ],
    "ans": "D",
    "ex": {
-    "A": "A Sede abriga diretorias e coordenações-gerais. Não é o local em que o recenseador fica lotado durante a coleta (p. 12 e 18).",
-    "B": "O CNQ monitora a qualidade dos dados. Não é o local de lotação do recenseador (p. 12).",
-    "C": "O recenseador não fica lotado na residência. A apostila diz que o local é físico, sob responsabilidade do IBGE (p. 18).",
-    "D": "Correto: durante a coleta, o recenseador fica lotado no posto censitário, local físico sob responsabilidade do IBGE (p. 18).",
-    "E": "A palavra sempre torna a frase incorreta. O posto é vinculado às SES e às Agências, mas a apostila não diz que a SES é o local de lotação (p. 13 e 18)."
+    "A": "A Sede abriga diretorias e coordenações-gerais. O recenseador não fica lotado nela (p. 12).",
+    "B": "O CNQ monitora a qualidade em nível nacional, e não é o local de lotação do recenseador (p. 12).",
+    "C": "A lotação é em local físico sob responsabilidade do IBGE, e não na residência do recenseador (p. 18).",
+    "D": "Correto: durante a coleta, o recenseador fica lotado no posto censitário, local físico sob responsabilidade do IBGE (p. 18 e 19).",
+    "E": "O posto é vinculado às SES, mas a apostila não diz que a SES é o local de lotação do recenseador (p. 13 e 18)."
    },
    "traps": {
     "A": "conteudo",
     "B": "conteudo",
     "C": "oposto",
-    "E": "exagero"
+    "E": "conteudo"
    },
-   "src": "apostila p. 18"
+   "src": "apostila p. 12 e 18"
   },
   {
    "tag": "Registro e transmissão",
-   "cmd": "Segundo a apostila, qual é a atribuição do recenseador em relação aos dados levantados na coleta?",
+   "dif": "difícil",
+   "cmd": "Ao final de uma semana de coleta, um recenseador tem em mãos fotos, parcelas, coordenadas e questionários respondidos de vários estabelecimentos agropecuários. Ele quer saber, segundo a apostila, qual é a sua atribuição em relação a esses dados levantados durante a coleta. Qual é essa atribuição?",
    "alts": [
-    "Guardá-los em caderno próprio e transmiti-los só ao fim do censo.",
-    "Registrar e transmitir os dados, incluindo fotos, parcelas, coordenadas e questionários respondidos.",
-    "Repassá-los a qualquer órgão público que os solicitar.",
-    "Substituir o DMC por caderno de anotações quando o tablet falhar.",
-    "Divulgá-los ao informante logo após cada entrevista."
+    "Guardá-los em caderno próprio e transmiti-los só ao fim do censo, quando o posto encerrar a operação.",
+    "Registrar e transmitir os dados levantados durante a coleta, incluindo fotos, parcelas, coordenadas e questionários respondidos.",
+    "Repassá-los a qualquer órgão público que os solicitar, para integrar as bases de dados administrativos do governo.",
+    "Substituir o DMC por caderno de anotações quando o tablet apresentar falha, e transmiti-los depois ao posto.",
+    "Divulgá-los ao informante logo após cada entrevista, para que ele confira as respostas que foram registradas."
    ],
    "ans": "B",
    "ex": {
-    "A": "A apostila manda registrar e transmitir os dados levantados, e não guardá-los até o fim do censo (p. 18).",
-    "B": "Correto: o recenseador registra e transmite os dados levantados, com fotos, parcelas, coordenadas e questionários (p. 18).",
-    "C": "Qualquer órgão que solicite não é destinatário previsto. A palavra qualquer torna a frase incorreta, pois o recenseador zela pela confidencialidade das informações (p. 18).",
-    "D": "Diz o contrário: o recenseador deve zelar pela integridade do DMC, e não substituí-lo (p. 18).",
-    "E": "Divulgar as informações ao informante não é atribuição citada. O recenseador zela pela confidencialidade delas (p. 18)."
+    "A": "A apostila manda registrar e transmitir os dados levantados durante a coleta, e não guardá-los até o fim (p. 18).",
+    "B": "Correto: registrar e transmitir fotos, parcelas, coordenadas e questionários é atribuição do recenseador (p. 18).",
+    "C": "O recenseador zela pela confidencialidade das informações. Repassá-las a qualquer órgão contraria essa atribuição (p. 18).",
+    "D": "A apostila manda zelar pela integridade do DMC, e não substituí-lo por caderno (p. 18).",
+    "E": "O recenseador zela pela confidencialidade das informações coletadas. Divulgá-las ao informante não é atribuição (p. 18)."
    },
    "traps": {
     "A": "conteudo",
@@ -106,99 +111,105 @@
   },
   {
    "tag": "ACQ",
-   "cmd": "Quem é o agente responsável por supervisionar a qualidade dos dados coletados em campo e orientar os ACS e os recenseadores na correção de erros?",
+   "dif": "média",
+   "cmd": "Em um posto censitário, a supervisão de qualidade identificou erros em dados coletados em campo e recomendou reforço de treinamento para recenseadores e ACS. Um coordenador quer saber qual agente, segundo a apostila, supervisiona a qualidade dos dados coletados em campo e orienta essa correção.",
    "alts": [
-    "Agente Censitário de Informática (ACI).",
-    "Agente Censitário de Qualidade (ACQ).",
-    "Assistente Operacional Regional (AOR).",
-    "Recenseador.",
-    "Agente Censitário Administrativo (ACA)."
+    "Agente Censitário de Informática (ACI), que presta apoio em questões de tecnologia da informação ao Assistente Operacional Regional.",
+    "Agente Censitário de Qualidade (ACQ), que orienta os ACS e os recenseadores na correção de erros identificados em campo.",
+    "Assistente Operacional Regional (AOR), que gere o posto censitário e garante que as instruções operacionais sejam observadas.",
+    "Recenseador, que faz a coleta presencial das informações pesquisadas pelo censo, em rotas diárias determinadas pelo IBGE.",
+    "Agente Censitário Administrativo (ACA), que apoia as atividades administrativas executadas pelo Assistente Operacional Regional."
    ],
    "ans": "B",
    "ex": {
-    "A": "O ACI presta apoio de tecnologia da informação ao AOR. Não supervisiona a qualidade em campo (p. 15).",
-    "B": "Correto: o ACQ supervisiona a qualidade dos dados coletados em campo e orienta ACS e recenseadores na correção de erros (p. 15).",
-    "C": "O AOR gere o posto censitário e garante as instruções operacionais. A supervisão de qualidade em campo é outra função (p. 15).",
-    "D": "O recenseador faz a coleta presencial. É quem recebe a orientação, e não quem orienta na correção de erros (p. 15 e 18).",
-    "E": "O ACA apoia as atividades administrativas do AOR, e não a supervisão de qualidade (p. 15)."
+    "A": "O ACI apoia o AOR em tecnologia da informação, e não supervisiona a qualidade dos dados em campo (p. 15).",
+    "B": "Correto: o ACQ supervisiona a qualidade dos dados coletados em campo e orienta ACS e recenseadores na correção (p. 15).",
+    "C": "O AOR gere o posto, mas a supervisão da qualidade em campo cabe ao ACQ (p. 15).",
+    "D": "O recenseador coleta os dados, mas não supervisiona a qualidade deles (p. 17).",
+    "E": "O ACA apoia tarefas administrativas do AOR, e não é o agente de qualidade (p. 15)."
    },
    "traps": {
     "A": "conteudo",
     "C": "conteudo",
-    "D": "conteudo",
+    "D": "detalhe",
     "E": "conteudo"
    },
-   "src": "apostila p. 15"
+   "src": "apostila p. 15 e 17"
   },
   {
    "tag": "Atribuições do ACS",
-   "cmd": "Segundo a apostila, qual é uma atribuição do Agente Censitário Supervisor (ACS)?",
+   "dif": "difícil",
+   "cmd": "Em uma reunião de planejamento do posto, um coordenador faz três afirmações sobre o Agente Censitário Supervisor (ACS). Segundo a apostila, analise:\nI. O ACS é quem gere o posto censitário e garante a observância das instruções da equipe.\nII. O ACS apoia técnica e operacionalmente os recenseadores e analisa os relatórios de produção da coleta.\nIII. O ACS define os limites do setor censitário a partir do Mapa Municipal Estatístico.\nQuais estão corretas?",
    "alts": [
-    "Gerenciar o posto censitário e assinar as instruções operacionais.",
-    "Realizar treinamentos e apoiar técnica e operacionalmente os recenseadores.",
-    "Definir os limites do setor censitário a partir do mapa do município.",
-    "Substituir o recenseador na coleta presencial quando houver falta de DMC.",
-    "Gerar a Lista de Endereços a partir de registros administrativos."
+    "Apenas I.",
+    "Apenas II.",
+    "I e II.",
+    "II e III.",
+    "I, II e III."
    ],
    "ans": "B",
+   "ordem": true,
    "ex": {
-    "A": "Gerir o posto é atribuição do AOR. O ACS apoia os recenseadores e analisa os relatórios de produção (p. 15 e 17).",
-    "B": "Correto: o ACS realiza treinamentos e apoia técnica e operacionalmente os recenseadores (p. 17).",
-    "C": "O setor censitário é a menor área definida pelo IBGE, e não é delimitado pelo ACS a partir do mapa municipal. O MME serve para planejar a chegada ao setor (p. 20).",
-    "D": "Diz o contrário: o recenseador é quem faz a coleta presencial, sob supervisão do ACS (p. 17).",
-    "E": "A apostila atribui a atualização da Lista de Endereços ao recenseador, no trabalho de campo (p. 21)."
+    "A": "A I é falsa: gerir o posto cabe ao AOR, e não ao ACS (p. 15). A combinação com ela não serve.",
+    "B": "Correto: só a II é verdadeira. O ACS apoia recenseadores e analisa relatórios (p. 17). A I e a III são falsas.",
+    "C": "A I é falsa, e por isso a combinação com ela não pode ser a resposta (p. 15).",
+    "D": "A III é falsa: os limites do setor são definidos pelo IBGE, e o ACS não os define (p. 20).",
+    "E": "A I e a III são falsas, portanto a combinação das três afirmativas está errada (p. 15 e 20)."
    },
    "traps": {
-    "A": "conteudo",
+    "A": "oposto",
     "C": "conteudo",
-    "D": "oposto",
+    "D": "conteudo",
     "E": "conteudo"
    },
-   "src": "apostila p. 17"
+   "src": "apostila p. 15, 17 e 20"
   },
   {
    "tag": "MME",
-   "cmd": "Qual dos instrumentos traz a visão geral de todos os setores censitários do município e suas vias de acesso?",
+   "dif": "difícil",
+   "cmd": "Um coordenador de posto explica os instrumentos de trabalho a um novo ACS e faz três afirmações sobre o Mapa Municipal Estatístico (MME). Segundo a apostila, analise:\nI. O MME traz a descrição dos limites do setor no verso, para orientar o reconhecimento da área.\nII. O MME traz a visão geral de todos os setores censitários do município e suas vias de acesso.\nIII. O MME fica fixado no posto de coleta e deve ser consultado para planejar a chegada ao setor.\nQuais estão corretas?",
    "alts": [
-    "Mapa do Setor Censitário impresso, com a descrição dos limites no verso.",
-    "Descritivo do setor, com o texto que define o contorno da área.",
-    "Mapa Municipal Estatístico (MME), fixado no posto de coleta.",
-    "Mapa digital do setor exibido no DMC, obtido por satélite.",
-    "Manual do Recenseador, com os procedimentos de coleta."
+    "Apenas I.",
+    "Apenas II.",
+    "I e II.",
+    "II e III.",
+    "I, II e III."
    ],
-   "ans": "C",
+   "ans": "D",
+   "ordem": true,
    "ex": {
-    "A": "Esse mapa mostra a área de um setor. A visão geral dos setores do município é outro instrumento (p. 20).",
-    "B": "O descritivo define o contorno do setor em texto, sem mostrar todos os setores do município (p. 20).",
-    "C": "Correto: o MME traz a visão geral de todos os setores censitários do município e suas vias de acesso, e fica fixado no posto (p. 20).",
-    "D": "O mapa digital mostra o setor e as áreas ao redor no DMC. Não traz a visão de todos os setores do município (p. 21).",
-    "E": "O manual reúne orientações de procedimentos e conceitos, e não é um mapa (p. 22)."
+    "A": "A I é falsa: a descrição dos limites no verso é do Mapa do Setor Censitário, e não do MME (p. 20).",
+    "B": "A II é verdadeira, mas a III também é: o MME fica fixado no posto e serve para planejar a chegada (p. 20).",
+    "C": "A I é falsa, portanto a combinação de I e II não é a correta (p. 20).",
+    "D": "Correto: a II e a III descrevem o MME. A I atribui ao MME o verso do Mapa do Setor (p. 20).",
+    "E": "A I é falsa, e por isso as três afirmativas juntas não podem estar corretas (p. 20)."
    },
    "traps": {
     "A": "conteudo",
-    "B": "conteudo",
-    "D": "conteudo",
+    "B": "detalhe",
+    "C": "conteudo",
     "E": "conteudo"
    },
    "src": "apostila p. 20"
   },
   {
    "tag": "Responsabilidade pelo setor",
-   "cmd": "Segundo a apostila, de quem é a responsabilidade de observar os limites do setor e garantir que ele seja totalmente percorrido?",
+   "dif": "difícil",
+   "cmd": "Um recenseador novato pergunta quem deve garantir que o setor censitário seja totalmente percorrido e que seus limites sejam observados durante a coleta, já que o setor é a área pela qual ele responde. Segundo a apostila, de quem é essa responsabilidade?",
    "alts": [
-    "Do Analista Censitário Nacional, a partir da Sede.",
-    "Do Presidente do IBGE, com apoio do posto.",
-    "Do Recenseador, com a ajuda do seu Agente Censitário Supervisor.",
-    "Do Assistente Operacional Regional, sozinho, sem apoio de campo.",
-    "Do Agente Censitário de Informática, pelo DMC."
+    "Do Analista Censitário Nacional, lotado no CNQ e responsável pela supervisão da qualidade dos dados em nível nacional.",
+    "Do Presidente do IBGE, com o apoio do posto censitário e das Superintendências Estaduais na coleta de cada setor.",
+    "Do Recenseador, com a ajuda do seu Agente Censitário Supervisor, para que o setor seja totalmente percorrido e seus limites observados.",
+    "Do Assistente Operacional Regional, que deve percorrer sozinho todos os setores do município antes do início da coleta.",
+    "Do Agente Censitário de Informática, que confere os limites do setor pelo DMC sem sair do posto censitário."
    ],
    "ans": "C",
    "ex": {
-    "A": "O Analista Nacional atua no CNQ e na coordenação da qualidade. A responsabilidade pelo percurso do setor é do recenseador (p. 12 e 20).",
-    "B": "A apostila não atribui essa tarefa ao Presidente do IBGE. Ela é do recenseador, com apoio do ACS (p. 20).",
-    "C": "Correto: observar os limites e garantir que o setor seja totalmente percorrido é responsabilidade do recenseador, com a ajuda do ACS (p. 20).",
-    "D": "A palavra sozinho contraria o texto, que atribui a tarefa ao recenseador com a ajuda do ACS, e não ao AOR isoladamente (p. 20).",
-    "E": "O ACI presta apoio de informática ao AOR. A responsabilidade pelo percurso do setor é do recenseador (p. 15 e 20)."
+    "A": "O analista nacional coordena a qualidade no país, e não cuida do percurso do setor (p. 14).",
+    "B": "A apostila não atribui ao presidente essa tarefa. O posto dá suporte, mas a responsabilidade é do recenseador (p. 11 e 20).",
+    "C": "Correto: observar os limites e garantir que o setor seja totalmente percorrido cabe ao recenseador, com a ajuda do ACS (p. 20).",
+    "D": "O AOR gere o posto. A apostila não atribui a ele percorrer o setor sozinho (p. 15 e 20).",
+    "E": "O ACI apoia questões de TI do AOR. A apostila não dá a ele essa tarefa (p. 15 e 20)."
    },
    "traps": {
     "A": "conteudo",
@@ -206,29 +217,31 @@
     "D": "exagero",
     "E": "conteudo"
    },
-   "src": "apostila p. 20"
+   "src": "apostila p. 14, 15 e 20"
   },
   {
    "tag": "Endereço da lista prévia",
-   "cmd": "Um recenseador encontra, em campo, um endereço da lista prévia que continua existente. O que a apostila orienta?",
+   "dif": "difícil",
+   "cmd": "Durante a atualização da lista prévia de endereços no DMC, um recenseador faz três afirmações sobre o que deve fazer com cada endereço. Segundo a apostila, analise:\nI. Os endereços que não forem encontrados em campo devem ser excluídos da lista.\nII. Os endereços que continuam presentes em campo devem ser excluídos e substituídos por novos registros.\nIII. Os endereços novos encontrados em campo devem ser ignorados, pois não constam da lista prévia.\nQuais estão corretas?",
    "alts": [
-    "Excluí-lo da lista, por precaução, sem verificar.",
-    "Confirmá-lo na lista, após verificação em campo.",
-    "Aguardar a atualização da lista pelo ACA antes de qualquer decisão.",
-    "Encaminhá-lo ao Manual do Recenseador para consulta.",
-    "Transferi-lo para o ACR, que decide se ele fica na lista."
+    "Apenas I.",
+    "Apenas II.",
+    "I e II.",
+    "II e III.",
+    "I, II e III."
    ],
-   "ans": "B",
+   "ans": "A",
+   "ordem": true,
    "ex": {
-    "A": "Excluir sem verificar é o contrário do que a apostila pede. A exclusão vale para endereços que não forem encontrados em campo (p. 21).",
-    "B": "Correto: o recenseador deve confirmar os endereços que continuam presentes em campo, após verificação (p. 21).",
-    "C": "A atualização da lista é feita pelo recenseador no trabalho de campo, e não pelo ACA (p. 21).",
-    "D": "O manual reúne orientações de procedimento. Ele não recebe endereços da lista (p. 22).",
-    "E": "A apostila não prevê transferir a decisão ao ACR. A atualização da lista cabe ao recenseador (p. 21)."
+    "A": "Correto: só a I está certa. Os presentes são confirmados após verificação, e os novos são incluídos (p. 21).",
+    "B": "A II é falsa: os endereços presentes são confirmados após verificação, e não excluídos (p. 21).",
+    "C": "A II é falsa, e por isso a combinação com ela está errada (p. 21).",
+    "D": "A II e a III são falsas: a III contraria a regra de incluir os endereços novos (p. 21).",
+    "E": "A II e a III são falsas, portanto as três afirmativas não podem estar corretas juntas (p. 21)."
    },
    "traps": {
-    "A": "oposto",
-    "C": "conteudo",
+    "B": "oposto",
+    "C": "oposto",
     "D": "conteudo",
     "E": "conteudo"
    },
@@ -236,73 +249,78 @@
   },
   {
    "tag": "Atribuições do ACR",
-   "cmd": "Segundo a apostila, quais atribuições são do ACR (Agente Censitário Regional)?",
+   "dif": "difícil",
+   "cmd": "Em um posto censitário, o coordenador da equipe faz três afirmações sobre o Agente Censitário Regional (ACR). Segundo a apostila, analise:\nI. O ACR é subordinado ao AOR e gerencia o trabalho dos ACS, garantindo o cumprimento das metas e prazos.\nII. O ACR monitora a cobertura e o cronograma da coleta e analisa relatórios e indicadores operacionais.\nIII. O ACR gerencia as solicitações do Centro Estadual de Qualidade (CEQ) no posto.\nQuais estão corretas?",
    "alts": [
-    "Gerir o posto censitário e garantir que as instruções operacionais, técnicas e administrativas sejam observadas.",
-    "Monitorar a cobertura e o cronograma da coleta, analisar indicadores e solucionar pendências da Supervisão de Qualidade.",
-    "Fixar o Mapa Municipal Estatístico no posto e manter o DMC carregado.",
-    "Ministrar apenas o treinamento inicial e encerrar o cronograma da coleta.",
-    "Coordenar os Analistas Censitários Nacionais na Sede do IBGE."
+    "Apenas I.",
+    "Apenas II.",
+    "I e II.",
+    "II e III.",
+    "I, II e III."
    ],
-   "ans": "B",
+   "ans": "C",
+   "ordem": true,
    "ex": {
-    "A": "Essa é a atribuição do AOR, a quem o ACR é subordinado (p. 15 e 16).",
-    "B": "Correto: o ACR monitora a cobertura e o cronograma, analisa relatórios e indicadores e soluciona pendências da supervisão de qualidade (p. 16).",
-    "C": "O MME fica fixado no posto de coleta, e o zelo pelo DMC é atribuição do recenseador (p. 18 e 20).",
-    "D": "A palavra apenas e a ideia de encerrar o cronograma contrariam o texto. O ACR monitora o cronograma, e não o encerra (p. 16).",
-    "E": "Os Analistas Nacionais coordenam os ACQ do CNQ. O ACR não é o coordenador deles (p. 14)."
+    "A": "A I está certa, mas a II também está, e a combinação precisa incluí-la (p. 16).",
+    "B": "A II está certa, mas a I também está, e a III não (p. 16).",
+    "C": "Correto: I e II descrevem o ACR. A III atribui ao ACR a tarefa do ACS (p. 16 e 17).",
+    "D": "A III é falsa: as solicitações do CEQ são gerenciadas pelo ACS, e não pelo ACR (p. 17).",
+    "E": "A III é falsa, por isso as três afirmativas juntas não estão corretas (p. 16 e 17)."
    },
    "traps": {
-    "A": "conteudo",
-    "C": "conteudo",
-    "D": "exagero",
+    "A": "detalhe",
+    "B": "detalhe",
+    "D": "conteudo",
     "E": "conteudo"
    },
-   "src": "apostila p. 16"
+   "src": "apostila p. 16 e 17"
   },
   {
    "tag": "Posto censitário",
-   "cmd": "Segundo a apostila, qual afirmação sobre o posto censitário está correta?",
+   "dif": "difícil",
+   "cmd": "Uma equipe de uma SES prepara a implantação do censo em um município e faz três afirmações sobre o posto censitário. Segundo a apostila, analise:\nI. O posto censitário é criado temporariamente pelo IBGE para dar suporte à operação censitária.\nII. O posto censitário é vinculado ao CNQ e atende a um único estado da Federação.\nIII. O posto censitário é vinculado à Sede do IBGE e funciona na residência do recenseador.\nQuais estão corretas?",
    "alts": [
-    "É uma unidade permanente, ligada apenas à Sede do IBGE.",
-    "É criado temporariamente, vinculado às SES e às Agências, e pode atender a um conjunto de municípios.",
-    "É vinculado ao CNQ e atende a um único estado da Federação.",
-    "Funciona na residência do recenseador, sem vínculo com o IBGE.",
-    "É o local onde o DMC é produzido pelo IBGE."
+    "Apenas I.",
+    "Apenas II.",
+    "I e II.",
+    "II e III.",
+    "I, II e III."
    ],
-   "ans": "B",
+   "ans": "A",
+   "ordem": true,
    "ex": {
-    "A": "Diz o contrário: o posto é temporário e vinculado às SES e às Agências, e não apenas à Sede (p. 13 e 19).",
-    "B": "Correto: o posto censitário é criado temporariamente, vinculado às SES e às Agências, e atende a um município ou a um conjunto de municípios (p. 13 e 19).",
-    "C": "O posto não é vinculado ao CNQ, e sim às SES e às Agências. A apostila também não fala em atendimento a um único estado (p. 13).",
-    "D": "O recenseador fica lotado em um local físico sob responsabilidade do IBGE, o posto censitário. Não funciona na residência (p. 18).",
-    "E": "A apostila não diz que o DMC é produzido no posto. O posto é a base operacional de supervisão e coleta (p. 13)."
+    "A": "Correto: só a I está certa. O posto é temporário, vinculado às SES e às Agências, e atende um município ou conjunto de municípios (p. 13 e 19).",
+    "B": "A II é falsa: o posto é vinculado às SES e às Agências, e não ao CNQ (p. 13).",
+    "C": "A II é falsa, e por isso a combinação com ela não serve (p. 13).",
+    "D": "A II e a III são falsas: o posto não é ligado ao CNQ nem funciona na residência do recenseador (p. 13 e 19).",
+    "E": "A II e a III são falsas, e as três afirmativas juntas não podem estar corretas (p. 13 e 19)."
    },
    "traps": {
-    "A": "oposto",
+    "B": "conteudo",
     "C": "conteudo",
-    "D": "oposto",
-    "E": "conteudo"
+    "D": "conteudo",
+    "E": "exagero"
    },
    "src": "apostila p. 13 e 19"
   },
   {
    "tag": "Nível superior",
-   "cmd": "Quais cargos temporários do censo a apostila descreve como servidores com nível superior de ensino?",
+   "dif": "média",
+   "cmd": "Uma universidade quer divulgar as vagas temporárias do censo entre seus alunos formados e precisa saber quais cargos a apostila descreve como servidores com nível superior de ensino. Segundo a apostila, quais cargos são esses?",
    "alts": [
-    "Assistente Operacional Regional e Agente Censitário Supervisor.",
-    "Recenseador e Agente Censitário Administrativo.",
-    "Agente Censitário de Qualidade Nacional e Agente Censitário de Qualidade Estadual.",
-    "Analista Censitário Nacional e Analista Censitário Estadual.",
-    "Todos os agentes do posto censitário, sem exceção."
+    "Assistente Operacional Regional e Agente Censitário Supervisor, que respondem pela gestão do posto e pela supervisão dos recenseadores.",
+    "Recenseador e Agente Censitário Administrativo, que fazem a coleta presencial e apoiam as tarefas administrativas do posto censitário.",
+    "Agente Censitário de Qualidade Nacional e Agente Censitário de Qualidade Estadual, que supervisionam a qualidade dos dados em campo.",
+    "Analista Censitário Nacional e Analista Censitário Estadual, que supervisionam a qualidade dos dados e coordenam os ACQ.",
+    "Todos os agentes temporários do posto censitário, sem exceção, por determinação do IBGE para a operação do censo."
    ],
    "ans": "D",
    "ex": {
-    "A": "A apostila não descreve o AOR nem o ACS com exigência de nível superior (p. 15).",
-    "B": "O recenseador e o ACA não têm exigência de nível superior no texto (p. 15).",
-    "C": "O ACQ é descrito com a função de supervisionar a qualidade em campo, sem exigência de nível superior (p. 14 e 15).",
-    "D": "Correto: a apostila diz que os Analistas Censitários Nacionais e Estaduais são servidores com nível superior de ensino (p. 14 e 15).",
-    "E": "A palavra todos torna a frase falsa. Só os analistas são descritos com nível superior (p. 14 e 15)."
+    "A": "O AOR gere o posto, e o ACS supervisiona recenseadores, mas a apostila não os descreve como de nível superior (p. 14 e 15).",
+    "B": "Recenseador e ACA não são descritos com nível superior. O texto só descreve os analistas assim (p. 14 e 15).",
+    "C": "A apostila fala em ACQ nacional e ACQ, mas não em ACQ estadual, e não diz que eles têm nível superior (p. 14 e 15).",
+    "D": "Correto: os dois analistas são servidores com nível superior, que supervisionam a qualidade e coordenam os ACQ (p. 14 e 15).",
+    "E": "A apostila não diz que todos os agentes têm nível superior. Ela descreve só os analistas assim (p. 14 e 15)."
    },
    "traps": {
     "A": "conteudo",

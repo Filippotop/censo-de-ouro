@@ -130,21 +130,21 @@
  "qs": [
   {
    "tag": "Unidades territoriais",
-   "cmd": "Qual unidade territorial é criada por legislação municipal e não possui autonomia administrativa?",
+   "cmd": "Um recenseador conversa com a prefeitura e aprende que, em um município, há uma área menor criada por legislação municipal para organizar a administração e o planejamento do território. Essa área não tem autonomia administrativa e está subordinada ao governo municipal. Qual unidade territorial é essa?",
    "alts": [
-    "Estado.",
-    "Município.",
-    "Distrito.",
-    "Setor censitário.",
-    "Unidade da Federação."
+    "Estado, a unidade federativa autônoma de maior abrangência territorial na organização do País.",
+    "Município, a unidade federativa autônoma de caráter local, criada ou desmembrada por lei estadual.",
+    "Distrito, área em que se divide o município, criada por legislação municipal e sem autonomia administrativa.",
+    "Setor censitário, subdivisão para fins estatísticos feita pelo IBGE para estudos e coleta de dados.",
+    "Unidade da Federação, que reúne os 26 estados, o Distrito Federal e os próprios municípios brasileiros."
    ],
    "ans": "C",
    "ex": {
-    "A": "O estado é a unidade federativa autônoma de maior abrangência territorial. Não é criado por legislação municipal (p. 32).",
-    "B": "O município é autônomo, de caráter local, e é criado por lei estadual, não municipal (p. 32).",
-    "C": "Correto: distritos são criados por legislação municipal e não têm autonomia administrativa, pois estão subordinados ao governo municipal (p. 32).",
-    "D": "O setor censitário é uma subdivisão para fins estatísticos feita pelo IBGE, e não uma unidade criada por legislação municipal (p. 33).",
-    "E": "Estados e Distrito Federal não são criados por legislação municipal; quem é criado assim é o distrito (p. 32)."
+    "A": "Estado é a unidade de maior abrangência, mas não é criado por legislação municipal (p. 32).",
+    "B": "Município é autônomo e de caráter local, mas é criado por lei estadual, e não municipal (p. 32).",
+    "C": "Correta: distritos são criados por legislação municipal, não têm autonomia administrativa e estão subordinados ao governo municipal (p. 32).",
+    "D": "Setor censitário é uma subdivisão estatística feita pelo IBGE, e não uma unidade criada por lei municipal (p. 33).",
+    "E": "A Unidade da Federação reúne estados e municípios, mas não é criada por legislação municipal (p. 32)."
    },
    "traps": {
     "A": "conteudo",
@@ -152,129 +152,137 @@
     "D": "conteudo",
     "E": "conteudo"
    },
-   "src": "apostila p. 32 a 33"
+   "src": "apostila p. 32 a 33",
+   "dif": "difícil"
   },
   {
    "tag": "Municípios",
-   "cmd": "Segundo a apostila, qual afirmação sobre os municípios está INCORRETA?",
+   "cmd": "O aluno estuda a divisão político-administrativa do Brasil e analisa três afirmativas. I. Municípios são unidades federativas autônomas de caráter local e dividem integralmente os estados em áreas menores. II. Municípios podem ser criados, incorporados, fundidos ou desmembrados por lei estadual. III. Distritos são criados por lei estadual e possuem autonomia administrativa própria. Está correto o que se afirma em:",
    "alts": [
-    "São unidades federativas autônomas de caráter local.",
-    "Dividem integralmente os estados em áreas menores.",
-    "Podem ser criados, incorporados, fundidos ou desmembrados por lei estadual.",
-    "O Brasil tem, ao total, 5.569 municípios.",
-    "Dividem integralmente os municípios em áreas menores, chamadas distritos."
+    "somente I.",
+    "somente II.",
+    "I e II.",
+    "II e III.",
+    "I, II e III."
    ],
-   "ans": "E",
+   "ans": "C",
    "ex": {
-    "A": "Essa afirmação está correta: a apostila define o município como unidade federativa autônoma de caráter local (p. 32).",
-    "B": "Essa afirmação está correta: os municípios dividem integralmente os estados em áreas menores (p. 32).",
-    "C": "Essa afirmação está correta: a criação, a incorporação, a fusão e o desmembramento de municípios são feitos por lei estadual (p. 32).",
-    "D": "Essa afirmação está correta: a apostila informa 5.569 municípios no total (p. 32).",
-    "E": "Esta é a afirmação incorreta: quem divide integralmente os municípios em áreas menores são os distritos, e não os municípios (p. 32)."
+    "A": "Errado porque a afirmativa II também está certa: municípios são criados, incorporados, fundidos ou desmembrados por lei estadual (p. 32).",
+    "B": "Errado porque a afirmativa I também está certa: municípios são autônomos, de caráter local, e dividem integralmente os estados (p. 32).",
+    "C": "Correta: I e II estão certas. III é falsa, porque distritos são criados por legislação municipal e não têm autonomia administrativa (p. 32).",
+    "D": "Errado porque a afirmativa III é falsa: distritos são criados por legislação municipal e estão subordinados ao governo municipal (p. 32).",
+    "E": "Errado porque a afirmativa III é falsa, já que distritos não têm autonomia administrativa (p. 32)."
    },
    "traps": {
     "A": "detalhe",
     "B": "detalhe",
-    "C": "detalhe",
-    "D": "detalhe"
+    "D": "conteudo",
+    "E": "exagero"
    },
-   "src": "apostila p. 32"
+   "src": "apostila p. 32",
+   "dif": "difícil",
+   "ordem": true
   },
   {
-   "tag": "Rede do IBGE",
-   "cmd": "Segundo a apostila, quantos subdistritos existem aproximadamente no Brasil?",
+   "tag": "Subdistritos",
+   "cmd": "Um recenseador estuda a divisão territorial do País antes de ir a campo e lê que o subdistrito geralmente é estabelecido nas grandes cidades, para subdividir distritos de grande população ou extensão. Segundo a apostila, quantos subdistritos existem aproximadamente no Brasil?",
    "alts": [
-    "27",
-    "645",
-    "5.569",
-    "6.450",
-    "64,5"
+    "Aproximadamente 64 subdistritos em todo o País, considerando a situação em 2025.",
+    "Aproximadamente 645 subdistritos em todo o País, considerando a situação em 2025.",
+    "Aproximadamente 5.569 subdistritos em todo o País, considerando a situação em 2025.",
+    "Aproximadamente 6.450 subdistritos em todo o País, considerando a situação em 2025.",
+    "Aproximadamente 64.500 subdistritos em todo o País, considerando a situação em 2025."
    ],
    "ans": "B",
    "ex": {
-    "A": "27 são as Unidades da Federação (26 estados e o Distrito Federal), e não os subdistritos (p. 32).",
-    "B": "Correto: a apostila informa cerca de 645 subdistritos no Brasil; a maior parte dos municípios não os possui (p. 33).",
-    "C": "5.569 é o número de municípios, e não de subdistritos (p. 32).",
+    "A": "64 é cerca de dez vezes menos que o valor da apostila: erro de casa decimal (p. 33).",
+    "B": "Correta: a apostila informa cerca de 645 subdistritos no Brasil, e a maior parte dos municípios não os possui (p. 33).",
+    "C": "5.569 é o número de municípios brasileiros, e não de subdistritos (p. 32).",
     "D": "6.450 é dez vezes o valor da apostila: erro de casa decimal (p. 33).",
-    "E": "64,5 é dez vezes menor que o valor da apostila: erro de casa decimal (p. 33)."
+    "E": "64.500 é cem vezes o valor da apostila, um erro de ordem de grandeza (p. 33)."
    },
    "traps": {
-    "A": "conteudo",
+    "A": "unidade",
     "C": "conteudo",
     "D": "unidade",
     "E": "unidade"
    },
-   "src": "apostila p. 33"
+   "src": "apostila p. 33",
+   "dif": "difícil",
+   "ordem": true
   },
   {
    "tag": "Setor censitário",
-   "cmd": "Segundo a apostila, qual afirmação sobre o setor censitário está INCORRETA?",
+   "cmd": "Um recenseador estuda as regras sobre setor censitário e analisa três afirmativas. I. Pode-se registrar endereço de estabelecimento agropecuário fora da área designada, desde que ele esteja em setor vizinho. II. Os limites do setor delimitam a área de coleta do recenseador. III. Os setores são planejados para ter dimensões adequadas ao trabalho e para respeitar a divisão político-administrativa do País. Está correto o que se afirma em:",
    "alts": [
-    "É a unidade usada pelo IBGE para estudos estatísticos, ainda menor que os subdistritos.",
-    "Os limites do setor delimitam a área de coleta do recenseador.",
-    "Cada setor recebe um geocódigo que o identifica de forma única.",
-    "Pode-se registrar endereço de estabelecimento fora da área designada, se ele estiver em setor vizinho.",
-    "Os setores são planejados para respeitar a divisão político-administrativa do País."
+    "somente I.",
+    "somente II.",
+    "I e II.",
+    "II e III.",
+    "I, II e III."
    ],
    "ans": "D",
    "ex": {
-    "A": "Essa afirmação está correta: depois dos subdistritos, o IBGE subdivide as áreas em unidades ainda menores, os setores censitários (p. 33).",
-    "B": "Essa afirmação está correta: os limites do setor são a área de coleta do recenseador (p. 33).",
-    "C": "Essa afirmação está correta: o geocódigo identifica cada setor de forma única (p. 34).",
-    "D": "Esta é a afirmação incorreta: não devem ser feitos registros de endereços nem entrevistas fora da área designada, mesmo em setor vizinho (p. 33).",
-    "E": "Essa afirmação está correta: os setores são planejados com dimensões adequadas e respeitam a divisão político-administrativa (p. 33)."
+    "A": "Errado porque a afirmativa II também está certa: os limites do setor delimitam a área de coleta do recenseador (p. 33).",
+    "B": "Errado porque a afirmativa III também está certa: os setores respeitam a divisão político-administrativa do País (p. 33).",
+    "C": "Errado porque a afirmativa I é falsa: não devem ser feitos registros de endereços fora da área designada, mesmo em setor vizinho (p. 33).",
+    "D": "Correta: II e III estão certas, e a I está errada, pois registros e entrevistas ficam dentro da área designada (p. 33).",
+    "E": "Errado porque a afirmativa I é falsa: registros de endereços fora da área designada, mesmo em setor vizinho, não são permitidos (p. 33)."
    },
    "traps": {
-    "A": "detalhe",
-    "B": "detalhe",
-    "C": "detalhe",
-    "E": "detalhe"
+    "A": "conteudo",
+    "B": "conteudo",
+    "C": "oposto",
+    "E": "conteudo"
    },
-   "src": "apostila p. 33"
+   "src": "apostila p. 33",
+   "dif": "difícil",
+   "ordem": true
   },
   {
    "tag": "Geocódigo",
-   "cmd": "Como o IBGE identifica de forma única cada setor censitário?",
+   "cmd": "Um supervisor pede que o recenseador confira, no Descritivo do Setor, o código que identifica de forma única o setor censitário designado. O recenseador sabe que esse código reúne a UF, o município, o distrito, o subdistrito e o número do setor. Qual é esse código?",
    "alts": [
-    "Pelo geocódigo, que reúne a UF, o município, o distrito, o subdistrito e o número do setor.",
-    "Pela soma dos estabelecimentos agropecuários existentes no setor.",
-    "Pelo nome do recenseador designado para a área.",
-    "Pelo número de habitantes, que muda a cada coleta.",
-    "Apenas pela UF e pelo município, sem o número do setor."
+    "O geocódigo do setor, que reúne a UF, o município, o distrito, o subdistrito e o número do setor.",
+    "A soma dos estabelecimentos agropecuários existentes no setor, que indica a carga de trabalho.",
+    "O nome do recenseador designado para a área, que acompanha o setor durante toda a coleta.",
+    "O número de habitantes do setor, que muda a cada coleta e por isso serve de identificação.",
+    "A UF e o município, sem o número do setor, pois o número do setor não compõe o código."
    ],
    "ans": "A",
    "ex": {
-    "A": "Correto: o geocódigo é o código de identificação única do setor e reúne essas informações (p. 34).",
+    "A": "Correta: o geocódigo é o código de identificação única do setor e reúne essas informações (p. 34).",
     "B": "O número de estabelecimentos influencia a carga de trabalho, mas não identifica o setor (p. 33 e 34).",
     "C": "O recenseador é designado para a área, mas quem identifica o setor é o geocódigo (p. 33 e 34).",
     "D": "Número de habitantes não é código de identificação, e a apostila não diz que ele muda a cada coleta (p. 34).",
-    "E": "Apenas UF e município deixam de fora o número do setor, que completa o geocódigo (p. 34)."
+    "E": "A UF e o município não bastam: o geocódigo completa a identificação com o número do setor (p. 34)."
    },
    "traps": {
     "B": "conteudo",
     "C": "conteudo",
     "D": "conteudo",
-    "E": "exagero"
+    "E": "detalhe"
    },
-   "src": "apostila p. 34"
+   "src": "apostila p. 34",
+   "dif": "difícil"
   },
   {
    "tag": "Situação de campo",
-   "cmd": "Um recenseador percorre uma área com casas espalhadas na zona rural. Qual classificação de setor censitário melhor descreve essa área?",
+   "cmd": "O recenseador Paulo chega a um setor da zona rural do município. Ele percorre longos trechos de estrada e encontra casas separadas por grandes distâncias, sem aglomeração, com plantações e criações ao redor. Pelas regras da apostila, qual classificação melhor descreve esse setor?",
    "alts": [
-    "Núcleo urbano.",
-    "Massa d'água.",
-    "Área rural de ocupação dispersa.",
-    "Alojamento.",
-    "Área urbana de alta densidade de edificações."
+    "Núcleo urbano, aglomeração separada das cidades por menos de 1 km, com características urbanas.",
+    "Massa d'água, grande porção de água interior ou costeira que não é área de coleta.",
+    "Área rural de ocupação dispersa, marcada pela dispersão de domicílios e pela presença usual de estabelecimentos agropecuários.",
+    "Alojamento, domicílio coletivo ligado a uma instituição, destinado à moradia temporária.",
+    "Área urbana de alta densidade de edificações, com grande concentração de domicílios vizinhos."
    ],
    "ans": "C",
    "ex": {
-    "A": "Núcleo urbano são aglomerações urbanas separadas das cidades por menos de 1 km ou com características urbanas, e não área rural dispersa (p. 36).",
-    "B": "Massa d'água é uma grande porção de água que pode interferir na operação, e não uma área de ocupação (p. 36).",
-    "C": "Correto: casas espalhadas na zona rural são áreas rurais de ocupação dispersa, classificação muito trabalhada no censo (p. 35 e 36).",
-    "D": "Alojamento é um domicílio coletivo ligado a instituição, para moradia temporária, e não uma área de casas dispersas (p. 37).",
-    "E": "Alta densidade de edificações é o oposto de casas dispersas, por isso não corresponde à descrição (p. 36)."
+    "A": "Núcleo urbano é aglomeração separada das cidades e vilas por menos de 1 km, e não área rural de casas dispersas (p. 36).",
+    "B": "Massa d'água é grande porção de água, que não é área de coleta, e não área de ocupação (p. 36).",
+    "C": "Correta: áreas rurais de ocupação dispersa têm casas espalhadas e presença usual de estabelecimentos agropecuários (p. 35 e 36).",
+    "D": "Alojamento é domicílio coletivo ligado a instituição, para moradia temporária, e não área de casas dispersas (p. 37).",
+    "E": "Alta densidade de edificações é o oposto de casas dispersas, por isso não descreve a área rural (p. 36)."
    },
    "traps": {
     "A": "conteudo",
@@ -282,51 +290,54 @@
     "D": "conteudo",
     "E": "oposto"
    },
-   "src": "apostila p. 35 e 36"
+   "src": "apostila p. 35 e 36",
+   "dif": "difícil"
   },
   {
    "tag": "Tipos de setor",
-   "cmd": "Qual tipo de setor censitário é definido como o que tem mais de 50 domicílios associados a Projetos de Assentamento?",
+   "cmd": "Um recenseador estuda os tipos de setor censitário antes de ir a campo e analisa três afirmativas. I. A agrovila é o setor com mais de 50 domicílios associados a Projetos de Assentamento. II. O setor com baixo patamar domiciliar é o que tem mais de 50 domicílios em área rural. III. O agrupamento quilombola exige 15 ou mais indivíduos, mesmo que não sejam autodeclarados. Está correto o que se afirma em:",
    "alts": [
-    "Agrupamento quilombola.",
-    "Alojamento.",
-    "Agrovila.",
-    "Setor com baixo patamar domiciliar.",
-    "Quartel e base militar."
+    "somente I.",
+    "somente II.",
+    "I e II.",
+    "II e III.",
+    "I, II e III."
    ],
-   "ans": "C",
+   "ans": "A",
    "ex": {
-    "A": "Agrupamento quilombola tem 15 ou mais indivíduos autodeclarados, e não se define por domicílios em Projetos de Assentamento (p. 38).",
-    "B": "Alojamento é um domicílio coletivo para moradia temporária, ligado a instituição (p. 37).",
-    "C": "Correto: agrovila é o setor com mais de 50 domicílios associados a Projetos de Assentamento (p. 38).",
-    "D": "Baixo patamar domiciliar é o oposto: abrange pouca quantidade de domicílios, ou nenhum identificado (p. 37).",
-    "E": "Quartel e base militar é uma instalação das Forças Armadas, com critério próprio de habitantes permanentes (p. 37)."
+    "A": "Correta: só a afirmativa I está certa, pois a agrovila tem mais de 50 domicílios associados a Projetos de Assentamento (p. 38). II e III são falsas.",
+    "B": "Errado porque a afirmativa II é falsa: baixo patamar é baixa quantidade de domicílios, e não mais de 50 (p. 37).",
+    "C": "Errado porque a afirmativa II é falsa, e o setor com baixo patamar não tem mais de 50 domicílios (p. 37).",
+    "D": "Errado porque II e III são falsas: baixo patamar não tem mais de 50 domicílios, e o agrupamento quilombola exige autodeclaração (p. 37 e 38).",
+    "E": "Errado porque a afirmativa II é falsa, e a III também: o agrupamento quilombola exige indivíduos autodeclarados (p. 37 e 38)."
    },
    "traps": {
-    "A": "conteudo",
     "B": "conteudo",
-    "D": "oposto",
-    "E": "conteudo"
+    "C": "conteudo",
+    "D": "conteudo",
+    "E": "exagero"
    },
-   "src": "apostila p. 37 e 38"
+   "src": "apostila p. 37 e 38",
+   "dif": "média",
+   "ordem": true
   },
   {
    "tag": "Agrupamento indígena",
-   "cmd": "Um setor é classificado como agrupamento indígena quando tem quantos indivíduos indígenas residentes em moradias contíguas?",
+   "cmd": "Em uma aldeia, um recenseador conta 22 indígenas que vivem em casas vizinhas, em moradias contíguas e com vínculos familiares. Outro grupo de 9 indígenas mora em uma casa isolada e distante. Para classificar esses grupos, o recenseador precisa lembrar o critério do agrupamento indígena. Qual é esse critério, segundo a apostila?",
    "alts": [
-    "Menos de 15 indivíduos.",
-    "15 ou mais indivíduos.",
-    "Mais de 50 indivíduos.",
-    "Exatamente 50 indivíduos.",
-    "1 ou mais indivíduos."
+    "Menos de 15 indivíduos indígenas, desde que as moradias sejam contíguas.",
+    "15 ou mais indivíduos indígenas em uma ou mais moradias contíguas, com vínculos familiares ou comunitários.",
+    "Mais de 50 indivíduos indígenas, residentes há mais de um ano no local.",
+    "Exatamente 50 indivíduos indígenas, todos em uma única moradia coletiva.",
+    "1 ou mais indivíduos indígenas, desde que a área seja uma terra indígena oficialmente delimitada."
    ],
    "ans": "B",
    "ex": {
-    "A": "Menos de 15 é o oposto do critério: a apostila exige 15 ou mais indivíduos (p. 37).",
-    "B": "Correto: o agrupamento indígena tem 15 ou mais indivíduos indígenas em moradias contíguas, com vínculos familiares ou comunitários (p. 37).",
+    "A": "Menos de 15 é o oposto do critério: a apostila exige 15 ou mais indivíduos indígenas (p. 37).",
+    "B": "Correta: o agrupamento indígena tem 15 ou mais indivíduos indígenas em moradias contíguas, com vínculos familiares ou comunitários (p. 37).",
     "C": "Mais de 50 é o critério de outros tipos, como unidade prisional e convento, e não do agrupamento indígena (p. 37).",
-    "D": "Exatamente 50 não é o critério. O agrupamento indígena usa 15 ou mais, e o número 50 aparece em outros tipos (p. 37).",
-    "E": "1 ou mais não é o critério: o mínimo para agrupamento indígena é 15 (p. 37)."
+    "D": "Exatamente 50 não é critério do agrupamento indígena: o número 50 aparece em outros tipos de setor (p. 37).",
+    "E": "Terra indígena oficialmente delimitada não é critério do agrupamento: o que vale é o número de indivíduos (p. 37)."
    },
    "traps": {
     "A": "oposto",
@@ -334,76 +345,80 @@
     "D": "formula",
     "E": "conteudo"
    },
-   "src": "apostila p. 37"
+   "src": "apostila p. 37",
+   "dif": "média"
   },
   {
    "tag": "Acampamento",
-   "cmd": "Segundo a apostila, qual é o mínimo de habitantes residindo há mais de um ano no local para que uma instalação improvisada seja considerada acampamento?",
+   "cmd": "Em uma área rural, um grupo montou barracas e tendas, sem estrutura fixa. O recenseador contou 42 pessoas que vivem no local há mais de um ano e outras 9 que chegaram recentemente. Segundo a apostila, quantos habitantes residindo há mais de um ano são necessários para a instalação ser considerada acampamento?",
    "alts": [
-    "15 habitantes.",
-    "30 habitantes.",
-    "50 habitantes.",
-    "100 habitantes.",
-    "500 habitantes."
+    "Pelo menos 15 habitantes residindo no local há mais de um ano, critério dos agrupamentos indígenas e quilombolas.",
+    "Pelo menos 30 habitantes residindo no local há mais de um ano, com a instalação improvisada por barracas.",
+    "Pelo menos 40 habitantes residindo no local há mais de um ano, número que a apostila usa para alojamentos.",
+    "Pelo menos 50 habitantes residindo no local há mais de um ano, com a instalação improvisada por barracas ou tendas.",
+    "Pelo menos 60 habitantes residindo no local há mais de um ano, número mínimo informado na apostila para acampamentos."
    ],
-   "ans": "C",
+   "ans": "D",
    "ex": {
     "A": "15 é o critério dos agrupamentos indígenas e quilombolas, e não do acampamento (p. 37 e 38).",
-    "B": "30 não aparece como critério na apostila (p. 37).",
-    "C": "Correto: o acampamento deve ter no mínimo 50 habitantes residindo há mais de um ano no local (p. 37).",
-    "D": "100 não é o critério do acampamento. O número mínimo informado é 50 (p. 37).",
-    "E": "500 não aparece como critério na apostila (p. 37)."
+    "B": "30 não aparece como critério do acampamento na apostila (p. 37).",
+    "C": "40 não é critério do acampamento nem do alojamento na apostila. O mínimo informado é de 50 habitantes (p. 37).",
+    "D": "Correta: o acampamento deve ter no mínimo 50 habitantes residindo há mais de um ano no local (p. 37).",
+    "E": "60 não é o número da apostila. O critério do acampamento é de no mínimo 50 habitantes (p. 37)."
    },
    "traps": {
     "A": "conteudo",
     "B": "conteudo",
-    "D": "conteudo",
+    "C": "conteudo",
     "E": "conteudo"
    },
-   "src": "apostila p. 37"
+   "src": "apostila p. 37",
+   "dif": "média",
+   "ordem": true
   },
   {
    "tag": "Pertencimento étnico",
-   "cmd": "Durante a entrevista, um morador diz pertencer a duas comunidades tradicionais. Como o recenseador deve proceder?",
+   "cmd": "Durante uma entrevista em área de povos e comunidades tradicionais, o morador diz que se reconhece como pertencente a duas comunidades tradicionais diferentes. O recenseador acha a dupla declaração estranha e pensa em pedir um documento ou corrigir a resposta. Como o recenseador deve proceder, segundo a apostila?",
    "alts": [
-    "Registrar a identificação conforme a declaração do informante, sem questionamentos ou correções.",
-    "Registrar apenas uma das identidades, a que parecer mais formal.",
-    "Pedir documento que comprove a identidade antes de registrar qualquer pertencimento.",
-    "Corrigir a declaração, pois a pessoa só pode pertencer a uma comunidade tradicional.",
-    "Deixar o campo em branco, por se tratar de dupla identificação."
+    "Registrar a identificação conforme a declaração do informante, sem questionamentos, julgamentos ou tentativas de correção.",
+    "Registrar uma das identidades, a que parecer mais formal, para evitar confusão nos dados do setor.",
+    "Pedir documento que comprove a identidade antes de registrar qualquer pertencimento a comunidade tradicional.",
+    "Corrigir a declaração, pois cada pessoa pode pertencer a uma única comunidade tradicional, segundo a regra do setor.",
+    "Deixar o campo em branco, por se tratar de dupla identificação que não é prevista no registro do setor."
    ],
    "ans": "A",
    "ex": {
-    "A": "Correto: o pertencimento étnico é autodeclaratório, e a identificação segue a declaração do informante (p. 40).",
-    "B": "A apostila diz que uma pessoa pode se reconhecer em mais de uma comunidade. Escolher apenas uma distorce a declaração (p. 40).",
-    "C": "Pedir comprovação vai contra a regra de registrar sem questionamentos (p. 40).",
+    "A": "Correto: o pertencimento étnico é autodeclaratório, e a identificação segue a declaração do informante, sem questionamentos (p. 40).",
+    "B": "A apostila diz que uma pessoa pode se reconhecer em mais de uma comunidade. Escolher uma distorce a declaração (p. 40).",
+    "C": "Pedir comprovação contraria a regra de registrar a identificação sem questionamentos (p. 40).",
     "D": "A apostila diz o contrário: uma mesma pessoa pode pertencer a mais de uma comunidade tradicional (p. 40).",
-    "E": "Deixar em branco não é previsto. A identificação deve ser registrada com base na declaração (p. 40)."
+    "E": "Deixar em branco não é previsto. A identificação deve ser registrada com base na declaração do próprio informante (p. 40)."
    },
    "traps": {
     "B": "conteudo",
-    "C": "oposto",
+    "C": "conteudo",
     "D": "oposto",
     "E": "conteudo"
    },
-   "src": "apostila p. 40"
+   "src": "apostila p. 40",
+   "dif": "difícil"
   },
   {
    "tag": "Acesso aos setores de PCTs",
-   "cmd": "Segundo a apostila, como são definidas as condições de acesso e deslocamento nos setores de povos e comunidades tradicionais?",
+   "cmd": "Um recenseador vai trabalhar em um setor de povos e comunidades tradicionais. Ao chegar, o coordenador local explica que o planejamento do trabalho de campo depende de acordos prévios com a comunidade. Segundo a apostila, como são definidas as condições de acesso e de deslocamento nesses setores?",
    "alts": [
-    "Definidas unilateralmente pelo IBGE, que comunica as regras somente depois da coleta.",
-    "Definidas pelo recenseador no dia da visita, conforme sua conveniência.",
-    "Dispensadas, pois os setores de PCTs têm acesso livre.",
-    "Negociadas previamente com lideranças comunitárias, associações e órgãos parceiros do IBGE.",
-    "Definidas somente pela FUNAI, e só para terras indígenas."
+    "Definidas unilateralmente pelo IBGE, que comunica as regras aos recenseadores depois de encerrada a coleta.",
+    "Definidas pelo recenseador no dia da visita, conforme a sua conveniência e o tempo disponível para o trabalho.",
+    "Dispensadas, pois os setores de povos e comunidades tradicionais têm acesso livre a qualquer pessoa.",
+    "Negociadas previamente com as lideranças comunitárias, as associações e os órgãos que atuam em parceria com o IBGE.",
+    "Definidas pela FUNAI, e aplicadas nas terras indígenas, sem consulta às demais comunidades tradicionais."
    ],
    "ans": "D",
    "ex": {
     "A": "A apostila diz que as condições são previamente negociadas, e não definidas unilateralmente pelo IBGE (p. 41).",
     "B": "A conveniência do recenseador não é critério. As condições são negociadas antes da coleta (p. 41).",
-    "C": "A apostila diz que o acesso é negociado. Não há acesso livre (p. 41).",
-    "D": "Correto: as condições de acesso e deslocamento são negociadas previamente com lideranças comunitárias, associações e órgãos parceiros (p. 41).",
+    "C": "A apostila diz que o acesso é negociado, e não há acesso livre (p. 41).",
+    "D": "Correta: as condições de acesso e deslocamento são negociadas previamente com lideranças comunitárias, associações e órgãos parceiros (p. 41).",
     "E": "A FUNAI participa da indicação de guias em terras indígenas, mas não define sozinha as condições de acesso aos setores de PCTs (p. 42)."
    },
    "traps": {
@@ -412,23 +427,24 @@
     "C": "oposto",
     "E": "exagero"
    },
-   "src": "apostila p. 41 e 42"
+   "src": "apostila p. 41 e 42",
+   "dif": "difícil"
   },
   {
    "tag": "Terras indígenas",
-   "cmd": "Em terras indígenas, o recenseador precisa muitas vezes estar acompanhado de quem?",
+   "cmd": "Um recenseador vai realizar a coleta em uma terra indígena, onde a comunicação em português nem sempre é fácil dentro dos domicílios. Ele se pergunta quem deve acompanhá-lo, pois a apostila diz que a coleta nessas áreas exige apoio. Segundo a apostila, quem costuma acompanhar o recenseador nessas situações?",
    "alts": [
-    "De um policial militar, em todos os casos.",
-    "De um agente de saúde municipal, sempre.",
-    "De um guia institucional e/ou guia-intérprete.",
-    "De um agente de crédito do Pronaf.",
-    "Apenas do líder da comunidade, sem outra pessoa."
+    "Um policial militar, em todos os casos, para garantir a segurança da equipe durante a coleta.",
+    "Um agente de saúde municipal, de forma automática, para mediar a entrevista com as famílias da aldeia.",
+    "Um guia institucional e/ou guia-intérprete, muitas vezes necessário para a coleta nessas áreas.",
+    "Um agente de crédito do Pronaf, que apresenta a equipe e acompanha o recenseador em todo o trajeto.",
+    "Só o líder da comunidade, sem outra pessoa, pois ele conhece os moradores de cada domicílio."
    ],
    "ans": "C",
    "ex": {
     "A": "A apostila não fala em policial. O acompanhamento é feito por guia institucional ou guia-intérprete (p. 42).",
     "B": "A apostila não cita agente de saúde municipal como acompanhante (p. 42).",
-    "C": "Correto: a apostila diz que o recenseador precisa muitas vezes estar acompanhado de guia institucional e/ou guia-intérprete (p. 42).",
+    "C": "Correta: a apostila diz que o recenseador precisa muitas vezes estar acompanhado de guia institucional e/ou guia-intérprete (p. 42).",
     "D": "Agente de crédito não é citado como acompanhante. Essa relação não aparece no texto (p. 42).",
     "E": "A apostila não diz que a presença do líder basta. A indicação do guia é feita com apoio da FUNAI e da SESAI (p. 42)."
    },
@@ -438,85 +454,92 @@
     "D": "conteudo",
     "E": "exagero"
    },
-   "src": "apostila p. 42"
+   "src": "apostila p. 42",
+   "dif": "média"
   },
   {
    "tag": "Dados do Censo 2022",
-   "cmd": "De acordo com o Censo Demográfico 2022, que percentual dos indígenas residentes em terras indígenas fala português no domicílio?",
+   "cmd": "Um recenseador prepara a equipe para uma visita a uma terra indígena e quer informar a comunicação em português. Ele lê que, no Censo Demográfico 2022, uma parte dos indígenas que vivem em terras indígenas fala português dentro do domicílio. Qual percentual corresponde a esse dado, segundo a apostila?",
    "alts": [
-    "76,7%.",
-    "67,1%.",
-    "32,9%.",
-    "6,71%.",
-    "100%."
+    "6,71% dos indígenas residentes em terras indígenas falam português no domicílio, segundo o Censo 2022.",
+    "32,9% dos indígenas residentes em terras indígenas falam português no domicílio, segundo o Censo 2022.",
+    "51,3% dos indígenas residentes em terras indígenas falam português no domicílio, segundo o Censo 2022.",
+    "67,1% dos indígenas residentes em terras indígenas falam português no domicílio, segundo o Censo 2022.",
+    "76,7% dos indígenas residentes em terras indígenas falam português no domicílio, segundo o Censo 2022."
    ],
-   "ans": "B",
+   "ans": "D",
    "ex": {
-    "A": "76,7% não é o dado citado na apostila. O número correto é 67,1% (p. 42).",
-    "B": "Correto: a apostila informa que apenas 67,1% desses indígenas falam português no domicílio (p. 42).",
-    "C": "32,9% é o complemento de 67,1%, ou seja, a parcela que não fala português. Não é o dado pedido (p. 42).",
-    "D": "6,71% é erro de vírgula: o dado é 67,1% (p. 42).",
-    "E": "100% contraria a apostila, que diz apenas 67,1% (p. 42)."
+    "A": "6,71% é erro de vírgula: o dado da apostila é 67,1%, e não 6,71% (p. 42).",
+    "B": "32,9% é o complemento de 67,1%, ou seja, a parcela que não fala português no domicílio (p. 42).",
+    "C": "51,3% não aparece como dado do Censo 2022 na apostila. O número correto é 67,1% (p. 42).",
+    "D": "Correta: a apostila informa que apenas 67,1% desses indígenas falam português no domicílio (p. 42).",
+    "E": "76,7% não é o dado citado na apostila. O número correto é 67,1% (p. 42)."
    },
    "traps": {
-    "A": "conteudo",
-    "C": "formula",
-    "D": "unidade",
-    "E": "exagero"
+    "A": "unidade",
+    "B": "formula",
+    "C": "conteudo",
+    "E": "conteudo"
    },
-   "src": "apostila p. 42"
+   "src": "apostila p. 42",
+   "dif": "média",
+   "ordem": true
   },
   {
    "tag": "Área de Interesse Operacional",
-   "cmd": "Qual é a relação de uma Área de Interesse Operacional (AIO) de povo tradicional com o setor censitário?",
+   "cmd": "Sobre as Áreas de Interesse Operacional (AIO) de povos e comunidades tradicionais, analise três afirmativas. I. As AIOs são recortes independentes dos setores censitários, que indicam a presença efetiva ou potencial desses povos. II. Uma AIO pode ser menor que um setor censitário. III. Uma AIO pode cobrir até um município inteiro. Está correto o que se afirma em:",
    "alts": [
-    "Deve sempre coincidir com os limites de um único setor censitário.",
-    "Pode ser menor que um setor ou cobrir um município inteiro, pois não segue a setorização do IBGE.",
-    "É um subtipo de setor censitário, com o mesmo geocódigo.",
-    "Só existe em áreas urbanas de alta densidade de edificações.",
-    "Sempre é igual ao território de um distrito."
+    "somente I.",
+    "somente II.",
+    "I e II.",
+    "II e III.",
+    "I, II e III."
+   ],
+   "ans": "E",
+   "ex": {
+    "A": "Errado porque as afirmativas II e III também estão certas: a AIO pode ser menor que um setor e cobrir um município inteiro (p. 41).",
+    "B": "Errado porque as afirmativas I e III também estão certas: as AIOs são independentes dos setores e podem cobrir um município (p. 41).",
+    "C": "Errado porque a afirmativa III também está certa: a AIO pode cobrir até um município inteiro (p. 41).",
+    "D": "Errado porque a afirmativa I também está certa: as AIOs são recortes independentes dos setores censitários (p. 41).",
+    "E": "Correta: as três afirmativas estão certas, pois as AIOs não seguem a setorização do IBGE e podem ser menores ou maiores que um setor (p. 41)."
+   },
+   "traps": {
+    "A": "conteudo",
+    "B": "conteudo",
+    "C": "detalhe",
+    "D": "conteudo"
+   },
+   "src": "apostila p. 41",
+   "dif": "difícil",
+   "ordem": true
+  },
+  {
+   "tag": "Códigos de classificação",
+   "cmd": "Um recenseador lê o Descritivo de um setor e analisa três afirmativas sobre os códigos de classificação. I. O geocódigo é o código que indica se o setor é urbano ou rural. II. A situação classifica os setores entre urbanos e rurais, segundo suas formas de ocupação do espaço geográfico. III. O tipo do setor indica a presença usual de estabelecimentos agropecuários em áreas urbanas. Está correto o que se afirma em:",
+   "alts": [
+    "somente I.",
+    "somente II.",
+    "I e II.",
+    "II e III.",
+    "I, II e III."
    ],
    "ans": "B",
    "ex": {
-    "A": "A apostila diz que as AIOs não seguem a setorização do IBGE, então não coincidem obrigatoriamente com um setor (p. 41).",
-    "B": "Correto: as AIOs são recortes independentes dos setores, que podem ser menores ou maiores que um setor, até um município inteiro (p. 41).",
-    "C": "AIO não é um tipo de setor censitário. É um recorte independente, com outra função (p. 41).",
-    "D": "A AIO indica presença de povos e comunidades tradicionais, que não se limitam a áreas urbanas de alta densidade (p. 41).",
-    "E": "Não há essa regra. Como a AIO não segue a setorização, nem sempre coincide com um distrito (p. 41)."
+    "A": "Errado porque a afirmativa I é falsa: o geocódigo identifica o setor e não classifica urbano ou rural (p. 34).",
+    "B": "Correta: só a afirmativa II está certa. A situação é o código que classifica o setor entre urbano e rural (p. 35).",
+    "C": "Errado porque a afirmativa I é falsa, e o geocódigo não indica se o setor é urbano ou rural (p. 34).",
+    "D": "Errado porque a afirmativa III é falsa: o tipo está ligado a características do território, e não à presença usual de estabelecimentos urbanos (p. 35).",
+    "E": "Errado porque I e III são falsas: o geocódigo não classifica o setor, e o tipo não indica estabelecimentos agropecuários urbanos (p. 34 e 35)."
    },
    "traps": {
-    "A": "exagero",
+    "A": "conteudo",
     "C": "conteudo",
     "D": "conteudo",
     "E": "exagero"
    },
-   "src": "apostila p. 41"
-  },
-  {
-   "tag": "Códigos de classificação",
-   "cmd": "Os setores censitários são classificados por dois códigos. Qual deles indica a classificação entre setor urbano e rural?",
-   "alts": [
-    "Tipo.",
-    "Situação.",
-    "Geocódigo.",
-    "Categoria de PCT.",
-    "Massa d'água."
-   ],
-   "ans": "B",
-   "ex": {
-    "A": "Tipo está associado a características específicas do território e a restrições de acesso, e não à classificação entre urbano e rural (p. 35).",
-    "B": "Correto: a situação está associada à classificação dos setores entre urbanos e rurais, segundo a forma de ocupação do espaço (p. 35).",
-    "C": "O geocódigo identifica o setor de forma única. Ele não é um dos dois códigos de classificação (p. 34).",
-    "D": "Categoria de PCT é uma forma de organizar áreas de povos e comunidades tradicionais, e não um dos dois códigos dos setores (p. 40).",
-    "E": "Massa d’água é uma classificação possível do setor (grande porção de água que não é área de coleta), e não um dos dois códigos, situação e tipo (p. 35 e 36)."
-   },
-   "traps": {
-    "A": "conteudo",
-    "C": "detalhe",
-    "D": "conteudo",
-    "E": "conteudo"
-   },
-   "src": "apostila p. 35 e 36"
+   "src": "apostila p. 35 e 36",
+   "dif": "difícil",
+   "ordem": true
   }
  ]
 }

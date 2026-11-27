@@ -1,0 +1,31 @@
+Nenhum gabarito está errado nas três estações. Recalculei o enunciado e cada distrator de 77 questões: MT4 (13), MT4.extra (12), MT5 (14), MT5.extra (12), MT6 (15) e MT6.extra (11). Em todas, a alternativa indicada é a única correta. Os problemas abaixo são todos AJUSTE: explicações com conta errada, distratores fracos e alguns pontos de redação.
+
+**Explicação com conta errada (descreve uma conta que não dá o valor da alternativa)**
+- MT4 q13 | AJUSTE | A: "1.800 litros multiplica 18 m³ por 100 em vez de por 1.000: erro de unidade." E: "180.000 litros multiplica 18 m³ por 10.000 em vez de por 1.000: erro de unidade." (Hoje A diz "divide por 10" e E diz "multiplica por 10"; nenhuma das duas contas dá esses valores.)
+- MT4.extra q10 | AJUSTE | A: "4.800 litros multiplica 48 m³ por 100 em vez de por 1.000: erro de unidade."
+- MT4 q11 | AJUSTE | A: "600 m² usa 1 hectare = 1.000 m²: 0,6 ha × 1.000. Um hectare tem 10.000 m²." B: "1.200 m² usa 1 hectare = 1.000 m² e ainda esquece de tomar a metade." E: "60.000 m² usa 1 hectare = 100.000 m²: 0,6 × 100.000."
+- MT4.extra q5 | AJUSTE | C: "20 m² usa só a base maior, como se fosse um triângulo: 10 × 4 ÷ 2." (A explicação atual, "5 m de base", não corresponde a nenhuma conta natural.)
+- MT5.extra q3 | AJUSTE | Trocar a alternativa E "33.000 m" por "25.800 m", com a explicação: "25.800 m usa 1 km = 10.000 m: 2,5 × 10.000 + 800." A ordem crescente das alternativas continua valendo. (O valor atual, 33.000, não sai de nenhum erro plausível.)
+
+**Distratores que ninguém escolheria**
+- MT4 q6 | AJUSTE | Trocar E "12 m²" por "7,5 m²", com a explicação: "7,5 m² desconta uma faixa de 1 m em toda a altura da parede (1 × 2,5 = 2,5 m²), e não só a janela." Alternativas na nova ordem: 7,5 / 8,5 / 9 / 10 / 11,5. O gabarito passa a ser B.
+- MT4 q8 | AJUSTE | Trocar D "16 m³" e E "24 m³", hoje descritos como "dobro/triplo sem motivo". Alternativas novas, em ordem: 2 m³ / 3 m³ / 6 m³ / 8 m³ / 12 m³. O gabarito passa a ser C. Explicações novas:
+  - 2 m³: "toma um quarto em vez de três quartos: 8 ÷ 4."
+  - 3 m³: "usa só duas arestas: 2 × 2 × 0,75, como se o depósito fosse uma área."
+
+**Redação do enunciado e português**
+- MT6 q11 | AJUSTE | "54 recenseados novos" e "72 recenseados experientes" estão errados: recenseado é a pessoa entrevistada. Trocar por "54 recenseadores novos" e "72 recenseadores experientes".
+- MT6 q14 | AJUSTE | Concordância: "2,25 hora" → "2,25 horas", tanto no enunciado quanto nas explicações A a D.
+- MT5, cartão 1 e vf 1 | AJUSTE | Concordância com "se" apassivador:
+  - Cartão: "Somam-se todos os valores e divide-se a soma pelo número de valores."
+  - Vf: "Para calcular a média de n valores, somam-se todos e divide-se a soma por n."
+- MT4.extra q2 | AJUSTE | "Um quadrado de lote tem 7 m de lado" → "Um lote quadrado tem 7 m de lado."
+- MT5 q2 | AJUSTE | O trecho "considerando os quatro valores e não só os três primeiros" entrega o erro do distrator E. Enunciado novo: "Qual é a média de estabelecimentos por município nessa região?"
+
+Conferi também o html, o resumo, os cartões e os vf das três estações. Fora o item de concordância do MT5 listado acima, as contas e as afirmações estão certas.
+
+ESTAÇÕES COM ERRO: nenhuma.
+Sem problemas: nenhuma das três ficou limpa; todas têm só AJUSTE.
+NÃO CONFERI: o arquivo `conteudo/extra/MT6.extra.json` não existe, então não há questões extras do MT6 para revisar. Também não comparei com a versão anterior (`git show HEAD`), porque as contas puderam ser refeitas direto a partir do enunciado. Não editei nenhum arquivo.
+
+Se aplicar as trocas em MT4 q6 e q8, o gabarito dessas duas questões muda de letra (q6 vai para B, q8 vai para C), porque as alternativas ficam em ordem fixa.

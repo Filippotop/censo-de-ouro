@@ -1,0 +1,46 @@
+Revisei as questões reescritas de CT1 a CT4 (principal e extra), as explicações, o html, o resumo, os cartões e os V/F, comparando com `fontes/apostila-12-censo-completa.txt` nas p. 3–42. Nenhum gabarito está errado. Achei uma questão com duas respostas defensáveis (CT1 q3) e alguns ajustes.
+
+**ERRO**
+
+- **CT1 q3 (aquícola, tilápias):** a alternativa D ("…à produção vegetal e à criação de animais de qualquer espécie") também serve para peixe, porque tilápia é animal. Com isso, C e D ficam defensáveis.
+  - **Correção:** trocar D por "Relativo às atividades de cultivo de lavouras e de criação de gado em pastagens, sem relação com o meio aquático."
+  - **Nova explicação D:** "Descreve só lavoura e pecuária em terra; a criação de peixes em tanques é aquícola (p. 7)."
+
+**AJUSTE**
+
+- **CT1 q3, explicação B:** a expressão "definição de agropecuário em terra firme" não existe na apostila.
+  - **Novo texto:** "Inventa a exigência de 'terra firme sem contato com a água'; a apostila define agropecuário apenas como produção vegetal e criação de animais (p. 7)."
+- **CT1 q5, explicação D:** explica mal por que a II é falsa.
+  - **Novo texto:** "Inclui a II, falsa (o censo seguinte a 1990 foi em 1996, e não em 1995), e a III, falsa (1996 é do século XX; os do século XXI foram 2007 e 2017) (p. 8)."
+- **CT1 extra q1, explicação D:** a página citada está errada. A lista de endereços está na p. 21, não na p. 6.
+  - **Novo texto:** "…recurso de apoio à coleta (p. 21), e não a definição de pesquisa censitária (p. 6)."
+- **CT2 q4, explicação D:** a apostila não diz que alguém "define" o cronograma.
+  - **Novo texto:** "Correto: não é atribuição do recenseador. A apostila dá ao ACR 'monitorar a cobertura e cronograma' e ao ACS 'controlar o cronograma da coleta' (p. 16 e 17)."
+- **CT2 q7 (Lista de Endereços):** o enunciado não termina em pergunta.
+  - **Acrescentar ao fim:** "Segundo a apostila, o que ele deve fazer?"
+- **CT2 q11, alternativa D:** o próprio texto denuncia que está errada ("número que a apostila não menciona").
+  - **Novo texto:** "Cerca de 38 mil profissionais temporários, contratados em 2027 por meio de processos seletivos simplificados."
+- **CT3 q2, alternativa D:** a conta descrita está errada. Na escala 1:100.000, 2 cm já dão 2 km, e não a metade de 2 km.
+  - **Novo texto:** "Dois quilômetros, pois os 2 cm devem ser multiplicados por 100.000, como se a escala fosse 1:100.000." (A explicação atual já combina com esse texto.)
+- **CT3 q7 (4 cm):** o enunciado não termina em pergunta.
+  - **Acrescentar ao fim:** "Qual é essa distância?"
+- **CT3 q14, alternativas B e E:** as duas dizem praticamente a mesma coisa ("só a supervisão coleta").
+  - **Trocar E por:** "O acesso ao setor é feito por via aérea, e o recenseador deve aguardar transporte em helicóptero fornecido pela FUNAI."
+  - **Nova explicação E:** "A restrição citada é fluvial, e não aérea; a apostila não menciona FUNAI nesse item (p. 31)."
+- **CT3 extra q4 (linha seca):** o enunciado não termina em pergunta.
+  - **Acrescentar ao fim:** "Qual exemplo é esse?"
+- **CT3 extra, vf 2:** a frase "a distância é medida com régua de papel, e não com os dedos" é ambígua. Para a apostila, os dedos são "outra forma rápida", não a única.
+  - **Novo texto:** "A apostila não admite estimar distâncias medindo com os dedos sobre a escala gráfica." (v: false; why inalterado.)
+- **CT4 q3:** a tag "Rede do IBGE" está errada, porque o assunto é subdistritos.
+  - **Nova tag:** "Subdistritos".
+- **CT4 extra q3, alternativa C:** pode ser defendida. A apostila diz que a indicação do guia é feita "com apoio da FUNAI e da SESAI", o que dá a entender que quem indica é o IBGE.
+  - **Trocar C por:** "Ministério da Educação (MEC), que seleciona intérpretes entre professores das escolas indígenas."
+  - **Nova explicação C:** "O MEC não é citado; o apoio à indicação é da FUNAI e da SESAI (p. 42)."
+
+O html, o resumo, os cartões e os V/F das quatro estações, fora o vf 2 do extra de CT3, não têm problema.
+
+ESTAÇÕES COM ERRO: CT1 (q3)
+
+NÃO CONFERI: os arquivos `.dificil.`, por estar fora do escopo; o campo `traps`; a permutação feita pelo construtor; e a nomenclatura "Agente Operacional Regional" que o cartão 2 de CT2 atribui ao edital, porque não tenho o edital.
+
+Sem problemas: nenhuma estação ficou totalmente limpa. CT2, CT3 e CT4 só têm ajustes.

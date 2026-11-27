@@ -125,177 +125,189 @@
  "qs": [
   {
    "tag": "perímetro",
-   "cmd": "Um terreno retangular tem 40 m de frente e 25 m de fundo. Quantos metros de cerca são necessários para cercá-lo por completo, com uma volta de cerca?",
+   "cmd": "Um terreno retangular tem 40 m de frente e 25 m de fundo. A cerca dará uma volta completa, mas o portão de 3 m, na frente, não recebe arame. Quantos metros de arame são necessários para a cerca?",
    "alts": [
-    "65",
-    "1.000",
-    "130",
-    "260",
-    "105"
+    "124 m",
+    "127 m",
+    "130 m",
+    "133 m",
+    "136 m"
    ],
-   "ans": "C",
+   "ans": "B",
    "ex": {
-    "A": "65 é a soma de frente e fundo, ou seja, meio perímetro. Falta multiplicar por 2.",
-    "B": "1.000 é a área do terreno, 40 × 25. Perímetro é contorno, e não superfície.",
-    "C": "Correto: o perímetro é 2 × (40 + 25) = 2 × 65 = 130 m.",
-    "D": "260 é o dobro do perímetro. Ele surge de multiplicar por 2 duas vezes.",
-    "E": "105 soma apenas três lados. O retângulo tem quatro lados, e o cálculo ficou incompleto."
+    "A": "124 m desconta o portão duas vezes: 130 − 2 × 3 = 124. O portão é descontado uma vez só.",
+    "B": "Correta: o perímetro é 2 × (40 + 25) = 130 m; tirando o portão de 3 m, sobram 127 m de arame.",
+    "C": "130 m é o perímetro inteiro. Ignora o portão, e a questão pede o que sobra depois dele.",
+    "D": "133 m soma o portão em vez de descontá-lo: 130 + 3. A operação está invertida.",
+    "E": "136 m soma o portão duas vezes: 130 + 2 × 3. O portão não entra na conta duas vezes."
    },
    "traps": {
     "A": "formula",
-    "B": "conteudo",
+    "C": "detalhe",
     "D": "formula",
     "E": "formula"
    },
-   "src": ""
+   "src": "",
+   "dif": "difícil",
+   "ordem": true
   },
   {
    "tag": "conversão para hectares",
-   "cmd": "Um sítio retangular mede 200 m por 150 m. Qual é a sua área, em hectares?",
+   "cmd": "Um sítio retangular mede 480 m por 150 m. Metade da área é reservada para pasto e o restante fica para plantio. Quantos hectares são reservados para pasto, sabendo que 1 hectare tem 10.000 m²?",
    "alts": [
-    "3 hectares",
-    "30 hectares",
-    "0,3 hectare",
-    "350 m²",
-    "300 hectares"
+    "0,36 ha",
+    "1,8 ha",
+    "2,4 ha",
+    "3,6 ha",
+    "7,2 ha"
    ],
-   "ans": "A",
+   "ans": "D",
    "ex": {
-    "A": "Correto: 200 × 150 = 30.000 m². Como 1 ha = 10.000 m², 30.000 ÷ 10.000 = 3 ha.",
-    "B": "30 hectares resulta de dividir por 1.000. O fator de conversão está errado.",
-    "C": "0,3 hectare resulta de dividir por 100.000. O fator de conversão está errado.",
-    "D": "350 m² é a soma de 200 com 150. Área exige multiplicar as dimensões.",
-    "E": "300 hectares é o próprio valor em m², 30.000, dividido por 100. A unidade está errada."
+    "A": "0,36 ha vem de 36.000 m² divididos por 100.000. O fator de conversão está errado: 1 hectare são 10.000 m².",
+    "B": "1,8 ha é a área dividida por 4 (72.000 ÷ 4 = 18.000 m²), e não por 2.",
+    "C": "2,4 ha é a área dividida por 3 (72.000 ÷ 3 = 24.000 m²), como se a parte fosse um terço.",
+    "D": "Correta: 480 × 150 = 72.000 m²; metade é 36.000 m²; 36.000 ÷ 10.000 = 3,6 ha.",
+    "E": "7,2 ha é o sítio inteiro, sem tomar a metade reservada para pasto."
    },
    "traps": {
-    "B": "unidade",
-    "C": "unidade",
-    "D": "formula",
-    "E": "unidade"
+    "A": "unidade",
+    "B": "formula",
+    "C": "formula",
+    "E": "detalhe"
    },
-   "src": ""
+   "src": "",
+   "dif": "difícil",
+   "ordem": true
   },
   {
    "tag": "área do triângulo",
-   "cmd": "Um triângulo tem base de 10 m e altura de 8 m. Qual é a sua área, em m²?",
+   "cmd": "Um canteiro triangular tem base de 10 m e altura de 8 m. O adubo é aplicado duas vezes sobre toda a área, com 0,5 kg por m² em cada aplicação. Quantos quilos de adubo são usados no total?",
    "alts": [
-    "18",
-    "20",
-    "40",
-    "80",
-    "160"
+    "20 kg",
+    "32 kg",
+    "40 kg",
+    "60 kg",
+    "80 kg"
    ],
    "ans": "C",
    "ex": {
-    "A": "18 é a soma de base e altura. Área de triângulo exige multiplicar e dividir por 2.",
-    "B": "20 divide base e altura pela metade, (10 ÷ 2) × (8 ÷ 2) = 20: divide o produto por 4 em vez de por 2.",
-    "C": "Correto: (10 × 8) ÷ 2 = 80 ÷ 2 = 40 m².",
-    "D": "80 é o produto base × altura sem dividir por 2. Esquecer a divisão dobra a área.",
-    "E": "160 é o dobro do produto, 10 × 8 × 2. A conta multiplicou por 2 em vez de dividir."
+    "A": "20 kg vale para uma aplicação só. Esquece a segunda aplicação, que o enunciado pede.",
+    "B": "32 kg usa 8 m como base e 8 m como altura: 8 × 8 ÷ 2 = 32 m², e não 40 m².",
+    "C": "Correta: área = 10 × 8 ÷ 2 = 40 m²; cada aplicação usa 40 × 0,5 = 20 kg; duas aplicações dão 40 kg.",
+    "D": "60 kg conta três aplicações em vez de duas.",
+    "E": "80 kg usa a área do retângulo, 10 × 8 = 80 m², e não a do triângulo, que tem metade dessa área."
    },
    "traps": {
-    "A": "formula",
+    "A": "detalhe",
     "B": "formula",
     "D": "formula",
     "E": "formula"
    },
-   "src": ""
+   "src": "",
+   "dif": "difícil",
+   "ordem": true
   },
   {
    "tag": "área do círculo",
-   "cmd": "Um tanque circular tem raio de 10 m. Considere π = 3. Qual é a área da superfície circular do tanque, em m²?",
+   "cmd": "Um tanque circular, usado para armazenar água da chuva, tem 20 m de diâmetro. Considere π = 3. Qual é a área da superfície circular do fundo do tanque, em metros quadrados?",
    "alts": [
-    "30",
-    "60",
-    "100",
-    "300",
-    "600"
+    "30 m²",
+    "60 m²",
+    "300 m²",
+    "600 m²",
+    "1.200 m²"
    ],
-   "ans": "D",
+   "ans": "C",
    "ex": {
-    "A": "30 é π × raio, sem elevar o raio ao quadrado. A fórmula da área exige raio².",
-    "B": "60 é o comprimento da circunferência, 2 × π × raio. Ele mede contorno, não superfície.",
-    "C": "100 é apenas raio², sem multiplicar por π. A conta esqueceu o π.",
-    "D": "Correto: 3 × 10² = 3 × 100 = 300 m².",
-    "E": "600 é 2 × π × raio², dobrando a área. A fórmula está errada."
+    "A": "30 m² é π × raio, sem elevar o raio ao quadrado.",
+    "B": "60 m² é o comprimento da circunferência, 2 × π × raio. Ele mede o contorno, e não a superfície.",
+    "C": "Correta: raio = 20 ÷ 2 = 10 m; área = π × raio² = 3 × 100 = 300 m².",
+    "D": "600 m² dobra a área: usa 2 × π × raio², a fórmula com o dobro.",
+    "E": "1.200 m² usa o diâmetro, 20 m, no lugar do raio: 3 × 20² = 1.200."
    },
    "traps": {
     "A": "formula",
     "B": "conteudo",
-    "C": "formula",
-    "E": "formula"
-   },
-   "src": ""
-  },
-  {
-   "tag": "volume de caixa-d'água",
-   "cmd": "Uma caixa-d'água tem 2 m de comprimento, 1,5 m de largura e 1 m de altura. Quantos litros ela comporta?",
-   "alts": [
-    "3.000 litros",
-    "300 litros",
-    "30.000 litros",
-    "3 litros",
-    "30 litros"
-   ],
-   "ans": "A",
-   "ex": {
-    "A": "Correto: 2 × 1,5 × 1 = 3 m³, e 1 m³ = 1.000 litros. Logo, 3.000 litros.",
-    "B": "300 litros usa 1 m³ = 100 litros (3 × 100). O correto é 1.000 litros.",
-    "C": "30.000 litros resulta de multiplicar o volume por 10.000. Erro na conversão.",
-    "D": "3 litros é o valor em m³ sem converter. Erro de unidade.",
-    "E": "30 litros é o volume em m³ multiplicado por 10, sem a conversão correta."
-   },
-   "traps": {
-    "B": "unidade",
-    "C": "unidade",
-    "D": "unidade",
-    "E": "unidade"
-   },
-   "src": ""
-  },
-  {
-   "tag": "área de parede",
-   "cmd": "Uma parede retangular tem 4 m de comprimento e 2,5 m de altura. Qual é a área dessa parede, em m²?",
-   "alts": [
-    "6,5 m²",
-    "10 m²",
-    "13 m²",
-    "20 m²",
-    "5 m²"
-   ],
-   "ans": "B",
-   "ex": {
-    "A": "6,5 m² é a soma de 4 com 2,5. Área exige multiplicação.",
-    "B": "Correto: 4 × 2,5 = 10 m².",
-    "C": "13 m² é o dobro da soma das dimensões. Ele mede o perímetro, e não a área.",
-    "D": "20 m² dobra a área de forma indevida. A conta multiplicou por 2 sem motivo.",
-    "E": "5 m² usa apenas a altura dobrada, 2 × 2,5. A conta esquece o comprimento."
-   },
-   "traps": {
-    "A": "formula",
-    "C": "conteudo",
     "D": "formula",
     "E": "formula"
    },
-   "src": ""
+   "src": "",
+   "dif": "difícil",
+   "ordem": true
+  },
+  {
+   "tag": "volume de caixa-d'água",
+   "cmd": "Uma caixa-d'água tem 2 m de comprimento, 1,5 m de largura e 1 m de altura, e está cheia até 80% da altura. Considere que 1 m³ equivale a 1.000 litros. Quantos litros de água ela contém?",
+   "alts": [
+    "240 litros",
+    "2.400 litros",
+    "3.000 litros",
+    "3.600 litros",
+    "30.000 litros"
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "240 litros é erro de unidade: 2,4 m³ valem 2.400 litros, e não 240.",
+    "B": "Correta: volume = 2 × 1,5 × 1 = 3 m³; 80% de 3 m³ = 2,4 m³ = 2.400 litros.",
+    "C": "3.000 litros é a capacidade total, 3 m³. Ignora que a caixa está cheia só até 80%.",
+    "D": "3.600 litros usa 120% de 3 m³: soma 20% em vez de tirar 20%.",
+    "E": "30.000 litros multiplica por 10.000 em vez de por 1.000: erro de unidade."
+   },
+   "traps": {
+    "A": "unidade",
+    "C": "detalhe",
+    "D": "formula",
+    "E": "unidade"
+   },
+   "src": "",
+   "dif": "difícil",
+   "ordem": true
+  },
+  {
+   "tag": "área de parede",
+   "cmd": "Uma parede retangular tem 4 m de comprimento e 2,5 m de altura. Nela há uma janela de 1 m de largura por 1,5 m de altura, que não será pintada. Qual é a área da parede que será pintada, em m²?",
+   "alts": [
+    "7,5 m²",
+    "8,5 m²",
+    "9 m²",
+    "10 m²",
+    "11,5 m²"
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "7,5 m² desconta uma faixa de 1 m em toda a altura da parede (1 × 2,5 = 2,5 m²), e não só a janela.",
+    "B": "Correta: parede = 4 × 2,5 = 10 m²; janela = 1 × 1,5 = 1,5 m²; pintada = 10 − 1,5 = 8,5 m².",
+    "C": "9 m² desconta só a largura da janela (1 m) da parede, e não a área dela.",
+    "D": "10 m² é a parede inteira. Não desconta a janela, que não é pintada.",
+    "E": "11,5 m² soma a janela à parede, em vez de subtraí-la."
+   },
+   "traps": {
+    "A": "formula",
+    "C": "detalhe",
+    "D": "detalhe",
+    "E": "oposto"
+   },
+   "src": "",
+   "dif": "média",
+   "ordem": true
   },
   {
    "tag": "fórmulas",
-   "cmd": "Qual das afirmações sobre fórmulas NÃO está correta?",
+   "cmd": "Em um levantamento de campo, o recenseador confere fórmulas antes de calcular áreas e volumes de lotes, caixas e reservatórios. Qual das afirmações abaixo NÃO está correta?",
    "alts": [
-    "A área do quadrado é lado × lado.",
-    "A área do retângulo é base × altura.",
-    "A área do triângulo é (base × altura) ÷ 2.",
-    "O volume do cubo é aresta × aresta.",
-    "O perímetro do quadrado é 4 × lado."
+    "A área do quadrado é o lado multiplicado por ele mesmo, pois todos os lados têm a mesma medida.",
+    "A área do retângulo é base × altura, desde que as duas medidas estejam na mesma unidade.",
+    "A área do triângulo é base × altura dividido por 2, usando a altura relativa à base escolhida.",
+    "O volume do cubo é aresta × aresta, porque o cubo tem três dimensões iguais.",
+    "O perímetro do quadrado é 4 × lado, pois o contorno tem quatro lados de mesma medida."
    ],
    "ans": "D",
    "ex": {
-    "A": "Essa fórmula está correta. Por isso não é a afirmação incorreta que a pergunta pede.",
-    "B": "Essa fórmula está correta. Por isso não é a afirmação incorreta que a pergunta pede.",
-    "C": "Essa fórmula está correta. Por isso não é a afirmação incorreta que a pergunta pede.",
-    "D": "Correta: a afirmação está errada. O volume do cubo é aresta × aresta × aresta, ou aresta³.",
-    "E": "Essa fórmula está correta. Por isso não é a afirmação incorreta que a pergunta pede."
+    "A": "Está correta: lado × lado é a área do quadrado. Por isso não serve como resposta.",
+    "B": "Está correta: base × altura é a área do retângulo, desde que as unidades sejam iguais. Não é a resposta.",
+    "C": "Está correta: a metade do produto base × altura vale para o triângulo. Não é a resposta.",
+    "D": "Está errada: o volume do cubo é aresta × aresta × aresta. Aresta × aresta dá só a área de uma face.",
+    "E": "Está correta: o contorno do quadrado tem quatro lados iguais. Não é a resposta."
    },
    "traps": {
     "A": "detalhe",
@@ -303,163 +315,176 @@
     "C": "detalhe",
     "E": "detalhe"
    },
-   "src": ""
+   "src": "",
+   "dif": "média"
   },
   {
    "tag": "volume do cubo",
-   "cmd": "Um cubo tem aresta de 2 cm. Qual é o seu volume?",
+   "cmd": "Um depósito cúbico tem 2 m de aresta e fica cheio de grãos até três quartos da sua altura. O depósito é fechado e tem o mesmo tamanho em todas as arestas. Quantos metros cúbicos de grãos ele guarda?",
    "alts": [
-    "4 cm³",
-    "6 cm³",
-    "8 cm³",
-    "12 cm³",
-    "16 cm³"
+    "2 m³",
+    "3 m³",
+    "6 m³",
+    "8 m³",
+    "12 m³"
    ],
    "ans": "C",
    "ex": {
-    "A": "4 é a área de uma face, 2 × 2 = 4 cm². O volume usa as três arestas: 2 × 2 × 2 = 8 cm³.",
-    "B": "6 cm³ soma as três arestas, 2 + 2 + 2, em vez de multiplicá-las. O volume é 2 × 2 × 2 = 8 cm³.",
-    "C": "Correto: 2 × 2 × 2 = 8 cm³.",
-    "D": "12 cm³ é o número de arestas do cubo, que não tem relação com o volume.",
-    "E": "16 cm³ vem de 2 elevado a 4. A conta usou um expoente errado."
-   },
-   "traps": {
-    "A": "conteudo",
-    "B": "formula",
-    "D": "conteudo",
-    "E": "formula"
-   },
-   "src": ""
-  },
-  {
-   "tag": "figura composta",
-   "cmd": "Um terreno é formado por um retângulo de 20 m por 30 m, mais um quadrado de 10 m de lado, ao lado do retângulo. Qual é a área total do terreno?",
-   "alts": [
-    "600 m²",
-    "700 m²",
-    "500 m²",
-    "800 m²",
-    "1.000 m²"
-   ],
-   "ans": "B",
-   "ex": {
-    "A": "600 m² é só o retângulo. A parte quadrada, de 100 m², ficou de fora.",
-    "B": "Correto: 20 × 30 = 600 m² e 10 × 10 = 100 m²; 600 + 100 = 700 m².",
-    "C": "500 m² subtrai 100 do retângulo. A parte quadrada deve ser somada.",
-    "D": "800 m² conta o quadrado duas vezes: 600 + 100 + 100.",
-    "E": "1.000 m² usa um quadrado de 20 m de lado (600 + 20 × 20 = 1.000), mas o lado dele é 10 m."
-   },
-   "traps": {
-    "A": "detalhe",
-    "C": "formula",
-    "D": "formula",
-    "E": "conteudo"
-   },
-   "src": ""
-  },
-  {
-   "tag": "cerca de terreno",
-   "cmd": "Um terreno quadrado tem 50 m de lado. Quantos metros de cerca são necessários para cercá-lo com uma volta completa?",
-   "alts": [
-    "100 m",
-    "150 m",
-    "200 m",
-    "2.500 m²",
-    "250 m"
-   ],
-   "ans": "C",
-   "ex": {
-    "A": "100 m é só o dobro de um lado. Quadrado tem quatro lados.",
-    "B": "150 m soma apenas três lados. O quadrado tem quatro.",
-    "C": "Correto: perímetro = 4 × 50 = 200 m.",
-    "D": "2.500 m² é a área do terreno, 50 × 50. A pergunta pede comprimento de cerca.",
-    "E": "250 m soma cinco lados, o que não corresponde à forma do terreno."
+    "A": "2 m³ toma um quarto em vez de três quartos: 8 ÷ 4.",
+    "B": "3 m³ usa só duas arestas: 2 × 2 × 0,75, como se o depósito fosse uma área.",
+    "C": "Correta: volume do cubo = 2 × 2 × 2 = 8 m³; três quartos de 8 m³ dão 6 m³.",
+    "D": "8 m³ é o volume total do depósito. Não considera que ele está cheio só até três quartos.",
+    "E": "12 m³ multiplica o volume por 1,5, em vez de por 0,75: troca a fração pelo número errado."
    },
    "traps": {
     "A": "formula",
     "B": "formula",
-    "D": "conteudo",
+    "D": "detalhe",
     "E": "formula"
    },
-   "src": ""
+   "src": "",
+   "dif": "difícil",
+   "ordem": true
+  },
+  {
+   "tag": "figura composta",
+   "cmd": "Um terreno é formado por um retângulo de 20 m por 30 m e um quadrado de 10 m de lado, colados um ao outro. Um quarto da área total será plantado com milho. Quantos metros quadrados serão plantados?",
+   "alts": [
+    "175 m²",
+    "225 m²",
+    "350 m²",
+    "700 m²",
+    "900 m²"
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correta: retângulo 20 × 30 = 600 m²; quadrado 10 × 10 = 100 m²; total 700 m²; um quarto é 175 m².",
+    "B": "225 m² usa 900 m² como total, com o quadrado calculado como 10 × 30. Um quarto de 900 dá 225.",
+    "C": "350 m² toma a metade do total, e não um quarto.",
+    "D": "700 m² é a área total do terreno; a pergunta pede só a parte que será plantada.",
+    "E": "900 m² é a soma com o quadrado calculado como 10 × 30 = 300, sem tomar a quarta parte."
+   },
+   "traps": {
+    "B": "formula",
+    "C": "formula",
+    "D": "detalhe",
+    "E": "formula"
+   },
+   "src": "",
+   "dif": "difícil",
+   "ordem": true
+  },
+  {
+   "tag": "cerca de terreno",
+   "cmd": "Um terreno quadrado tem 50 m de lado. A cerca terá quatro fios de arame, e cada fio dá uma volta completa no terreno. Quantos metros de arame serão usados no total?",
+   "alts": [
+    "200 m",
+    "400 m",
+    "600 m",
+    "800 m",
+    "2.500 m"
+   ],
+   "ans": "D",
+   "ex": {
+    "A": "200 m é a medida de uma volta só. Com quatro fios, são quatro voltas.",
+    "B": "400 m conta dois fios, e não os quatro do enunciado.",
+    "C": "600 m conta três fios; falta um.",
+    "D": "Correta: perímetro = 4 × 50 = 200 m; quatro fios dão 4 × 200 = 800 m.",
+    "E": "2.500 m² é a área do terreno (50 × 50). É medida de superfície, e o arame é medido em metros."
+   },
+   "traps": {
+    "A": "formula",
+    "B": "formula",
+    "C": "formula",
+    "E": "unidade"
+   },
+   "src": "",
+   "dif": "média",
+   "ordem": true
   },
   {
    "tag": "conversão de área",
-   "cmd": "Um sítio tem 1,2 hectare de área. Quantos metros quadrados ele tem?",
+   "cmd": "Um sítio tem 1,2 hectare de área. Metade dessa área é mata preservada, e a outra metade é usada para plantio. Quantos metros quadrados são usados para plantio? Considere 1 hectare igual a 10.000 m².",
    "alts": [
-    "120 m²",
+    "600 m²",
     "1.200 m²",
+    "6.000 m²",
     "12.000 m²",
-    "120.000 m²",
-    "1.200.000 m²"
+    "60.000 m²"
    ],
    "ans": "C",
    "ex": {
-    "A": "120 m² multiplica por 100 em vez de por 10.000. Erro de fator.",
-    "B": "1.200 m² multiplica por 1.000; o fator do hectare é 10.000.",
-    "C": "Correto: 1,2 × 10.000 = 12.000 m².",
-    "D": "120.000 m² multiplica por 100.000. O fator de conversão está errado.",
-    "E": "1.200.000 m² equivale a 1,2 km². Confunde hectare com quilômetro quadrado."
+    "A": "600 m² usa 1 hectare = 1.000 m²: 0,6 ha × 1.000. Um hectare tem 10.000 m².",
+    "B": "1.200 m² usa 1 hectare = 1.000 m² e ainda esquece de tomar a metade.",
+    "C": "Correta: 1,2 ha = 12.000 m²; metade é 6.000 m².",
+    "D": "12.000 m² é a área toda, 1,2 ha. Esquece a metade que é preservada.",
+    "E": "60.000 m² usa 1 hectare = 100.000 m²: 0,6 × 100.000."
    },
    "traps": {
     "A": "unidade",
     "B": "unidade",
-    "D": "unidade",
-    "E": "conteudo"
+    "D": "detalhe",
+    "E": "unidade"
    },
-   "src": ""
+   "src": "",
+   "dif": "média",
+   "ordem": true
   },
   {
    "tag": "leitura de tabela",
-   "cmd": "Uma tabela de lotes informa: Lote 1, 30 m × 20 m; Lote 2, 25 m × 25 m; Lote 3, 40 m × 10 m. Qual lote tem a maior área?",
+   "cmd": "Uma tabela de lotes informa: Lote 1, 30 m × 20 m; Lote 2, 25 m × 25 m; Lote 3, 40 m × 10 m. Qual é a diferença, em metros quadrados, entre a área do maior lote e a área do menor lote?",
    "alts": [
-    "Lote 1, com 600 m².",
-    "Lote 2, com 625 m².",
-    "Lote 3, com 400 m².",
-    "Lote 3, porque tem o maior lado, com 40 m.",
-    "Lote 1 e Lote 2, com áreas iguais."
+    "200 m²",
+    "225 m²",
+    "400 m²",
+    "600 m²",
+    "1.025 m²"
    ],
    "ans": "B",
    "ex": {
-    "A": "O Lote 1 tem 600 m², mas o Lote 2 tem mais. Esse dado é verdadeiro, mas não responde à pergunta.",
-    "B": "Correto: Lote 1 = 30 × 20 = 600 m²; Lote 2 = 25 × 25 = 625 m²; Lote 3 = 40 × 10 = 400 m². O maior é o Lote 2.",
-    "C": "O Lote 3 tem 400 m², o menor valor da tabela. O dado é verdadeiro, mas não responde à pergunta.",
-    "D": "O maior lado não define a área. O Lote 3 tem a menor área, 400 m².",
-    "E": "As áreas dos Lotes 1 e 2 são 600 m² e 625 m², diferentes, e não iguais."
-   },
-   "traps": {
-    "A": "detalhe",
-    "C": "detalhe",
-    "D": "conteudo",
-    "E": "oposto"
-   },
-   "src": ""
-  },
-  {
-   "tag": "volume em litros",
-   "cmd": "Um reservatório em forma de cubo tem 3 m de aresta. Quantos litros ele comporta?",
-   "alts": [
-    "9.000 litros",
-    "27 litros",
-    "2.700 litros",
-    "27.000 litros",
-    "270.000 litros"
-   ],
-   "ans": "D",
-   "ex": {
-    "A": "9.000 litros vem de 3 × 3 × 1.000, usando só duas arestas. O volume exige três.",
-    "B": "27 litros é o volume em m³ sem converter. Erro de unidade.",
-    "C": "2.700 litros resulta de converter com fator 100 em vez de 1.000. Erro de unidade.",
-    "D": "Correto: 3 × 3 × 3 = 27 m³, e 27 × 1.000 = 27.000 litros.",
-    "E": "270.000 litros multiplica por 10.000 em vez de 1.000. Erro de conversão."
+    "A": "200 m² é a diferença entre o lote 1 (600 m²) e o lote 3 (400 m²). O lote 1 não é o maior, então o par está errado.",
+    "B": "Correta: lote 1 = 600 m²; lote 2 = 625 m²; lote 3 = 400 m². Maior: 625; menor: 400; 625 − 400 = 225 m².",
+    "C": "400 m² é a área do menor lote. A pergunta pede a diferença, e não a área dele.",
+    "D": "600 m² é a área do lote 1, que não é nem o maior nem o menor.",
+    "E": "1.025 m² soma as áreas do maior e do menor lote, em vez de subtraí-las."
    },
    "traps": {
     "A": "formula",
-    "B": "unidade",
-    "C": "unidade",
+    "C": "detalhe",
+    "D": "detalhe",
+    "E": "formula"
+   },
+   "src": "",
+   "dif": "difícil",
+   "ordem": true
+  },
+  {
+   "tag": "volume em litros",
+   "cmd": "Um reservatório cúbico tem 3 m de aresta e está cheio de água até dois terços da sua altura. Considere 1 m³ igual a 1.000 litros. Quantos litros de água ele contém?",
+   "alts": [
+    "1.800 litros",
+    "9.000 litros",
+    "18.000 litros",
+    "27.000 litros",
+    "180.000 litros"
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "1.800 litros multiplica 18 m³ por 100 em vez de por 1.000: erro de unidade.",
+    "B": "9.000 litros usa um terço da altura em vez de dois terços: a fração está invertida.",
+    "C": "Correta: volume = 3 × 3 × 3 = 27 m³; dois terços de 27 m³ = 18 m³; 18 × 1.000 = 18.000 litros.",
+    "D": "27.000 litros é o reservatório inteiro, 27 m³. Não considera que está cheio só até dois terços.",
+    "E": "180.000 litros multiplica 18 m³ por 10.000 em vez de por 1.000: erro de unidade."
+   },
+   "traps": {
+    "A": "unidade",
+    "B": "formula",
+    "D": "detalhe",
     "E": "unidade"
    },
-   "src": ""
+   "src": "",
+   "dif": "difícil",
+   "ordem": true
   }
  ]
 }

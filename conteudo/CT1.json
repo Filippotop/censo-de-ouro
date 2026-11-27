@@ -130,180 +130,190 @@
  "qs": [
   {
    "tag": "Histórico do IBGE",
-   "cmd": "Em que ano o IBGE iniciou suas atividades, segundo a apostila?",
+   "dif": "difícil",
+   "cmd": "Ao estudar a história do IBGE, uma aluna percebe que a instituição e o primeiro Censo Agropecuário do País têm datas diferentes. Ela quer saber quando cada um começou e o que a instituição passou a fazer depois de fundada. Segundo a apostila, qual afirmação está correta?",
    "alts": [
-    "1920",
-    "1936",
-    "1940",
-    "1975",
-    "1996"
+    "O IBGE foi fundado em 1920, mesmo ano do primeiro Censo Agropecuário, que por isso ficou sob sua responsabilidade desde o início.",
+    "O primeiro Censo Agropecuário ocorreu em 1920, e o IBGE, fundado em 1936, passou a ser o responsável pela realização dos censos do País.",
+    "O primeiro Censo Agropecuário ocorreu em 1936, ano em que o IBGE foi fundado e começou a realizar os censos do País.",
+    "Desde a fundação do IBGE, em 1936, os censos agropecuários passaram a ser feitos a cada cinco anos, sem nenhuma interrupção na série.",
+    "O IBGE foi fundado em 1996, ano em que se realizou o primeiro Censo Agropecuário do País, depois da pausa ocorrida em 1990."
    ],
    "ans": "B",
    "ex": {
-    "A": "1920 é o ano do primeiro Censo Agropecuário, não da criação do Instituto. Confundir os dois marcos é o erro.",
-    "B": "Correto: o IBGE começou suas atividades em 1936 e se consolidou como principal provedor de dados do País (p. 4 e 8).",
-    "C": "1940 é o início da fase em que os censos passaram a ser feitos a cada dez anos, não o ano de criação do IBGE.",
-    "D": "1975 é o primeiro ano de um censo a cada cinco anos, depois da fase decenal. Não é o ano de criação do IBGE.",
-    "E": "1996 é o ano em que o censo agropecuário foi realizado depois da falha de 1990. Não tem relação com a criação do IBGE."
+    "A": "Troca as datas: o IBGE nasceu em 1936, e não em 1920, ano do primeiro censo agropecuário (p. 4 e 8).",
+    "B": "Correto: o primeiro censo agropecuário foi em 1920, e a fundação do IBGE, em 1936, marcou sua responsabilidade pelos censos (p. 8).",
+    "C": "Mistura as datas: 1936 é o ano de fundação do IBGE, e não o do primeiro censo agropecuário, que foi em 1920 (p. 8).",
+    "D": "Confunde a periodicidade: a série teve intervalos, e em 1990 o censo não foi executado (p. 8).",
+    "E": "Erra o ano de fundação: o IBGE começou em 1936. Em 1996 foi realizado o censo que seguiu a falha de 1990, e não o primeiro do País (p. 4 e 8)."
    },
    "traps": {
     "A": "conteudo",
-    "C": "detalhe",
-    "D": "detalhe",
+    "C": "conteudo",
+    "D": "exagero",
     "E": "conteudo"
    },
    "src": "apostila p. 4 e p. 8"
   },
   {
    "tag": "Estabelecimento agropecuário",
-   "cmd": "Segundo a apostila, qual afirmação sobre o estabelecimento agropecuário está INCORRETA?",
+   "dif": "difícil",
+   "ordem": true,
+   "cmd": "Um recenseador vai visitar três unidades e precisa decidir o que pode ser investigado pelo censo. Ele analisa três afirmações sobre o estabelecimento agropecuário. I. A unidade precisa ter forma jurídica de empresa para ser considerada estabelecimento. II. Uma unidade pode ser estabelecimento mesmo estando na área urbana. III. A unidade precisa ter pelo menos um hectare para ser considerada estabelecimento. Segundo a apostila, quais afirmações estão corretas?",
    "alts": [
-    "Tem como objetivo a produção, para venda ou para subsistência.",
-    "Independe de seu tamanho.",
-    "Pode estar na área rural ou urbana.",
-    "Só é considerado estabelecimento se tiver forma jurídica de empresa.",
-    "Abrange unidades dedicadas, total ou parcialmente, a atividades agropecuárias, florestais e aquícolas."
+    "Apenas I.",
+    "Apenas II.",
+    "I e II.",
+    "II e III.",
+    "I, II e III."
    ],
-   "ans": "D",
+   "ans": "B",
    "ex": {
-    "A": "Essa afirmação está correta: a finalidade é a produção, para venda ou para subsistência do produtor e de sua família (p. 6).",
-    "B": "Essa afirmação está correta: a apostila diz que o estabelecimento independe de seu tamanho (p. 6).",
-    "C": "Essa afirmação está correta: a apostila diz que o estabelecimento pode estar na área rural ou urbana (p. 6).",
-    "D": "Esta é a afirmação incorreta. A apostila diz que a forma jurídica não importa para o conceito de estabelecimento (p. 6).",
-    "E": "Essa afirmação está correta: é a definição de estabelecimento agropecuário dada pela apostila (p. 6)."
+    "A": "Inclui só a I, que é falsa: a forma jurídica não é exigida, e a II, verdadeira, fica de fora (p. 6).",
+    "B": "Correto: só a II está certa. A localização não importa, e a apostila diz que o estabelecimento independe de estar na área rural ou urbana (p. 6).",
+    "C": "Inclui a I, que é falsa: a forma jurídica não é exigida, pois o estabelecimento independe de sua forma jurídica (p. 6).",
+    "D": "Inclui a III, que é falsa: o tamanho não importa, e não existe área mínima para o estabelecimento (p. 6).",
+    "E": "Inclui a I e a III, ambas falsas, porque forma jurídica e tamanho mínimo não são exigências do censo (p. 6)."
    },
    "traps": {
-    "A": "detalhe",
-    "B": "detalhe",
-    "C": "detalhe",
-    "E": "detalhe"
+    "A": "oposto",
+    "C": "oposto",
+    "D": "exagero",
+    "E": "conteudo"
    },
    "src": "apostila p. 6"
   },
   {
    "tag": "Termos do censo",
-   "cmd": "Qual é a definição de aquícola segundo a apostila?",
+   "dif": "média",
+   "cmd": "Uma produtora cria tilápias em tanques de uma represa e cultiva eucaliptos em outra parte da propriedade. Ao preencher o questionário do censo, ela quer entender como classificar a criação de peixes em tanques e represas. Segundo a apostila, qual definição se aplica à criação de tilápias?",
    "alts": [
-    "Relativo ao cultivo e manejo de florestas e matas, nativas ou plantadas.",
-    "Relativo à criação de animais em terra firme, sem qualquer contato com o meio aquático.",
+    "Relativo ao cultivo e manejo de florestas e matas, nativas ou plantadas, bem como o extrativismo florestal.",
+    "Relativo à produção vegetal e à criação de animais em terra firme, sem qualquer contato com o meio aquático.",
     "Relativo à criação e à multiplicação de plantas e animais cujo ciclo de vida, em condições naturais, se dá total ou parcialmente em meio aquático.",
-    "Relativo à produção vegetal e à criação de animais.",
-    "Relativo ao extrativismo florestal de matas nativas."
+    "Relativo às atividades de cultivo de lavouras e de criação de gado em pastagens, sem relação com o meio aquático.",
+    "Relativo ao extrativismo de recursos naturais em matas nativas, sem qualquer criação ou multiplicação de animais em ambiente aquático."
    ],
    "ans": "C",
    "ex": {
-    "A": "Essa é a definição de florestal, não de aquícola. O erro é trocar os termos.",
-    "B": "Esse texto diz o contrário do conceito de aquícola, que depende do meio aquático.",
-    "C": "Correto: é a definição dada pela apostila para aquícola (p. 7).",
-    "D": "Essa é a definição de agropecuário, que trata de agricultura e pecuária, e não de aquícola.",
-    "E": "Esse trecho descreve parte do conceito florestal. Não define o aquícola, que trata de meio aquático."
+    "A": "Essa é a definição de florestal, que trata de florestas e matas, e não de criação de peixes (p. 7).",
+    "B": "Inventa a exigência de 'terra firme sem contato com a água'; a apostila define agropecuário apenas como produção vegetal e criação de animais (p. 7).",
+    "C": "Correto: a criação de tilápias em tanques e represas é aquícola, pois o ciclo de vida dos peixes ocorre em meio aquático (p. 7).",
+    "D": "Descreve só lavoura e pecuária em terra; a criação de peixes em tanques é aquícola (p. 7).",
+    "E": "Mistura extrativismo e criação. A definição de florestal trata do extrativismo, e a de aquícola exige o meio aquático (p. 7)."
    },
    "traps": {
     "A": "conteudo",
     "B": "oposto",
     "D": "conteudo",
-    "E": "detalhe"
+    "E": "conteudo"
    },
    "src": "apostila p. 7"
   },
   {
    "tag": "Coleta em campo",
-   "cmd": "Um recenseador precisa se localizar e percorrer a área de coleta. Qual recurso, citado pela apostila, auxilia esse percurso e a localização de unidades de interesse?",
+   "dif": "difícil",
+   "cmd": "Um recenseador chega a um município com muitas propriedades afastadas das estradas e não conhece os caminhos internos. Ele precisa percorrer toda a área de coleta sem deixar de visitar as unidades de interesse, e pergunta à coordenação qual recurso o censo usa para isso. Segundo a apostila, qual é a resposta correta?",
    "alts": [
-    "Formulário impresso em papel, preenchido à mão.",
-    "Dispositivos Móveis de Coleta (DMCs), com mapas digitais e imagens de satélite.",
-    "Planilhas de produção de censos anteriores, sem recursos de localização.",
-    "Relatórios de preços agrícolas de anos anteriores.",
-    "Apenas o GPS do aparelho, sem qualquer mapa."
+    "Formulário impresso em papel, preenchido à mão, com a lista de endereços anotada no escritório antes da visita.",
+    "Dispositivos Móveis de Coleta (DMCs), com mapas digitais e imagens de satélite para auxiliar o percurso e a localização das unidades.",
+    "Planilhas de produção de censos anteriores, consultadas no escritório, sem recursos de mapeamento para localizar as propriedades.",
+    "Relatórios de preços agrícolas de anos anteriores, usados para estimar a localização das propriedades antes de cada visita.",
+    "Aparelho de GPS isolado, sem mapas digitais nem imagens, que indica a posição do recenseador, mas não as unidades."
    ],
    "ans": "B",
    "ex": {
-    "A": "Esse recurso é o oposto do que a apostila descreve: a coleta é feita com dispositivos digitais.",
-    "B": "Correto: a apostila cita os DMCs com mapas digitais e imagens de satélite para auxiliar o percurso (p. 8).",
-    "C": "Planilhas de censos anteriores não são citadas como recurso de localização. A apostila fala em dispositivos digitais e mapas.",
-    "D": "Relatórios de preços não aparecem na apostila como recurso de coleta ou de localização.",
-    "E": "A apostila cita mapas digitais e imagens de satélite, não apenas GPS. A palavra apenas torna a alternativa incorreta."
+    "A": "O formulário em papel não é o recurso citado para o percurso. A apostila cita os DMCs, com mapas e imagens (p. 8).",
+    "B": "Correto: os DMCs, com mapas digitais e imagens de satélite, auxiliam o percurso do recenseador e a localização das unidades (p. 8).",
+    "C": "Planilhas de censos anteriores não são citadas como recurso de localização, e não têm mapas digitais (p. 8).",
+    "D": "Relatórios de preços não ajudam a percorrer a área. A apostila cita mapas digitais e imagens de satélite (p. 8).",
+    "E": "GPS isolado não aparece como recurso da apostila. O recurso citado combina mapas digitais e imagens, nos DMCs (p. 8)."
    },
    "traps": {
-    "A": "oposto",
+    "A": "conteudo",
     "C": "conteudo",
     "D": "conteudo",
-    "E": "exagero"
+    "E": "detalhe"
    },
    "src": "apostila p. 8"
   },
   {
    "tag": "Ciclo dos censos",
-   "cmd": "Na série de censos agropecuários realizados a cada cinco anos a partir de 1975 (1975, 1980, 1985...), qual ano NÃO teve censo?",
+   "dif": "difícil",
+   "ordem": true,
+   "cmd": "Uma servidora prepara uma exposição sobre os censos agropecuários e lê três afirmações sobre o período que começa em 1990. I. Em 1990 não foi possível executar o censo agropecuário. II. O censo seguinte a 1990 foi realizado em 1995. III. Os censos do século XXI ocorreram em 1996 e em 2007. Segundo a apostila, quais afirmações estão corretas?",
    "alts": [
-    "1980",
-    "1990",
-    "1996",
-    "2007",
-    "2017"
+    "Apenas I.",
+    "Apenas II.",
+    "I e II.",
+    "II e III.",
+    "I, II e III."
    ],
-   "ans": "B",
+   "ans": "A",
    "ex": {
-    "A": "1980 faz parte da série quinquenal e foi realizado. Não é o ano que falhou.",
-    "B": "Correto: em 1990 não foi possível executar o censo, que só foi realizado em 1996 (p. 8).",
-    "C": "1996 foi o ano em que o censo foi realizado, depois da falha de 1990. Não é o ano que faltou.",
-    "D": "2007 foi um censo do século XXI, fora da sequência de 1975 a 1985. Não é o ano que faltou no ciclo.",
-    "E": "2017 foi o último censo citado, também fora da sequência de 1975 a 1985. Não é o ano que faltou."
+    "A": "Correto: em 1990 o censo não foi executado. A II é falsa, pois o censo seguinte foi em 1996, e a III também é falsa (p. 8).",
+    "B": "Inclui a II, que é falsa: o censo seguinte a 1990 foi realizado em 1996, e não em 1995 (p. 8).",
+    "C": "Inclui a II, que é falsa, pois o censo foi em 1996, e não em 1995 (p. 8).",
+    "D": "Inclui a II, falsa (o censo seguinte a 1990 foi em 1996, e não em 1995), e a III, falsa (1996 é do século XX; os do século XXI foram 2007 e 2017) (p. 8).",
+    "E": "Inclui também a I, que é verdadeira, junto com a II e a III, ambas falsas. O censo de 1996 pertence ao século XX (p. 8)."
    },
    "traps": {
-    "A": "conteudo",
-    "C": "conteudo",
-    "D": "detalhe",
+    "B": "detalhe",
+    "C": "oposto",
+    "D": "conteudo",
     "E": "detalhe"
    },
    "src": "apostila p. 8"
   },
   {
    "tag": "Datas do 12º Censo",
-   "cmd": "Segundo a apostila, em que ano será realizada a coleta do 12º Censo Agropecuário, Florestal e Aquícola?",
+   "dif": "difícil",
+   "ordem": true,
+   "cmd": "Um estudante de estatística analisa as datas do 12º Censo Agropecuário e reúne três afirmações. I. A coleta do 12º Censo será realizada em 2026. II. Os dados coletados se referem ao ano de 2026. III. A coleta do 12º Censo ocorre a cada cinco anos desde 2017. Segundo a apostila, quais afirmações estão corretas?",
    "alts": [
-    "2017",
-    "2026",
-    "2027",
-    "2007",
-    "2030"
+    "Apenas I.",
+    "Apenas II.",
+    "I e II.",
+    "II e III.",
+    "I, II e III."
    ],
-   "ans": "C",
+   "ans": "B",
    "ex": {
-    "A": "2017 foi a coleta do censo anterior, não do 12º. Confundir com o último censo é o erro.",
-    "B": "2026 é o ano de referência dos dados, não o ano da coleta. Essa é a confusão a evitar.",
-    "C": "Correto: a coleta será realizada em 2027, tendo como referência os dados do ano de 2026 (p. 9).",
-    "D": "2007 foi um dos censos realizados no século XXI, e não é a data da coleta do 12º Censo.",
-    "E": "2030 não aparece na apostila como data de coleta. A apostila fala de 2027."
+    "A": "A I é falsa: a coleta será em 2027, e não em 2026 (p. 9).",
+    "B": "Correto: só a II está certa. Os dados referem-se a 2026, mas a coleta ocorre em 2027 (p. 9).",
+    "C": "Inclui a I, que é falsa, porque a coleta ocorre em 2027 (p. 9).",
+    "D": "Inclui a III, que é falsa: a coleta do 12º Censo é em 2027, e não segue um ciclo de cinco anos a partir de 2017 (p. 9).",
+    "E": "Inclui a I e a III, ambas falsas. A coleta ocorre em 2027, e a sequência a partir de 2017 não leva a essa data (p. 9)."
    },
    "traps": {
-    "A": "detalhe",
-    "B": "detalhe",
-    "D": "conteudo",
+    "A": "oposto",
+    "C": "oposto",
+    "D": "formula",
     "E": "conteudo"
    },
    "src": "apostila p. 9"
   },
   {
    "tag": "Objetivo do censo",
-   "cmd": "Qual é o objetivo do Censo Agropecuário, Florestal e Aquícola segundo a apostila?",
+   "dif": "difícil",
+   "cmd": "Uma empresa de insumos agrícolas quer usar os dados do censo para planejar sua atuação em todo o País. Antes de contratar a pesquisa, o gerente pergunta qual é o objetivo do 12º Censo e que tipo de informação ele deve produzir. Segundo a apostila, qual é o objetivo do Censo Agropecuário, Florestal e Aquícola?",
    "alts": [
-    "Levantar informações sobre todos os estabelecimentos agropecuários situados no território nacional.",
-    "Levantar informações apenas sobre estabelecimentos de agricultura familiar.",
-    "Fiscalizar o cumprimento de normas ambientais pelos produtores rurais.",
-    "Cadastrar apenas as grandes propriedades do País.",
-    "Substituir os censos demográficos por levantamentos agrícolas."
+    "Levantar informações sobre todos os estabelecimentos agropecuários situados no território nacional, para conhecer a estrutura e a produção do setor.",
+    "Levantar informações sobre os estabelecimentos de agricultura familiar, deixando de lado os demais segmentos da produção agropecuária do País.",
+    "Fiscalizar o cumprimento de normas ambientais pelos produtores rurais, com aplicação de multas em caso de descumprimento das regras.",
+    "Cadastrar os estabelecimentos de grande porte do País, para definir quais deles recebem os financiamentos do Pronaf em cada região.",
+    "Substituir os censos demográficos por levantamentos agrícolas, que passariam a informar a população e o território nacional a cada ano."
    ],
    "ans": "A",
    "ex": {
     "A": "Correto: o objetivo é levantar informações sobre todos os estabelecimentos agropecuários do território nacional (p. 9).",
-    "B": "Agricultura familiar é apenas uma das tipologias usadas para estratificar os resultados. O objetivo cobre todos os estabelecimentos. A palavra apenas torna a alternativa incorreta.",
-    "C": "Fiscalização não é o objetivo descrito. A apostila fala em conhecer estrutura, dinâmica e produção.",
-    "D": "O censo não cadastra apenas grandes propriedades. O universo abrange estabelecimentos de qualquer tamanho.",
-    "E": "A apostila não fala em substituir censos demográficos. O censo agropecuário tem objetivo próprio."
+    "B": "Restringe o universo à agricultura familiar. A apostila fala de todos os estabelecimentos, com tipologias diversas (p. 9).",
+    "C": "Fiscalização ambiental não é o objetivo do censo. A apostila fala em conhecer a estrutura e as ações sobre o meio ambiente, e não em multar (p. 9).",
+    "D": "Cadastro só de grande porte contraria o universo, que inclui estabelecimentos de qualquer tamanho (p. 6 e 9).",
+    "E": "Não há substituição de censos demográficos. Essa troca não aparece na apostila, que trata do universo de estabelecimentos agropecuários (p. 9)."
    },
    "traps": {
-    "B": "exagero",
+    "B": "detalhe",
     "C": "conteudo",
     "D": "exagero",
     "E": "conteudo"
@@ -312,47 +322,50 @@
   },
   {
    "tag": "Tipologias",
-   "cmd": "Qual das opções NÃO aparece, na apostila, entre as tipologias do universo agropecuário?",
+   "dif": "difícil",
+   "ordem": true,
+   "cmd": "Um técnico explica às equipes de campo as tipologias do universo agropecuário, usadas para estratificar os resultados do 12º Censo. Ele apresenta três afirmações. I. A agricultura familiar não aparece entre as tipologias citadas pela apostila. II. Povos e comunidades tradicionais são uma das tipologias do universo agropecuário citadas. III. Os resultados são estratificados por tipologias como médio produtor e agricultura patronal. Segundo a apostila, quais afirmações estão corretas?",
    "alts": [
-    "Agricultura familiar.",
-    "Médio produtor.",
-    "Agricultura patronal.",
-    "Povos e comunidades tradicionais.",
-    "Agricultura urbana."
+    "Apenas I.",
+    "Apenas II.",
+    "I e II.",
+    "II e III.",
+    "I, II e III."
    ],
-   "ans": "E",
+   "ans": "D",
    "ex": {
-    "A": "Essa opção aparece na lista de tipologias. Ela é verdadeira, mas não responde à pergunta, que pede a opção que não aparece (p. 9).",
-    "B": "Essa opção aparece na lista de tipologias. Ela é verdadeira, mas não responde à pergunta (p. 9).",
-    "C": "Essa opção aparece na lista de tipologias. Ela é verdadeira, mas não responde à pergunta (p. 9).",
-    "D": "Essa opção aparece na lista de tipologias. Ela é verdadeira, mas não responde à pergunta (p. 9).",
-    "E": "Correto: agricultura urbana não aparece na lista da apostila. O censo cobre estabelecimentos rurais ou urbanos, mas não lista essa tipologia (p. 6 e 9)."
+    "A": "A I é falsa: a agricultura familiar é a primeira tipologia citada na apostila (p. 9).",
+    "B": "Deixa de fora a III, que também é verdadeira: os resultados são estratificados por médio produtor e agricultura patronal (p. 9).",
+    "C": "Inclui a I, que é falsa, porque a agricultura familiar aparece entre as tipologias (p. 9).",
+    "D": "Correto: a II e a III são verdadeiras, pois povos e comunidades tradicionais e médio produtor aparecem entre as tipologias (p. 9).",
+    "E": "Inclui a I, que é falsa, porque a agricultura familiar aparece entre as tipologias citadas (p. 9)."
    },
    "traps": {
-    "A": "detalhe",
+    "A": "oposto",
     "B": "detalhe",
-    "C": "detalhe",
-    "D": "detalhe"
+    "C": "oposto",
+    "E": "oposto"
    },
    "src": "apostila p. 9"
   },
   {
    "tag": "Uso dos dados",
-   "cmd": "Segundo a apostila, de que forma as informações do censo se relacionam com o Pronaf?",
+   "dif": "difícil",
+   "cmd": "Uma gestora de uma secretaria estadual de agricultura quer saber se o Pronaf está chegando aos agricultores familiares de sua região. Ela pergunta quais usos as informações do censo permitem para avaliar esse tipo de política pública. Segundo a apostila, qual é a resposta correta?",
    "alts": [
-    "Permitem avaliar políticas públicas como o Pronaf.",
-    "Servem para cobrar dívidas de agricultores do Pronaf.",
-    "Criam o Pronaf como órgão federal de pesquisa.",
-    "Substituem o Pronaf por programas de reforma agrária.",
-    "Determinam, sempre e automaticamente, o valor do crédito de cada agricultor do Pronaf."
+    "Permitem avaliar políticas públicas, como o Pronaf, com base em informações estatísticas sobre o universo agropecuário e seus estabelecimentos.",
+    "Servem para cobrar dívidas de agricultores que contrataram financiamento do Pronaf, identificando os inadimplentes em cada município.",
+    "Criam o Pronaf, definindo as linhas de crédito e o público de cada região do País, a partir dos resultados do levantamento.",
+    "Substituem o Pronaf por programas de reforma agrária, redistribuindo terras públicas entre famílias sem acesso à propriedade rural.",
+    "Determinam automaticamente o valor do crédito que cada agricultor familiar receberá do programa, sem qualquer análise técnica dos dados."
    ],
    "ans": "A",
    "ex": {
-    "A": "Correto: a apostila cita o Pronaf como exemplo de política pública que pode ser avaliada com as informações do censo (p. 10).",
-    "B": "A apostila não fala em cobrança de dívidas. Esse uso não aparece no texto.",
-    "C": "O Pronaf é um programa de fortalecimento da agricultura familiar, não um órgão de pesquisa criado pelo censo.",
-    "D": "A apostila não diz que o Pronaf é substituído. Ele aparece como exemplo de avaliação.",
-    "E": "O censo permite estudos e avaliações. Não determina valores de crédito, e o sempre e o automaticamente tornam a alternativa incorreta."
+    "A": "Correto: a apostila diz que as informações possibilitam avaliar políticas públicas como o Pronaf (p. 10).",
+    "B": "A apostila não fala em cobrança de dívidas. O uso citado é a avaliação de políticas públicas (p. 10).",
+    "C": "O censo não cria programas. O Pronaf fomenta o desenvolvimento rural, e não é consequência do levantamento (p. 10).",
+    "D": "Reforma agrária não é o que o censo substitui. A apostila não fala em substituição de programas (p. 10).",
+    "E": "A apostila não diz que os dados determinam valores de crédito. O uso citado é de avaliação, não de cálculo automático (p. 10)."
    },
    "traps": {
     "B": "conteudo",
@@ -364,51 +377,53 @@
   },
   {
    "tag": "Sigla Pronaf",
-   "cmd": "Qual é o nome completo da sigla Pronaf, citada na apostila?",
+   "dif": "média",
+   "cmd": "Um recenseador ouve um agricultor citar o Pronaf durante uma visita e quer anotar corretamente o nome completo da sigla. Ele lembra de programas com nomes parecidos e precisa escolher a versão exata que aparece na apostila. Segundo a apostila, qual é o nome completo da sigla Pronaf?",
    "alts": [
-    "Programa Nacional de Fortalecimento da Agricultura Familiar.",
-    "Programa Nacional de Fomento à Agricultura Patronal.",
-    "Programa Nacional de Floresta e Aquicultura.",
-    "Plano Nacional de Financiamento Agropecuário.",
-    "Programa Nacional de Fortalecimento da Agropecuária Familiar."
+    "Programa Nacional de Fortalecimento da Agricultura Familiar, voltado à agricultura familiar e ao desenvolvimento sustentável do meio rural.",
+    "Programa Nacional de Fomento à Agricultura Patronal, voltado aos grandes produtores rurais e às exportações do agronegócio brasileiro.",
+    "Programa Nacional de Floresta e Aquicultura, voltado à exploração florestal e à criação de peixes em tanques e represas.",
+    "Plano Nacional de Financiamento Agropecuário, voltado ao crédito para todos os segmentos da produção rural e para o comércio de insumos.",
+    "Programa Nacional de Fortalecimento da Agropecuária Familiar, voltado à produção vegetal e à criação de animais do meio rural."
    ],
    "ans": "A",
    "ex": {
-    "A": "Correto: Pronaf é o Programa Nacional de Fortalecimento da Agricultura Familiar (p. 10).",
-    "B": "Fomento à agricultura patronal é outra tipologia de produtor. O nome do Pronaf é voltado à agricultura familiar.",
-    "C": "Floresta e aquicultura são termos do censo, mas não formam o nome do Pronaf.",
-    "D": "Plano de financiamento é uma ideia genérica. O nome correto do programa é outro.",
-    "E": "O termo está trocado: o nome oficial é Agricultura Familiar, e não Agropecuária Familiar."
+    "A": "Correto: a sigla Pronaf significa Programa Nacional de Fortalecimento da Agricultura Familiar (p. 10).",
+    "B": "O nome é outro. A sigla vem de Fortalecimento da Agricultura Familiar, e não de Fomento à Agricultura Patronal (p. 10).",
+    "C": "Floresta e aquicultura não aparecem no nome. O programa se refere à agricultura familiar (p. 10).",
+    "D": "Plano Nacional de Financiamento Agropecuário é outro nome. A sigla vem de Programa Nacional de Fortalecimento da Agricultura Familiar (p. 10).",
+    "E": "Quase igual, mas o nome correto usa Agricultura Familiar, e não Agropecuária Familiar (p. 10)."
    },
    "traps": {
     "B": "conteudo",
     "C": "conteudo",
     "D": "conteudo",
-    "E": "conteudo"
+    "E": "detalhe"
    },
    "src": "apostila p. 10"
   },
   {
    "tag": "Missão do IBGE",
-   "cmd": "Qual é a missão institucional do IBGE, segundo a apostila?",
+   "dif": "média",
+   "cmd": "Uma jornalista escreve uma reportagem sobre o IBGE e quer citar, na abertura do texto, a missão institucional da instituição. Ela consulta a apresentação da apostila e encontra frases parecidas sobre arrecadação, crédito e censos. Segundo a apostila, qual é a missão institucional do IBGE?",
    "alts": [
     "Retratar o Brasil com informações necessárias ao conhecimento de sua realidade e ao exercício da cidadania.",
-    "Arrecadar tributos para financiar políticas públicas de saúde e educação.",
-    "Realizar exclusivamente censos demográficos a cada dez anos.",
-    "Regular os preços praticados no comércio varejista.",
-    "Conceder crédito rural aos agricultores familiares."
+    "Arrecadar tributos federais para financiar as políticas públicas de saúde, transporte e educação do País.",
+    "Realizar censos demográficos a cada dez anos, para retratar a população urbana das grandes cidades do País.",
+    "Regular os preços praticados no comércio varejista, para proteger o consumidor contra a alta de preços nos supermercados.",
+    "Conceder crédito rural aos agricultores familiares, acompanhando a aplicação dos recursos em cada município do País."
    ],
    "ans": "A",
    "ex": {
-    "A": "Correto: essa é a missão institucional descrita na apostila (p. 4).",
-    "B": "A apostila não diz que o IBGE arrecade tributos nem que financie políticas públicas: diz que as informações do Instituto influenciam essas políticas.",
-    "C": "A palavra exclusivamente e a periodicidade fixa tornam a alternativa incorreta. O IBGE faz censos, pesquisas e mapeamentos.",
-    "D": "A apostila diz que as informações do IBGE afetam os preços no supermercado, não que o Instituto regula preços.",
-    "E": "Crédito rural não é a missão do IBGE. O Instituto produz informações estatísticas e geográficas."
+    "A": "Correto: a missão é retratar o Brasil com informações para o conhecimento da realidade e o exercício da cidadania (p. 4).",
+    "B": "Arrecadação de tributos não é missão do IBGE, e a apostila não trata de tributos (p. 4).",
+    "C": "O censo demográfico não é a missão, e a apostila não fala em população urbana (p. 4).",
+    "D": "Regulação de preços não faz parte da missão. A apostila cita os preços só como um dos efeitos das informações do Instituto (p. 4).",
+    "E": "Crédito rural não é papel atribuído ao IBGE pela apostila (p. 4 e 10)."
    },
    "traps": {
     "B": "conteudo",
-    "C": "exagero",
+    "C": "conteudo",
     "D": "conteudo",
     "E": "conteudo"
    },
@@ -416,79 +431,83 @@
   },
   {
    "tag": "Rede do IBGE",
-   "cmd": "Quantas Superintendências Estaduais (SES) compõem a rede do IBGE, e onde estão?",
+   "dif": "difícil",
+   "cmd": "Um servidor novo do IBGE precisa informar a um visitante quantas Superintendências Estaduais compõem a rede de pesquisa e disseminação do Instituto, onde elas estão e quantas agências municipais existem. Segundo a apostila, qual é a resposta correta?",
    "alts": [
-    "27, sendo 26 nas capitais e 1 no Distrito Federal.",
-    "26, todas nas capitais dos estados.",
-    "566, uma em cada município.",
-    "27, sendo 25 nas capitais e 2 no Distrito Federal.",
-    "28, sendo 27 nas capitais e 1 no Distrito Federal."
+    "27 SES, sendo 26 nas capitais e 1 no Distrito Federal, além de 566 agências municipais.",
+    "26 SES, todas nas capitais dos estados, sem nenhuma unidade no Distrito Federal, além de 566 agências municipais, uma por capital.",
+    "566 SES, uma em cada município, sem agências municipais, por serem as unidades que executam o planejamento do Instituto.",
+    "27 SES, sendo 25 nas capitais e 2 no Distrito Federal, além de 566 agências municipais.",
+    "28 SES, sendo 27 nas capitais e 1 no Distrito Federal, além de 566 agências municipais."
    ],
    "ans": "A",
    "ex": {
-    "A": "Correto: são 27 SES, sendo 26 nas capitais e 1 no Distrito Federal (p. 5).",
-    "B": "Esse número inclui só as capitais e deixa de fora o Distrito Federal. Por isso a resposta fica incompleta.",
-    "C": "566 é o número de agências municipais, não de Superintendências Estaduais.",
-    "D": "A divisão está errada: a apostila informa 26 nas capitais e 1 no Distrito Federal (p. 5).",
-    "E": "28 conta o Distrito Federal à parte das 27; a apostila informa 27 no total, já incluindo a do Distrito Federal (p. 5)."
+    "A": "Correto: são 27 SES, 26 nas capitais e 1 no Distrito Federal, além de 566 agências municipais (p. 5).",
+    "B": "O número de SES e a localização estão errados. Há uma SES no Distrito Federal, e as agências não são uma por capital (p. 5).",
+    "C": "Agências municipais existem, mas as SES não são 566. Esse número é o de agências (p. 5).",
+    "D": "A distribuição está errada: são 26 nas capitais e 1 no Distrito Federal, e não 25 e 2 (p. 5).",
+    "E": "O total de SES é 27, e não 28. Há 26 nas capitais e 1 no Distrito Federal (p. 5)."
    },
    "traps": {
     "B": "detalhe",
     "C": "conteudo",
-    "D": "conteudo",
-    "E": "formula"
+    "D": "detalhe",
+    "E": "detalhe"
    },
    "src": "apostila p. 5"
   },
   {
    "tag": "Unidades da rede",
-   "cmd": "Qual é a função das unidades vinculadas à Presidência do IBGE, segundo a apostila?",
+   "dif": "média",
+   "cmd": "Um estudante pergunta o que fazem as unidades da rede do IBGE vinculadas à Presidência do Instituto. Ele ouviu que elas cuidam da coleta de campo e da definição de políticas, e quer saber a função real dessas unidades. Segundo a apostila, qual é a função dessas unidades?",
    "alts": [
-    "Planejar, coordenar, executar e monitorar as atividades técnicas e administrativas do Instituto.",
-    "Executar apenas a coleta de campo, sem atividades de planejamento.",
-    "Definir a política fiscal do governo federal.",
-    "Aprovar o questionário do censo agropecuário em cada estado.",
-    "Fiscalizar apenas as agências municipais."
+    "Planejar, coordenar, executar e monitorar as atividades técnicas e administrativas do Instituto, dentro da rede nacional de pesquisa.",
+    "Executar a coleta de campo dos censos, sem participar do planejamento técnico nem do monitoramento das atividades do Instituto.",
+    "Definir a política fiscal do governo federal, orientando a arrecadação e os gastos de cada estado e município brasileiro.",
+    "Aprovar o questionário do censo agropecuário em cada estado, antes de a coleta começar nas unidades da federação.",
+    "Fiscalizar as agências municipais e cobrar a entrega de relatórios de produção dos estabelecimentos rurais do País."
    ],
    "ans": "A",
    "ex": {
-    "A": "Correto: essas unidades são encarregadas do planejamento, coordenação, execução e monitoramento das atividades (p. 5).",
-    "B": "A palavra apenas limita indevidamente o papel. As unidades também planejam, coordenam e monitoram.",
-    "C": "Política fiscal não é atribuição das unidades do IBGE, conforme a apostila.",
-    "D": "A apostila não diz que as unidades aprovam questionários. Esse papel não aparece no texto.",
-    "E": "A palavra apenas torna a alternativa incorreta. As unidades não fiscalizam só agências municipais."
+    "A": "Correto: a apostila diz que essas unidades planejam, coordenam, executam e monitoram as atividades técnicas e administrativas (p. 5).",
+    "B": "A coleta é uma das atividades, mas a apostila inclui planejamento e monitoramento. A opção separa o que o texto junta (p. 5).",
+    "C": "Política fiscal não é função dessas unidades. A apostila trata do planejamento e da execução das atividades do IBGE (p. 5).",
+    "D": "Aprovação do questionário não aparece na apostila como função dessas unidades (p. 5).",
+    "E": "Fiscalização de estabelecimentos não é função citada. Essas unidades cuidam das atividades técnicas e administrativas do Instituto (p. 5)."
    },
    "traps": {
-    "B": "exagero",
+    "B": "detalhe",
     "C": "conteudo",
     "D": "conteudo",
-    "E": "exagero"
+    "E": "conteudo"
    },
    "src": "apostila p. 5"
   },
   {
    "tag": "Concepção da pesquisa",
-   "cmd": "Quais recomendações internacionais a pesquisa agropecuária do IBGE leva em conta?",
+   "dif": "difícil",
+   "ordem": true,
+   "cmd": "Um consultor de estatísticas agrícolas quer saber quais padrões internacionais orientam a concepção da pesquisa agropecuária do IBGE. Ele lê três afirmações sobre essas referências. I. A pesquisa leva em conta a Estratégia Global para o Aprimoramento das Estatísticas Agropecuárias. II. A pesquisa leva em conta o Programa Mundial de Censos Agropecuários da FAO. III. A pesquisa leva em conta as diretrizes da Organização Mundial do Comércio sobre subsídios agrícolas. Segundo a apostila, quais afirmações estão corretas?",
    "alts": [
-    "Estratégia Global para o Aprimoramento das Estatísticas Agropecuárias e Programa Mundial de Censos Agropecuários da FAO.",
-    "Diretrizes da Organização Mundial da Saúde para censos de saúde rural.",
-    "Protocolo da Organização Mundial do Comércio sobre subsídios agrícolas.",
-    "Recomendações da Estratégia Global e do Banco Mundial para o crédito rural.",
-    "Apenas as recomendações nacionais do Ministério da Agricultura."
+    "Apenas I.",
+    "Apenas II.",
+    "I e II.",
+    "II e III.",
+    "I, II e III."
    ],
-   "ans": "A",
+   "ans": "C",
    "ex": {
-    "A": "Correto: a apostila cita a Estratégia Global e o Programa Mundial de Censos Agropecuários da FAO (p. 10).",
-    "B": "Saúde não é o tema das recomendações citadas. A pesquisa segue recomendações de estatísticas agropecuárias da FAO.",
-    "C": "Comércio e subsídios não aparecem como base da pesquisa na apostila.",
-    "D": "Banco Mundial e crédito rural não são citados como base. A mistura de termos torna a alternativa incorreta.",
-    "E": "A apostila fala em recomendações da FAO e não se limita a recomendações nacionais. A palavra apenas torna a alternativa incorreta."
+    "A": "Deixa de fora a II, que também é verdadeira: o Programa Mundial de Censos Agropecuários da FAO é citado (p. 10).",
+    "B": "Deixa de fora a I, que também é verdadeira: a Estratégia Global é uma das referências citadas (p. 10).",
+    "C": "Correto: a I e a II são verdadeiras. A III é falsa, pois a apostila cita a FAO, e não a Organização Mundial do Comércio (p. 10).",
+    "D": "Inclui a III, que é falsa: a apostila não cita diretrizes da OMC sobre subsídios (p. 10).",
+    "E": "Inclui a III, que é falsa, porque as referências citadas são da Estratégia Global e da FAO (p. 10)."
    },
    "traps": {
-    "B": "conteudo",
-    "C": "conteudo",
+    "A": "detalhe",
+    "B": "detalhe",
     "D": "conteudo",
-    "E": "exagero"
+    "E": "conteudo"
    },
    "src": "apostila p. 10"
   }

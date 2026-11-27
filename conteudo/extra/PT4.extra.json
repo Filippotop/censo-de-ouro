@@ -2,13 +2,80 @@
  "qs": [
   {
    "tag": "regência verbal",
-   "cmd": "Assinale a alternativa em que o verbo depender está com a preposição exigida pela norma.",
+   "dif": "média",
+   "base": [
+    "Os recenseadores assistiram à palestra sobre o censo na sede da prefeitura. Eles preferem o trabalho de campo ao de escritório, porque conversam com as famílias.",
+    "Antes de sair, cada um deve obedecer às normas do IBGE e conferir a área. O sucesso da pesquisa depende de dados confiáveis, por isso a conferência é diária."
+   ],
+   "cmd": "No texto, “assistiram à palestra” tem o sentido de ver. Assinale a alternativa em que a regência de assistir, no mesmo sentido, está correta.",
    "alts": [
-    "A pesquisa depende de dados confiáveis.",
-    "A pesquisa depende a dados confiáveis.",
-    "A pesquisa depende com dados confiáveis.",
-    "A pesquisa depende em dados confiáveis.",
-    "A pesquisa depende por dados confiáveis."
+    "Assistimos à palestra sobre o censo na sede da prefeitura, com atenção.",
+    "Assistimos a palestra sobre o censo na sede da prefeitura, com atenção.",
+    "Assistimos palestra sobre o censo na sede da prefeitura, com atenção.",
+    "Assistimos da palestra sobre o censo na sede da prefeitura, com atenção.",
+    "Assistimos pela palestra sobre o censo na sede da prefeitura, com atenção."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "No sentido de ver, assistir pede a; a + a palestra forma à palestra.",
+    "B": "Falta a crase, exigida pela combinação de a com a palestra.",
+    "C": "Falta a preposição a, que o verbo rege.",
+    "D": "De não é a preposição que assistir, no sentido de ver, rege.",
+    "E": "Pela não é a preposição regida pelo verbo."
+   },
+   "traps": {
+    "B": "formula",
+    "C": "formula",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": ""
+  },
+  {
+   "tag": "regência verbal",
+   "dif": "difícil",
+   "base": [
+    "Os recenseadores assistiram à palestra sobre o censo na sede da prefeitura. Eles preferem o trabalho de campo ao de escritório, porque conversam com as famílias.",
+    "Antes de sair, cada um deve obedecer às normas do IBGE e conferir a área. O sucesso da pesquisa depende de dados confiáveis, por isso a conferência é diária."
+   ],
+   "cmd": "No texto, o verbo preferir compara dois termos. Assinale a alternativa em que a regência de preferir está correta.",
+   "alts": [
+    "Prefiro o trabalho de campo ao de escritório, porque converso com as famílias.",
+    "Prefiro o trabalho de campo com o de escritório, porque converso com as famílias.",
+    "Prefiro o trabalho de campo em o de escritório, porque converso com as famílias.",
+    "Prefiro o trabalho de campo de o de escritório, porque converso com as famílias.",
+    "Prefiro o trabalho de campo pelo de escritório, porque converso com as famílias."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Preferir X a Y: o verbo pede a na comparação; a + o forma ao.",
+    "B": "Com não é a preposição que preferir rege.",
+    "C": "Em não é a preposição regida por preferir.",
+    "D": "De não tem função aqui; preferir pede a.",
+    "E": "Pelo não é a preposição regida; o verbo pede a."
+   },
+   "traps": {
+    "B": "conteudo",
+    "C": "conteudo",
+    "D": "formula",
+    "E": "conteudo"
+   },
+   "src": ""
+  },
+  {
+   "tag": "regência verbal",
+   "dif": "difícil",
+   "base": [
+    "Os recenseadores assistiram à palestra sobre o censo na sede da prefeitura. Eles preferem o trabalho de campo ao de escritório, porque conversam com as famílias.",
+    "Antes de sair, cada um deve obedecer às normas do IBGE e conferir a área. O sucesso da pesquisa depende de dados confiáveis, por isso a conferência é diária."
+   ],
+   "cmd": "No texto, o sucesso da pesquisa depende de dados confiáveis. Assinale a alternativa em que o verbo depender está com a preposição exigida pela norma.",
+   "alts": [
+    "O sucesso da pesquisa depende de dados confiáveis e completos, coletados com cuidado.",
+    "O sucesso da pesquisa depende a dados confiáveis e completos, coletados com cuidado.",
+    "O sucesso da pesquisa depende com dados confiáveis e completos, coletados com cuidado.",
+    "O sucesso da pesquisa depende em dados confiáveis e completos, coletados com cuidado.",
+    "O sucesso da pesquisa depende por dados confiáveis e completos, coletados com cuidado."
    ],
    "ans": "A",
    "ex": {
@@ -27,118 +94,19 @@
    "src": ""
   },
   {
-   "tag": "verbos irregulares",
-   "cmd": "Assinale a alternativa em que o verbo dizer está corretamente flexionado no pretérito perfeito do indicativo.",
-   "alts": [
-    "Eu disse a verdade ao morador.",
-    "Eu dissi a verdade ao morador.",
-    "Eu dizi a verdade ao morador.",
-    "Eu disseram a verdade ao morador.",
-    "Eu digo a verdade ao morador ontem."
-   ],
-   "ans": "A",
-   "ex": {
-    "A": "Dizer é irregular: com eu, no pretérito perfeito, a forma é disse.",
-    "B": "Dissi não é forma de dizer; a forma certa é disse.",
-    "C": "Dizi também não existe como forma de dizer; a forma certa é disse.",
-    "D": "Disseram é 3ª pessoa do plural; com eu, o verbo é disse.",
-    "E": "Digo é presente do indicativo, e a frase pede passado."
-   },
-   "traps": {
-    "B": "conteudo",
-    "C": "conteudo",
-    "D": "formula",
-    "E": "conteudo"
-   },
-   "src": ""
-  },
-  {
-   "tag": "voz passiva",
-   "cmd": "Assinale a alternativa em que a passiva sintética está corretamente concordada.",
-   "alts": [
-    "Alugam-se quartos no centro da cidade.",
-    "Aluga-se quartos no centro da cidade.",
-    "Alugam-se quarto no centro da cidade.",
-    "Alugou-se quartos no centro da cidade.",
-    "Alugar-se quartos no centro da cidade."
-   ],
-   "ans": "A",
-   "ex": {
-    "A": "Com o pronome se, o verbo concorda com o sujeito, quartos, que é plural: alugam-se.",
-    "B": "Aluga fica no singular, mas o sujeito quartos é plural.",
-    "C": "Alugam está no plural, mas quarto está no singular; o sujeito deveria estar no plural.",
-    "D": "Alugou é singular; com o sujeito quartos, o verbo vai ao plural: alugaram-se.",
-    "E": "Alugar-se é infinitivo, sem concordância com o sujeito; a frase pede verbo flexionado."
-   },
-   "traps": {
-    "B": "formula",
-    "C": "formula",
-    "D": "formula",
-    "E": "conteudo"
-   },
-   "src": ""
-  },
-  {
-   "tag": "crase",
-   "cmd": "Assinale a alternativa em que a regência e a contração estão corretas.",
-   "alts": [
-    "Ele se referiu ao censo agropecuário.",
-    "Ele se referiu a o censo agropecuário.",
-    "Ele se referiu à censo agropecuário.",
-    "Ele se referiu a censo agropecuário.",
-    "Ele se referiu aos censo agropecuário."
-   ],
-   "ans": "A",
-   "ex": {
-    "A": "Referir-se pede a; a + o forma ao, sem crase, porque censo é masculino.",
-    "B": "Falta a contração: a preposição a se funde com o artigo o, e a forma certa é ao.",
-    "C": "Crase não se usa diante de palavra masculina: o certo é ao censo.",
-    "D": "Falta o artigo o, que se funde com a preposição a: o certo é ao censo.",
-    "E": "Aos é plural, e censo é singular: o certo é ao censo."
-   },
-   "traps": {
-    "B": "formula",
-    "C": "formula",
-    "D": "formula",
-    "E": "formula"
-   },
-   "src": ""
-  },
-  {
-   "tag": "crase",
-   "cmd": "Assinale a alternativa em que a crase está empregada de acordo com a norma.",
-   "alts": [
-    "Entregou o formulário à supervisora da área.",
-    "Entregou o formulário a supervisora da área.",
-    "Entregou o formulário à ela na sede.",
-    "Entregou o formulário as supervisora da área.",
-    "Entregou o formulário às supervisora da área."
-   ],
-   "ans": "A",
-   "ex": {
-    "A": "Entregar algo a alguém pede a; a + a supervisora forma à.",
-    "B": "Falta a crase: a preposição a se funde com o artigo a de supervisora.",
-    "C": "Pronome pessoal não admite artigo, logo não há crase: o certo é a ela (ou entregou-lhe o formulário).",
-    "D": "As é artigo plural; supervisora é singular, e a forma certa é à.",
-    "E": "Às é plural, e supervisora é singular: a forma certa é à supervisora."
-   },
-   "traps": {
-    "B": "formula",
-    "C": "formula",
-    "D": "formula",
-    "E": "formula"
-   },
-   "src": ""
-  },
-  {
    "tag": "regência verbal",
-   "cmd": "Assinale a alternativa em que a regência de obedecer está correta.",
+   "dif": "difícil",
+   "base": [
+    "Os recenseadores assistiram à palestra sobre o censo na sede da prefeitura. Eles preferem o trabalho de campo ao de escritório, porque conversam com as famílias.",
+    "Antes de sair, cada um deve obedecer às normas do IBGE e conferir a área. O sucesso da pesquisa depende de dados confiáveis, por isso a conferência é diária."
+   ],
+   "cmd": "No texto, obedecer é usado com normas. Assinale a alternativa em que a regência de obedecer está correta.",
    "alts": [
-    "Os recenseadores obedecem às normas do IBGE.",
-    "Os recenseadores obedecem as normas do IBGE.",
-    "Os recenseadores obedecem de as normas do IBGE.",
-    "Os recenseadores obedecem com as normas do IBGE.",
-    "Os recenseadores obedecem nas normas do IBGE."
+    "Os recenseadores devem obedecer às normas do IBGE em todas as áreas de coleta.",
+    "Os recenseadores devem obedecer as normas do IBGE em todas as áreas de coleta.",
+    "Os recenseadores devem obedecer de as normas do IBGE em todas as áreas de coleta.",
+    "Os recenseadores devem obedecer com as normas do IBGE em todas as áreas de coleta.",
+    "Os recenseadores devem obedecer nas normas do IBGE em todas as áreas de coleta."
    ],
    "ans": "A",
    "ex": {
@@ -157,22 +125,58 @@
    "src": ""
   },
   {
-   "tag": "pronomes relativos",
-   "cmd": "Assinale a alternativa em que o pronome relativo está corretamente empregado.",
+   "tag": "regência nominal",
+   "dif": "difícil",
+   "base": [
+    "Para o recenseador, a ética é a base do trabalho. Ele deve ser fiel aos princípios da pesquisa e manter sigilo sobre as informações dos moradores.",
+    "Os novos agentes vêm de várias cidades para o treinamento. Em sua fala, o supervisor referiu-se ao censo agropecuário como a base do planejamento da região."
+   ],
+   "cmd": "No texto, o recenseador deve ser fiel aos princípios da pesquisa. Assinale a alternativa em que a regência nominal de fiel está correta.",
    "alts": [
-    "A moradora a quem o recenseador entregou o crachá respondeu às perguntas.",
-    "A moradora que o recenseador entregou o crachá respondeu às perguntas.",
-    "A moradora cujo recenseador entregou o crachá respondeu às perguntas.",
-    "A moradora quem o recenseador entregou o crachá respondeu às perguntas.",
-    "A moradora onde o recenseador entregou o crachá respondeu às perguntas."
+    "O recenseador é fiel aos princípios da pesquisa, mesmo sob pressão.",
+    "O recenseador é fiel dos princípios da pesquisa, mesmo sob pressão.",
+    "O recenseador é fiel com os princípios da pesquisa, mesmo sob pressão.",
+    "O recenseador é fiel os princípios da pesquisa, mesmo sob pressão.",
+    "O recenseador é fiel à os princípios da pesquisa, mesmo sob pressão."
    ],
    "ans": "A",
    "ex": {
-    "A": "Entregar algo a alguém pede a preposição a; com pessoa, o relativo é a quem.",
-    "B": "Que não traz a preposição a que entregar exige para a pessoa.",
-    "C": "Cujo indica posse, e aqui não há relação de posse entre a moradora e o recenseador.",
-    "D": "Quem exige preposição antes dele: a quem. Sem ela, a frase fica incompleta.",
-    "E": "Onde indica lugar; aqui o termo retomado é uma pessoa, não um lugar."
+    "A": "Fiel pede a preposição a: é fiel a alguma coisa; a + os forma aos.",
+    "B": "A preposição de não é a que fiel rege.",
+    "C": "Com não é a preposição regida por fiel.",
+    "D": "Falta a preposição regida por fiel.",
+    "E": "A + os forma aos; à os não é combinação correta."
+   },
+   "traps": {
+    "B": "formula",
+    "C": "formula",
+    "D": "formula",
+    "E": "formula"
+   },
+   "src": ""
+  },
+  {
+   "tag": "conjugação",
+   "dif": "média",
+   "base": [
+    "Para o recenseador, a ética é a base do trabalho. Ele deve ser fiel aos princípios da pesquisa e manter sigilo sobre as informações dos moradores.",
+    "Os novos agentes vêm de várias cidades para o treinamento. Em sua fala, o supervisor referiu-se ao censo agropecuário como a base do planejamento da região."
+   ],
+   "cmd": "No texto, a forma “vêm” está no presente do indicativo com eles. Assinale a alternativa em que o verbo vir está corretamente conjugado no presente do indicativo.",
+   "alts": [
+    "Eles vêm cedo para a reunião de treinamento, com os documentos.",
+    "Eles vem cedo para a reunião de treinamento, com os documentos.",
+    "Eles veem cedo para a reunião de treinamento, com os documentos.",
+    "Eles vinhem cedo para a reunião de treinamento, com os documentos.",
+    "Eles vieram cedo para a reunião de treinamento, com os documentos."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Vir, no presente, para eles: vêm, com circunflexo.",
+    "B": "Vem é a forma de ele ou ela; para eles, a forma é vêm.",
+    "C": "Veem é forma do verbo ver, que tem outro sentido; a frase pede vir.",
+    "D": "Vinhem não é forma do presente; é erro de conjugação.",
+    "E": "Vieram é pretérito perfeito, e a frase pede presente."
    },
    "traps": {
     "B": "formula",
@@ -183,40 +187,127 @@
    "src": ""
   },
   {
-   "tag": "interpretação",
-   "cmd": "Texto: O recenseador conferiu todos os formulários da área antes de sair. Isso garantiu que nenhum domicílio ficasse de fora da pesquisa. Pergunta: no texto, a palavra “Isso” retoma:",
-   "alts": [
-    "o recenseador, que saiu para o campo.",
-    "os formulários da área, que foram conferidos.",
-    "a conferência de todos os formulários, feita antes da saída.",
-    "os domicílios que ficaram de fora da pesquisa.",
-    "a supervisora, que orientou a equipe."
+   "tag": "crase",
+   "dif": "difícil",
+   "base": [
+    "Para o recenseador, a ética é a base do trabalho. Ele deve ser fiel aos princípios da pesquisa e manter sigilo sobre as informações dos moradores.",
+    "Os novos agentes vêm de várias cidades para o treinamento. Em sua fala, o supervisor referiu-se ao censo agropecuário como a base do planejamento da região."
    ],
-   "ans": "C",
+   "cmd": "No texto, o verbo referir-se pede a preposição a. Assinale a alternativa em que a combinação da preposição com o artigo está correta.",
+   "alts": [
+    "Ele se referiu ao censo agropecuário como base do planejamento da região.",
+    "Ele se referiu a o censo agropecuário como base do planejamento da região.",
+    "Ele se referiu à censo agropecuário como base do planejamento da região.",
+    "Ele se referiu a censo agropecuário como base do planejamento da região.",
+    "Ele se referiu aos censo agropecuário como base do planejamento da região."
+   ],
+   "ans": "A",
    "ex": {
-    "A": "O recenseador pratica a ação, mas isso retoma a ação, e não quem a pratica.",
-    "B": "Os formulários são o objeto da ação; o termo retoma a conferência, e não o que foi conferido.",
-    "C": "A conferência é o que garantiu o resultado: a palavra retoma toda a ação anterior.",
-    "D": "O texto diz que nenhum domicílio ficou de fora: a alternativa inverte o sentido.",
-    "E": "A supervisora não aparece no texto; a informação é inventada."
+    "A": "Referir-se pede a; a + o forma ao, sem crase, porque censo é masculino.",
+    "B": "Falta a contração: a preposição a se funde com o artigo o, e a forma certa é ao.",
+    "C": "Crase não se usa diante de palavra masculina: o certo é ao censo.",
+    "D": "Falta o artigo o, que se funde com a preposição a: o certo é ao censo.",
+    "E": "Aos é plural, e censo é singular: o certo é ao censo."
    },
    "traps": {
-    "A": "conteudo",
-    "B": "detalhe",
-    "D": "oposto",
+    "B": "formula",
+    "C": "formula",
+    "D": "formula",
+    "E": "formula"
+   },
+   "src": ""
+  },
+  {
+   "tag": "verbo irregular",
+   "dif": "difícil",
+   "cmd": "Assinale a alternativa em que o verbo pôr está corretamente flexionado no pretérito perfeito do indicativo, com ela.",
+   "alts": [
+    "Ela pôs o crachá sobre a mesa antes de sair para o campo.",
+    "Ela põe o crachá sobre a mesa antes de sair para o campo.",
+    "Ela pós o crachá sobre a mesa antes de sair para o campo.",
+    "Ela puseram o crachá sobre a mesa antes de sair para o campo.",
+    "Ela ponhou o crachá sobre a mesa antes de sair para o campo."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Pôr, no pretérito perfeito, na 3ª pessoa do singular: pôs.",
+    "B": "Põe é presente do indicativo; o tempo pedido é o pretérito perfeito.",
+    "C": "Pós é outra palavra, sem relação com a forma verbal; a forma é pôs.",
+    "D": "Puseram concorda com sujeito plural; o sujeito aqui é ela, no singular.",
+    "E": "Ponhou não é a forma padrão do pretérito perfeito de pôr."
+   },
+   "traps": {
+    "B": "conteudo",
+    "C": "conteudo",
+    "D": "formula",
+    "E": "conteudo"
+   },
+   "src": ""
+  },
+  {
+   "tag": "verbo irregular",
+   "dif": "média",
+   "cmd": "Assinale a alternativa em que o verbo ler está corretamente flexionado no pretérito perfeito do indicativo, com eu.",
+   "alts": [
+    "Eu li o manual de instruções do censo antes de sair.",
+    "Eu lia o manual de instruções do censo antes de sair.",
+    "Eu leu o manual de instruções do censo antes de sair.",
+    "Eu lerei o manual de instruções do censo antes de sair.",
+    "Eu lera o manual de instruções do censo antes de sair."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Ler, no pretérito perfeito, na 1ª pessoa do singular: li.",
+    "B": "Lia é pretérito imperfeito, outro tempo verbal.",
+    "C": "Leu é 3ª pessoa do singular; com eu, o verbo é li.",
+    "D": "Lerei é futuro do presente, e a frase pede passado.",
+    "E": "Lera é mais-que-perfeito, outro tempo verbal."
+   },
+   "traps": {
+    "B": "conteudo",
+    "C": "formula",
+    "D": "conteudo",
     "E": "conteudo"
    },
    "src": ""
   },
   {
    "tag": "verbos irregulares",
+   "dif": "média",
+   "cmd": "Assinale a alternativa em que o verbo dizer está corretamente flexionado no pretérito perfeito do indicativo, com eu.",
+   "alts": [
+    "Eu disse a verdade ao morador, sem omitir nenhuma informação.",
+    "Eu dissi a verdade ao morador, sem omitir nenhuma informação.",
+    "Eu dizi a verdade ao morador, sem omitir nenhuma informação.",
+    "Eu disseram a verdade ao morador, sem omitir nenhuma informação.",
+    "Eu digo a verdade ao morador, sem omitir nenhuma informação."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Dizer é irregular: com eu, no pretérito perfeito, a forma é disse.",
+    "B": "Dissi não é forma de dizer; a forma certa é disse.",
+    "C": "Dizi também não existe como forma de dizer; a forma certa é disse.",
+    "D": "Disseram é 3ª pessoa do plural; com eu, o verbo é disse.",
+    "E": "Digo é presente do indicativo, e a frase pede passado."
+   },
+   "traps": {
+    "B": "conteudo",
+    "C": "conteudo",
+    "D": "formula",
+    "E": "conteudo"
+   },
+   "src": ""
+  },
+  {
+   "tag": "verbos irregulares",
+   "dif": "média",
    "cmd": "Assinale a alternativa em que o verbo trazer está corretamente flexionado no pretérito perfeito do indicativo, com eu.",
    "alts": [
-    "Eu trouxe os formulários da área.",
-    "Eu trouxi os formulários da área.",
-    "Eu trouxeram os formulários da área.",
-    "Eu traguei os formulários da área.",
-    "Eu trouxera os formulários da área."
+    "Eu trouxe os formulários da área para a sede do censo.",
+    "Eu trouxi os formulários da área para a sede do censo.",
+    "Eu trouxeram os formulários da área para a sede do censo.",
+    "Eu traguei os formulários da área para a sede do censo.",
+    "Eu trouxera os formulários da área para a sede do censo."
    ],
    "ans": "A",
    "ex": {
@@ -236,13 +327,14 @@
   },
   {
    "tag": "verbo irregular",
+   "dif": "difícil",
    "cmd": "Assinale a alternativa em que o verbo pôr está corretamente flexionado no pretérito perfeito, com eu.",
    "alts": [
-    "Eu pus o crachá sobre a mesa.",
-    "Eu pôs o crachá sobre a mesa.",
-    "Eu puz o crachá sobre a mesa.",
-    "Eu puseram o crachá sobre a mesa.",
-    "Eu ponhei o crachá sobre a mesa."
+    "Eu pus o crachá sobre a mesa antes de sair para o campo.",
+    "Eu pôs o crachá sobre a mesa antes de sair para o campo.",
+    "Eu puz o crachá sobre a mesa antes de sair para o campo.",
+    "Eu puseram o crachá sobre a mesa antes de sair para o campo.",
+    "Eu ponhei o crachá sobre a mesa antes de sair para o campo."
    ],
    "ans": "A",
    "ex": {
@@ -257,58 +349,6 @@
     "C": "conteudo",
     "D": "formula",
     "E": "conteudo"
-   },
-   "src": ""
-  },
-  {
-   "tag": "voz passiva",
-   "cmd": "Assinale a alternativa em que o verbo está na voz passiva analítica.",
-   "alts": [
-    "Os formulários foram conferidos pelo supervisor.",
-    "O supervisor conferiu os formulários.",
-    "O supervisor se preocupou com os formulários.",
-    "Os formulários existiam desde o início.",
-    "Conferiram-se os formulários no escritório."
-   ],
-   "ans": "A",
-   "ex": {
-    "A": "Ser + particípio, com o sujeito os formulários sofrendo a ação: é passiva analítica.",
-    "B": "Voz ativa: o supervisor pratica a ação; é o contrário da passiva.",
-    "C": "Preocupar-se é verbo pronominal: o se faz parte do verbo. Não é passiva.",
-    "D": "Existir é intransitivo e não tem voz passiva.",
-    "E": "Conferiram-se é passiva sintética, com se; a pergunta pede a analítica."
-   },
-   "traps": {
-    "B": "oposto",
-    "C": "conteudo",
-    "D": "conteudo",
-    "E": "conteudo"
-   },
-   "src": ""
-  },
-  {
-   "tag": "crase e pronome relativo",
-   "cmd": "Assinale a alternativa em que o emprego da crase com pronome relativo está correto.",
-   "alts": [
-    "A pesquisa à qual o recenseador se dedicou atende ao censo.",
-    "A pesquisa a qual o recenseador se dedicou atende ao censo.",
-    "A pesquisa à que o recenseador se dedicou atende ao censo.",
-    "A pesquisa com quem o recenseador se dedicou atende ao censo.",
-    "A pesquisa cuja o recenseador se dedicou atende ao censo."
-   ],
-   "ans": "A",
-   "ex": {
-    "A": "Dedicar-se pede a; a + qual, pronome feminino, forma à qual.",
-    "B": "Falta a crase: dedicar-se a + qual, no feminino, pede à qual.",
-    "C": "Que não admite artigo, por isso não há crase; o correto seria a que ou à qual.",
-    "D": "Com quem refere-se a pessoa, e pesquisa é coisa: a preposição certa é a de dedicar-se.",
-    "E": "Cujo não aceita artigo depois dele, e a relação aqui não é de posse."
-   },
-   "traps": {
-    "B": "formula",
-    "C": "formula",
-    "D": "conteudo",
-    "E": "formula"
    },
    "src": ""
   }

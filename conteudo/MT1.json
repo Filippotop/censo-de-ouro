@@ -130,229 +130,245 @@
  "qs": [
   {
    "tag": "Divisores",
-   "cmd": "Um recenseador deve dividir 36 domicílios em equipes com o mesmo número de domicílios, sem sobrar nenhum. Qual dos números abaixo NÃO pode ser o número de domicílios por equipe?",
+   "cmd": "Um setor tem 252 domicílios e será dividido em equipes. Cada equipe deve receber o mesmo número de domicílios, sem sobrar nenhum, e o coordenador quer equipes com entre 4 e 16 domicílios. Qual dos valores abaixo NÃO pode ser o número de domicílios por equipe?",
    "alts": [
-    "3",
     "4",
-    "5",
     "6",
-    "9"
+    "9",
+    "12",
+    "16"
    ],
-   "ans": "C",
+   "ans": "E",
    "ex": {
-    "A": "3 divide 36 (36 ÷ 3 = 12 equipes), então é um tamanho possível e não a resposta.",
-    "B": "4 divide 36 (36 ÷ 4 = 9 equipes), por isso também é um tamanho possível.",
-    "C": "Correto: 5 não divide 36, pois 36 ÷ 5 = 7 com resto 1. Sobraria um domicílio.",
-    "D": "6 divide 36 (36 ÷ 6 = 6 equipes), então também é um tamanho possível.",
-    "E": "9 divide 36 (36 ÷ 9 = 4 equipes). A conta fecha sem sobra, então não é a resposta."
+    "A": "4 divide 252 (252 ÷ 4 = 63 equipes), então é um tamanho possível e não a resposta.",
+    "B": "6 divide 252 (252 ÷ 6 = 42 equipes), então também é um tamanho possível.",
+    "C": "9 divide 252 (252 ÷ 9 = 28 equipes), sem sobra, por isso não é a resposta.",
+    "D": "12 divide 252 (252 ÷ 12 = 21 equipes), e a conta fecha sem sobra.",
+    "E": "Correto: 252 ÷ 16 = 15,75. Não dá número inteiro, então sobrariam domicílios."
    },
    "traps": {
     "A": "detalhe",
     "B": "detalhe",
-    "D": "detalhe",
-    "E": "detalhe"
+    "C": "detalhe",
+    "D": "detalhe"
    },
-   "src": "Anexo III do edital, Matemática I (múltiplos e divisores)"
+   "src": "Anexo III do edital, Matemática I (múltiplos e divisores)",
+   "dif": "média",
+   "ordem": true
   },
   {
    "tag": "MDC em problema",
-   "cmd": "Uma cooperativa tem 48 sacas de feijão e 72 sacas de milho. Quer montar pacotes iguais, todos com a mesma composição, sem sobrar nenhuma saca e no maior número possível de pacotes. Quantos pacotes serão montados?",
+   "cmd": "Uma cooperativa reúne 60 sacas de feijão e 84 sacas de milho para montar pacotes iguais, todos com a mesma composição, sem sobrar nenhuma saca e com o maior número possível de pacotes. Quantos pacotes a cooperativa vai montar?",
    "alts": [
     "6",
     "12",
-    "24",
-    "36",
-    "144"
+    "20",
+    "28",
+    "420"
    ],
-   "ans": "C",
+   "ans": "B",
    "ex": {
-    "A": "6 pacotes funciona (8 sacas de feijão e 12 de milho em cada um), mas não é o maior número possível.",
-    "B": "12 pacotes também funciona (4 de feijão e 6 de milho), mas ainda não é o maior número possível.",
-    "C": "Correto: o maior número de pacotes é o MDC de 48 e 72, que vale 24. Cada pacote terá 2 sacas de feijão e 3 de milho.",
-    "D": "36 não divide 48, pois 48 ÷ 36 não dá número inteiro. Não há como montar 36 pacotes sem sobra de feijão.",
-    "E": "144 é o MMC de 48 e 72, que indica quando os ciclos se repetem. Aqui se procura o maior divisor comum, então o erro é pegar o MMC."
+    "A": "6 pacotes também não deixam sobra (10 sacas de feijão e 14 de milho em cada), mas não é o maior número possível.",
+    "B": "Correto: MDC(60, 84) = 12. Cada pacote terá 5 sacas de feijão e 7 de milho, sem sobra.",
+    "C": "20 vem de dividir só o feijão por 3 (60 ÷ 3) e ignorar o milho.",
+    "D": "28 é 84 ÷ 3: divide só o milho e deixa o feijão fora da conta.",
+    "E": "420 é o MMC de 60 e 84, que mede quando os ciclos se repetem, e não o maior divisor comum."
    },
    "traps": {
     "A": "detalhe",
-    "B": "detalhe",
+    "C": "formula",
     "D": "formula",
     "E": "conteudo"
    },
-   "src": "Anexo III do edital, Matemática I (problemas com MDC e MMC)"
+   "src": "Anexo III do edital, Matemática I (problemas com MDC e MMC)",
+   "dif": "difícil",
+   "ordem": true
   },
   {
    "tag": "Inteiros em saldo",
-   "cmd": "O saldo de uma cooperativa era de -320 reais em janeiro. Em fevereiro, o saldo aumentou 450 reais. Qual é o saldo, em reais, no fim de fevereiro?",
+   "cmd": "A cooperativa fechou janeiro com saldo de −860 reais. Em fevereiro, entraram 1 240 reais em vendas e foi paga uma conta de 530 reais. Qual foi o saldo, em reais, ao fim de fevereiro?",
    "alts": [
-    "-770",
-    "-130",
-    "320",
-    "130",
-    "770"
+    "−1 390",
+    "−530",
+    "−150",
+    "150",
+    "710"
    ],
-   "ans": "D",
+   "ans": "C",
    "ex": {
-    "A": "-770 soma os valores ignorando os sinais e mantém o negativo. Com sinais diferentes, subtrai-se o menor valor absoluto do maior.",
-    "B": "-130 inverte a conta (320 − 450) e fica com o sinal errado. Um saldo que sobe fica mais alto, não mais baixo.",
-    "C": "320 repete o módulo da dívida de janeiro e ignora o aumento de 450 reais.",
-    "D": "Correto: −320 + 450 = 130. A dívida de 320 é quitada, e sobram 130 reais positivos.",
-    "E": "770 soma 320 com 450 e esquece o sinal negativo do saldo inicial."
+    "A": "−1 390 esquece a entrada de 1 240 reais: é só −860 − 530.",
+    "B": "−530 ignora o saldo de janeiro e a entrada, considerando só a conta paga.",
+    "C": "Correto: −860 + 1 240 = 380, e 380 − 530 = −150. O saldo termina negativo.",
+    "D": "150 é o oposto de −150: troca o sinal do saldo final.",
+    "E": "710 é 1 240 − 530 e esquece o saldo negativo de janeiro."
    },
    "traps": {
-    "A": "conteudo",
-    "B": "oposto",
-    "C": "formula",
+    "A": "formula",
+    "B": "formula",
+    "D": "oposto",
     "E": "formula"
    },
-   "src": "Anexo III do edital, Matemática II (números inteiros)"
+   "src": "Anexo III do edital, Matemática II (números inteiros)",
+   "dif": "difícil",
+   "ordem": true
   },
   {
    "tag": "Fração de terreno",
-   "cmd": "Um terreno de 1 200 m² teve 3/4 da área usada para plantio. O restante foi reservado para estrada e armazém. Quantos metros quadrados sobraram para a estrada e o armazém?",
+   "cmd": "Um terreno de 2 400 m² teve 3/8 de sua área usada para plantio. Do que sobrou, 1/3 foi reservado para estrada e armazém. Quantos metros quadrados ficaram livres, sem uso?",
    "alts": [
-    "300",
-    "400",
-    "600",
+    "500",
+    "800",
     "900",
-    "1 200"
+    "1 000",
+    "1 500"
+   ],
+   "ans": "D",
+   "ex": {
+    "A": "500 é a área reservada para estrada e armazém, e não a que ficou livre.",
+    "B": "800 é 1/3 de 2 400 aplicado ao total, e não ao que restou depois do plantio.",
+    "C": "900 é a área plantada, e não a que sobrou.",
+    "D": "Correto: 3/8 de 2 400 = 900 plantados e restam 1 500. 1/3 de 1 500 = 500 reservados; livres ficam 1 500 − 500 = 1 000 m².",
+    "E": "1 500 é o que sobrou após o plantio; esquece a reserva de 1/3 do restante."
+   },
+   "traps": {
+    "A": "detalhe",
+    "B": "formula",
+    "C": "detalhe",
+    "E": "detalhe"
+   },
+   "src": "Anexo III do edital, Matemática II (frações)",
+   "dif": "difícil",
+   "ordem": true
+  },
+  {
+   "tag": "Decimais",
+   "cmd": "Um recenseador percorreu, em um dia, 0,75 km de manhã, 1,6 km ao meio-dia e 850 m à tarde. Qual foi a distância total percorrida no dia, em quilômetros?",
+   "alts": [
+    "2,35 km",
+    "2,45 km",
+    "3,20 km",
+    "3,25 km",
+    "3,35 km"
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "2,35 km esquece o trecho da tarde: 0,75 + 1,6.",
+    "B": "2,45 km esquece o trecho da manhã: 1,6 + 0,85.",
+    "C": "Correto: 850 m = 0,85 km; 0,75 + 1,6 + 0,85 = 3,20 km.",
+    "D": "3,25 km arredonda 0,85 km para 0,9 km, uma troca que não corresponde à medida dada.",
+    "E": "3,35 km arredonda 0,85 km para 1 km, em vez de usar a medida dada."
+   },
+   "traps": {
+    "A": "formula",
+    "B": "formula",
+    "D": "formula",
+    "E": "formula"
+   },
+   "src": "Anexo III do edital, Matemática II (números racionais, decimais)",
+   "dif": "média",
+   "ordem": true
+  },
+  {
+   "tag": "Divisão em partes iguais",
+   "cmd": "Um supervisor distribuiu 3 840 questionários igualmente entre 4 equipes. Cada equipe trabalhou 6 dias e recenseou o mesmo número de domicílios por dia, usando todos os questionários que recebeu. Quantos domicílios cada equipe recenseou por dia?",
+   "alts": [
+    "160",
+    "240",
+    "640",
+    "960",
+    "1 920"
    ],
    "ans": "A",
    "ex": {
-    "A": "Correto: 3/4 de 1 200 é 900, então sobram 1 200 − 900 = 300 m² (o mesmo que 1/4 de 1 200).",
-    "B": "400 divide 1 200 por 3, usando o numerador como divisor; é o denominador 4 que indica em quantas partes o terreno foi dividido.",
-    "C": "600 usa a metade do terreno, como se a fração fosse 1/2.",
-    "D": "900 é a área plantada, e não a que sobrou. Responde outra pergunta.",
-    "E": "1 200 é o terreno inteiro. A conta esquece que a área plantada já foi tirada do total."
+    "A": "Correto: 3 840 ÷ 4 = 960 por equipe, e 960 ÷ 6 = 160 por dia. Conferindo: 160 × 6 × 4 = 3 840.",
+    "B": "240 divide 960 por 4 de novo: a divisão pelas equipes foi repetida.",
+    "C": "640 divide 3 840 por 6 dias e esquece as 4 equipes.",
+    "D": "960 é o total de uma equipe no período, e não o que ela fez por dia.",
+    "E": "1 920 é 3 840 ÷ 2: divide pela metade, sem usar o número de equipes nem o de dias."
    },
    "traps": {
     "B": "formula",
     "C": "formula",
     "D": "detalhe",
-    "E": "conteudo"
-   },
-   "src": "Anexo III do edital, Matemática II (frações)"
-  },
-  {
-   "tag": "Decimais",
-   "cmd": "Um recenseador anotou três trechos percorridos em um dia: 1,25 km, 0,8 km e 2,4 km. Qual foi a distância total percorrida, em quilômetros?",
-   "alts": [
-    "3,20",
-    "4,05",
-    "4,45",
-    "3,65",
-    "44,5"
-   ],
-   "ans": "C",
-   "ex": {
-    "A": "3,20 esquece o primeiro trecho e soma apenas 0,8 com 2,4.",
-    "B": "4,05 soma 2 no lugar de 2,4 na última parcela (2,05 + 2 = 4,05).",
-    "C": "Correto: 1,25 + 0,8 = 2,05 e 2,05 + 2,4 = 4,45 km.",
-    "D": "3,65 esquece o trecho de 0,8 km e soma apenas 1,25 com 2,4.",
-    "E": "44,5 desloca a vírgula, multiplicando o resultado por 10 e tirando o sentido da medida."
-   },
-   "traps": {
-    "A": "formula",
-    "B": "formula",
-    "D": "formula",
-    "E": "unidade"
-   },
-   "src": "Anexo III do edital, Matemática II (números racionais, decimais)"
-  },
-  {
-   "tag": "Divisão em partes iguais",
-   "cmd": "Um censo visitou 1 248 domicílios em 6 dias de trabalho, com o mesmo número de visitas por dia. Quantos domicílios foram visitados por dia?",
-   "alts": [
-    "7 488",
-    "1 242",
-    "208",
-    "20,8",
-    "2 080"
-   ],
-   "ans": "C",
-   "ex": {
-    "A": "7 488 multiplica 1 248 por 6, quando a pergunta pede a divisão em partes iguais.",
-    "B": "1 242 subtrai 6 de 1 248, operação sem relação com dividir em partes iguais.",
-    "C": "Correto: 1 248 ÷ 6 = 208, e conferindo, 208 × 6 = 1 248.",
-    "D": "20,8 desloca a vírgula e divide o resultado por 10.",
-    "E": "2 080 divide por 0,6 em vez de 6, trocando o divisor."
-   },
-   "traps": {
-    "A": "formula",
-    "B": "formula",
-    "D": "unidade",
     "E": "formula"
    },
-   "src": "Anexo III do edital, Matemática I (operações com naturais)"
+   "src": "Anexo III do edital, Matemática I (operações com naturais)",
+   "dif": "média",
+   "ordem": true
   },
   {
    "tag": "Prioridade das operações",
-   "cmd": "Qual é o valor de 12 − 3 × (5 − 9)?",
+   "cmd": "Um contador de estoque usa a expressão 20 − 2 × (3 − 8) + 6 ÷ 3 para registrar o saldo de questionários. Qual é o valor dessa expressão?",
    "alts": [
-    "24",
-    "-36",
-    "0",
-    "-24",
-    "36"
+    "−88",
+    "8",
+    "12",
+    "30",
+    "32"
    ],
-   "ans": "A",
+   "ans": "E",
    "ex": {
-    "A": "Correto: primeiro 5 − 9 = −4; depois 3 × (−4) = −12; por fim 12 − (−12) = 24.",
-    "B": "−36 faz 12 − 3 = 9 antes da multiplicação, ignorando a prioridade. Depois 9 × (−4) = −36.",
-    "C": "0 troca o sinal do parêntese, fazendo 5 − 9 = 4. Daí 12 − 3 × 4 = 0.",
-    "D": "−24 tem o módulo certo, mas com o sinal trocado, por erro na regra de sinais.",
-    "E": "36 é o oposto de −36: o sinal do produto foi trocado na multiplicação por −4."
+    "A": "−88 faz tudo da esquerda para a direita: (20 − 2) × (3 − 8) = −90, e depois −90 + 2 = −88.",
+    "B": "8 ignora os parênteses: 20 − 2 × 3 − 8 + 6 ÷ 3 = 20 − 6 − 8 + 2 = 8.",
+    "C": "12 inverte a subtração dentro do parêntese: 8 − 3 = 5, e 20 − 10 + 2 = 12.",
+    "D": "30 esquece a divisão 6 ÷ 3 no final da expressão.",
+    "E": "Correto: 3 − 8 = −5; 2 × (−5) = −10; 20 − (−10) = 30; 6 ÷ 3 = 2; 30 + 2 = 32."
    },
    "traps": {
+    "A": "formula",
     "B": "formula",
     "C": "formula",
-    "D": "oposto",
-    "E": "oposto"
+    "D": "formula"
    },
-   "src": "Anexo III do edital, Matemática II (operações com inteiros e racionais)"
+   "src": "Anexo III do edital, Matemática II (operações com inteiros e racionais)",
+   "dif": "difícil",
+   "ordem": true
   },
   {
    "tag": "Interpretação de dados",
-   "cmd": "A produção de três municípios, em sacas, foi:<br>Município X: 120 sacas<br>Município Y: 85 sacas<br>Município Z: 95 sacas<br>Qual é a diferença, em sacas, entre a produção de Y e Z somadas e a produção de X?",
+   "cmd": "Um recenseador anotou a produção de três municípios, em sacas, na colheita:<br>Município X: 180 sacas<br>Município Y: 115 sacas<br>Município Z: 97 sacas<br>Qual é o resultado de somar as produções de Y e Z e, depois, subtrair a produção de X?",
    "alts": [
-    "35",
-    "60",
-    "205",
-    "300",
-    "25"
+    "32",
+    "83",
+    "212",
+    "277",
+    "295"
    ],
-   "ans": "B",
+   "ans": "A",
    "ex": {
-    "A": "35 é a diferença entre X e Y, e não a diferença pedida, que envolve Y e Z somadas.",
-    "B": "Correto: Y + Z = 85 + 95 = 180. Depois, 180 − 120 = 60 sacas.",
-    "C": "205 soma X com Y (120 + 85) e deixa Z de fora.",
-    "D": "300 é a soma das três produções, e não a diferença que a pergunta pede.",
-    "E": "25 é a diferença entre X e Z, e não a que foi pedida."
+    "A": "Correto: Y + Z = 115 + 97 = 212; depois 212 − 180 = 32 sacas.",
+    "B": "83 é a diferença entre X e Z, e não envolve o município Y.",
+    "C": "212 é a soma de Y e Z, sem subtrair a produção de X.",
+    "D": "277 soma X e Z, deixando Y de fora da conta.",
+    "E": "295 soma X e Y, sem considerar Z."
    },
    "traps": {
-    "A": "detalhe",
+    "B": "detalhe",
     "C": "formula",
-    "D": "conteudo",
-    "E": "detalhe"
+    "D": "formula",
+    "E": "formula"
    },
-   "src": "Anexo III do edital, Matemática VII (leitura de quadros informativos)"
+   "src": "Anexo III do edital, Matemática VII (leitura de quadros informativos)",
+   "dif": "difícil",
+   "ordem": true
   },
   {
    "tag": "MMC em campo",
-   "cmd": "Duas equipes passam por um mesmo ponto de referência: a equipe A a cada 12 dias e a equipe B a cada 18 dias. Hoje elas passaram juntas por esse ponto. Em quantos dias vão passar juntas de novo?",
+   "cmd": "Três equipes passam por um mesmo ponto de referência: a equipe A a cada 8 dias, a equipe B a cada 12 dias e a equipe C a cada 18 dias. Hoje as três passaram juntas por esse ponto. Em quantos dias elas vão passar juntas de novo?",
    "alts": [
-    "6",
-    "12",
-    "18",
+    "2",
+    "24",
     "36",
-    "216"
+    "72",
+    "144"
    ],
    "ans": "D",
    "ex": {
-    "A": "6 é o MDC de 12 e 18. O MDC mede o maior divisor comum, e não o momento em que os ciclos voltam a coincidir.",
-    "B": "12 é o ciclo da equipe A, que passa sozinha nesse dia. Juntas, não.",
-    "C": "18 é o ciclo da equipe B, que também passaria sozinha nesse dia.",
-    "D": "Correto: MMC(12, 18) = 36. Em 36 dias, 36 ÷ 12 = 3 e 36 ÷ 18 = 2, ambos inteiros.",
-    "E": "216 é 12 × 18. Multiplicar só dá o MMC quando não há divisor comum, e aqui existe o 6."
+    "A": "2 é o MDC de 8, 12 e 18: mede o divisor comum, e não o reencontro dos ciclos.",
+    "B": "24 é o MMC de 8 e 12, e esquece a equipe C.",
+    "C": "36 é o MMC de 12 e 18, e esquece a equipe A.",
+    "D": "Correto: MMC(8, 12, 18) = 72. Em 72 dias, 72 ÷ 8 = 9, 72 ÷ 12 = 6 e 72 ÷ 18 = 4, todos inteiros.",
+    "E": "144 é 8 × 18, produto que não dá o MMC aqui, porque 8 e 18 têm o divisor comum 2."
    },
    "traps": {
     "A": "conteudo",
@@ -360,11 +376,13 @@
     "C": "detalhe",
     "E": "formula"
    },
-   "src": "Anexo III do edital, Matemática I (múltiplos e problemas)"
+   "src": "Anexo III do edital, Matemática I (múltiplos e problemas)",
+   "dif": "difícil",
+   "ordem": true
   },
   {
    "tag": "Propriedades",
-   "cmd": "Para calcular 7 × 98 de cabeça, pode-se fazer 7 × 100 − 7 × 2. Qual propriedade justifica essa troca?",
+   "cmd": "Um recenseador calcula 6 × 49 de cabeça: escreve 49 como 50 − 1, multiplica cada parte por 6 e subtrai o resultado. Qual propriedade da multiplicação justifica escrever 6 × (50 − 1) como 6 × 50 − 6 × 1?",
    "alts": [
     "Comutativa da multiplicação",
     "Associativa da adição",
@@ -374,11 +392,11 @@
    ],
    "ans": "C",
    "ex": {
-    "A": "A comutativa troca a ordem dos fatores, como em 7 × 98 = 98 × 7. Não explica a separação feita na conta.",
+    "A": "A comutativa troca a ordem dos fatores (6 × 49 = 49 × 6). Não explica a separação de 49 em 50 − 1.",
     "B": "A associativa agrupa parcelas de uma soma, e aqui não há soma de três parcelas.",
-    "C": "Correto: 7 × (100 − 2) = 7 × 100 − 7 × 2. Multiplicar um fator por uma diferença equivale a multiplicar cada termo.",
-    "D": "O elemento neutro é o 1, que não altera o produto. Não é o caso aqui.",
-    "E": "O fechamento diz que a soma de naturais continua sendo natural. Não justifica a troca."
+    "C": "Correto: 6 × (50 − 1) = 6 × 50 − 6 × 1. Multiplicar um fator por uma diferença equivale a multiplicar cada termo.",
+    "D": "O elemento neutro é o 1, que não altera o produto. Não explica a separação feita no cálculo.",
+    "E": "O fechamento diz que a soma de números naturais continua natural. Não justifica a troca."
    },
    "traps": {
     "A": "conteudo",
@@ -386,11 +404,12 @@
     "D": "conteudo",
     "E": "conteudo"
    },
-   "src": "Anexo III do edital, Matemática I (propriedades das operações)"
+   "src": "Anexo III do edital, Matemática I (propriedades das operações)",
+   "dif": "média"
   },
   {
    "tag": "Afirmação incorreta",
-   "cmd": "Sobre números racionais, qual afirmação está INCORRETA?",
+   "cmd": "Em um material de revisão, um recenseador encontrou cinco afirmações sobre números racionais, usadas para calcular áreas e distâncias em um levantamento. Qual delas está INCORRETA?",
    "alts": [
     "Toda fração com numerador e denominador inteiros, e denominador diferente de zero, é um número racional.",
     "O número 0,5 é racional, pois é igual a 1/2.",
@@ -412,59 +431,64 @@
     "C": "detalhe",
     "D": "detalhe"
    },
-   "src": "Anexo III do edital, Matemática II (números racionais)"
+   "src": "Anexo III do edital, Matemática II (números racionais)",
+   "dif": "difícil"
   },
   {
    "tag": "Soma de frações",
-   "cmd": "Um recenseador percorreu 1/2 da área de uma vila pela manhã e 1/3 à tarde. Que fração da vila ele percorreu no total?",
+   "cmd": "Um recenseador tem de percorrer toda a vila. Pela manhã percorreu 2/5 dela e, à tarde, mais 1/4. Que fração da vila ainda falta percorrer?",
    "alts": [
-    "2/5",
-    "1/6",
-    "2/6",
-    "5/6",
-    "1"
-   ],
-   "ans": "D",
-   "ex": {
-    "A": "2/5 soma numeradores e denominadores separadamente, o que não é a regra da soma de frações.",
-    "B": "1/6 subtrai 1/3 de 1/2, quando a pergunta pede a soma.",
-    "C": "2/6 é igual a 1/3 e ignora a parte percorrida pela manhã.",
-    "D": "Correto: com denominador comum 6, 1/2 = 3/6 e 1/3 = 2/6. Logo, 3/6 + 2/6 = 5/6.",
-    "E": "1 significa a vila toda. Como 5/6 é menor que 1, sobrou uma parte da área sem percorrer."
-   },
-   "traps": {
-    "A": "formula",
-    "B": "formula",
-    "C": "formula",
-    "E": "exagero"
-   },
-   "src": "Anexo III do edital, Matemática II (frações)"
-  },
-  {
-   "tag": "Divisão com quociente",
-   "cmd": "Uma cooperativa vai embalar 1 560 ovos em cartelas de 12 ovos cada. Quantas cartelas completas serão preenchidas?",
-   "alts": [
-    "13",
-    "130",
-    "1 548",
-    "1 572",
-    "18 720"
+    "3/20",
+    "7/20",
+    "3/5",
+    "13/20",
+    "17/20"
    ],
    "ans": "B",
    "ex": {
-    "A": "13 perde um zero no quociente, o que mostra erro de casa decimal ou de ordem de grandeza.",
-    "B": "Correto: 1 560 ÷ 12 = 130, e 130 × 12 = 1 560, sem sobra.",
-    "C": "1 548 subtrai 12 de 1 560, operação que não divide em cartelas.",
-    "D": "1 572 soma 12 a 1 560, operação que não corresponde ao problema.",
-    "E": "18 720 multiplica 1 560 por 12, quando a pergunta pede o número de grupos."
+    "A": "3/20 é 2/5 − 1/4: subtrai as partes, quando a pergunta pede o que falta.",
+    "B": "Correto: 2/5 = 8/20 e 1/4 = 5/20; juntos somam 13/20. Falta 20/20 − 13/20 = 7/20.",
+    "C": "3/5 é 1 − 2/5: esquece a parte percorrida à tarde.",
+    "D": "13/20 é o que já foi percorrido, e não o que falta.",
+    "E": "17/20 é 1 − 2/5 + 1/4: soma a parte da tarde em vez de tirá-la do total."
    },
    "traps": {
-    "A": "unidade",
+    "A": "formula",
     "C": "formula",
+    "D": "detalhe",
+    "E": "formula"
+   },
+   "src": "Anexo III do edital, Matemática II (frações)",
+   "dif": "difícil",
+   "ordem": true
+  },
+  {
+   "tag": "Divisão com quociente",
+   "cmd": "Uma cooperativa recebeu 4 320 ovos. Cada cartela tem 12 ovos, e cada caixa leva 3 cartelas. Quantas caixas completas podem ser montadas?",
+   "alts": [
+    "36",
+    "120",
+    "360",
+    "1 440",
+    "51 840"
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "36 é o número de ovos de cada caixa (3 × 12), e não o de caixas.",
+    "B": "Correto: 4 320 ÷ 12 = 360 cartelas; 360 ÷ 3 = 120 caixas completas, sem sobra.",
+    "C": "360 é o número de cartelas, e a pergunta pede as caixas.",
+    "D": "1 440 é 4 320 ÷ 3: esquece de dividir pelos 12 ovos de cada cartela.",
+    "E": "51 840 multiplica 4 320 por 12, quando a pergunta pede uma divisão."
+   },
+   "traps": {
+    "A": "formula",
+    "C": "detalhe",
     "D": "formula",
     "E": "formula"
    },
-   "src": "Anexo III do edital, Matemática I (divisão e problemas)"
+   "src": "Anexo III do edital, Matemática I (divisão e problemas)",
+   "dif": "média",
+   "ordem": true
   }
  ]
 }

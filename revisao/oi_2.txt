@@ -1,0 +1,35 @@
+Revisei as 4 estações (CT5 a CT8) e os extras de CT5, CT6 e CT7; o CT8 não tem `.extra.json`. Todos os gabaritos estão certos e nenhuma questão tem duas respostas defensáveis. Há 1 erro de fato numa explicação e vários ajustes. As contas de área e de escala (CT7, CT7 extra, CT8 q2 e q3) foram recalculadas e batem. A única falha de conta é a descrição errada em CT7 q9 A.
+
+**Problemas, do mais grave ao menos grave**
+
+1. **CT6 extra q7** | expl. B | **ERRO**: a explicação diz "a I também é" verdadeira, mas a I é falsa, e isso contradiz o gabarito D. -> "Indica só a II, mas a III também é verdadeira, e deixá-la de fora torna a resposta incompleta (p. 53)."
+2. **CT7 q4** | alt. D | AJUSTE (pode ser defendida): informar a área total de 90 ha no setor da sede é o procedimento certo, então D se mistura com A. -> Alternativa D: "No setor 2, registrando só os 10 ha desse setor, e os 80 ha do setor 1 em outro questionário." Explicação D: "Errado: o estabelecimento é um só e é recenseado inteiro no setor da sede; a parte do setor 1 não vira outro questionário (p. 61)."
+3. **CT7 q9** | alt. A | AJUSTE (fato errado no distrator): 22 ha e 12 ha não são "as duas áreas menores"; as menores são 12 e 18. -> "Somam-se só as áreas de 22 ha e 12 ha do município X, o que dá 34 ha no total do estabelecimento."
+4. **CT5 extra q7** | alts. C e B | AJUSTE:
+   - C se denuncia como resposta ("que é exemplo de logradouro"). -> "Estrada Buriti, usada para identificar a via de acesso comum às unidades do prédio."
+   - B traz uma definição de gleba que não está na fonte. -> "Gleba, citada pela apostila ao lado de lote, casa e fundos."
+5. **CT6 q9** | alts. B e C | AJUSTE: são quase iguais (as duas falam em cobrar ingresso). -> C: "Oferece aos visitantes, além da pesca, restaurante e área de lazer, mesmo sem criação de peixes." Explicação C: "Estrutura de lazer não caracteriza o estabelecimento; o que conta é a criação e engorda de peixes (p. 56)."
+6. **CT6 q13** | expl. E | AJUSTE: "produtor que deixou a terra a tempo" é impreciso. -> "Correto: as três são verdadeiras; atividade sem área própria, coleta em matas e produtor que já não estava nas terras arrendadas na data de referência são casos do conceito (p. 57)."
+7. **CT6 extra q7** | expl. A | AJUSTE: "Só a I está certa, mas ela é falsa" se contradiz. -> "Indica só a I, que é falsa: a apostila manda registrar os efetivos, as culturas e os produtos (p. 53)."
+8. **CT6 extra q10** | expl. D | AJUSTE: não explica a alternativa. -> "Venda em grande volume ao mercado externo, sem uso na alimentação da casa, não é subsistência (p. 53)."
+9. **CT6 extra q12** | src | AJUSTE: a fonte indicada não corresponde ao conteúdo. -> "apostila p. 51 e 56".
+10. **CT6 q8** | src | AJUSTE: as explicações usam p. 53 a 55. -> "apostila p. 53 a 55".
+11. **CT6 q8 E e CT6 extra q8 E** | explicações | AJUSTE: a frase "a I, que é verdadeira, não salva a afirmativa completa" está confusa. -> "Inclui a II e a III, que são falsas (p. 51 e 55)." No CT6 q8, o final fica "(p. 54 e 55)".
+12. **CT7 q11** | expl. B | AJUSTE: a definição de partilha está na p. 65, não na p. 64. -> "(p. 65)".
+13. **CT7 q16** | expl. C | AJUSTE: a p. 67 não fala do supervisor; quem fala em acionar a supervisão é a p. 59. -> "(p. 59)".
+14. **CT8 q2** | expl. A | AJUSTE: escala 1:50.000 é redução, não "ampliação". -> "Somar as medidas do mapa sem multiplicar pelo fator 50.000 da escala dá um valor sem sentido no terreno (p. 24)."
+15. **CT8 q4** | expl. D | AJUSTE: não diz que a II também é falsa. -> "Deixa de fora a I, que é verdadeira, e inclui a II e a III, falsas: a II fere o sigilo e a III é uso redundante (p. 47)."
+16. **CT5 q3** | alt. E | AJUSTE: "o lado de uma igreja" está mal escrito. -> "Ponto de referência, descrevendo um ponto fixo e estável, como “ao lado da igreja” ou “próximo à caixa d’água”."
+17. **CT5 q6** | alt. C | AJUSTE de regência: o enunciado pede "associado a qual elemento?". -> "A uma localidade, a um logradouro, a um trecho do logradouro ou, em casos muito particulares, a uma única edificação."
+
+**ESTAÇÕES COM ERRO:** CT6 (extra q7).
+
+**Sem problemas de gabarito:** CT5, CT5 extra, CT6 (principal), CT7, CT7 extra, CT8. Nessas estações só há os ajustes listados acima.
+
+**NÃO CONFERI:**
+- A página exata em que aparece "mapas digitais" (citada como p. 8 no vf 3 do CT5 extra). O trecho existe na apostila, mas não confirmei o número da página.
+- No CT8, as páginas 17 a 22 da html (instrumentos, MME, DMC) só foram checadas por amostra; lista prévia, ACS, confidencialidade e setor estão certos.
+- Os arquivos `.dificil.`, fora do escopo.
+- Não comparei com as versões anteriores (`git show HEAD`).
+
+Conferi tudo contra `fontes/ct5.txt` a `ct7.txt` e a apostila completa, sem editar nenhum arquivo e sem rodar `npm test`.

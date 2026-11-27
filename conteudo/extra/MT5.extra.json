@@ -2,125 +2,49 @@
  "qs": [
   {
    "tag": "soma de quadro",
-   "cmd": "Um quadro mostra o número de estabelecimentos de um setor: lavoura, 45; pecuária, 30; mista, 25. Qual é o total de estabelecimentos do setor?",
+   "cmd": "Um quadro mostra os estabelecimentos de um setor: lavoura, 45; pecuária, 30; mista, 25. Depois, 15 estabelecimentos da atividade mista foram transferidos para outro setor. Qual é o total de estabelecimentos do setor agora?",
    "alts": [
-    "70",
-    "100",
-    "1.000",
     "55",
-    "200"
+    "70",
+    "75",
+    "85",
+    "100"
    ],
-   "ans": "B",
+   "ans": "D",
    "ex": {
-    "A": "70 é 45 + 25, o que deixa de fora a pecuária (30) do total.",
-    "B": "Correto: 45 + 30 + 25 = 100 estabelecimentos.",
-    "C": "1.000 é o total multiplicado por 10, uma mudança de ordem de grandeza sem base no quadro.",
-    "D": "55 soma só pecuária e mista (30 + 25), deixando a lavoura de fora.",
-    "E": "200 soma o total duas vezes, em vez de somar uma vez cada tipo."
+    "A": "55 é lavoura mais mista depois da transferência (45 + 10): deixa a pecuária de fora da soma.",
+    "B": "70 é lavoura mais mista antes da transferência (45 + 25): deixa a pecuária de fora.",
+    "C": "75 é lavoura mais pecuária (45 + 30): esquece a atividade mista, que ficou com 10.",
+    "D": "Correto: 45 + 30 + 10 = 85 estabelecimentos, com a mista reduzida para 10.",
+    "E": "100 ignora a transferência e soma a mista antiga (45 + 30 + 25)."
    },
    "traps": {
     "A": "formula",
-    "C": "unidade",
-    "D": "detalhe",
-    "E": "formula"
+    "B": "formula",
+    "C": "formula",
+    "E": "detalhe"
    },
-   "src": ""
+   "src": "Anexo III do edital, Matemática VII e VIII",
+   "dif": "média",
+   "ordem": true
   },
   {
    "tag": "total e valor faltante",
-   "cmd": "Uma tabela de domicílios traz: Setor A, 700; Setor B, 380; Total, 1.240. Quantos domicílios tem o Setor C, que não aparece na lista, sabendo que o total inclui os três setores?",
+   "cmd": "Uma tabela de domicílios traz os Setores A, com 700, e B, com 380. O total do município, somando os setores A, B, C e D, é de 1.240 domicílios. Os setores C e D têm a mesma quantidade de domicílios. Quantos domicílios tem cada um dos setores C e D?",
    "alts": [
+    "80",
     "160",
-    "1.080",
-    "540",
-    "320",
-    "1.620"
+    "270",
+    "430",
+    "540"
    ],
    "ans": "A",
    "ex": {
-    "A": "Correto: 1.240 − 700 − 380 = 160 domicílios no Setor C.",
-    "B": "1.080 soma os dois setores conhecidos (700 + 380), quando a conta exige subtrair essa soma do total.",
-    "C": "540 é o total menos apenas o Setor A (1.240 − 700), deixando de subtrair o Setor B.",
-    "D": "320 é a diferença entre os setores A e B (700 − 380), que a pergunta não pede.",
-    "E": "1.620 soma o total e o Setor B, como se o total não incluísse os setores."
-   },
-   "traps": {
-    "B": "formula",
-    "C": "formula",
-    "D": "detalhe",
-    "E": "formula"
-   },
-   "src": ""
-  },
-  {
-   "tag": "quilômetro em metro",
-   "cmd": "Um trecho de um percurso de recenseamento tem 2,5 km. Quantos metros tem esse trecho?",
-   "alts": [
-    "25 m",
-    "250 m",
-    "2.500 m",
-    "25.000 m",
-    "2,5 m"
-   ],
-   "ans": "C",
-   "ex": {
-    "A": "25 m resulta de multiplicar por 10, e não por 1.000.",
-    "B": "250 m multiplica por 100, fator errado para quilômetros.",
-    "C": "Correto: 1 km = 1.000 m; 2,5 × 1.000 = 2.500 m.",
-    "D": "25.000 m multiplica por 10.000, que é o fator do hectare em metros quadrados, e não o de quilômetros.",
-    "E": "2,5 m mantém o número e só troca o nome da unidade, sem converter."
-   },
-   "traps": {
-    "A": "unidade",
-    "B": "unidade",
-    "D": "unidade",
-    "E": "unidade"
-   },
-   "src": ""
-  },
-  {
-   "tag": "diferença entre extremos",
-   "cmd": "Em um quadro de estabelecimentos por município: Alfa, 80; Beta, 120; Gama, 50. Qual é a diferença entre o município com mais estabelecimentos e o com menos?",
-   "alts": [
-    "30",
-    "70",
-    "170",
-    "50",
-    "80"
-   ],
-   "ans": "B",
-   "ex": {
-    "A": "30 é a diferença entre Alfa e Gama (80 − 50), que não são o maior e o menor do quadro.",
-    "B": "Correto: o maior valor é 120 (Beta) e o menor é 50 (Gama); 120 − 50 = 70.",
-    "C": "170 soma o maior e o menor valor (120 + 50), quando a pergunta pede a diferença.",
-    "D": "50 é o menor valor do quadro, e não a diferença entre eles.",
-    "E": "80 é o valor de Alfa, que não é nem o maior nem o menor."
-   },
-   "traps": {
-    "A": "detalhe",
-    "C": "formula",
-    "D": "detalhe",
-    "E": "conteudo"
-   },
-   "src": ""
-  },
-  {
-   "tag": "contagem em quadro cruzado",
-   "cmd": "Um quadro de criação tem 36 coelhos: 20 são fêmeas e 16 são machos. Entre as fêmeas, 12 são brancas. Quantas fêmeas não são brancas?",
-   "alts": [
-    "8",
-    "16",
-    "24",
-    "4",
-    "28"
-   ],
-   "ans": "A",
-   "ex": {
-    "A": "Correto: 20 fêmeas − 12 brancas = 8 fêmeas que não são brancas.",
-    "B": "16 é o número de machos, que não entra na pergunta, que trata só de fêmeas.",
-    "C": "24 subtrai as brancas do total de coelhos (36 − 12), misturando machos e fêmeas.",
-    "D": "4 vem de subtrair os machos das fêmeas (20 − 16), uma comparação entre sexos que não responde à cor.",
-    "E": "28 soma os machos e as fêmeas brancas (16 + 12), misturando critérios de sexo e cor."
+    "A": "Correto: 1.240 − 700 − 380 = 160 domicílios em C e D juntos; 160 ÷ 2 = 80 em cada um.",
+    "B": "160 é o total de C e D juntos. A pergunta pede o valor de cada setor, e falta dividir por 2.",
+    "C": "270 é (1.240 − 700) ÷ 2: esquece o setor B ao subtrair.",
+    "D": "430 é (1.240 − 380) ÷ 2: esquece o setor A ao subtrair.",
+    "E": "540 é 1.240 − 700: deixa o setor B de fora e não divide por 2."
    },
    "traps": {
     "B": "detalhe",
@@ -128,11 +52,97 @@
     "D": "formula",
     "E": "formula"
    },
-   "src": ""
+   "src": "Anexo III do edital, Matemática VII e VIII",
+   "dif": "difícil",
+   "ordem": true
+  },
+  {
+   "tag": "quilômetro em metro",
+   "cmd": "Um recenseador percorre 2,5 km até o primeiro setor e, depois, mais 800 m até o segundo setor. Qual é a distância total percorrida, em metros?",
+   "alts": [
+    "802,5 m",
+    "3.300 m",
+    "3.500 m",
+    "4.000 m",
+    "25.800 m"
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "802,5 soma 2,5 e 800 sem converter os quilômetros para metros.",
+    "B": "Correto: 2,5 km = 2.500 m; 2.500 + 800 = 3.300 m.",
+    "C": "3.500 converte 800 m para 1 km e soma: 2,5 km + 1 km = 3,5 km, ou 3.500 m.",
+    "D": "4.000 arredonda 2,5 km para 3 km e 800 m para 1 km.",
+    "E": "25.800 m usa 1 km = 10.000 m: 2,5 × 10.000 + 800."
+   },
+   "traps": {
+    "A": "unidade",
+    "C": "formula",
+    "D": "formula",
+    "E": "unidade"
+   },
+   "src": "Anexo III do edital, Matemática VII e VIII",
+   "dif": "difícil",
+   "ordem": true
+  },
+  {
+   "tag": "maior em relação à média",
+   "cmd": "Em um quadro de estabelecimentos por município: Alfa, 60; Beta, 120; Gama, 30. Quantos estabelecimentos o município com mais estabelecimentos fica acima da média dos três municípios?",
+   "alts": [
+    "50",
+    "60",
+    "70",
+    "90",
+    "210"
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: média = (60 + 120 + 30) ÷ 3 = 70; 120 − 70 = 50.",
+    "B": "60 é 120 − 60: compara Beta com Alfa, e não com a média.",
+    "C": "70 é a média, não a diferença: a pergunta pede quanto Beta fica acima dela.",
+    "D": "90 é 120 − 30: compara Beta com o município de menor número.",
+    "E": "210 é a soma dos três municípios, e não a diferença com a média."
+   },
+   "traps": {
+    "B": "detalhe",
+    "C": "detalhe",
+    "D": "detalhe",
+    "E": "formula"
+   },
+   "src": "Anexo III do edital, Matemática VII e VIII",
+   "dif": "média",
+   "ordem": true
+  },
+  {
+   "tag": "contagem em quadro cruzado",
+   "cmd": "Um quadro de criação tem 36 coelhos: 20 fêmeas e 16 machos. Entre as fêmeas, 12 são brancas. Entre os machos, 5 são brancos. Quantos coelhos do quadro não são brancos?",
+   "alts": [
+    "8",
+    "11",
+    "17",
+    "19",
+    "24"
+   ],
+   "ans": "D",
+   "ex": {
+    "A": "8 são as fêmeas que não são brancas. A pergunta pede os coelhos não brancos, machos incluídos.",
+    "B": "11 são os machos que não são brancos. Deixa de fora as fêmeas não brancas.",
+    "C": "17 é o total de brancos. A pergunta pede o contrário, os que não são brancos.",
+    "D": "Correto: brancos = 12 + 5 = 17; não brancos = 36 − 17 = 19.",
+    "E": "24 é 36 − 12: tira só as fêmeas brancas e esquece os 5 machos brancos."
+   },
+   "traps": {
+    "A": "detalhe",
+    "B": "detalhe",
+    "C": "oposto",
+    "E": "formula"
+   },
+   "src": "Anexo III do edital, Matemática VII e VIII",
+   "dif": "difícil",
+   "ordem": true
   },
   {
    "tag": "maior variação entre anos",
-   "cmd": "Número de estabelecimentos de um município: 2021, 150; 2022, 210; 2023, 180; 2024, 240. Qual foi a maior variação absoluta entre dois anos consecutivos?",
+   "cmd": "Número de estabelecimentos de um município: 2021, 150; 2022, 210; 2023, 180; 2024, 240. Qual foi a maior variação, em valor absoluto, entre dois anos consecutivos?",
    "alts": [
     "30",
     "60",
@@ -142,175 +152,189 @@
    ],
    "ans": "B",
    "ex": {
-    "A": "30 é a queda de 2022 para 2023 (210 − 180), uma variação real, mas menor que as outras.",
-    "B": "Correto: de 2021 a 2022 são +60; de 2023 a 2024 são também +60; as demais variações são menores.",
-    "C": "90 é a diferença entre 2021 e 2024 (240 − 150), que não são anos consecutivos.",
-    "D": "150 é o número de estabelecimentos de 2021, e não uma variação.",
-    "E": "240 é o valor de 2024, e não a variação até ele."
+    "A": "30 é a variação de 2022 para 2023, uma queda, mas não é a maior.",
+    "B": "Correto: 2021 para 2022 variou 60; de 2022 para 2023 variou −30; de 2023 para 2024 variou 60. O maior valor absoluto é 60.",
+    "C": "90 é a variação de 2021 para 2024, que não são anos consecutivos.",
+    "D": "150 é o número de estabelecimentos em 2021, e não uma variação.",
+    "E": "240 é o número de estabelecimentos em 2024, e não uma variação."
    },
    "traps": {
     "A": "detalhe",
-    "C": "formula",
+    "C": "detalhe",
     "D": "conteudo",
     "E": "conteudo"
    },
-   "src": ""
+   "src": "Anexo III do edital, Matemática VII e VIII",
+   "dif": "média",
+   "ordem": true
   },
   {
    "tag": "croqui com ida e volta",
-   "cmd": "Um recenseador sai da sede e percorre 3 km para o norte, depois 4 km para o leste e, por fim, volta 3 km para o sul. Qual é a distância total percorrida?",
+   "cmd": "Um recenseador sai da sede e percorre 3 km para o norte, depois 4 km para o leste e, em seguida, 3 km para o sul. Por fim, anda 2 km para o oeste. Qual é a distância em linha reta entre a sede e o ponto final?",
    "alts": [
+    "1 km",
+    "2 km",
     "4 km",
-    "7 km",
-    "10 km",
-    "6 km",
-    "1 km"
-   ],
-   "ans": "C",
-   "ex": {
-    "A": "4 km é a distância em linha reta entre a sede e o ponto final, e não o percurso total.",
-    "B": "7 km soma só os dois primeiros trechos (3 + 4), deixando de fora a volta de 3 km.",
-    "C": "Correto: 3 + 4 + 3 = 10 km; a distância percorrida soma todos os trechos.",
-    "D": "6 km soma só os dois trechos do norte e do sul (3 + 3), deixando de fora o leste.",
-    "E": "1 km subtrai 3 de 4 e ignora o trecho de volta."
-   },
-   "traps": {
-    "A": "conteudo",
-    "B": "detalhe",
-    "D": "formula",
-    "E": "formula"
-   },
-   "src": ""
-  },
-  {
-   "tag": "média com valor faltante",
-   "cmd": "Três municípios têm média de 150 estabelecimentos por município. Dois deles têm 120 e 180. Quantos estabelecimentos tem o terceiro?",
-   "alts": [
-    "150",
-    "120",
-    "300",
-    "450",
-    "180"
-   ],
-   "ans": "A",
-   "ex": {
-    "A": "Correto: total = 3 × 150 = 450; 450 − 120 − 180 = 150.",
-    "B": "120 é o valor de um dos municípios já conhecidos, e não o do terceiro.",
-    "C": "300 é a soma dos dois conhecidos (120 + 180), esquecendo que a média exige o total de três.",
-    "D": "450 é o total dos três municípios, e não o valor de um deles.",
-    "E": "180 é o valor de um município já conhecido, repetido como resposta."
-   },
-   "traps": {
-    "B": "detalhe",
-    "C": "formula",
-    "D": "formula",
-    "E": "detalhe"
-   },
-   "src": ""
-  },
-  {
-   "tag": "percentual de vazios",
-   "cmd": "Em um setor há 800 domicílios: 480 estão ocupados e os demais estão vazios. Que percentual dos domicílios está vazio?",
-   "alts": [
-    "60%",
-    "40%",
-    "32%",
-    "20%",
-    "4%"
+    "5 km",
+    "12 km"
    ],
    "ans": "B",
    "ex": {
-    "A": "60% é o percentual de ocupados (480 ÷ 800), que é o complemento do pedido.",
-    "B": "Correto: 800 − 480 = 320 vazios; 320 ÷ 800 = 0,40, ou seja, 40%.",
-    "C": "32% divide 320 por 1.000, base que não é o total de domicílios.",
-    "D": "20% divide 160 (480 − 320) por 800, misturando ocupados e vazios na conta.",
-    "E": "4% desloca a vírgula de 0,40 e apresenta o resultado dez vezes menor."
+    "A": "1 km sai de 4 − 3, subtraindo um trecho de outro eixo.",
+    "B": "Correto: norte e sul se anulam (3 − 3 = 0); leste menos oeste dá 4 − 2 = 2 km.",
+    "C": "4 km é só o trecho para o leste, sem descontar o retorno para oeste.",
+    "D": "5 km é a hipotenusa de 3 e 4, que ignora o retorno ao sul e a volta ao oeste.",
+    "E": "12 km soma todos os trechos percorridos (3 + 4 + 3 + 2), e não a distância em linha reta."
    },
    "traps": {
-    "A": "conteudo",
-    "C": "formula",
+    "A": "formula",
+    "C": "detalhe",
     "D": "formula",
-    "E": "unidade"
+    "E": "detalhe"
    },
-   "src": ""
+   "src": "Anexo III do edital, Matemática VII e VIII",
+   "dif": "difícil",
+   "ordem": true
+  },
+  {
+   "tag": "média com valor faltante",
+   "cmd": "Quatro municípios têm média de 150 estabelecimentos por município. Três deles têm 120, 180 e 210 estabelecimentos. Quantos estabelecimentos tem o quarto município?",
+   "alts": [
+    "90",
+    "120",
+    "150",
+    "510",
+    "600"
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: a soma dos quatro é 4 × 150 = 600; 600 − (120 + 180 + 210) = 90.",
+    "B": "120 é o valor de um dos municípios conhecidos, e não o do quarto.",
+    "C": "150 é a própria média. Ela não é o valor do quarto município.",
+    "D": "510 é a soma dos três conhecidos. Falta subtrair esse total do total de 600.",
+    "E": "600 é a soma dos quatro, e não o valor de um deles."
+   },
+   "traps": {
+    "B": "detalhe",
+    "C": "detalhe",
+    "D": "formula",
+    "E": "formula"
+   },
+   "src": "Anexo III do edital, Matemática VII e VIII",
+   "dif": "difícil",
+   "ordem": true
+  },
+  {
+   "tag": "percentual de vazios",
+   "cmd": "Um setor tem 800 domicílios: 480 estão ocupados e 320 estão vazios. Numa nova visita, 40 domicílios vazios foram confirmados como ocupados. Que percentual dos domicílios do setor está vazio agora?",
+   "alts": [
+    "35%",
+    "40%",
+    "45%",
+    "60%",
+    "65%"
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: vazios = 320 − 40 = 280; 280 ÷ 800 = 0,35, ou seja, 35%.",
+    "B": "40% é o percentual de vazios antes da nova visita (320 ÷ 800).",
+    "C": "45% soma os 40 ao total de vazios (360 ÷ 800), em vez de tirar.",
+    "D": "60% é o percentual de ocupados antes da visita (480 ÷ 800).",
+    "E": "65% é o percentual de ocupados depois da visita (520 ÷ 800), o oposto do pedido."
+   },
+   "traps": {
+    "B": "detalhe",
+    "C": "formula",
+    "D": "detalhe",
+    "E": "oposto"
+   },
+   "src": "Anexo III do edital, Matemática VII e VIII",
+   "dif": "média",
+   "ordem": true
   },
   {
    "tag": "escala de mapa inversa",
-   "cmd": "Em um mapa na escala 1:50.000, 1 cm do mapa corresponde a 50.000 cm no terreno. Duas sedes estão a 4 cm uma da outra no mapa. Qual é a distância real entre elas, em quilômetros?",
+   "cmd": "Em um mapa na escala 1:50.000, um percurso aparece em dois trechos de uma mesma estrada, de 4 cm e de 6 cm, um depois do outro. Qual é a distância real total do percurso, em quilômetros?",
    "alts": [
+    "0,5 km",
     "2 km",
-    "20 km",
-    "200 km",
-    "0,2 km",
-    "4 km"
+    "5 km",
+    "10 km",
+    "50 km"
    ],
-   "ans": "A",
+   "ans": "C",
    "ex": {
-    "A": "Correto: 4 × 50.000 = 200.000 cm; como 1 km = 100.000 cm, são 2 km.",
-    "B": "20 km erra o número de zeros: 200.000 cm são 2 km, e não 20.",
-    "C": "200 km trata 200.000 cm como 200.000 m, o que multiplica a distância por 100.",
-    "D": "0,2 km usa 1 km = 1.000.000 cm, conversão que não corresponde a 1 km.",
-    "E": "4 km lê 1 cm do mapa como 1 km, ignorando a escala 1:50.000."
+    "A": "0,5 km sai de 500.000 cm lidos como 500 m: erro de casa decimal na conversão.",
+    "B": "2 km considera só o trecho de 4 cm (4 × 50.000 = 200.000 cm).",
+    "C": "Correto: 4 + 6 = 10 cm; 10 × 50.000 = 500.000 cm = 5.000 m = 5 km.",
+    "D": "10 km usa a escala 1:100.000 (10 × 100.000 = 1.000.000 cm).",
+    "E": "50 km multiplica o resultado por dez na conversão de unidades."
    },
    "traps": {
-    "B": "unidade",
-    "C": "unidade",
-    "D": "unidade",
-    "E": "formula"
+    "A": "unidade",
+    "B": "detalhe",
+    "D": "formula",
+    "E": "unidade"
    },
-   "src": ""
+   "src": "Anexo III do edital, Matemática VII e VIII",
+   "dif": "difícil",
+   "ordem": true
   },
   {
    "tag": "média de três anos",
-   "cmd": "Produção de sacas de um município: 2022, 400 sacas; 2023, 480 sacas; 2024, 440 sacas. Qual foi a média anual de sacas no período?",
+   "cmd": "A produção de sacas de um município foi de 500 em 2022, 460 em 2023 e 440 em 2024. Em 2025, a produção foi 25% maior que a de 2024. Qual foi a média anual de sacas nos quatro anos, de 2022 a 2025?",
    "alts": [
-    "420",
-    "480",
-    "1.320",
-    "880",
-    "440"
+    "432,5",
+    "460",
+    "466,7",
+    "487,5",
+    "550"
    ],
-   "ans": "E",
+   "ans": "D",
    "ex": {
-    "A": "420 é a média só de 2022 e 2024 (400 + 440 = 840; 840 ÷ 2), deixando de fora 2023.",
-    "B": "480 é o maior valor do período (2023), e não a média.",
-    "C": "1.320 é a soma dos três anos, que ainda precisa ser dividida por 3.",
-    "D": "880 é a soma de 2022 e 2023 (400 + 480), sem incluir 2024 e sem dividir por 3.",
-    "E": "Correto: 400 + 480 + 440 = 1.320; 1.320 ÷ 3 = 440 sacas por ano."
+    "A": "432,5 é a média se 2025 tivesse caído 25% em relação a 2024 (330 sacas), e não subido.",
+    "B": "460 é a produção de 2023, e não a média dos quatro anos.",
+    "C": "466,7 é a média de 2022 a 2024, sem contar 2025.",
+    "D": "Correto: 2025 = 440 × 1,25 = 550; (500 + 460 + 440 + 550) ÷ 4 = 487,5.",
+    "E": "550 é a produção de 2025, e não a média."
    },
    "traps": {
-    "A": "detalhe",
+    "A": "formula",
     "B": "conteudo",
-    "C": "formula",
-    "D": "formula"
+    "C": "detalhe",
+    "E": "conteudo"
    },
-   "src": ""
+   "src": "Anexo III do edital, Matemática VII e VIII",
+   "dif": "difícil",
+   "ordem": true
   },
   {
    "tag": "produtividade ponderada",
-   "cmd": "Dois municípios informaram: X tem 30 hectares e colheu 900 sacas; Y tem 20 hectares e colheu 500 sacas. Qual é a produtividade do conjunto, em sacas por hectare, dividindo o total de sacas pelo total de hectares?",
+   "cmd": "Três municípios informaram: X tem 30 hectares e colheu 900 sacas; Y tem 20 hectares e colheu 500 sacas; Z tem 50 hectares e colheu 1.500 sacas. Qual é a produtividade do conjunto, em sacas por hectare, dividindo o total de sacas pelo total de hectares?",
    "alts": [
     "28 sacas/ha",
-    "27,5 sacas/ha",
+    "28,3 sacas/ha",
+    "29 sacas/ha",
     "30 sacas/ha",
-    "25 sacas/ha",
-    "50 sacas/ha"
+    "58 sacas/ha"
    ],
-   "ans": "A",
+   "ans": "C",
    "ex": {
-    "A": "Correto: 1.400 sacas ÷ 50 hectares = 28 sacas por hectare.",
-    "B": "27,5 é a média simples das produtividades de X (30) e Y (25), que não pondera pela área.",
-    "C": "30 é a produtividade de X sozinho, deixando Y de fora.",
-    "D": "25 é a produtividade de Y sozinho, e não a do conjunto.",
-    "E": "50 é o total de hectares, usado no lugar do quociente de sacas por área."
+    "A": "28 é (900 + 500) ÷ (30 + 20): deixa Z de fora das duas somas.",
+    "B": "28,3 é a média simples das três produtividades (30, 25 e 30), sem ponderar pela área.",
+    "C": "Correto: 900 + 500 + 1.500 = 2.900 sacas; 30 + 20 + 50 = 100 hectares; 2.900 ÷ 100 = 29.",
+    "D": "30 é a produtividade de X ou de Z, e não a do conjunto.",
+    "E": "58 divide o total de sacas pela área de Z (2.900 ÷ 50), e não pela área total."
    },
    "traps": {
+    "A": "formula",
     "B": "formula",
-    "C": "detalhe",
     "D": "detalhe",
     "E": "formula"
    },
-   "src": ""
+   "src": "Anexo III do edital, Matemática VII e VIII",
+   "dif": "média",
+   "ordem": true
   }
  ],
  "cartoes": [

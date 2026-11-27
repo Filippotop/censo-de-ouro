@@ -124,100 +124,27 @@
  ],
  "qs": [
   {
-   "tag": "regência nominal",
-   "cmd": "Assinale a alternativa em que a regência nominal está correta.",
-   "alts": [
-    "Ele é fiel aos princípios da pesquisa.",
-    "Ele é fiel dos princípios da pesquisa.",
-    "Ele é fiel com os princípios da pesquisa.",
-    "Ele é fiel os princípios da pesquisa.",
-    "Ele é fiel à os princípios da pesquisa."
-   ],
-   "ans": "A",
-   "ex": {
-    "A": "Fiel pede a preposição a: fiel a alguma coisa. A + os forma aos.",
-    "B": "O termo fiel pede a, e não de.",
-    "C": "Com não é a preposição que fiel rege.",
-    "D": "Falta a preposição regida por fiel.",
-    "E": "A + os forma aos; à os não é combinação correta."
-   },
-   "traps": {
-    "B": "conteudo",
-    "C": "conteudo",
-    "D": "conteudo",
-    "E": "formula"
-   },
-   "src": ""
-  },
-  {
-   "tag": "verbos irregulares",
-   "cmd": "Assinale a alternativa em que o verbo está corretamente flexionado no pretérito perfeito do indicativo.",
-   "alts": [
-    "Eu fiz a visita ontem.",
-    "Eu fazi a visita ontem.",
-    "Eu fizi a visita ontem.",
-    "Eu faço a visita ontem.",
-    "Eu fizeram a visita ontem."
-   ],
-   "ans": "A",
-   "ex": {
-    "A": "Fazer é irregular: eu fiz, no pretérito perfeito.",
-    "B": "Fazi não é forma da conjugação de fazer; a forma correta é fiz.",
-    "C": "Fizi também não existe; a forma correta é fiz.",
-    "D": "Faço é presente do indicativo, e a frase pede passado.",
-    "E": "Com eu, o verbo fica na 1ª pessoa do singular: fiz, e não fizeram."
-   },
-   "traps": {
-    "B": "conteudo",
-    "C": "conteudo",
-    "D": "conteudo",
-    "E": "formula"
-   },
-   "src": ""
-  },
-  {
-   "tag": "voz passiva",
-   "cmd": "Assinale a alternativa em que o verbo está na voz passiva.",
-   "alts": [
-    "O recenseador entrevistou os moradores.",
-    "Os moradores foram entrevistados pelo recenseador.",
-    "Os moradores se apresentaram ao recenseador.",
-    "Ele chegou cedo e entrevistou todos.",
-    "A pesquisa existe há anos."
-   ],
-   "ans": "B",
-   "ex": {
-    "A": "Verbo na voz ativa: o sujeito pratica a ação.",
-    "B": "Ser + particípio: o sujeito, os moradores, sofre a ação, e o agente vem com por ou pelo.",
-    "C": "Voz reflexiva: o sujeito pratica e recebe a ação ao mesmo tempo; não há ser + particípio.",
-    "D": "Voz ativa: o sujeito pratica a ação.",
-    "E": "Existir é intransitivo e não tem voz passiva."
-   },
-   "traps": {
-    "A": "oposto",
-    "C": "conteudo",
-    "D": "oposto",
-    "E": "conteudo"
-   },
-   "src": ""
-  },
-  {
    "tag": "pronomes",
-   "cmd": "Assinale a alternativa em que o pronome oblíquo funciona como objeto direto.",
+   "dif": "difícil",
+   "base": [
+    "A recenseadora chegou à chácara às oito horas da manhã. A moradora, dona Teresa, estava na varanda e pediu que ela esperasse um instante, porque ainda terminava o café.",
+    "Depois, dona Teresa atendeu-a com paciência e respondeu a todas as perguntas do questionário. A casa, cuja janela dá para o pasto, tem três quartos e uma pequena horta. Antes de se despedir, a recenseadora agradeceu a atenção e entregou o cartão de identificação à moradora."
+   ],
+   "cmd": "No trecho “atendeu-a com paciência”, o pronome “a” é objeto direto. Qual alternativa apresenta um pronome oblíquo com a mesma função sintática?",
    "alts": [
-    "Entregou-lhe o formulário.",
-    "Encontrei-o no caminho.",
-    "Dei-lhe o crachá.",
-    "Pedi-lhe a informação.",
-    "Falei-lhe sobre a pesquisa."
+    "Entregou-lhe o formulário do domicílio logo na entrada da casa.",
+    "Encontrou-a na porta da escola antes do início das aulas.",
+    "Pediu-lhe a informação sobre o número de moradores da casa.",
+    "Falou-lhe sobre a importância do censo para o município.",
+    "Explicou-lhes as regras da pesquisa na sala da prefeitura."
    ],
    "ans": "B",
    "ex": {
-    "A": "Lhe é objeto indireto, de entregar algo a alguém.",
-    "B": "O pronome o recebe a ação de encontrar sem preposição: é objeto direto.",
-    "C": "Lhe é objeto indireto, de dar algo a alguém.",
-    "D": "Lhe é objeto indireto, de pedir algo a alguém.",
-    "E": "Lhe é objeto indireto, de falar a alguém."
+    "A": "Entregar algo a alguém pede objeto indireto: lhe é indireto, e não direto.",
+    "B": "Encontrar leva complemento sem preposição: o pronome a recebe a ação e é objeto direto.",
+    "C": "Pedir algo a alguém pede objeto indireto de pessoa: lhe é indireto.",
+    "D": "Falar sobre algo a alguém pede objeto indireto: lhe é indireto, e não direto.",
+    "E": "Explicar algo a alguém pede objeto indireto: lhes é indireto, e não direto."
    },
    "traps": {
     "A": "conteudo",
@@ -229,176 +156,56 @@
   },
   {
    "tag": "pronomes relativos",
-   "cmd": "Assinale a alternativa em que o pronome relativo cujo está corretamente empregado.",
+   "dif": "difícil",
+   "base": [
+    "A recenseadora chegou à chácara às oito horas da manhã. A moradora, dona Teresa, estava na varanda e pediu que ela esperasse um instante, porque ainda terminava o café.",
+    "Depois, dona Teresa atendeu-a com paciência e respondeu a todas as perguntas do questionário. A casa, cuja janela dá para o pasto, tem três quartos e uma pequena horta. Antes de se despedir, a recenseadora agradeceu a atenção e entregou o cartão de identificação à moradora."
+   ],
+   "cmd": "No trecho “cuja janela dá para o pasto”, o pronome cujo concorda com o substantivo que vem depois dele. Assinale a alternativa em que o relativo cujo está corretamente empregado.",
    "alts": [
-    "O morador, cuja casa fica no fim da estrada, recebeu o recenseador.",
-    "O morador, cujo casa fica no fim da estrada, recebeu o recenseador.",
-    "O morador, cuja a casa fica no fim da estrada, recebeu o recenseador.",
-    "O morador, que casa fica no fim da estrada, recebeu o recenseador.",
-    "O morador, cuja casas fica no fim da estrada, recebeu o recenseador."
+    "A casa, cuja janela dá para o pasto, tem três quartos e uma pequena horta.",
+    "A casa, cujo janela dá para o pasto, tem três quartos e uma pequena horta.",
+    "A casa, cuja a janela dá para o pasto, tem três quartos e uma pequena horta.",
+    "A casa, cujas janela dá para o pasto, tem três quartos e uma pequena horta.",
+    "A casa, da janela cuja dá para o pasto, tem três quartos e uma pequena horta."
    ],
    "ans": "A",
    "ex": {
-    "A": "Cujo concorda com o substantivo seguinte, casa, que é feminino singular.",
-    "B": "Cujo é masculino, mas casa é feminino: o certo é cuja.",
-    "C": "Cuja não pede artigo depois dela: o certo é cuja casa.",
-    "D": "“Que casa” não expressa posse; a relação de posse entre morador e casa exige o relativo cujo (cuja casa).",
-    "E": "Casas é plural, mas a casa do morador é uma só: o certo é cuja casa."
-   },
-   "traps": {
-    "B": "formula",
-    "C": "formula",
-    "D": "conteudo",
-    "E": "formula"
-   },
-   "src": ""
-  },
-  {
-   "tag": "crase",
-   "cmd": "Assinale a alternativa em que o emprego da crase está correto.",
-   "alts": [
-    "Chegou à fazenda ao meio-dia.",
-    "Chegou a fazenda ao meio-dia.",
-    "Refiro-me à pessoas da área.",
-    "Dirigiu-se a as famílias.",
-    "Pediu à ela o formulário."
-   ],
-   "ans": "A",
-   "ex": {
-    "A": "Chegar pede a; a + a fazenda, com artigo feminino, forma à.",
-    "B": "Falta a crase: chegar pede a, que se funde com o artigo a de fazenda.",
-    "C": "Não há crase diante de palavra no plural sem artigo: o certo é “a pessoas” ou “às pessoas”; “à pessoas” mistura singular e plural.",
-    "D": "A + as se contraem em às; a forma a as está errada.",
-    "E": "Diante de pronome pessoal como ela, não há crase: pediu a ela o formulário (ou pediu-lhe o formulário)."
+    "A": "Cujo concorda com o substantivo seguinte, janela, que é feminino singular: cuja.",
+    "B": "Cujo é masculino, mas janela é feminino: o certo é cuja.",
+    "C": "Cuja não pede artigo depois dela: o certo é cuja janela.",
+    "D": "Cujas é plural, mas janela está no singular: o certo é cuja.",
+    "E": "Cujo não se encaixa depois de preposição com esse sentido de posse; a forma certa é cuja janela."
    },
    "traps": {
     "B": "formula",
     "C": "formula",
     "D": "formula",
     "E": "formula"
-   },
-   "src": ""
-  },
-  {
-   "tag": "conjugação",
-   "cmd": "Assinale a alternativa em que o verbo vir está corretamente conjugado no presente do indicativo.",
-   "alts": [
-    "Eles vêm cedo para a reunião.",
-    "Eles vem cedo para a reunião.",
-    "Eles veem cedo para a reunião.",
-    "Eles vinhem cedo para a reunião.",
-    "Eles vieram cedo para a reunião."
-   ],
-   "ans": "A",
-   "ex": {
-    "A": "Vir, no presente, para eles: vêm, com circunflexo.",
-    "B": "Vem é a forma de ele ou ela; para eles, a forma é vêm.",
-    "C": "Veem é forma do verbo ver, que tem outro sentido; a frase pede vir.",
-    "D": "Vinhem não é forma do presente; é erro de conjugação.",
-    "E": "Vieram é pretérito perfeito, e a frase pede presente."
-   },
-   "traps": {
-    "B": "formula",
-    "C": "conteudo",
-    "D": "formula",
-    "E": "conteudo"
-   },
-   "src": ""
-  },
-  {
-   "tag": "verbo irregular",
-   "cmd": "Assinale a alternativa em que o verbo pôr está corretamente flexionado no pretérito perfeito do indicativo.",
-   "alts": [
-    "Ela pôs o crachá sobre a mesa.",
-    "Ela põe o crachá sobre a mesa.",
-    "Ela pós o crachá sobre a mesa.",
-    "Ela puseram o crachá sobre a mesa.",
-    "Ela ponhou o crachá sobre a mesa."
-   ],
-   "ans": "A",
-   "ex": {
-    "A": "Pôr, no pretérito perfeito, na 3ª pessoa do singular: pôs.",
-    "B": "Põe é presente do indicativo; o tempo pedido é o pretérito perfeito.",
-    "C": "Pós é outra palavra; a forma verbal é pôs.",
-    "D": "Puseram concorda com sujeito plural; o sujeito aqui é ela.",
-    "E": "Ponhou não é a forma padrão do pretérito perfeito de pôr."
-   },
-   "traps": {
-    "B": "conteudo",
-    "C": "formula",
-    "D": "formula",
-    "E": "conteudo"
-   },
-   "src": ""
-  },
-  {
-   "tag": "regência verbal",
-   "cmd": "Assinale a alternativa em que o verbo assistir está corretamente regido.",
-   "alts": [
-    "Assistimos à palestra sobre o censo.",
-    "Assistimos a palestra sobre o censo.",
-    "Assistimos palestra sobre o censo.",
-    "Assistimos da palestra sobre o censo.",
-    "Assistimos pela palestra sobre o censo."
-   ],
-   "ans": "A",
-   "ex": {
-    "A": "No sentido de ver, assistir pede a; a + a palestra forma à palestra.",
-    "B": "Falta a crase, exigida pela combinação de a com a palestra.",
-    "C": "Falta a preposição a, que o verbo rege.",
-    "D": "De não é a preposição que assistir, no sentido de ver, rege.",
-    "E": "Pela não é a preposição regida pelo verbo."
-   },
-   "traps": {
-    "B": "formula",
-    "C": "conteudo",
-    "D": "conteudo",
-    "E": "conteudo"
-   },
-   "src": ""
-  },
-  {
-   "tag": "regência verbal",
-   "cmd": "Assinale a alternativa em que a regência do verbo preferir está correta.",
-   "alts": [
-    "Prefiro o trabalho de campo ao de escritório.",
-    "Prefiro o trabalho de campo com o de escritório.",
-    "Prefiro o trabalho de campo em o de escritório.",
-    "Prefiro de o trabalho de campo ao de escritório.",
-    "Prefiro o trabalho de campo pelo escritório."
-   ],
-   "ans": "A",
-   "ex": {
-    "A": "Preferir X a Y: o verbo pede a na comparação; a + o forma ao.",
-    "B": "Com não é a preposição que preferir rege.",
-    "C": "Em não é a preposição regida por preferir.",
-    "D": "De não tem função aqui; preferir pede a.",
-    "E": "Pelo não é a preposição regida; o verbo pede a."
-   },
-   "traps": {
-    "B": "conteudo",
-    "C": "conteudo",
-    "D": "conteudo",
-    "E": "conteudo"
    },
    "src": ""
   },
   {
    "tag": "pronomes oblíquos",
-   "cmd": "Sobre o morador da casa 12, o recenseador escreveu no relatório: “Expliquei-___ a importância da pesquisa.” Qual pronome completa corretamente a frase?",
+   "dif": "difícil",
+   "base": [
+    "A recenseadora chegou à chácara às oito horas da manhã. A moradora, dona Teresa, estava na varanda e pediu que ela esperasse um instante, porque ainda terminava o café.",
+    "Depois, dona Teresa atendeu-a com paciência e respondeu a todas as perguntas do questionário. A casa, cuja janela dá para o pasto, tem três quartos e uma pequena horta. Antes de se despedir, a recenseadora agradeceu a atenção e entregou o cartão de identificação à moradora."
+   ],
+   "cmd": "No relatório da recenseadora sobre dona Teresa, a frase “Expliquei-___ a importância do censo para a família” ficou sem o pronome. Assinale a alternativa em que a frase está corretamente completada.",
    "alts": [
-    "lhe",
-    "o",
-    "os",
-    "lhes",
-    "se"
+    "Expliquei-lhe a importância do censo para a família, e ela aceitou.",
+    "Expliquei-a a importância do censo para a família, e ela aceitou.",
+    "Expliquei-os a importância do censo para a família, e ela aceitou.",
+    "Expliquei-lhes a importância do censo para a família, e ela aceitou.",
+    "Expliquei-se a importância do censo para a família, e ela aceitou."
    ],
    "ans": "A",
    "ex": {
-    "A": "Explicar pede objeto indireto de pessoa: explicar algo a alguém. O pronome é lhe.",
-    "B": "O é pronome de objeto direto; explicar pede objeto indireto de pessoa.",
-    "C": "Os é objeto direto plural; o morador é uma só pessoa e explicar pede objeto indireto.",
-    "D": "Lhes é plural; a frase se refere a um só morador.",
+    "A": "Explicar algo a alguém: a importância é o objeto direto, e dona Teresa é o indireto; o pronome é lhe.",
+    "B": "Com a importância já como objeto direto, o pronome a criaria dois objetos diretos; a pessoa pede o indireto.",
+    "C": "Os é objeto direto plural; dona Teresa é uma só pessoa, e o pronome que a recebe é indireto.",
+    "D": "Lhes é plural; a frase se refere a uma só moradora.",
     "E": "Se é reflexivo e não indica quem recebe a explicação."
    },
    "traps": {
@@ -410,21 +217,212 @@
    "src": ""
   },
   {
-   "tag": "particípio",
-   "cmd": "Assinale a alternativa em que o particípio está corretamente empregado na voz passiva.",
+   "tag": "pronomes relativos",
+   "dif": "difícil",
+   "base": [
+    "A recenseadora chegou à chácara às oito horas da manhã. A moradora, dona Teresa, estava na varanda e pediu que ela esperasse um instante, porque ainda terminava o café.",
+    "Depois, dona Teresa atendeu-a com paciência e respondeu a todas as perguntas do questionário. A casa, cuja janela dá para o pasto, tem três quartos e uma pequena horta. Antes de se despedir, a recenseadora agradeceu a atenção e entregou o cartão de identificação à moradora."
+   ],
+   "cmd": "Assinale a alternativa em que o pronome relativo, referindo-se a uma pessoa, está corretamente empregado.",
    "alts": [
-    "A porta foi aberta pelo morador.",
-    "A porta foi abrida pelo morador.",
-    "A porta foi abertado pelo morador.",
-    "A porta foi abrido pelo morador.",
-    "A porta foi abrindo pelo morador."
+    "A moradora a quem a recenseadora entregou o cartão respondeu às perguntas do questionário.",
+    "A moradora que a recenseadora entregou o cartão respondeu às perguntas do questionário.",
+    "A moradora cuja a recenseadora entregou o cartão respondeu às perguntas do questionário.",
+    "A moradora quem a recenseadora entregou o cartão respondeu às perguntas do questionário.",
+    "A moradora onde a recenseadora entregou o cartão respondeu às perguntas do questionário."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Entregar algo a alguém pede a preposição a; com pessoa, o relativo é a quem.",
+    "B": "Que não traz a preposição a que entregar exige para a pessoa.",
+    "C": "Cujo indica posse, e aqui não há relação de posse entre a moradora e a recenseadora.",
+    "D": "Quem exige a preposição antes dele: a quem. Sem ela, a frase fica incompleta.",
+    "E": "Onde indica lugar; aqui o termo retomado é uma pessoa, não um lugar."
+   },
+   "traps": {
+    "B": "formula",
+    "C": "conteudo",
+    "D": "formula",
+    "E": "conteudo"
+   },
+   "src": ""
+  },
+  {
+   "tag": "crase",
+   "dif": "média",
+   "base": [
+    "O recenseador chegou à fazenda ao meio-dia e conferiu os formulários da área antes de sair. Isso garantiu que nenhum domicílio ficasse de fora da pesquisa.",
+    "Depois, ele voltou à sede do censo e entregou o formulário à supervisora, que checou cada página. A pesquisa à qual ele se dedicou durante três meses atende ao censo agropecuário."
+   ],
+   "cmd": "Assinale a alternativa em que o emprego da crase está correto.",
+   "alts": [
+    "Chegou à fazenda ao meio-dia e conferiu os formulários antes de sair.",
+    "Chegou a fazenda ao meio-dia e conferiu os formulários antes de sair.",
+    "Dirigiu-se à pessoas da área ao meio-dia e conferiu os formulários antes de sair.",
+    "Dirigiu-se a as famílias da área ao meio-dia e conferiu os formulários antes de sair.",
+    "Pediu à ela o formulário ao meio-dia e conferiu os formulários antes de sair."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Chegar pede a; a + a fazenda, com artigo feminino, forma à.",
+    "B": "Falta a crase: chegar pede a, que se funde com o artigo a de fazenda.",
+    "C": "Diante de palavra plural sem artigo, não há crase: o certo é a pessoas da área.",
+    "D": "A + as se contraem em às; a forma a as está errada.",
+    "E": "Diante de pronome pessoal como ela, não há crase: pediu a ela o formulário."
+   },
+   "traps": {
+    "B": "formula",
+    "C": "formula",
+    "D": "formula",
+    "E": "formula"
+   },
+   "src": ""
+  },
+  {
+   "tag": "crase",
+   "dif": "difícil",
+   "base": [
+    "O recenseador chegou à fazenda ao meio-dia e conferiu os formulários da área antes de sair. Isso garantiu que nenhum domicílio ficasse de fora da pesquisa.",
+    "Depois, ele voltou à sede do censo e entregou o formulário à supervisora, que checou cada página. A pesquisa à qual ele se dedicou durante três meses atende ao censo agropecuário."
+   ],
+   "cmd": "Assinale a alternativa em que a crase está de acordo com a norma, na frase com o verbo entregar.",
+   "alts": [
+    "Entregou o formulário à supervisora da área ao fim do dia.",
+    "Entregou o formulário a supervisora da área ao fim do dia.",
+    "Entregou o formulário à ela na sede do censo ao fim do dia.",
+    "Entregou o formulário as supervisora da área ao fim do dia.",
+    "Entregou o formulário às supervisora da área ao fim do dia."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Entregar algo a alguém pede a; a + a supervisora forma à.",
+    "B": "Falta a crase: a preposição a se funde com o artigo a de supervisora.",
+    "C": "Pronome pessoal ela não admite artigo, logo não há crase: o certo é a ela.",
+    "D": "As é artigo plural; supervisora é singular, e a forma certa é à.",
+    "E": "Às é plural, e supervisora é singular: a forma certa é à supervisora."
+   },
+   "traps": {
+    "B": "formula",
+    "C": "formula",
+    "D": "formula",
+    "E": "formula"
+   },
+   "src": ""
+  },
+  {
+   "tag": "interpretação",
+   "dif": "difícil",
+   "base": [
+    "O recenseador chegou à fazenda ao meio-dia e conferiu os formulários da área antes de sair. Isso garantiu que nenhum domicílio ficasse de fora da pesquisa.",
+    "Depois, ele voltou à sede do censo e entregou o formulário à supervisora, que checou cada página. A pesquisa à qual ele se dedicou durante três meses atende ao censo agropecuário."
+   ],
+   "cmd": "No texto, a palavra “Isso” retoma:",
+   "alts": [
+    "o recenseador, que chegou à fazenda ao meio-dia e saiu para o campo.",
+    "os formulários da área, que o recenseador conferiu antes de sair.",
+    "a conferência dos formulários da área, feita antes de sair para o campo.",
+    "os domicílios que ficaram de fora da pesquisa, o que o texto nega.",
+    "a supervisora, que recebeu o formulário e checou cada página."
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "O recenseador pratica a ação; isso retoma a ação, e não quem a pratica.",
+    "B": "Os formulários são o objeto da ação; o termo retoma a conferência, e não o que foi conferido.",
+    "C": "A conferência é o que garantiu o resultado: a palavra retoma toda a ação anterior.",
+    "D": "O texto diz que nenhum domicílio ficou de fora: a alternativa inverte o sentido.",
+    "E": "A supervisora aparece no texto, mas não é o que garantiu o resultado."
+   },
+   "traps": {
+    "A": "conteudo",
+    "B": "detalhe",
+    "D": "oposto",
+    "E": "conteudo"
+   },
+   "src": ""
+  },
+  {
+   "tag": "crase e pronome relativo",
+   "dif": "difícil",
+   "base": [
+    "O recenseador chegou à fazenda ao meio-dia e conferiu os formulários da área antes de sair. Isso garantiu que nenhum domicílio ficasse de fora da pesquisa.",
+    "Depois, ele voltou à sede do censo e entregou o formulário à supervisora, que checou cada página. A pesquisa à qual ele se dedicou durante três meses atende ao censo agropecuário."
+   ],
+   "cmd": "Assinale a alternativa em que o emprego da crase com pronome relativo está correto.",
+   "alts": [
+    "A pesquisa à qual ele se dedicou durante três meses atende ao censo agropecuário.",
+    "A pesquisa a qual ele se dedicou durante três meses atende ao censo agropecuário.",
+    "A pesquisa à que ele se dedicou durante três meses atende ao censo agropecuário.",
+    "A pesquisa com quem ele se dedicou durante três meses atende ao censo agropecuário.",
+    "A pesquisa cuja ele se dedicou durante três meses atende ao censo agropecuário."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Dedicar-se pede a; a + qual, pronome feminino, forma à qual.",
+    "B": "Falta a crase: dedicar-se a qual, no feminino, pede à qual.",
+    "C": "Está errada: que não admite artigo, por isso não há crase; o correto seria a que (ou à qual).",
+    "D": "Com quem refere-se a pessoa; pesquisa é coisa, e a preposição certa é a de dedicar-se.",
+    "E": "Cujo não aceita artigo depois dele, e a relação aqui não é de posse."
+   },
+   "traps": {
+    "B": "formula",
+    "C": "formula",
+    "D": "conteudo",
+    "E": "formula"
+   },
+   "src": ""
+  },
+  {
+   "tag": "voz passiva",
+   "dif": "difícil",
+   "base": [
+    "Na cidade vizinha à área de coleta, os moradores foram entrevistados pelo recenseador ao longo de três semanas. Na praça central, um cartaz informava: alugam-se quartos para os agentes do censo.",
+    "Antes da chuva, a porta da escola foi aberta pelo diretor, que recebeu a equipe. Os dados coletados foram conferidos pela supervisora antes do envio à sede."
+   ],
+   "cmd": "No texto, o verbo de “foram entrevistados” está na voz passiva. Assinale a alternativa em que o verbo também está na voz passiva.",
+   "alts": [
+    "Os recenseadores entrevistaram os moradores da área rural na primeira semana.",
+    "Os moradores foram entrevistados pelos recenseadores da área rural na primeira semana.",
+    "Os moradores se apresentaram aos recenseadores na porta de cada casa.",
+    "Os recenseadores chegaram cedo e entrevistaram todos os moradores da área.",
+    "A pesquisa existe há anos na região rural, desde o último censo."
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "Voz ativa: os recenseadores praticam a ação, e os moradores são o objeto.",
+    "B": "Ser + particípio, com os moradores sofrendo a ação, e o agente introduzido por pelos.",
+    "C": "Voz reflexiva: o verbo apresentar-se não é passiva; o sujeito pratica a ação sobre si.",
+    "D": "Voz ativa: o sujeito pratica a ação de entrevistar e não sofre nada.",
+    "E": "Existir é intransitivo e não tem voz passiva."
+   },
+   "traps": {
+    "A": "oposto",
+    "C": "conteudo",
+    "D": "oposto",
+    "E": "conteudo"
+   },
+   "src": ""
+  },
+  {
+   "tag": "particípio",
+   "dif": "difícil",
+   "base": [
+    "Na cidade vizinha à área de coleta, os moradores foram entrevistados pelo recenseador ao longo de três semanas. Na praça central, um cartaz informava: alugam-se quartos para os agentes do censo.",
+    "Antes da chuva, a porta da escola foi aberta pelo diretor, que recebeu a equipe. Os dados coletados foram conferidos pela supervisora antes do envio à sede."
+   ],
+   "cmd": "No texto, a forma “aberta” é o particípio de abrir na voz passiva. Assinale a alternativa em que o particípio está corretamente empregado na voz passiva.",
+   "alts": [
+    "A porta foi aberta pelo morador antes da chuva da tarde.",
+    "A porta foi abrida pelo morador antes da chuva da tarde.",
+    "A porta foi abertado pelo morador antes da chuva da tarde.",
+    "A porta foi abrido pelo morador antes da chuva da tarde.",
+    "A porta foi abrindo pelo morador antes da chuva da tarde."
    ],
    "ans": "A",
    "ex": {
     "A": "O particípio irregular de abrir é aberto, que concorda com porta: aberta.",
-    "B": "Abrida não é o particípio do verbo abrir.",
-    "C": "Abertado mistura a raiz do particípio com o sufixo -ado; a forma é aberta.",
-    "D": "Abrido não é a forma correta do particípio.",
+    "B": "Abrida não é o particípio de abrir; a forma irregular é aberta.",
+    "C": "Abertado mistura a raiz do particípio com o sufixo regular; a forma é aberta.",
+    "D": "Abrido não é a forma padrão do particípio de abrir.",
     "E": "Abrindo é gerúndio, sem valor de particípio na passiva."
    },
    "traps": {
@@ -436,28 +434,91 @@
    "src": ""
   },
   {
-   "tag": "verbo irregular",
-   "cmd": "Assinale a alternativa em que o verbo ler está corretamente flexionado no pretérito perfeito do indicativo.",
+   "tag": "voz passiva",
+   "dif": "difícil",
+   "base": [
+    "Na cidade vizinha à área de coleta, os moradores foram entrevistados pelo recenseador ao longo de três semanas. Na praça central, um cartaz informava: alugam-se quartos para os agentes do censo.",
+    "Antes da chuva, a porta da escola foi aberta pelo diretor, que recebeu a equipe. Os dados coletados foram conferidos pela supervisora antes do envio à sede."
+   ],
+   "cmd": "No texto, o cartaz diz “alugam-se quartos”. Assinale a alternativa em que a passiva sintética está corretamente concordada.",
    "alts": [
-    "Eu li o manual ontem.",
-    "Eu lia o manual ontem.",
-    "Eu leu o manual ontem.",
-    "Eu lerei o manual ontem.",
-    "Eu lera o manual ontem."
+    "Alugam-se quartos no centro da cidade, perto da praça principal.",
+    "Aluga-se quartos no centro da cidade, perto da praça principal.",
+    "Alugam-se quarto no centro da cidade, perto da praça principal.",
+    "Alugou-se quartos no centro da cidade, perto da praça principal.",
+    "Alugar-se quartos no centro da cidade, perto da praça principal."
    ],
    "ans": "A",
    "ex": {
-    "A": "Ler, no pretérito perfeito, na 1ª pessoa do singular: li.",
-    "B": "Lia é pretérito imperfeito, outro tempo verbal.",
-    "C": "Leu é 3ª pessoa do singular; com eu, o verbo é li.",
-    "D": "Lerei é futuro do presente, e a frase pede passado.",
-    "E": "Lera é mais-que-perfeito, outro tempo verbal."
+    "A": "Com o pronome se, o verbo concorda com o sujeito, quartos, que é plural: alugam-se.",
+    "B": "Aluga está no singular, mas o sujeito quartos é plural.",
+    "C": "Alugam está no plural, mas o sujeito quarto está no singular.",
+    "D": "Alugou-se é singular; com o sujeito quartos, o verbo vai ao plural: alugaram-se.",
+    "E": "Alugar-se é infinitivo, sem concordância com o sujeito; a frase pede verbo flexionado."
+   },
+   "traps": {
+    "B": "formula",
+    "C": "formula",
+    "D": "formula",
+    "E": "conteudo"
+   },
+   "src": ""
+  },
+  {
+   "tag": "voz passiva",
+   "dif": "difícil",
+   "base": [
+    "Na cidade vizinha à área de coleta, os moradores foram entrevistados pelo recenseador ao longo de três semanas. Na praça central, um cartaz informava: alugam-se quartos para os agentes do censo.",
+    "Antes da chuva, a porta da escola foi aberta pelo diretor, que recebeu a equipe. Os dados coletados foram conferidos pela supervisora antes do envio à sede."
+   ],
+   "cmd": "Assinale a alternativa em que o verbo está na voz passiva analítica, como em “foi aberta” no texto.",
+   "alts": [
+    "Os formulários foram conferidos pela supervisora antes do envio à sede.",
+    "A supervisora conferiu os formulários antes do envio à sede, na sala da escola.",
+    "A supervisora se preocupou com os formulários antes do envio à sede da região.",
+    "Os formulários existiam desde o início da coleta, em toda a região rural.",
+    "Conferiram-se os formulários antes do envio à sede, na sala da escola."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Ser + particípio, com o sujeito os formulários sofrendo a ação: é passiva analítica.",
+    "B": "Voz ativa: a supervisora pratica a ação; é o contrário da passiva.",
+    "C": "Preocupar-se é verbo pronominal, e o se faz parte do verbo; não é passiva.",
+    "D": "Existir é intransitivo e não tem voz passiva.",
+    "E": "Conferiram-se é passiva sintética, com se; a pergunta pede a analítica."
+   },
+   "traps": {
+    "B": "oposto",
+    "C": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": ""
+  },
+  {
+   "tag": "verbos irregulares",
+   "dif": "média",
+   "cmd": "Assinale a alternativa em que o verbo fazer está corretamente flexionado no pretérito perfeito do indicativo, com eu.",
+   "alts": [
+    "Eu fiz a visita ao domicílio ontem, antes do almoço.",
+    "Eu fazi a visita ao domicílio ontem, antes do almoço.",
+    "Eu fizi a visita ao domicílio ontem, antes do almoço.",
+    "Eu faço a visita ao domicílio ontem, antes do almoço.",
+    "Eu fizeram a visita ao domicílio ontem, antes do almoço."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Fazer é irregular: com eu, no pretérito perfeito, a forma é fiz.",
+    "B": "Fazi não é forma da conjugação de fazer; a forma correta é fiz.",
+    "C": "Fizi também não existe; a forma correta é fiz.",
+    "D": "Faço é presente do indicativo, e a frase pede passado.",
+    "E": "Com eu, o verbo fica na 1ª pessoa do singular: fiz, e não fizeram."
    },
    "traps": {
     "B": "conteudo",
-    "C": "formula",
-    "D": "conteudo",
-    "E": "conteudo"
+    "C": "conteudo",
+    "D": "formula",
+    "E": "formula"
    },
    "src": ""
   }

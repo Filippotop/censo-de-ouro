@@ -2,125 +2,138 @@
  "qs": [
   {
    "tag": "finalidade do texto",
-   "cmd": "Texto: O Censo Agropecuário coleta informações de toda a produção rural do País. Com esses dados, o governo planeja políticas para o campo, como crédito e assistência técnica. Pergunta: qual é a finalidade principal do texto?",
+   "cmd": "Qual é a finalidade principal do texto?",
    "alts": [
-    "Mostrar que o censo coleta dados que orientam políticas para o campo.",
-    "Explicar como se calcula a área de uma propriedade rural.",
-    "Criticar a falta de crédito para os agricultores do País.",
-    "Anunciar a data em que a coleta começará em cada estado.",
-    "Provar que o governo já atendeu todos os produtores rurais."
+    "Explicar como se calcula a área de uma propriedade rural para o cadastro do governo.",
+    "Criticar a falta de crédito para os agricultores do País, que não recebem assistência técnica.",
+    "Mostrar que o censo coleta dados que orientam políticas para o campo, como crédito e assistência.",
+    "Anunciar a data em que a coleta começará em cada estado da Federação brasileira.",
+    "Provar que o governo já atendeu todos os produtores rurais com crédito e assistência técnica."
    ],
-   "ans": "A",
+   "ans": "C",
    "ex": {
-    "A": "Correto: o texto apresenta o censo e diz que os dados orientam políticas para o campo, que é a finalidade do texto.",
-    "B": "O texto não trata de cálculo de área; fala da coleta de informações sobre a produção.",
-    "C": "O texto menciona o crédito como exemplo de política, mas não critica sua falta. A crítica é inventada.",
-    "D": "O texto não informa datas; a alternativa traz um detalhe que não está no texto.",
-    "E": "Todos é exagero: o texto fala em planejar políticas e não diz que o governo já atendeu quem quer que seja."
+    "C": "O texto apresenta o censo e diz que os dados orientam políticas para o campo. Esta é a finalidade principal.",
+    "A": "O texto não explica cálculo de área; ele fala da coleta e de seu uso pelo governo.",
+    "B": "O texto não critica a falta de crédito; ele só cita o crédito como uma das políticas possíveis.",
+    "D": "O texto não traz datas nem estados; a alternativa fala de um cronograma que não aparece.",
+    "E": "O texto não diz que o governo atendeu todos os produtores; essa afirmação vai além do que o relato traz."
    },
    "traps": {
+    "A": "conteudo",
     "B": "conteudo",
-    "C": "conteudo",
     "D": "conteudo",
     "E": "exagero"
    },
-   "src": ""
+   "src": "",
+   "dif": "difícil",
+   "base": [
+    "O Censo Agropecuário coleta informações de toda a produção rural do País. Com esses dados, o governo planeja políticas para o campo, como crédito e assistência técnica. Em uma fazenda, o recenseador chegou logo cedo, e o administrador acompanhou a visita e mostrou os galpões e os registros de produção. Isso facilitou muito o trabalho. O recenseador precisa ser sigiloso com as informações que recebe e não comenta as respostas com vizinhos."
+   ]
   },
   {
    "tag": "pronome",
-   "cmd": "Texto: O recenseador chegou à fazenda logo cedo. O administrador acompanhou a visita e mostrou os galpões e os registros de produção. Isso facilitou muito o trabalho. Pergunta: no texto, a palavra “Isso” retoma:",
+   "cmd": "No texto, a palavra 'Isso' retoma:",
    "alts": [
-    "o fato de o administrador ter acompanhado a visita e mostrado os registros.",
-    "a idade do administrador da fazenda.",
-    "a escolha dos registros de produção feita pelo recenseador.",
-    "o fato de o recenseador ter chegado cedo à fazenda.",
-    "a prancheta que o recenseador levou para o campo."
+    "a idade do administrador da fazenda, que também participou da visita ao campo.",
+    "a escolha dos registros de produção feita pelo recenseador antes da entrada na fazenda.",
+    "o fato de o recenseador ter chegado cedo à fazenda, citado logo no início do trecho.",
+    "a prancheta que o recenseador levou para o campo, usada para anotar cada resposta.",
+    "o fato de o administrador ter acompanhado a visita e mostrado os registros de produção."
    ],
-   "ans": "A",
+   "ans": "E",
    "ex": {
-    "A": "Correto: o pronome retoma a frase anterior, em que o administrador acompanha a visita e mostra os galpões e os registros.",
-    "B": "A idade do administrador não aparece no texto; é uma informação que nada tem a ver com o trabalho descrito.",
-    "C": "O texto diz que o administrador mostrou os registros, não que o recenseador os escolheu.",
-    "D": "A chegada cedo é um fato do texto, mas não foi o que facilitou o trabalho; quem mostrou os registros foi o administrador.",
-    "E": "O texto não menciona prancheta; a alternativa inventa um objeto."
+    "E": "\"Isso\" retoma o acompanhamento do administrador, que mostrou os galpões e os registros, o que facilitou o trabalho.",
+    "A": "A idade do administrador não aparece no texto; a alternativa cria um dado inexistente.",
+    "B": "O texto não fala em escolha de registros; quem os mostrou foi o administrador.",
+    "C": "A chegada cedo é um fato do texto, mas 'Isso' retoma o acompanhamento e a mostra dos registros, não a hora da chegada.",
+    "D": "A prancheta não é mencionada no texto; a alternativa traz um elemento que não aparece."
    },
    "traps": {
+    "A": "conteudo",
     "B": "conteudo",
-    "C": "conteudo",
-    "D": "detalhe",
-    "E": "conteudo"
+    "C": "detalhe",
+    "D": "conteudo"
    },
-   "src": ""
+   "src": "",
+   "dif": "difícil",
+   "base": [
+    "O Censo Agropecuário coleta informações de toda a produção rural do País. Com esses dados, o governo planeja políticas para o campo, como crédito e assistência técnica. Em uma fazenda, o recenseador chegou logo cedo, e o administrador acompanhou a visita e mostrou os galpões e os registros de produção. Isso facilitou muito o trabalho. O recenseador precisa ser sigiloso com as informações que recebe e não comenta as respostas com vizinhos."
+   ]
   },
   {
    "tag": "sinônimo em contexto",
-   "cmd": "Texto: O recenseador precisa ser sigiloso com as informações que recebe e não comenta as respostas com vizinhos. Pergunta: no texto, a palavra sigiloso tem sentido mais próximo de:",
+   "cmd": "No texto, a palavra sigiloso tem sentido mais próximo de:",
    "alts": [
-    "discreto.",
-    "falador.",
-    "curioso.",
-    "público.",
-    "atento."
+    "falador, que costuma comentar as informações recebidas com outras pessoas do bairro.",
+    "discreto, que guarda para si as informações recebidas, sem comentá-las com outras pessoas.",
+    "curioso, que quer saber detalhes das respostas dos moradores da casa visitada.",
+    "público, que pode ser conhecido por qualquer pessoa, sem nenhuma restrição de acesso.",
+    "atento, que presta muita atenção ao que o morador diz durante a conversa."
    ],
-   "ans": "A",
+   "ans": "B",
    "ex": {
-    "A": "Discreto significa reservado, que guarda o que sabe. Esse é o sentido de sigiloso no contexto.",
-    "B": "Falador é o oposto de sigiloso: quem fala muito não guarda segredo.",
-    "C": "Curioso sugere querer saber de tudo, o que não tem relação com guardar informações.",
-    "D": "Público é o contrário de sigiloso: o que é público pode ser divulgado.",
-    "E": "Atento fala de cuidado na observação, não de guardar o que se sabe."
+    "B": "Discreto significa que guarda para si o que sabe; é sinônimo próximo de sigiloso no contexto.",
+    "A": "Falador é o oposto de sigiloso, pois fala o que deveria guardar.",
+    "C": "Curioso fala de querer saber, o que não corresponde a guardar informações.",
+    "D": "Público é o oposto de sigiloso: o que é público pode ser conhecido por todos.",
+    "E": "Atento fala de prestar atenção, e não de guardar as informações em segredo."
    },
    "traps": {
-    "B": "oposto",
+    "A": "oposto",
     "C": "conteudo",
     "D": "oposto",
     "E": "conteudo"
    },
-   "src": ""
+   "src": "",
+   "dif": "difícil",
+   "base": [
+    "O Censo Agropecuário coleta informações de toda a produção rural do País. Com esses dados, o governo planeja políticas para o campo, como crédito e assistência técnica. Em uma fazenda, o recenseador chegou logo cedo, e o administrador acompanhou a visita e mostrou os galpões e os registros de produção. Isso facilitou muito o trabalho. O recenseador precisa ser sigiloso com as informações que recebe e não comenta as respostas com vizinhos."
+   ]
   },
   {
    "tag": "sinônimo",
-   "cmd": "Assinale a alternativa em que a palavra é sinônima de iniciar.",
+   "cmd": "Assinale a alternativa em que o verbo tem o mesmo sentido de iniciar:",
    "alts": [
-    "começar.",
-    "concluir.",
-    "adiar.",
-    "encerrar.",
-    "interromper."
+    "Assim que o supervisor deu o sinal, o recenseador passou a concluir as visitas do setor, sem deixar casa alguma para trás.",
+    "Assim que o supervisor deu o sinal, o recenseador passou a encerrar as visitas do setor, deixando de lado as casas mais distantes.",
+    "Assim que o supervisor deu o sinal, o recenseador passou a adiar as visitas do setor até receber novas instruções.",
+    "Assim que o supervisor deu o sinal, o recenseador começou as visitas do setor.",
+    "Assim que o supervisor deu o sinal, o recenseador passou a interromper as visitas do setor por causa da chuva forte."
    ],
-   "ans": "A",
+   "ans": "D",
    "ex": {
-    "A": "Começar tem o mesmo sentido de iniciar: dar início a algo.",
-    "B": "Concluir é terminar, o oposto de iniciar.",
-    "C": "Adiar é deixar para depois, o contrário de dar início agora.",
-    "D": "Encerrar é dar fim, sentido oposto ao de iniciar.",
-    "E": "Interromper significa parar algo que já começou; não é sinônimo de iniciar."
+    "D": "Começar é sinônimo de iniciar: marca o ponto de partida da ação.",
+    "A": "Concluir indica o fim do trabalho, e não o começo; não é sinônimo de iniciar.",
+    "B": "Encerrar é o oposto de iniciar: marca o fim, e não o começo.",
+    "C": "Adiar significa deixar para depois. Não é sinônimo de iniciar, pois adia o começo.",
+    "E": "Interromper é parar algo que já estava em andamento. Não tem o sentido de começar."
    },
    "traps": {
+    "A": "conteudo",
     "B": "oposto",
-    "C": "oposto",
-    "D": "oposto",
+    "C": "conteudo",
     "E": "conteudo"
    },
-   "src": ""
+   "src": "",
+   "dif": "média"
   },
   {
    "tag": "parônimos",
    "cmd": "Assinale a alternativa em que as duas palavras são parônimas, ou seja, têm grafia e som parecidos, mas sentidos diferentes.",
    "alts": [
-    "emergir (vir à superfície) e imergir (mergulhar).",
-    "sede (vontade de beber) e sede (centro administrativo).",
-    "manga (fruta) e manga (parte da roupa).",
-    "acento (sinal gráfico) e assento (lugar para sentar).",
-    "cesta (recipiente) e sexta (dia da semana)."
+    "Depois de imergir o equipamento na água, o técnico esperou o aparelho emergir sem danos.",
+    "A sede da prefeitura fica longe do bairro, e o morador sentia muita sede durante a visita.",
+    "Na feira, ele comprou uma manga madura, e a manga da blusa rasgou no meio da visita.",
+    "O acento agudo foi marcado na palavra, e o assento da van estava quebrado na estrada.",
+    "Na fazenda, o cavalo recebeu uma sela nova, e o preso ficou sozinho numa cela pequena."
    ],
    "ans": "A",
    "ex": {
-    "A": "Correto: grafia e som parecidos, com sentidos diferentes e até opostos, é o que define os parônimos.",
-    "B": "São homógrafos: a grafia é igual, mas a pronúncia muda. Essa relação não é a de parônimos.",
-    "C": "São homônimos perfeitos: mesma grafia e mesmo som, com sentidos diferentes. Homônimo não é parônimo.",
-    "D": "São homófonos: mesmo som com grafia diferente. Essa relação não define parônimos.",
-    "E": "Têm o mesmo som com grafias diferentes; são homófonos, e não parônimos."
+    "A": "Imergir é mergulhar e emergir é vir à superfície: grafia e som parecidos, sentidos diferentes. São parônimos.",
+    "B": "Sede tem a mesma grafia, mas a pronúncia muda: são homógrafos, não parônimos.",
+    "C": "Manga da fruta e manga da roupa têm a mesma grafia e o mesmo som: são homônimos perfeitos, não parônimos.",
+    "D": "Acento e assento têm o mesmo som e grafias diferentes: são homófonos, não parônimos.",
+    "E": "Sela e cela têm o mesmo som e grafias diferentes: são homófonos, não parônimos."
    },
    "traps": {
     "B": "conteudo",
@@ -128,189 +141,218 @@
     "D": "conteudo",
     "E": "conteudo"
    },
-   "src": ""
+   "src": "",
+   "dif": "média"
   },
   {
    "tag": "inferência",
-   "cmd": "Texto: Os questionários eletrônicos substituíram, em grande parte, os formulários de papel. Com isso, a digitação, que antes tomava semanas, passou a ser feita durante a própria entrevista. Pergunta: pelo texto, é possível concluir que:",
+   "cmd": "Pelo texto, é possível concluir que:",
    "alts": [
+    "os formulários de papel deixaram de ser usados em todas as áreas do País, sem exceção.",
+    "a digitação ficou mais demorada, porque agora exige duas etapas separadas do trabalho de campo.",
     "a digitação dos dados passou a acontecer durante a entrevista, e não semanas depois.",
-    "os formulários de papel deixaram de ser usados em todas as áreas do País.",
-    "a digitação ficou mais demorada, porque agora exige duas etapas.",
-    "a entrevista passou a exigir dois recenseadores em cada domicílio.",
-    "a entrevista passou a durar semanas inteiras em cada domicílio."
+    "a entrevista passou a exigir dois recenseadores em cada domicílio visitado durante o censo.",
+    "a entrevista passou a durar semanas inteiras em cada domicílio visitado pelo recenseador."
    ],
-   "ans": "A",
+   "ans": "C",
    "ex": {
-    "A": "Correto: se a digitação antes tomava semanas e agora é feita durante a entrevista, conclui-se que ela passou a ocorrer na própria visita.",
-    "B": "O texto diz que os formulários foram substituídos em grande parte, não em todas as áreas. Todas é exagero.",
-    "C": "O texto diz o contrário: a digitação antes tomava semanas e agora acontece durante a entrevista, o que a torna mais rápida.",
-    "D": "O texto não fala em número de recenseadores; a informação é inventada.",
-    "E": "Durar semanas inteiras não aparece no texto, que fala só da digitação."
+    "C": "O texto diz que a digitação passou a ser feita durante a própria entrevista, e não semanas depois.",
+    "A": "O texto diz que os questionários substituíram 'em grande parte' os de papel; 'sem exceção' vai além do dito.",
+    "B": "O texto diz que a digitação deixou de tomar semanas; a alternativa afirma o contrário.",
+    "D": "O texto não fala em dois recenseadores; essa informação não aparece no relato.",
+    "E": "O texto não diz que a entrevista dura semanas; quem tomava semanas era a digitação, antes da mudança."
    },
    "traps": {
-    "B": "exagero",
-    "C": "oposto",
+    "A": "exagero",
+    "B": "oposto",
     "D": "conteudo",
     "E": "conteudo"
    },
-   "src": ""
+   "src": "",
+   "dif": "difícil",
+   "base": [
+    "Os questionários eletrônicos substituíram, em grande parte, os formulários de papel. Com isso, a digitação, que antes tomava semanas, passou a ser feita durante a própria entrevista. Segundo o relato de um supervisor, a área teria mais domicílios do que o cadastro indicava. Por isso, a conferência de cada endereço é feita antes da coleta."
+   ]
   },
   {
    "tag": "forma verbal",
-   "cmd": "Texto: Segundo o relato de um supervisor, a área teria mais domicílios do que o cadastro indicava. Pergunta: a forma verbal “teria” indica que a informação é apresentada como:",
+   "cmd": "Na frase 'a área teria mais domicílios do que o cadastro indicava', a forma verbal 'teria' indica que a informação é apresentada como:",
    "alts": [
-    "uma possibilidade, ainda não confirmada.",
-    "uma certeza, confirmada pelo cadastro atualizado.",
-    "uma ordem dada ao recenseador para ampliar a área.",
-    "um fato já concluído e comprovado pelo supervisor.",
-    "uma definição absoluta, que não admite revisão."
+    "uma certeza, confirmada pelo cadastro atualizado da área do recenseador.",
+    "uma ordem dada ao recenseador para ampliar a área de trabalho no setor.",
+    "um fato já concluído e comprovado pelo supervisor durante a fiscalização da área.",
+    "uma definição absoluta, que não admite revisão nem nova conferência do cadastro.",
+    "uma possibilidade, ainda não confirmada, trazida pelo relato de um supervisor."
    ],
-   "ans": "A",
+   "ans": "E",
    "ex": {
-    "A": "Correto: o futuro do pretérito teria indica informação possível, apresentada como relato não confirmado.",
-    "B": "Certeza é o oposto do que o verbo indica: a forma teria marca a informação como possível, e não como confirmada.",
-    "C": "O texto não traz ordem nenhuma; é um relato sobre o cadastro.",
-    "D": "Comprovado e concluído seria o sentido de um pretérito, e não o de teria, que marca possibilidade.",
-    "E": "O texto não fala em definição nem em revisão; a forma verbal só sinaliza possibilidade. Absoluta é exagero."
+    "E": "O futuro do pretérito 'teria' marca uma informação apresentada sem garantia; por isso é possibilidade, não certeza.",
+    "A": "O texto mostra o oposto: 'teria' não afirma certeza, e o cadastro aparece como base de comparação, não como confirmação.",
+    "B": "Não há ordem no texto; o verbo apresenta um relato, não uma determinação.",
+    "C": "O verbo não indica fato concluído; a informação ainda é relatada, sem prova.",
+    "D": "O verbo não traz definição absoluta; esse tipo de afirmação não combina com 'teria'."
    },
    "traps": {
-    "B": "oposto",
+    "A": "oposto",
+    "B": "conteudo",
     "C": "conteudo",
-    "D": "formula",
-    "E": "exagero"
+    "D": "exagero"
    },
-   "src": ""
+   "src": "",
+   "dif": "média",
+   "base": [
+    "Os questionários eletrônicos substituíram, em grande parte, os formulários de papel. Com isso, a digitação, que antes tomava semanas, passou a ser feita durante a própria entrevista. Segundo o relato de um supervisor, a área teria mais domicílios do que o cadastro indicava. Por isso, a conferência de cada endereço é feita antes da coleta."
+   ]
   },
   {
    "tag": "polissemia",
-   "cmd": "Texto: O recenseador chegou ao ponto de coleta às oito horas e, de lá, seguiu para o setor vizinho. Pergunta: no texto, a palavra ponto tem o sentido de:",
+   "cmd": "No texto, a palavra ponto tem o sentido de:",
    "alts": [
-    "lugar determinado em que a coleta acontece.",
-    "momento exato em que a coleta foi encerrada.",
-    "sinal de pontuação colocado no fim da frase.",
-    "nível de dificuldade do trabalho de campo.",
-    "pontuação obtida pelo recenseador na avaliação."
+    "momento exato em que a coleta foi encerrada pelo supervisor no fim do expediente.",
+    "lugar determinado em que a coleta acontece naquele dia de trabalho.",
+    "sinal de pontuação colocado no fim da frase, depois de uma ideia completa.",
+    "nível de dificuldade do trabalho de campo, medido em cada setor visitado.",
+    "pontuação obtida pelo recenseador em uma avaliação de desempenho da equipe."
    ],
-   "ans": "A",
+   "ans": "B",
    "ex": {
-    "A": "Correto: ponto de coleta é o local onde a coleta se realiza; de lá o recenseador segue para o setor vizinho.",
-    "B": "Momento exato é um sentido que ponto pode ter em outros contextos, mas aqui a palavra designa um lugar aonde o recenseador vai.",
-    "C": "É o sentido de ponto em um texto escrito, que não se aplica à frase sobre a coleta.",
-    "D": "Dificuldade não é sentido de ponto neste texto; a frase fala de lugar e deslocamento.",
-    "E": "A pontuação de avaliação não aparece no texto; a palavra não se refere a nota."
+    "B": "Ponto de coleta é o lugar onde a coleta acontece; é o sentido da palavra no trecho.",
+    "A": "Ponto aqui indica lugar, e não momento; a coleta do trecho não foi encerrada.",
+    "C": "Ponto como sinal de pontuação não se aplica: o trecho descreve um lugar de trabalho.",
+    "D": "A palavra não indica nível de dificuldade; o trecho fala de um local.",
+    "E": "Ponto como pontuação em avaliação não aparece no texto."
    },
    "traps": {
-    "B": "conteudo",
+    "A": "conteudo",
     "C": "conteudo",
     "D": "conteudo",
     "E": "conteudo"
    },
-   "src": ""
+   "src": "",
+   "dif": "difícil",
+   "base": [
+    "O recenseador chegou ao ponto de coleta às oito horas e, de lá, seguiu para o setor vizinho. Ele não deve tratar o morador como um mero fornecedor de números. Cada resposta descreve uma família, uma produção e um pedaço da realidade do País."
+   ]
   },
   {
    "tag": "intenção do autor",
-   "cmd": "Texto: O recenseador não deve tratar o morador como um mero fornecedor de números. Cada resposta descreve uma família, uma produção e um pedaço da realidade do País. Pergunta: a intenção do autor ao escrever esse trecho é:",
+   "cmd": "A intenção do autor ao escrever esse trecho é:",
    "alts": [
-    "lembrar que cada resposta representa pessoas e atividades reais, e não apenas números.",
-    "defender que o morador responda sem ser ouvido.",
-    "afirmar que os números do censo são sempre exatos.",
-    "explicar como os recenseadores são pagos pelo trabalho.",
-    "criticar a falta de treinamento dos recenseadores."
+    "defender que o morador responda sem ser ouvido pelo recenseador durante a coleta.",
+    "afirmar que os números do censo são exatos em todos os casos e dispensam conferência.",
+    "explicar como os recenseadores são pagos pelo trabalho realizado em cada setor.",
+    "lembrar que cada resposta representa pessoas e atividades reais, e não só números.",
+    "criticar a falta de treinamento dos recenseadores antes de irem ao campo."
    ],
-   "ans": "A",
+   "ans": "D",
    "ex": {
-    "A": "Correto: o trecho contrasta números com família e realidade, para lembrar que cada resposta tem pessoas por trás.",
-    "B": "O texto valoriza ouvir o morador; defender que ele responda sem ser ouvido é o contrário disso.",
-    "C": "Sempre exatos é exagero: o texto não fala em exatidão dos números.",
-    "D": "O pagamento dos recenseadores não aparece no texto.",
-    "E": "O texto não critica treinamento; fala de como o recenseador deve tratar o morador."
+    "D": "O trecho reforça que as respostas descrevem famílias e produções; por isso não são só números.",
+    "A": "O texto defende o respeito ao morador, o contrário de deixá-lo sem ser ouvido.",
+    "B": "O texto não fala em exatidão dos números; a afirmação 'sempre exatos' vai além do trecho.",
+    "C": "Pagamento de recenseador não é assunto do trecho.",
+    "E": "O trecho não critica treinamento; fala de como tratar o morador."
    },
    "traps": {
-    "B": "oposto",
-    "C": "exagero",
-    "D": "conteudo",
+    "A": "oposto",
+    "B": "exagero",
+    "C": "conteudo",
     "E": "conteudo"
    },
-   "src": ""
+   "src": "",
+   "dif": "difícil",
+   "base": [
+    "O recenseador chegou ao ponto de coleta às oito horas e, de lá, seguiu para o setor vizinho. Ele não deve tratar o morador como um mero fornecedor de números. Cada resposta descreve uma família, uma produção e um pedaço da realidade do País."
+   ]
   },
   {
    "tag": "vocabulário: paráfrase",
-   "cmd": "Texto: A coleta foi suspensa, de forma provisória, até que a unidade confirmasse a autorização do proprietário. Pergunta: a expressão “de forma provisória” tem sentido equivalente a:",
+   "cmd": "A expressão 'de forma provisória' tem sentido equivalente a:",
    "alts": [
-    "em caráter temporário.",
-    "de modo definitivo.",
-    "sem prazo para acontecer.",
-    "por decisão irrevogável.",
-    "com aviso prévio ao proprietário."
+    "em caráter temporário, enquanto a unidade aguardava a autorização do proprietário.",
+    "de modo definitivo, encerrando de vez a coleta naquela propriedade.",
+    "sem prazo para acontecer, ficando a critério de cada recenseador.",
+    "por decisão do recenseador, sem consultar a unidade nem o proprietário do imóvel.",
+    "com aviso prévio ao proprietário, dado com antecedência de uma semana inteira."
    ],
    "ans": "A",
    "ex": {
-    "A": "Correto: provisório é o que vale por certo tempo, até uma condição; temporário tem esse mesmo sentido.",
-    "B": "Definitivo é o oposto de provisório: indica algo que não será mudado.",
-    "C": "A suspensão tem fim previsto, quando a autorização for confirmada; por isso não é uma suspensão sem prazo.",
-    "D": "Irrevogável é o contrário de provisório, pois indica decisão que não pode ser desfeita.",
-    "E": "O aviso prévio não é tratado no texto; a expressão só fala de caráter temporário."
+    "A": "Provisória e temporária têm o mesmo sentido: a suspensão dura até a confirmação, sem ser definitiva.",
+    "B": "De modo definitivo é o oposto de provisório: a suspensão seria final, e não até a autorização.",
+    "C": "O texto dá um prazo: até a confirmação da autorização. A alternativa diz que não há prazo.",
+    "D": "O texto não diz quem decidiu a suspensão; a alternativa atribui a decisão ao recenseador.",
+    "E": "O texto não fala em aviso prévio nem em uma semana; esse detalhe não aparece."
    },
    "traps": {
     "B": "oposto",
     "C": "conteudo",
-    "D": "oposto",
+    "D": "conteudo",
     "E": "conteudo"
    },
-   "src": ""
+   "src": "",
+   "dif": "difícil",
+   "base": [
+    "A coleta foi suspensa, de forma provisória, até que a unidade confirmasse a autorização do proprietário. Depois de três semanas de chuva, a estrada virou um rio de lama, e o recenseador precisou de paciência para chegar às casas do fundo. Na última casa, ele anotou que a família tinha três geradores. Ela, porém, não usava nenhum deles havia meses. Quem contou isso foi o filho mais velho."
+   ]
   },
   {
    "tag": "sentido figurado",
-   "cmd": "Texto: Depois de três semanas de chuva, a estrada virou um rio de lama, e o recenseador precisou de paciência para chegar às casas do fundo. Pergunta: na frase, a expressão “virou um rio de lama” está em sentido:",
+   "cmd": "Na frase, a expressão 'virou um rio de lama' está em sentido:",
    "alts": [
-    "figurado, para dizer que a estrada ficou muito enlameada.",
-    "literal, indicando que a estrada passou a conduzir água corrente.",
-    "técnico, como termo usado na engenharia de estradas.",
-    "irônico, para elogiar a conservação da estrada.",
-    "poético, sem relação com a condição real do terreno."
+    "literal, indicando que a estrada passou a conduzir água corrente como um rio.",
+    "técnico, como termo usado na engenharia de estradas para medir a lama.",
+    "figurado, para dizer que a estrada ficou muito enlameada depois das chuvas.",
+    "irônico, para elogiar a conservação da estrada depois da chuva forte.",
+    "poético, sem relação com a condição real do terreno naquela época."
    ],
-   "ans": "A",
+   "ans": "C",
    "ex": {
-    "A": "Correto: a expressão é uma comparação exagerada, que transmite a ideia de muita lama sem ser literal.",
-    "B": "Lama não forma um rio de verdade: a expressão compara a estrada a um rio para mostrar o excesso de lama.",
-    "C": "Não há termo técnico aqui; a frase usa a linguagem do cotidiano para descrever o terreno.",
-    "D": "A frase descreve um problema da estrada, e não um elogio; não há ironia no trecho.",
-    "E": "A frase descreve justamente a condição real do terreno, encharcado pela chuva."
+    "C": "A expressão compara a estrada a um rio sem que ela seja um rio: é sentido figurado, e a estrada estava enlameada.",
+    "A": "A estrada não virou um rio de água corrente; a expressão é metafórica.",
+    "B": "Termo técnico seria usado com definição precisa; aqui a expressão é uma comparação do texto.",
+    "D": "O texto não elogia a conservação da estrada; a frase descreve a lama.",
+    "E": "O texto liga a expressão à condição real do terreno, que estava enlameado. Por isso não é poética sem relação."
    },
    "traps": {
+    "A": "conteudo",
     "B": "conteudo",
-    "C": "conteudo",
     "D": "oposto",
-    "E": "oposto"
+    "E": "conteudo"
    },
-   "src": ""
+   "src": "",
+   "dif": "difícil",
+   "base": [
+    "A coleta foi suspensa, de forma provisória, até que a unidade confirmasse a autorização do proprietário. Depois de três semanas de chuva, a estrada virou um rio de lama, e o recenseador precisou de paciência para chegar às casas do fundo. Na última casa, ele anotou que a família tinha três geradores. Ela, porém, não usava nenhum deles havia meses. Quem contou isso foi o filho mais velho."
+   ]
   },
   {
    "tag": "referência de pronome",
-   "cmd": "Texto: O recenseador anotou que a família tinha três geradores. Ela, porém, não usava nenhum deles havia meses. Quem contou isso foi o filho mais velho. Pergunta: no texto, a palavra “Ela” se refere a:",
+   "cmd": "No texto, a palavra 'Ela' se refere a:",
    "alts": [
-    "a família.",
-    "o recenseador.",
-    "o filho mais velho.",
-    "os geradores.",
-    "a informação anotada."
+    "o recenseador, que anotou os geradores da família na última casa visitada.",
+    "o filho mais velho, que contou ao recenseador a informação sobre os geradores.",
+    "os geradores, que a família tinha e não usava havia meses.",
+    "a informação anotada pelo recenseador, que foi transmitida ao supervisor depois da visita.",
+    "a família, que tinha três geradores mas não os usava havia meses."
    ],
-   "ans": "A",
+   "ans": "E",
    "ex": {
-    "A": "Correto: ela é feminino singular, como família, e é quem não usava os geradores.",
-    "B": "O recenseador anotou o dado, mas não é ele quem deixou de usar os geradores.",
-    "C": "O filho contou o fato, mas não é ele quem deixou de usar os geradores.",
-    "D": "Geradores é masculino plural; o pronome feminino singular não pode retomá-lo. Quem retoma geradores é deles.",
-    "E": "A informação é feminina, mas não usava geradores; o sentido do trecho pede um sujeito que os tivesse."
+    "E": "'Ela' é feminino e retoma 'a família', o sujeito que tinha os geradores e não os usava.",
+    "A": "O recenseador apenas anotou a informação; o pronome 'ela' retoma a família, sujeito da frase anterior.",
+    "B": "O filho contou a informação, mas o pronome 'ela' não se refere a ele, que é masculino.",
+    "C": "'Os geradores' é plural e masculino; o pronome 'ela' está no singular feminino.",
+    "D": "A informação anotada é um objeto, não um sujeito feminino do trecho; o pronome aponta para a família."
    },
    "traps": {
-    "B": "conteudo",
-    "C": "detalhe",
-    "D": "formula",
-    "E": "conteudo"
+    "A": "conteudo",
+    "B": "detalhe",
+    "C": "conteudo",
+    "D": "conteudo"
    },
-   "src": ""
+   "src": "",
+   "dif": "difícil",
+   "base": [
+    "A coleta foi suspensa, de forma provisória, até que a unidade confirmasse a autorização do proprietário. Depois de três semanas de chuva, a estrada virou um rio de lama, e o recenseador precisou de paciência para chegar às casas do fundo. Na última casa, ele anotou que a família tinha três geradores. Ela, porém, não usava nenhum deles havia meses. Quem contou isso foi o filho mais velho."
+   ]
   }
  ],
  "cartoes": [

@@ -2,47 +2,49 @@
  "qs": [
   {
    "tag": "Exemplos de logradouro",
-   "cmd": "Qual dos nomes abaixo é exemplo de logradouro, segundo a apostila?",
+   "cmd": "Segundo a apostila, analise as afirmativas sobre exemplos de logradouro e de localidade:\nI - Rio Imperador é um exemplo de logradouro, pois é uma área pública de circulação reconhecida pela comunidade.\nII - Assentamento Chico Mendes é um exemplo de logradouro, pois é uma via pública usada para circulação.\nIII - Ilha de Santo Antônio é um exemplo de logradouro, pois é uma área de circulação de pessoas e veículos.\nEstá correto o que se afirma em:",
    "alts": [
-    "Ilha de Santo Antônio.",
-    "Serra das Flores.",
-    "Rio Imperador.",
-    "Assentamento Chico Mendes.",
-    "Comunidade Quilombola do Campinho."
+    "Apenas I",
+    "Apenas II",
+    "I e II",
+    "II e III",
+    "I, II e III"
    ],
-   "ans": "C",
+   "ans": "A",
    "ex": {
-    "A": "Ilha de Santo Antônio é exemplo de localidade, e não de logradouro. Ela identifica o local, não a via.",
-    "B": "Serra das Flores é exemplo de localidade rural. O logradouro é a área de circulação, e não o nome do local.",
-    "C": "Correto: um rio pode ser logradouro, e a apostila dá Rio Imperador como exemplo (p. 44).",
-    "D": "Assentamento Chico Mendes é exemplo de localidade rural, e não de logradouro (p. 45).",
-    "E": "Comunidade Quilombola do Campinho é exemplo de localidade, que indica comunidades quilombolas (p. 45)."
+    "A": "Correto: só a primeira afirmativa está correta. Um rio pode ser logradouro, e a apostila dá Rio Imperador como exemplo (p. 44).",
+    "B": "Inclui a afirmativa II, falsa: assentamento é localidade rural, e não logradouro (p. 44 e 45).",
+    "C": "Inclui a afirmativa II, falsa: assentamento é localidade rural (p. 44 e 45).",
+    "D": "Inclui as afirmativas II e III, ambas falsas: assentamento e ilha são localidades, e não logradouros (p. 44 e 45).",
+    "E": "Inclui as afirmativas II e III, que são falsas, pelos mesmos motivos (p. 44 e 45)."
    },
    "traps": {
-    "A": "detalhe",
-    "B": "detalhe",
-    "D": "detalhe",
-    "E": "detalhe"
+    "B": "conteudo",
+    "C": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
    },
-   "src": "apostila p. 44 e 45"
+   "src": "apostila p. 44 e 45",
+   "dif": "difícil",
+   "ordem": true
   },
   {
    "tag": "Localidade urbana",
-   "cmd": "Nas áreas urbanas, a localidade assemelha-se a qual conceito, segundo a apostila?",
+   "cmd": "Um recenseador trabalha em um bairro de uma cidade média, onde moradores de uma mesma rua usam nomes diferentes para o mesmo lugar. Ao preencher o campo de localidade, ele fica em dúvida sobre o que esse campo representa numa área urbana, já que na zona rural a localidade indica povoados e comunidades. Segundo a apostila, nas áreas urbanas, a localidade assemelha-se a qual conceito?",
    "alts": [
-    "Ao bairro.",
-    "Ao logradouro, pois é a via pública.",
-    "Ao CEP, que identifica a área de endereçamento.",
-    "Ao nome do povoado ou do lugarejo.",
-    "Ao número da edificação."
+    "Ao bairro, que é o nome pelo qual o local ou a região é conhecido pela população.",
+    "Ao logradouro, pois é a via pública de circulação reconhecida pela comunidade como nome principal do local.",
+    "Ao CEP, que identifica a área de endereçamento mantida pela ECT para as correspondências da região.",
+    "Ao nome do povoado ou do lugarejo, que é o nome pelo qual as comunidades rurais são conhecidas.",
+    "Ao número da edificação, que indica a posição da unidade no logradouro e pode não existir."
    ],
    "ans": "A",
    "ex": {
     "A": "Correto: nas áreas urbanas, a localidade assemelha-se ao bairro (p. 44).",
-    "B": "Logradouro é a área pública de circulação, componente diferente da localidade.",
-    "C": "O CEP é um código de área de endereçamento mantido pela ECT. Ele não é o conceito de localidade.",
-    "D": "Povoado e lugarejo são localidades rurais. A pergunta trata da área urbana, então a resposta não se aplica.",
-    "E": "O número indica a posição da edificação no logradouro, não o nome do local."
+    "B": "Logradouro é a área pública de circulação, componente diferente da localidade (p. 43 e 44).",
+    "C": "O CEP é um código de área de endereçamento mantido pela ECT. Ele não é o conceito de localidade (p. 45).",
+    "D": "Povoado e lugarejo são localidades rurais. A pergunta trata da área urbana, então a resposta não se aplica (p. 44).",
+    "E": "O número indica a posição da edificação no logradouro, não o nome do local (p. 46)."
    },
    "traps": {
     "B": "conteudo",
@@ -50,25 +52,26 @@
     "D": "detalhe",
     "E": "conteudo"
    },
-   "src": "apostila p. 44"
+   "src": "apostila p. 44",
+   "dif": "média"
   },
   {
    "tag": "Obtenção das coordenadas",
-   "cmd": "Segundo a apostila, como as coordenadas geográficas dos endereços são obtidas?",
+   "cmd": "Durante uma reunião de treinamento, um supervisor explica que o Censo vai registrar o endereço de cada unidade e também suas coordenadas geográficas, que permitem localizar qualquer ponto da superfície terrestre. Um recenseador pergunta de onde saem esses valores, já que não há tabela de CEP nem consulta ao morador que os forneça. O supervisor pede que ele responda de acordo com a apostila. Segundo a apostila, como as coordenadas geográficas dos endereços são obtidas?",
    "alts": [
-    "Por meio de um receptor de sinais de satélites, como o GPS integrado ao DMC.",
-    "Por consulta a uma tabela de CEPs da ECT, sem sinal de satélite.",
-    "Pelo número de modificador, que é alfanumérico.",
-    "Pela leitura do ponto de referência descrito pelo morador.",
-    "Pela soma da latitude com a longitude do município."
+    "Por um receptor de sinais de satélites, como o GPS integrado ao DMC, que registra o par latitude e longitude.",
+    "Por consulta a uma tabela de CEPs da ECT, convertendo o código de oito dígitos em latitude e longitude.",
+    "Pelo número de modificador, que é alfanumérico e indica a posição da edificação no logradouro.",
+    "Pela leitura do ponto de referência descrito pelo morador, como ao lado da igreja ou da caixa d’água.",
+    "Pela soma da latitude com a longitude do município, calculada no escritório do Posto Censitário."
    ],
    "ans": "A",
    "ex": {
     "A": "Correto: as coordenadas são obtidas por receptor de sinais de satélites, como o GPS integrado ao DMC (p. 48).",
-    "B": "O CEP é um código de área postal. Ele não fornece coordenadas, e a apostila não fala em tabela de CEPs.",
-    "C": "O modificador é um componente do número, e não uma fonte de coordenadas.",
+    "B": "O CEP é um código de área postal. Ele não fornece coordenadas, e a apostila não fala em tabela de CEPs (p. 45).",
+    "C": "O modificador é um componente do número, e não uma fonte de coordenadas (p. 46).",
     "D": "O ponto de referência ajuda a localizar, mas não é a forma de obter coordenadas (p. 46 e 47).",
-    "E": "Latitude e longitude são dois valores separados, e não se somam. Essa soma não tem sentido no registro."
+    "E": "Latitude e longitude são dois valores separados, e não se somam. Essa soma não tem sentido no registro (p. 48)."
    },
    "traps": {
     "B": "conteudo",
@@ -76,51 +79,54 @@
     "D": "detalhe",
     "E": "formula"
    },
-   "src": "apostila p. 48"
+   "src": "apostila p. 48",
+   "dif": "média"
   },
   {
    "tag": "Latitude",
-   "cmd": "Na grade de coordenadas, de que forma se capta o valor da latitude de um ponto?",
+   "cmd": "Segundo a apostila, analise as afirmativas sobre a grade de coordenadas:\nI - A latitude é captada pelo valor da linha horizontal que corta o ponto.\nII - A longitude é captada pelo valor da linha vertical que corta o ponto.\nIII - A latitude é medida, em graus, a partir do meridiano de Greenwich, que é a sua origem.\nEstá correto o que se afirma em:",
    "alts": [
-    "Pelo valor da linha vertical que corta o ponto.",
-    "Pelo valor da linha horizontal que corta o ponto.",
-    "Pelo meridiano de Greenwich, que é a origem da medida.",
-    "Pela distância, em quilômetros, até a linha do Equador.",
-    "Pela multiplicação da longitude pelo número do modificador."
-   ],
-   "ans": "B",
-   "ex": {
-    "A": "A linha vertical dá a longitude. Trocar as duas linhas é o erro.",
-    "B": "Correto: a latitude é captada pelo valor da linha horizontal que corta o ponto (p. 48).",
-    "C": "Greenwich é a referência da longitude, não da latitude (p. 48).",
-    "D": "A latitude é medida em graus, não em quilômetros (p. 48).",
-    "E": "Multiplicar coordenadas por componentes do endereço não é procedimento descrito na apostila."
-   },
-   "traps": {
-    "A": "oposto",
-    "C": "conteudo",
-    "D": "unidade",
-    "E": "formula"
-   },
-   "src": "apostila p. 48"
-  },
-  {
-   "tag": "Localidade rural",
-   "cmd": "Um recenseador precisa registrar a localidade de um endereço em área rural, onde o nome local não aparece em mapas. Segundo a apostila, o que deve fazer?",
-   "alts": [
-    "Registrar a expressão zona rural, que identifica toda a região do município.",
-    "Usar o nome do logradouro mais próximo como localidade, sem consultar a população.",
-    "Perguntar o nome do lugar à população local, sempre que possível, e registrar o nome reconhecido pelos moradores.",
-    "Deixar o campo em branco, pois a localidade só é exigida em área urbana.",
-    "Registrar o número da edificação no campo, já que ele localiza a unidade."
+    "Apenas I",
+    "Apenas II",
+    "I e II",
+    "II e III",
+    "I, II e III"
    ],
    "ans": "C",
    "ex": {
-    "A": "A apostila manda evitar expressões genéricas, que não permitem identificar a localidade; “zona rural” é uma delas (p. 44).",
-    "B": "O logradouro é outro componente. Usá-lo no lugar da localidade mistura os campos e não segue a apostila.",
-    "C": "Correto: a apostila recomenda perguntar o nome à população local sempre que possível, e a localidade é o nome pelo qual o lugar é conhecido (p. 44).",
+    "A": "Deixa de fora a afirmativa II, que está correta: a longitude é captada pela linha vertical (p. 48).",
+    "B": "Deixa de fora a afirmativa I, que está correta: a latitude é captada pela linha horizontal (p. 48).",
+    "C": "Correto: a latitude é captada na linha horizontal, e a longitude, na linha vertical, como descreve a apostila (p. 48).",
+    "D": "Inclui a afirmativa III, falsa: Greenwich é a origem da longitude, e não da latitude (p. 48).",
+    "E": "Inclui a afirmativa III, falsa, pelo mesmo motivo: a latitude parte da linha do Equador (p. 48)."
+   },
+   "traps": {
+    "A": "conteudo",
+    "B": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 48",
+   "dif": "difícil",
+   "ordem": true
+  },
+  {
+   "tag": "Localidade rural",
+   "cmd": "Um recenseador vai registrar a localidade de endereços em área rural. O nome do lugar não aparece em mapa, a prefeitura não o cadastrou, e o recenseador pensa em escrever uma expressão genérica ou pular o campo. Consultando a apostila, ele vê que há uma orientação sobre a forma de descobrir o nome do lugar, e quer segui-la com cuidado, já que o registro será conferido depois. Segundo a apostila, o que ele deve fazer?",
+   "alts": [
+    "Registrar a expressão zona rural, que identifica toda a região do município de forma uniforme e simples.",
+    "Usar o nome do logradouro mais próximo como localidade, sem consultar a população do local.",
+    "Perguntar à população local o nome do lugar, quando possível, e registrar o nome pelo qual ele é conhecido.",
+    "Deixar o campo em branco, pois a localidade só é exigida no registro de endereços em área urbana.",
+    "Registrar o número da edificação no campo, já que o número localiza a unidade e substitui o nome do lugar."
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "A apostila manda evitar expressões genéricas, que não permitem identificar a localidade; zona rural é uma delas (p. 44).",
+    "B": "O logradouro é outro componente. Usá-lo no lugar da localidade mistura os campos e não segue a apostila (p. 44).",
+    "C": "Correto: a apostila recomenda perguntar o nome à população local sempre que possível (p. 44).",
     "D": "A apostila não restringe a localidade à área urbana. Ela indica povoados e comunidades justamente em área rural (p. 44).",
-    "E": "O número posiciona a edificação no logradouro. Ele não diz o nome do lugar, e a pergunta é sobre a localidade (p. 46)."
+    "E": "O número posiciona a edificação no logradouro. Ele não diz o nome do lugar (p. 46)."
    },
    "traps": {
     "A": "oposto",
@@ -128,47 +134,49 @@
     "D": "conteudo",
     "E": "detalhe"
    },
-   "src": "apostila p. 44 e 46"
+   "src": "apostila p. 44 e 46",
+   "dif": "difícil"
   },
   {
    "tag": "Logradouro sem nome oficial",
-   "cmd": "Uma estrada rural não tem nome oficial reconhecido pela prefeitura. Como deve ser registrada, segundo a apostila?",
+   "cmd": "Uma estrada de terra liga duas fazendas e não tem nome oficial reconhecido pela prefeitura. Os moradores a chamam de Estrada do Engenho, e o nome aparece em placas feitas pela própria comunidade. Um recenseador precisa registrar o logradouro de um endereço nessa estrada e pergunta à equipe como proceder, já que o nome oficial não existe. Segundo a apostila, como deve ser registrado o logradouro?",
    "alts": [
-    "Sem nome, deixando o campo vazio até a prefeitura oficializá-lo.",
-    "Pelo número do quilômetro em que ela começa no município.",
-    "Pelo nome localmente reconhecido, na ausência de nome oficial.",
-    "Pelo nome do morador mais antigo da região, para identificar quem conhece o local.",
-    "Pelo nome da localidade, que é sempre igual ao do logradouro."
+    "Deixar o campo vazio até que a prefeitura oficialize o nome, para não registrar um nome incorreto.",
+    "Pelo número do quilômetro em que a estrada começa no município, que a identifica de forma simples.",
+    "Pelo nome localmente reconhecido, na ausência de nome oficial, que deve ser usado de forma prioritária.",
+    "Pelo nome do morador mais antigo da região, para identificar quem conhece o local e facilitar a visita.",
+    "Pelo nome da localidade, pois ele costuma ser igual ao nome do logradouro na zona rural."
    ],
    "ans": "C",
    "ex": {
     "A": "Campo vazio não é o procedimento. Quando não há nome oficial, a apostila manda usar o nome localmente reconhecido (p. 44).",
-    "B": "O número do quilômetro não é o nome do logradouro, e a apostila não o indica como registro.",
-    "C": "Correto: sem nome oficial, ou quando não é possível identificá-lo, usa-se prioritariamente o nome localmente reconhecido (p. 44).",
+    "B": "O número do quilômetro não é o nome do logradouro, e a apostila não o indica como registro (p. 44).",
+    "C": "Correto: sem nome oficial, usa-se prioritariamente o nome localmente reconhecido (p. 44).",
     "D": "Identificar pessoas nos componentes do endereço não é permitido, por causa do sigilo estatístico (p. 47).",
     "E": "Localidade e logradouro são componentes diferentes. O nome da localidade não substitui o do logradouro (p. 44 e 45)."
    },
    "traps": {
     "A": "conteudo",
-    "B": "formula",
+    "B": "conteudo",
     "D": "conteudo",
     "E": "conteudo"
    },
-   "src": "apostila p. 44 e 47"
+   "src": "apostila p. 44 e 47",
+   "dif": "média"
   },
   {
    "tag": "Complemento",
-   "cmd": "Qual destes NÃO é exemplo de complemento, segundo a apostila?",
+   "cmd": "Um recenseador está conferindo os complementos de um prédio com várias unidades que têm acesso pelo mesmo número. Para cada unidade, ele precisa escolher o termo que o IBGE usa como complemento, e não como logradouro ou localidade. Ele quer saber qual dos termos a seguir não é exemplo de complemento, segundo a apostila. Qual é esse termo?",
    "alts": [
-    "Sobrado.",
-    "Gleba.",
-    "Estrada Buriti.",
-    "Andar.",
-    "Sala."
+    "Sobrado, que é usado para diferenciar unidades na mesma posição do logradouro, como ocorre em dois andares.",
+    "Gleba, citada pela apostila ao lado de lote, casa e fundos.",
+    "Estrada Buriti, usada para identificar a via de acesso comum às unidades do prédio.",
+    "Andar, que diferencia unidades na mesma posição do logradouro, como ocorre em prédios de vários pavimentos.",
+    "Sala, que diferencia unidades na mesma posição do logradouro, como ocorre em prédios comerciais e residenciais."
    ],
    "ans": "C",
    "ex": {
-    "A": "Sobrado é exemplo de complemento na lista da apostila, e por isso não é a resposta.",
+    "A": "Sobrado é exemplo de complemento na lista da apostila, e por isso não é a resposta (p. 46).",
     "B": "Gleba é exemplo de complemento, ao lado de lote e fundos (p. 46).",
     "C": "Correto: Estrada Buriti é exemplo de logradouro, componente do endereço, e não de complemento (p. 44 e 46).",
     "D": "Andar é exemplo de complemento, junto com sala e sobrado (p. 46).",
@@ -180,25 +188,26 @@
     "D": "detalhe",
     "E": "detalhe"
    },
-   "src": "apostila p. 44 e 46"
+   "src": "apostila p. 44 e 46",
+   "dif": "difícil"
   },
   {
    "tag": "Finalidade das coordenadas",
-   "cmd": "Segundo a apostila, por que a captura das coordenadas deve representar o ponto de acesso à unidade?",
+   "cmd": "Um supervisor de campo cobra de um recenseador a captura das coordenadas de uma área rural, e pergunta por que o ponto deve representar o acesso à unidade, e não um ponto qualquer do terreno. O recenseador responde que é uma exigência, mas quer explicar a razão para a equipe, já que a captura manual demanda tempo. Segundo a apostila, qual é a finalidade de capturar o ponto de acesso à unidade?",
    "alts": [
-    "Para registrar a altitude do terreno em relação ao nível do mar.",
-    "Para medir a área do estabelecimento em hectares.",
-    "Para que o ponto substitua o número do logradouro no registro.",
-    "Para visualizar corretamente os endereços no DMC e qualificar as bases de dados do IBGE, que dependem da localização precisa.",
-    "Para dispensar o uso do ponto de referência em qualquer caso."
+    "Registrar a altitude do terreno em relação ao nível do mar, para completar o cadastro de cada estabelecimento.",
+    "Medir a área do estabelecimento em hectares, para comparar as propriedades do mesmo setor censitário.",
+    "Substituir o número do logradouro no registro do endereço, quando a numeração do imóvel não estiver visível na via.",
+    "Garantir a visualização correta dos endereços no DMC e a qualidade das informações dos bancos de dados do IBGE.",
+    "Dispensar o uso do ponto de referência em qualquer caso, já que as coordenadas identificam o endereço sem descrição."
    ],
    "ans": "D",
    "ex": {
-    "A": "A altitude não é o que a apostila pede. As coordenadas usam latitude e longitude.",
-    "B": "Hectares medem área, não a posição do ponto. A captura não serve para isso.",
+    "A": "A altitude não é o que a apostila pede. As coordenadas usam latitude e longitude (p. 48).",
+    "B": "Hectares medem área, não a posição do ponto. A captura não serve para isso (p. 48 e 49).",
     "C": "O número é componente próprio do endereço. O ponto de coordenadas não o substitui (p. 46).",
     "D": "Correto: o ponto correto garante a visualização no DMC e a qualidade das bases de dados do IBGE (p. 49).",
-    "E": "A palavra qualquer torna a afirmação falsa. O ponto de referência é obrigatório em certos casos (p. 47)."
+    "E": "A expressão em qualquer caso torna a afirmação falsa. O ponto de referência é obrigatório em certos casos (p. 47)."
    },
    "traps": {
     "A": "conteudo",
@@ -206,17 +215,18 @@
     "C": "conteudo",
     "E": "exagero"
    },
-   "src": "apostila p. 49"
+   "src": "apostila p. 49",
+   "dif": "difícil"
   },
   {
    "tag": "Posto Censitário e rota",
-   "cmd": "Com o par de coordenadas de um ponto de interesse, o que a apostila diz que se pode fazer no computador do Posto Censitário?",
+   "cmd": "Um recenseador de área rural recebe do Posto Censitário o par de coordenadas de um ponto de interesse, mas não sabe o que pode fazer com essa informação antes de sair para o campo. Um colega sugere que basta o computador do Posto para capturar o ponto, e outro diz que o mapa em papel não é mais necessário. O recenseador quer responder de acordo com a apostila, que trata dessas possibilidades. Segundo a apostila, o que se pode fazer no computador do Posto com as coordenadas?",
    "alts": [
-    "Capturar o ponto no local, dispensando o DMC e o posicionamento do recenseador.",
-    "Substituir o ponto de referência por uma coordenada, sem descrição do local.",
-    "Visualizar ou planejar uma rota até o ponto.",
-    "Alterar o nome oficial do logradouro registrado no setor.",
-    "Eliminar a necessidade de qualquer mapa durante a coleta."
+    "Capturar o ponto no local, dispensando o DMC e o posicionamento do recenseador na propriedade.",
+    "Substituir o ponto de referência por uma coordenada, sem nenhuma descrição textual do local.",
+    "Visualizar ou planejar uma rota até o ponto, antes de o recenseador seguir para o local.",
+    "Alterar o nome oficial do logradouro registrado no setor, após a confirmação do morador da região.",
+    "Dispensar qualquer mapa durante a coleta, pois a rota já fica gravada no computador do Posto."
    ],
    "ans": "C",
    "ex": {
@@ -224,7 +234,7 @@
     "B": "Ponto de referência e coordenada são recursos diferentes. A apostila não manda trocar um pelo outro (p. 47 e 49).",
     "C": "Correto: com o par de coordenadas é possível visualizar ou planejar uma rota até o ponto, no computador do Posto (p. 49).",
     "D": "O nome oficial do logradouro é definido pela prefeitura. O computador do Posto não serve para isso (p. 44).",
-    "E": "A apostila cita mapas digitais e o mapa em papel como apoio. Dizer que nenhum mapa é necessário contraria o texto (p. 8 e 50)."
+    "E": "A apostila usa o mapa em papel como apoio à localização, e não o dispensa (p. 50)."
    },
    "traps": {
     "A": "oposto",
@@ -232,49 +242,52 @@
     "D": "conteudo",
     "E": "exagero"
    },
-   "src": "apostila p. 49 e 50"
+   "src": "apostila p. 49 e 50",
+   "dif": "média"
   },
   {
    "tag": "Modificador e complemento",
-   "cmd": "Dois imóveis têm o mesmo número 120 em um logradouro. O segundo recebe modificador “A” e complemento “fundos”. Segundo a apostila, qual afirmação sobre esses componentes está correta?",
+   "cmd": "Segundo a apostila, analise as afirmativas sobre número, modificador e complemento:\nI - O modificador é alfanumérico e modifica o número quando é preciso diferenciar mais de uma posição no logradouro com a mesma numeração.\nII - O complemento complementa a informação de número e modificador e permite diferenciar unidades com mesma posição no logradouro.\nIII - O número, quando existe, indica a posição da edificação no logradouro, e tanto o número quanto o modificador podem não existir.\nEstá correto o que se afirma em:",
    "alts": [
-    "O modificador é numérico e indica a posição da edificação; o complemento é alfanumérico.",
-    "O modificador é obrigatório sempre que houver complemento, sem exceção.",
-    "Ambos são numéricos e servem para informar o ponto de referência.",
-    "O complemento substitui o número quando a posição se repete no logradouro.",
-    "O modificador diferencia posições com a mesma numeração, e o complemento diferencia unidades com a mesma posição no logradouro."
+    "Apenas I",
+    "Apenas II",
+    "I e II",
+    "II e III",
+    "I, II e III"
    ],
    "ans": "E",
    "ex": {
-    "A": "A alternativa inverte as definições: segundo a apostila, o número é o valor numérico e o modificador é alfanumérico (p. 46).",
-    "B": "O modificador é opcional, segundo a apostila. A expressão sem exceção torna a afirmação falsa (p. 46).",
-    "C": "O modificador é alfanumérico, e o ponto de referência é outro componente, descrito à parte (p. 46 e 47).",
-    "D": "O complemento não substitui o número. Ele complementa a informação do número e do modificador (p. 46).",
-    "E": "Correto: o modificador modifica o número quando há mais de uma posição com a mesma numeração, e o complemento identifica unidades com a mesma posição (p. 46)."
+    "A": "Deixa de fora as afirmativas II e III, que também estão corretas: o complemento distingue unidades, e o número indica a posição (p. 46).",
+    "B": "Deixa de fora as afirmativas I e III, que também estão corretas (p. 46).",
+    "C": "Deixa de fora a afirmativa III, que está correta: o número indica a posição e pode não existir (p. 46).",
+    "D": "Deixa de fora a afirmativa I, que está correta: o modificador é alfanumérico e diferencia posições com a mesma numeração (p. 46).",
+    "E": "Correto: as três afirmativas descrevem corretamente número, modificador e complemento, segundo a apostila (p. 46)."
    },
    "traps": {
-    "A": "oposto",
-    "B": "exagero",
-    "C": "conteudo",
-    "D": "conteudo"
+    "A": "detalhe",
+    "B": "detalhe",
+    "C": "detalhe",
+    "D": "detalhe"
    },
-   "src": "apostila p. 46 e 47"
+   "src": "apostila p. 46",
+   "dif": "difícil",
+   "ordem": true
   },
   {
    "tag": "Registro de endereço rural",
-   "cmd": "Em um registro rural, o recenseador anotou: logradouro “Rod. BR 101”; localidade “zona rural”; ponto de referência “próximo à caixa d’água”; sem número nem complemento. Qual conclusão a apostila permite?",
+   "cmd": "Um recenseador preencheu o registro de um endereço rural com estas anotações: logradouro “Rod. BR 101”; localidade “zona rural”; ponto de referência “próximo à caixa d’água”; sem número nem complemento. Antes de entregar o questionário ao supervisor, ele revisa o registro com a apostila e pergunta quais correções são necessárias. O supervisor quer que a conclusão esteja de acordo com o que a apostila permite afirmar sobre cada componente. Qual conclusão a apostila permite?",
    "alts": [
-    "Apenas a localidade está errada, pois zona rural é nome aceito para áreas de produção.",
+    "Só a localidade está errada, pois zona rural é nome aceito para áreas de produção agropecuária.",
     "O ponto de referência deve ser retirado, pois as coordenadas dispensam qualquer descrição do local.",
-    "O logradouro deve ser escrito sem abreviação, como Rodovia BR 101; a localidade deve ser o nome local, e o ponto de referência é adequado porque não há número.",
-    "Nenhuma correção é necessária, pois abreviações e expressões genéricas são permitidas no registro.",
+    "Rodovia BR 101 sem abreviação, localidade com o nome local e ponto de referência, pois falta número ou complemento.",
+    "Nenhuma correção é necessária, pois abreviações e expressões genéricas são permitidas no registro do endereço.",
     "O logradouro deve ser trocado pelo CEP, que é o nome oficial da via, e o ponto de referência deve ser apagado."
    ],
    "ans": "C",
    "ex": {
     "A": "Zona rural é expressão genérica, que a apostila manda evitar na localidade (p. 44). Ela não é nome aceito.",
     "B": "Coordenadas não dispensam a descrição do local. O ponto de referência é usado justamente quando falta número ou complemento (p. 47).",
-    "C": "Correto: o logradouro é registrado sem abreviações (p. 44), a localidade deve ser o nome local (p. 44), e o ponto de referência é obrigatório sem número ou complemento que localize (p. 47).",
+    "C": "Correto: o logradouro é registrado sem abreviações (p. 44), a localidade deve ser o nome local (p. 44) e o ponto de referência é obrigatório sem número ou complemento que localize (p. 47).",
     "D": "A apostila não libera abreviações nem expressões genéricas. O registro segue a regra, e não a pressa do recenseador (p. 44).",
     "E": "CEP é código de área postal, e não nome de via. Trocar o logradouro pelo CEP contraria o padrão (p. 44 e 45)."
    },
@@ -284,17 +297,18 @@
     "D": "oposto",
     "E": "conteudo"
    },
-   "src": "apostila p. 44 a 47"
+   "src": "apostila p. 44 a 47",
+   "dif": "difícil"
   },
   {
    "tag": "Caso combinado em área rural",
-   "cmd": "Num sítio em comunidade quilombola, o logradouro não tem nome oficial, e a sede tem número. O recenseador captura as coordenadas na porteira, afastada da sede. Segundo a apostila, qual conduta está correta?",
+   "cmd": "Num sítio situado numa comunidade quilombola, a via de acesso não tem nome oficial reconhecido pela prefeitura, e a sede do estabelecimento tem número na via. Um recenseador captura as coordenadas do estabelecimento na porteira da propriedade, afastada da sede, e registra o nome do proprietário no lugar do logradouro, para facilitar a localização. Um colega pergunta qual é a conduta correta para esse endereço, já que há várias informações em jogo: logradouro, localidade, captura e sigilo. Segundo a apostila, qual conduta está correta?",
    "alts": [
     "Capturar as coordenadas na porteira, por ser o acesso mais próximo da estrada, mesmo afastada da sede.",
     "Deixar o logradouro sem nome e registrar só o CEP, já que a prefeitura não reconhece a via.",
-    "Registrar o nome do proprietário no lugar do logradouro, para facilitar a localização.",
-    "Obter as coordenadas pelo computador do Posto Censitário, sem ir ao local.",
-    "Registrar o nome localmente reconhecido do logradouro e o nome da comunidade como localidade, e capturar as coordenadas manualmente na entrada da sede."
+    "Registrar o nome do proprietário no lugar do logradouro, para facilitar a localização do sítio pelos visitantes.",
+    "Obter as coordenadas pelo computador do Posto Censitário, sem ir ao local, a partir de um mapa.",
+    "Registrar o nome localmente reconhecido do logradouro e a comunidade como localidade, e capturar as coordenadas manualmente na entrada da sede."
    ],
    "ans": "E",
    "ex": {
@@ -302,7 +316,7 @@
     "B": "Sem nome oficial, usa-se o nome localmente reconhecido. Registrar só o CEP deixa de lado o logradouro e a localidade (p. 44 e 45).",
     "C": "Não é permitido identificar pessoas nos componentes do endereço, por causa do sigilo estatístico (p. 47).",
     "D": "Na área rural, a captura é manual, com o recenseador no local (p. 49). O computador do Posto serve para planejar a rota, não para capturar o ponto.",
-    "E": "Correto: sem nome oficial, usa-se o nome local (p. 44); a comunidade quilombola é a localidade (p. 45); e a captura manual é feita na entrada da sede (p. 49)."
+    "E": "Correto: sem nome oficial, usa-se o nome local (p. 44); a comunidade quilombola é a localidade (p. 44 e 45); e a captura manual é feita na entrada da sede (p. 49)."
    },
    "traps": {
     "A": "conteudo",
@@ -310,7 +324,8 @@
     "C": "oposto",
     "D": "oposto"
    },
-   "src": "apostila p. 44, 45 e 49"
+   "src": "apostila p. 44, 45 e 49",
+   "dif": "difícil"
   }
  ],
  "cartoes": [

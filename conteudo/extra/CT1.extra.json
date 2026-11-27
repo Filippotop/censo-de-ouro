@@ -2,25 +2,26 @@
  "qs": [
   {
    "tag": "Conceito de censo",
-   "cmd": "Segundo a apostila, o que é uma pesquisa censitária?",
+   "dif": "difícil",
+   "cmd": "Um técnico do IBGE explica a um grupo de recenseadores que o 12º Censo não trabalha com sorteio de parte das unidades. Um participante pergunta o que caracteriza uma pesquisa censitária, para diferenciá-la de uma pesquisa por amostra. Segundo a apostila, qual é a resposta correta?",
    "alts": [
-    "Levantamento que coleta dados de uma amostra sorteada do universo investigado.",
-    "Levantamento que coleta dados de toda a população de um universo que se quer investigar.",
-    "Levantamento que coleta dados apenas dos estabelecimentos de grande porte.",
-    "Lista de endereços enriquecida com registros administrativos, usada na coleta.",
-    "Mapa digital obtido por satélite, com os limites do setor destacados."
+    "É o levantamento que coleta dados de toda a população de um universo determinado que se quer investigar, sem sorteio de parte dele.",
+    "É o levantamento que coleta dados de uma amostra sorteada do universo investigado, para estimar o total das unidades pesquisadas.",
+    "É o levantamento que coleta dados dos estabelecimentos de grande porte, por serem os mais representativos da produção agropecuária do País.",
+    "É a lista de endereços enriquecida com registros administrativos, usada na coleta de campo para localizar as unidades investigadas.",
+    "É o mapa digital obtido por satélite, com os limites dos setores censitários destacados, usado pelo recenseador durante o percurso."
    ],
-   "ans": "B",
+   "ans": "A",
    "ex": {
-    "A": "Diz o contrário do conceito: a pesquisa censitária não trabalha com amostra, e sim com o universo inteiro (p. 6).",
-    "B": "Correto: pesquisa censitária é o levantamento que coleta dados de toda a população de um universo definido (p. 6).",
-    "C": "O universo do censo é formado por todos os estabelecimentos agropecuários, de qualquer tamanho. Restringir a estabelecimentos de grande porte contraria o texto (p. 6).",
-    "D": "Esse é o conceito da Lista de Endereços, um instrumento do DMC, e não a definição de pesquisa censitária (p. 21).",
-    "E": "Esse é um recurso de localização do DMC. Ele não define o que é um censo (p. 21)."
+    "A": "Correto: pesquisa censitária coleta dados de toda a população de um universo determinado (p. 6).",
+    "B": "Descreve a pesquisa por amostra. A pesquisa censitária não trabalha com amostra (p. 6).",
+    "C": "A pesquisa censitária cobre o universo inteiro, de qualquer tamanho. Restringir a grandes estabelecimentos contraria o conceito (p. 6).",
+    "D": "Recurso de apoio à coleta (p. 21), e não a definição de pesquisa censitária (p. 6).",
+    "E": "O mapa digital é recurso de localização, e não conceito de pesquisa censitária. Os mapas ajudam o percurso do recenseador (p. 8)."
    },
    "traps": {
-    "A": "oposto",
-    "C": "exagero",
+    "B": "oposto",
+    "C": "conteudo",
     "D": "conteudo",
     "E": "conteudo"
    },
@@ -28,129 +29,136 @@
   },
   {
    "tag": "Atribuições do IBGE",
-   "cmd": "Segundo a apresentação da apostila, qual é a atuação do IBGE?",
+   "dif": "difícil",
+   "ordem": true,
+   "cmd": "Um estudante de administração pública escreve um trabalho sobre o papel do IBGE no Estado brasileiro. Ele reúne três afirmações sobre a atuação do Instituto e precisa conferir quais estão de acordo com a apresentação da apostila. I. A atuação do IBGE inclui a cobrança de tributos federais sobre a produção agropecuária. II. O IBGE realiza censos, pesquisas e mapeamentos que contribuem para retratar o País. III. O IBGE é o órgão coordenador e produtor de informações estatísticas e geográficas do País. Segundo a apostila, quais afirmações estão corretas?",
    "alts": [
-    "Cobrança de tributos federais sobre a produção agropecuária.",
-    "Realização de censos, pesquisas e mapeamentos que retratam o País.",
-    "Realização de censos e pesquisas apenas no Distrito Federal.",
-    "Definição do preço mínimo dos produtos agrícolas de cada safra.",
-    "Concessão de crédito rural diretamente aos produtores."
+    "Apenas I.",
+    "Apenas II.",
+    "I e II.",
+    "II e III.",
+    "I, II e III."
    ],
-   "ans": "B",
+   "ans": "D",
    "ex": {
-    "A": "A apostila não diz que o IBGE cobra tributos. Essa atribuição não aparece no texto (p. 3).",
-    "B": "Correto: o IBGE é responsável pela realização de censos, pesquisas e mapeamentos que contribuem para retratar o País (p. 3).",
-    "C": "A palavra apenas restringe indevidamente o trabalho. Censos e pesquisas cobrem o País, e não só o Distrito Federal (p. 3 e 5).",
-    "D": "Preço mínimo de safra não é atribuição descrita na apostila. O IBGE produz informações estatísticas e geográficas (p. 4).",
-    "E": "Crédito rural não aparece como atribuição do IBGE. O Instituto coordena e produz estatísticas e informações geográficas (p. 4)."
+    "A": "Inclui só a I, que é falsa, e deixa de fora a II e a III, verdadeiras (p. 3 e 4).",
+    "B": "Deixa de fora a III, que também é verdadeira: o IBGE é órgão coordenador e produtor de informações estatísticas (p. 4).",
+    "C": "Inclui a I, que é falsa: cobrança de tributos não faz parte da atuação do IBGE (p. 3 e 4).",
+    "D": "Correto: a II e a III são verdadeiras. A I é a falsa, pois a apostila não atribui ao IBGE a cobrança de tributos (p. 3 e 4).",
+    "E": "Inclui a I, que é falsa, porque a apostila não atribui ao IBGE a cobrança de tributos (p. 3 e 4)."
    },
    "traps": {
-    "A": "conteudo",
-    "C": "exagero",
-    "D": "conteudo",
-    "E": "conteudo"
+    "A": "detalhe",
+    "B": "detalhe",
+    "C": "oposto",
+    "E": "oposto"
    },
    "src": "apostila p. 3 e 4"
   },
   {
    "tag": "Uso dos censos pelo governo",
-   "cmd": "Segundo a apostila, qual das ações abaixo as informações obtidas pelos censos permitem ao governo?",
+   "dif": "difícil",
+   "ordem": true,
+   "cmd": "Uma equipe da prefeitura de um município do interior precisa decidir como usar os dados do último censo para escolher prioridades de investimento, sem decidir por palpite. Ela reúne três possíveis usos das informações. I. Identificar as áreas que mais precisam de investimentos em saúde e educação. II. Localizar regiões que necessitam de programas de estímulo ao desenvolvimento econômico. III. Planejar uma distribuição mais equilibrada dos recursos públicos. Segundo a apostila, quais usos o governo consegue fazer com essas informações?",
    "alts": [
-    "Fixar o preço de venda das safras agrícolas em todo o País.",
-    "Identificar as áreas que mais precisam de investimentos em saúde e educação.",
-    "Cobrar multas de produtores que atrasam a entrega de declarações.",
-    "Dispensar investimentos nos setores de saúde e educação.",
-    "Determinar o valor do salário mínimo regional."
+    "Apenas I.",
+    "Apenas II.",
+    "I e II.",
+    "II e III.",
+    "I, II e III."
    ],
-   "ans": "B",
+   "ans": "E",
    "ex": {
-    "A": "A apostila não fala em fixar preços. Os censos ajudam a planejar, e não a determinar preços (p. 6).",
-    "B": "Correto: com as informações dos censos, o governo consegue identificar as áreas que mais precisam de investimentos em saúde, educação e outros setores (p. 6).",
-    "C": "A apostila não fala em multas nem em cobrança. O uso citado é o planejamento de políticas (p. 6).",
-    "D": "Diz o contrário: a apostila afirma que os censos ajudam a identificar onde os investimentos em saúde e educação são necessários (p. 6).",
-    "E": "Salário mínimo não é tema da apostila. Os censos informam o planejamento de recursos públicos, e não o valor de salários (p. 6)."
+    "A": "Deixa de fora a II e a III, ambas verdadeiras: localizar regiões e planejar a distribuição de recursos são usos citados (p. 6).",
+    "B": "Deixa de fora a I e a III, ambas verdadeiras: saúde e educação e distribuição equilibrada são usos citados (p. 6).",
+    "C": "Deixa de fora a III, que também é verdadeira: o censo ajuda a planejar a distribuição equilibrada dos recursos (p. 6).",
+    "D": "Deixa de fora a I, que também é verdadeira: as áreas que mais precisam de investimentos em saúde e educação são identificadas (p. 6).",
+    "E": "Correto: as três ações são citadas pela apostila como o que o governo consegue fazer com as informações dos censos (p. 6)."
    },
    "traps": {
-    "A": "conteudo",
-    "C": "conteudo",
-    "D": "oposto",
-    "E": "conteudo"
+    "A": "detalhe",
+    "B": "detalhe",
+    "C": "detalhe",
+    "D": "detalhe"
    },
    "src": "apostila p. 6"
   },
   {
    "tag": "Objetivo do censo",
-   "cmd": "Segundo a apostila, qual dos aspectos abaixo o censo busca conhecer?",
+   "dif": "difícil",
+   "cmd": "Um pesquisador da área ambiental quer incluir no 12º Censo perguntas sobre os impactos da produção rural. Ele questiona se o censo busca conhecer essas ações e quais aspectos da atividade serão investigados. Segundo a apostila, qual dos aspectos abaixo o censo busca conhecer?",
    "alts": [
-    "O valor de mercado de cada terra agrícola do País.",
-    "As ações da atividade agropecuária sobre o meio ambiente.",
-    "A renda pessoal de cada produtor e de sua família.",
-    "Os empregos formais gerados por cada programa de crédito.",
-    "Todos os dados de consumo das famílias brasileiras."
+    "O valor de mercado de cada terra agrícola do País, avaliado pelos preços praticados em leilões regionais de imóveis rurais.",
+    "As ações decorrentes da atividade agropecuária sobre o meio ambiente, junto com a estrutura, a dinâmica e o tipo de produção do setor.",
+    "A renda pessoal de cada produtor e de sua família, levantada individualmente para cálculo dos tributos devidos por cada um deles.",
+    "Os empregos formais gerados por cada programa de crédito rural, registrados nos cadastros trabalhistas de cada município do País.",
+    "Todos os dados de consumo das famílias brasileiras, com foco nos alimentos comprados em supermercados de cada região do País."
    ],
    "ans": "B",
    "ex": {
-    "A": "O valor de mercado das terras não é aspecto citado. A apostila fala em estrutura, dinâmica e tipo de produção (p. 9).",
-    "B": "Correto: além da estrutura, da dinâmica e do tipo de produção, o censo busca conhecer as ações decorrentes da atividade agropecuária sobre o meio ambiente (p. 9).",
-    "C": "A renda pessoal dos produtores não é aspecto citado no objetivo do censo (p. 9).",
-    "D": "Empregos gerados por programas de crédito não aparecem no objetivo do censo (p. 9 e 10).",
-    "E": "Consumo das famílias não é aspecto citado. A palavra todos torna a frase incorreta (p. 9)."
+    "A": "O censo não avalia valor de mercado de terras. Ele busca conhecer estrutura, dinâmica e produção (p. 9).",
+    "B": "Correto: o censo busca conhecer as ações da atividade agropecuária sobre o meio ambiente, além da estrutura, da dinâmica e do tipo de produção (p. 9).",
+    "C": "Renda pessoal de produtores não é o aspecto citado pela apostila (p. 9).",
+    "D": "Empregos formais não aparecem como objetivo. A apostila fala em estrutura, dinâmica, produção e meio ambiente (p. 9).",
+    "E": "Consumo das famílias não é objeto do censo agropecuário. O foco é o estabelecimento agropecuário (p. 6 e 9)."
    },
    "traps": {
     "A": "conteudo",
     "C": "conteudo",
     "D": "conteudo",
-    "E": "exagero"
+    "E": "conteudo"
    },
    "src": "apostila p. 9"
   },
   {
    "tag": "Recortes territoriais",
-   "cmd": "Quais recortes territoriais a apostila cita como possíveis para agregações e análises dos resultados do censo?",
+   "dif": "difícil",
+   "cmd": "Uma pesquisadora de políticas ambientais quer analisar os resultados do 12º Censo dentro de áreas protegidas e de territórios de comunidades tradicionais. Ela pergunta quais recortes territoriais a apostila cita como possíveis para agregar e analisar os resultados. Segundo a apostila, qual resposta está correta?",
    "alts": [
-    "Bairros, distritos e zonas eleitorais.",
-    "Apenas as Unidades de Conservação e as Terras Indígenas.",
+    "Bairros, distritos e zonas eleitorais, usados como unidades de agregação dos resultados que são referidos aos municípios.",
+    "Unidades de Conservação e Terras Indígenas, como recortes de análise, deixando de fora os biomas e os projetos de assentamentos.",
     "Unidades de Conservação, Terras Indígenas, Territórios Quilombolas oficialmente delimitados, Biomas e Projetos de Assentamentos.",
-    "Territórios Quilombolas ainda não delimitados e Biomas urbanos.",
-    "Apenas os setores censitários e os Mapas Municipais Estatísticos."
+    "Territórios Quilombolas ainda não delimitados e Biomas urbanos, que ficam fora da abrangência dos resultados do censo.",
+    "Setores censitários e Mapas Municipais Estatísticos, que são os recortes de análise indicados pela apostila para o censo."
    ],
    "ans": "C",
    "ex": {
-    "A": "Bairros, distritos e zonas eleitorais não aparecem na lista da apostila. Os recortes citados são ambientais, territoriais e de assentamento (p. 10).",
-    "B": "A palavra apenas limita indevidamente a lista. A apostila cita também Biomas, Territórios Quilombolas e Projetos de Assentamentos (p. 10).",
-    "C": "Correto: são esses os recortes que a apostila cita para agregações e análises dos resultados (p. 10).",
-    "D": "A apostila fala em Territórios Quilombolas oficialmente delimitados e em Biomas. Quilombolas não delimitados e biomas urbanos não aparecem no texto (p. 10).",
-    "E": "A palavra apenas torna a frase incorreta. O setor censitário é a unidade territorial de coleta e o MME é um instrumento de trabalho; nenhum dos dois aparece na lista de recortes (p. 10 e 20)."
+    "A": "Bairros e zonas eleitorais não são citados. Os resultados são referidos ao nível dos municípios (p. 10).",
+    "B": "Lista incompleta: a apostila cita também Biomas e Projetos de Assentamentos (p. 10).",
+    "C": "Correto: os recortes citados são Unidades de Conservação, Terras Indígenas, Territórios Quilombolas delimitados, Biomas e Projetos de Assentamentos (p. 10).",
+    "D": "A apostila fala em Territórios Quilombolas oficialmente delimitados, e não em não delimitados. Biomas não são urbanos (p. 10).",
+    "E": "Setores censitários e Mapas Municipais não são os recortes citados na apostila (p. 10)."
    },
    "traps": {
     "A": "conteudo",
-    "B": "exagero",
-    "D": "conteudo",
-    "E": "exagero"
+    "B": "detalhe",
+    "D": "oposto",
+    "E": "conteudo"
    },
    "src": "apostila p. 10"
   },
   {
    "tag": "Objetivo do Pronaf",
-   "cmd": "Segundo a apostila, qual é o objetivo do Pronaf?",
+   "dif": "difícil",
+   "cmd": "Uma agricultora de uma região de assentamento pergunta o que é o Pronaf e para que o programa serve, já que ouviu falar que ele trata de crédito e de desenvolvimento rural. Ela quer uma resposta alinhada à apostila do censo. Segundo a apostila, qual é o objetivo do Pronaf?",
    "alts": [
-    "Conceder títulos de propriedade de terras públicas a famílias sem terra.",
-    "Financiar exclusivamente grandes propriedades com recursos de exportação.",
-    "Melhorar a qualidade de vida e fortalecer o exercício da cidadania dos agricultores familiares.",
-    "Fiscalizar o desmatamento em terras indígenas e unidades de conservação.",
-    "Realizar o censo agropecuário a cada cinco anos."
+    "Conceder títulos de propriedade de terras públicas a famílias sem terra, como etapa inicial da regularização fundiária do País.",
+    "Financiar grandes propriedades com recursos provenientes das exportações agropecuárias, para ampliar a produção voltada ao mercado externo.",
+    "Melhorar a qualidade de vida e fortalecer o exercício da cidadania dos agricultores familiares, com geração de empregos e aumento da renda.",
+    "Fiscalizar o desmatamento em terras indígenas e unidades de conservação, aplicando sanções aos produtores que descumprirem a legislação.",
+    "Realizar o censo agropecuário a cada cinco anos, com a coleta de dados sobre a produção dos agricultores familiares de cada região."
    ],
    "ans": "C",
    "ex": {
-    "A": "Entrega de títulos de terras não é o objetivo do Pronaf descrito na apostila (p. 10).",
-    "B": "Grandes propriedades não são o público do Pronaf, que é voltado à agricultura familiar. A palavra exclusivamente torna a frase falsa (p. 10).",
-    "C": "Correto: a apostila diz que o Pronaf fomenta o desenvolvimento sustentável do meio rural e busca melhorar a qualidade de vida e fortalecer a cidadania dos agricultores familiares (p. 10).",
-    "D": "Fiscalização ambiental não é o objetivo do Pronaf. A apostila o descreve como programa de fomento ao meio rural (p. 10).",
-    "E": "A periodicidade do censo não é objetivo do Pronaf. A frequência a cada cinco anos é tema dos censos agropecuários (p. 8 e 10)."
+    "A": "Titulação de terras é outro instrumento de política. A apostila não atribui isso ao Pronaf (p. 10).",
+    "B": "Grandes propriedades e exportação não são o foco do Pronaf, que atende agricultores familiares (p. 10).",
+    "C": "Correto: o Pronaf fomenta o desenvolvimento sustentável e visa melhorar a qualidade de vida dos agricultores familiares (p. 10).",
+    "D": "Fiscalização ambiental não é objetivo do Pronaf. A apostila fala em ações que ampliam a capacidade produtiva (p. 10).",
+    "E": "O censo não é o Pronaf. O programa fomenta o desenvolvimento rural, e o censo é um levantamento estatístico (p. 8 e 10)."
    },
    "traps": {
     "A": "conteudo",
-    "B": "exagero",
+    "B": "oposto",
     "D": "conteudo",
     "E": "conteudo"
    },
@@ -158,77 +166,81 @@
   },
   {
    "tag": "Comparação entre censos",
-   "cmd": "Segundo a apostila, por que os resultados do 12º Censo são comparados com os censos anteriores?",
+   "dif": "difícil",
+   "cmd": "Um professor de Economia quer que seus alunos entendam por que os resultados do 12º Censo serão confrontados com os de censos anteriores, como os de 2007 e 2017. Ele pede que os alunos expliquem a finalidade dessa comparação. Segundo a apostila, qual é a finalidade da comparação dos resultados do 12º Censo com os censos anteriores?",
    "alts": [
-    "Para identificar transformações ao longo do tempo na produção agropecuária.",
-    "Para substituir a coleta de campo por dados de satélite.",
-    "Para cobrar multas de produtores que mudaram de atividade.",
-    "Para reduzir o número de estabelecimentos do universo pesquisado.",
-    "Para comprovar que a produção caiu em todo o País."
+    "Identificar as transformações ao longo do tempo na produção agropecuária, por meio da comparação com os censos agropecuários anteriores.",
+    "Substituir a coleta de campo por dados de satélite, reduzindo o custo das visitas aos estabelecimentos agropecuários do País.",
+    "Cobrar multas dos produtores que mudaram de atividade entre um censo e outro, com base nos registros de cada estabelecimento.",
+    "Reduzir o número de estabelecimentos do universo pesquisado, excluindo as unidades que não apresentaram mudanças de produção.",
+    "Comprovar que a produção agropecuária caiu em todo o País, na comparação com o levantamento feito na década anterior."
    ],
    "ans": "A",
    "ex": {
-    "A": "Correto: a comparação com os censos anteriores permite identificar as transformações ao longo do tempo (p. 9).",
-    "B": "A coleta continua sendo feita em campo, com DMCs. Mapas e imagens de satélite auxiliam o percurso, sem substituir a coleta (p. 8).",
-    "C": "A apostila não fala em multas. A comparação serve para acompanhar transformações da produção (p. 9).",
-    "D": "O universo é o conjunto de todos os estabelecimentos agropecuários, e o objetivo da comparação não é reduzi-lo (p. 9).",
-    "E": "A comparação não tem o objetivo de provar queda da produção. A apostila fala em identificar transformações, sem resultado pré-definido (p. 9)."
+    "A": "Correto: a comparação permite identificar as transformações ao longo do tempo, como cita a apostila (p. 9).",
+    "B": "A apostila cita imagens de satélite para auxiliar o percurso, e não para substituir a coleta de campo (p. 8).",
+    "C": "Cobrança de multas não é finalidade do censo, e a apostila não fala em punir mudanças de atividade (p. 9).",
+    "D": "O universo é o de todos os estabelecimentos, e a comparação não reduz esse número (p. 9).",
+    "E": "O censo não busca comprovar queda de produção. A apostila fala em acompanhar transformações (p. 9)."
    },
    "traps": {
     "B": "conteudo",
     "C": "conteudo",
-    "D": "conteudo",
+    "D": "oposto",
     "E": "exagero"
    },
    "src": "apostila p. 9"
   },
   {
    "tag": "Mudanças metodológicas",
-   "cmd": "Segundo a apostila, quais foram os ganhos trazidos pelas mudanças metodológicas e tecnológicas dos censos?",
+   "dif": "difícil",
+   "ordem": true,
+   "cmd": "Um estatístico estuda a evolução dos censos agropecuários e percebe que as mudanças metodológicas e tecnológicas alteraram a forma de coletar as informações. Ele reúne três afirmações sobre os ganhos dessas mudanças. I. As mudanças trouxeram melhorias na qualidade dos dados. II. As mudanças eliminaram a necessidade de visitas aos estabelecimentos agropecuários. III. As mudanças reduziram o universo investigado a estabelecimentos de grande porte. Segundo a apostila, quais afirmações estão corretas?",
    "alts": [
-    "Melhorias na qualidade dos dados e agilidade na divulgação dos resultados.",
-    "Redução do universo a estabelecimentos de grande porte.",
-    "Eliminação total da necessidade de visitas aos estabelecimentos.",
-    "Substituição dos questionários por cadastros estaduais.",
-    "Aumento do número de censos demográficos realizados no País."
+    "Apenas I.",
+    "Apenas II.",
+    "I e II.",
+    "II e III.",
+    "I, II e III."
    ],
    "ans": "A",
    "ex": {
-    "A": "Correto: a apostila cita melhorias na qualidade dos dados e agilidade na divulgação dos resultados (p. 8).",
-    "B": "O universo do censo inclui estabelecimentos de qualquer tamanho. Reduzi-lo a grandes unidades contraria o texto (p. 6 e 8).",
-    "C": "A palavra total torna a frase falsa. A coleta ainda depende de visitas, feitas com DMCs (p. 8 e 21).",
-    "D": "A apostila não fala em substituir questionários por cadastros estaduais. O questionário é o instrumento de registro (p. 21).",
-    "E": "Censos demográficos não são tema desse trecho. A passagem trata de mudanças no censo agropecuário (p. 8)."
+    "A": "Correto: só a I está certa. As mudanças melhoraram a qualidade dos dados, mas as visitas continuam sendo feitas (p. 8).",
+    "B": "A II é falsa: a coleta continua envolvendo a visita aos estabelecimentos, como mostra o número de visitados em 2017 (p. 8).",
+    "C": "Inclui a II, que é falsa: as visitas continuam sendo feitas (p. 8).",
+    "D": "Inclui a II e a III, ambas falsas. O universo continua sendo o de todos os estabelecimentos (p. 6 e 8).",
+    "E": "Inclui a II e a III, ambas falsas. A apostila fala em melhorias na qualidade, e não em redução do universo (p. 8)."
    },
    "traps": {
-    "B": "exagero",
-    "C": "exagero",
-    "D": "conteudo",
+    "B": "oposto",
+    "C": "detalhe",
+    "D": "oposto",
     "E": "conteudo"
    },
    "src": "apostila p. 8"
   },
   {
    "tag": "Classificação do censo",
-   "cmd": "Como a apostila apresenta o Censo Agropecuário, Florestal e Aquícola?",
+   "dif": "difícil",
+   "cmd": "Um jornalista de economia vai escrever sobre o Censo Agropecuário, Florestal e Aquícola e pede ao IBGE uma definição que ajude o leitor a entender o papel da pesquisa. Ele quer saber como a apostila classifica o censo em relação às demais investigações estatísticas do País. Segundo a apostila, qual é a classificação?",
    "alts": [
-    "Pesquisa amostral que estima a produção nacional de grãos a partir de poucas regiões.",
-    "Principal e mais completa investigação estatística sobre a estrutura e a produção agropecuária do País.",
-    "Levantamento restrito à área rural, feito apenas pelo governo federal.",
-    "Mapeamento de biomas e de recursos hídricos, sem dados de produção.",
-    "Cadastro fiscal de propriedades rurais para cobrança de tributos."
+    "Pesquisa amostral que estima a produção nacional de grãos a partir de poucas regiões escolhidas por sorteio entre os produtores.",
+    "Principal e mais completa investigação estatística sobre a estrutura e a produção agropecuária do País, atribuição do IBGE.",
+    "Levantamento restrito à área rural, feito pelo governo federal sem participação do IBGE na coleta de dados dos estabelecimentos.",
+    "Mapeamento de biomas e de recursos hídricos, sem dados sobre produção, voltado à definição de áreas de preservação ambiental.",
+    "Cadastro fiscal de propriedades rurais, usado pela Receita para cobrança de tributos sobre a produção agropecuária do País."
    ],
    "ans": "B",
    "ex": {
-    "A": "A apostila não descreve o censo como amostral. O censo levanta dados de toda a população do universo (p. 6).",
-    "B": "Correto: a apostila apresenta o censo como a principal e mais completa investigação estatística sobre a estrutura e a produção agropecuária (p. 6).",
-    "C": "O censo não é restrito à área rural. A apostila diz que o estabelecimento pode estar na área rural ou urbana (p. 6).",
-    "D": "Biomas não são o foco do censo, e a apostila não diz que ele exclui dados de produção (p. 6 e 9).",
-    "E": "Tributos não aparecem como finalidade do censo na apostila (p. 6)."
+    "A": "Censo não é pesquisa amostral: é levantamento do universo inteiro (p. 6).",
+    "B": "Correto: a apostila diz que o censo é a principal e mais completa investigação estatística sobre a estrutura e a produção agropecuária (p. 6).",
+    "C": "Não é restrito à área rural, e o IBGE é quem realiza o censo como atribuição sua (p. 6).",
+    "D": "O censo tem dados de produção, e não é um mapeamento de biomas (p. 6).",
+    "E": "Cadastro fiscal não é a classificação. O censo é investigação estatística, e não cobrança de tributos (p. 6)."
    },
    "traps": {
-    "A": "conteudo",
-    "C": "oposto",
+    "A": "oposto",
+    "C": "conteudo",
     "D": "conteudo",
     "E": "conteudo"
    },
@@ -236,78 +248,82 @@
   },
   {
    "tag": "Rede do IBGE",
-   "cmd": "Um colega afirma: “as 27 Superintendências Estaduais ficam todas nas capitais, e as agências municipais são subordinadas às SES”. Segundo a apostila, o que está correto?",
+   "dif": "média",
+   "cmd": "Um colega afirma: “as 27 Superintendências Estaduais ficam todas nas capitais, e as agências municipais são subordinadas às SES”. Você quer conferir a afirmação com a apostila antes de corrigi-lo. Segundo a apostila, o que está correto?",
    "alts": [
-    "Há 566 Superintendências Estaduais, uma em cada agência municipal.",
-    "Há 26 SES nas capitais e 1 no Distrito Federal, e as SES e as agências são vinculadas à Presidência do Instituto.",
-    "Há 27 agências municipais, uma por unidade da federação, todas vinculadas às capitais.",
-    "Há 26 SES, todas nas capitais, e nenhuma no Distrito Federal.",
-    "As SES são vinculadas aos municípios, e as agências, ao Distrito Federal."
+    "Há 566 Superintendências Estaduais, uma em cada agência municipal, todas vinculadas diretamente aos municípios onde estão instaladas.",
+    "Há 26 SES nas capitais e 1 no Distrito Federal, e as SES e as agências municipais são vinculadas à Presidência do Instituto.",
+    "Há 27 agências municipais, uma por unidade da federação, todas vinculadas às capitais dos estados e ao Distrito Federal.",
+    "Há 26 SES, todas nas capitais, e nenhuma no Distrito Federal, com as agências municipais subordinadas às superintendências.",
+    "As SES são vinculadas aos municípios, e as agências, ao Distrito Federal, que coordena a rede nacional de pesquisa do País."
    ],
    "ans": "B",
    "ex": {
-    "A": "A apostila informa 27 SES (26 nas capitais e 1 no Distrito Federal) e 566 agências; os números da alternativa estão trocados (p. 5).",
-    "B": "Correto: são 26 SES nas capitais e 1 no Distrito Federal. SES e agências são vinculadas à Presidência e encarregadas do planejamento e da coordenação (p. 5).",
-    "C": "A apostila informa 566 agências municipais, e não 27. Elas não são vinculadas às capitais (p. 5).",
-    "D": "A apostila diz que uma das SES fica no Distrito Federal. Negar essa unidade contraria o texto (p. 5).",
-    "E": "A apostila não diz que as SES são vinculadas aos municípios. Elas se ligam à Presidência do Instituto (p. 5)."
+    "A": "566 é o número de agências municipais, e não de SES. A apostila não as vincula a uma SES (p. 5).",
+    "B": "Correto: são 27 SES (26 nas capitais e 1 no DF), e as unidades estão vinculadas à Presidência do Instituto (p. 5).",
+    "C": "27 é o número de SES, e não de agências. As agências são 566 (p. 5).",
+    "D": "Há uma SES no Distrito Federal, e a apostila não subordina as agências às SES (p. 5).",
+    "E": "As unidades são vinculadas à Presidência, e não aos municípios ou ao Distrito Federal (p. 5)."
    },
    "traps": {
-    "A": "conteudo",
-    "C": "conteudo",
-    "D": "oposto",
-    "E": "conteudo"
+    "A": "detalhe",
+    "C": "detalhe",
+    "D": "detalhe",
+    "E": "oposto"
    },
    "src": "apostila p. 5"
   },
   {
    "tag": "Impactos dos dados",
-   "cmd": "Segundo a apostila, além da avaliação de políticas públicas, quais usos as informações do censo possibilitam?",
+   "dif": "difícil",
+   "ordem": true,
+   "cmd": "Um pesquisador de planejamento territorial quer saber quais estudos as informações do censo possibilitam, além da avaliação de políticas públicas. Ele reúne três afirmações e precisa verificar quais estão de acordo com a apostila. I. As informações permitem estudos sobre a expansão das fronteiras agrícolas. II. As informações enriquecem a produção de indicadores ambientais. III. As informações determinam a meta de inflação do Banco Central. Segundo a apostila, quais afirmações estão corretas?",
    "alts": [
-    "Cálculo da arrecadação de impostos de cada município.",
-    "Estudos sobre a expansão das fronteiras agrícolas e sobre indicadores ambientais.",
-    "Definição das metas de inflação do Banco Central.",
-    "Determinação automática do valor de todas as políticas do País.",
-    "Substituição das políticas de crédito por estimativas de produção."
+    "Apenas I.",
+    "Apenas II.",
+    "I e II.",
+    "II e III.",
+    "I, II e III."
    ],
-   "ans": "B",
+   "ans": "C",
    "ex": {
-    "A": "Arrecadação não é tema do texto. A apostila fala em estudos sobre o território e o meio ambiente (p. 10).",
-    "B": "Correto: a apostila cita estudos sobre a expansão das fronteiras agrícolas e a produção de indicadores ambientais (p. 10).",
-    "C": "Metas de inflação não aparecem no texto. O censo gera informações sobre a produção agropecuária (p. 10).",
-    "D": "Os termos automática e todas tornam a frase falsa. As informações permitem avaliar políticas, e não determinar seus valores (p. 10).",
-    "E": "O censo não substitui políticas de crédito. Ele gera informações que permitem avaliá-las (p. 10)."
+    "A": "Deixa de fora a II, que também é verdadeira: os indicadores ambientais são enriquecidos pelas informações (p. 10).",
+    "B": "Deixa de fora a I, que também é verdadeira: a expansão das fronteiras agrícolas é tema de estudo (p. 10).",
+    "C": "Correto: a I e a II são verdadeiras, e a III é falsa, pois a apostila não relaciona o censo à meta de inflação (p. 10).",
+    "D": "Inclui a III, que é falsa: a apostila não relaciona o censo à meta de inflação do Banco Central (p. 10).",
+    "E": "Inclui a III, que é falsa: a apostila não trata de meta de inflação do Banco Central (p. 10)."
    },
    "traps": {
-    "A": "conteudo",
-    "C": "conteudo",
-    "D": "exagero",
+    "A": "detalhe",
+    "B": "detalhe",
+    "D": "conteudo",
     "E": "conteudo"
    },
    "src": "apostila p. 10"
   },
   {
    "tag": "Censo x pesquisa amostral",
-   "cmd": "Um técnico propõe investigar apenas 10% dos estabelecimentos sorteados no 12º Censo Agropecuário e generalizar o resultado. Segundo a apostila, qual é a objeção?",
+   "dif": "difícil",
+   "cmd": "Um técnico propõe investigar 10% dos estabelecimentos sorteados no 12º Censo Agropecuário e estender o resultado a todo o País, argumentando que a amostra economizaria recursos. Segundo a apostila, qual é a objeção correta a essa proposta?",
    "alts": [
-    "O censo deve levantar informações sobre todos os estabelecimentos agropecuários do território nacional. Pesquisas amostrais são outro instrumento.",
-    "O censo só pode ser feito em áreas urbanas, e a amostra não cobre essas áreas.",
-    "Pesquisas amostrais são proibidas pela legislação estatística brasileira.",
-    "A apostila exige que o estabelecimento tenha forma jurídica de empresa para ser investigado.",
-    "Os DMCs não conseguem registrar mais de 10% dos estabelecimentos do setor."
+    "O censo deve levantar informações sobre todos os estabelecimentos agropecuários do território nacional, enquanto pesquisas amostrais são outro instrumento.",
+    "O censo ocorre nas áreas urbanas, e a amostra não cobre essas áreas, onde se concentra a produção agropecuária do País.",
+    "A legislação estatística brasileira proíbe pesquisas amostrais, por isso o censo deve ser o instrumento de coleta do País.",
+    "A apostila exige que o estabelecimento tenha forma jurídica de empresa para ser investigado, e a amostra não atende esse critério.",
+    "Os DMCs não conseguem registrar mais de 10% dos estabelecimentos do setor, por limitação técnica de memória e de bateria."
    ],
    "ans": "A",
    "ex": {
-    "A": "Correto: o objetivo do censo é levantar informações sobre todos os estabelecimentos do território nacional. Pesquisas amostrais usam outro instrumento, com um cadastro próprio (p. 6 e 9).",
-    "B": "Diz o contrário: o censo cobre estabelecimentos rurais e urbanos (p. 6).",
-    "C": "A apostila não diz que pesquisas amostrais são proibidas. Ela menciona o cadastro estruturado para essas pesquisas (p. 9).",
-    "D": "Forma jurídica não é critério do estabelecimento. A apostila diz que ela não importa (p. 6).",
-    "E": "A apostila não trata de limite de registro dos DMCs. A objeção é o alcance do universo (p. 6 e 21)."
+    "A": "Correto: o censo investiga todos os estabelecimentos do território nacional, e a apostila cita pesquisas amostrais como outro instrumento (p. 6 e 9).",
+    "B": "A apostila diz que o estabelecimento independe de estar na área rural ou urbana, e a área urbana não é objeção (p. 6).",
+    "C": "A apostila não fala em proibição de pesquisas amostrais. Ela cita a estruturação de cadastro para pesquisas amostrais (p. 9).",
+    "D": "Forma jurídica não é exigida: o estabelecimento independe de sua forma jurídica (p. 6).",
+    "E": "A apostila não traz limitação técnica dos DMCs nesse sentido. A objeção está no universo, que é o de todos os estabelecimentos (p. 6 e 9)."
    },
    "traps": {
     "B": "oposto",
-    "C": "exagero",
-    "D": "conteudo",
+    "C": "conteudo",
+    "D": "oposto",
     "E": "conteudo"
    },
    "src": "apostila p. 6 e 9"

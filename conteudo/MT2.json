@@ -130,341 +130,366 @@
  "qs": [
   {
    "tag": "Razão",
-   "cmd": "Em um setor há 240 domicílios e 6 recenseadores. Qual é a razão entre o número de recenseadores e o número de domicílios?",
+   "cmd": "Um setor tem 1 920 domicílios. Na primeira visita, 3/8 deles estavam fechados e não foram recenseados. Os domicílios restantes serão atendidos por 8 recenseadores. Qual é a razão entre o número de domicílios atendidos e o número de recenseadores, ou seja, quantos domicílios cabem a cada recenseador?",
    "alts": [
-    "1/40",
-    "40",
-    "1/246",
-    "1/6",
-    "1/240"
+    "120",
+    "150",
+    "160",
+    "180",
+    "240"
    ],
-   "ans": "A",
+   "ans": "B",
    "ex": {
-    "A": "Correto: 6/240 = 1/40, dividindo numerador e denominador por 6.",
-    "B": "40 é a razão inversa, de domicílios para recenseadores (240/6). Trocar a ordem é o erro.",
-    "C": "1/246 soma recenseadores e domicílios (6 + 240) no denominador, como se a razão fosse com o total.",
-    "D": "1/6 representa 1 recenseador para cada 6 domicílios, que é outra situação.",
-    "E": "1/240 põe 1 no numerador e esquece que são 6 recenseadores; o correto é 6/240 = 1/40."
-   },
-   "traps": {
-    "B": "oposto",
-    "C": "formula",
-    "D": "formula",
-    "E": "formula"
-   },
-   "src": "Anexo III do edital, Matemática III (razão e proporção)"
-  },
-  {
-   "tag": "Divisão proporcional",
-   "cmd": "Uma cooperativa distribui 120 sacas de feijão entre duas associações, em partes diretamente proporcionais a 3 e 5. Quantas sacas recebe a associação de 5?",
-   "alts": [
-    "45",
-    "60",
-    "24",
-    "75",
-    "120"
-   ],
-   "ans": "D",
-   "ex": {
-    "A": "45 é a parte da associação de 3 (3 partes de 15). Os papéis foram trocados.",
-    "B": "60 divide o total ao meio, ignorando as proporções 3 e 5.",
-    "C": "24 divide 120 por 5 em vez de dividir pelo total de partes (3 + 5 = 8).",
-    "D": "Correto: total de partes = 3 + 5 = 8. Cada parte vale 120 ÷ 8 = 15. A associação de 5 recebe 5 × 15 = 75 sacas.",
-    "E": "120 é o total inteiro, e não a parte de uma das associações."
+    "A": "120 usa metade do setor como fechada, em vez de 3/8, e divide os 960 restantes por 8.",
+    "B": "Correto: 3/8 de 1 920 são 720 fechados; restam 1 200 atendidos; 1 200 ÷ 8 = 150 domicílios por recenseador.",
+    "C": "160 tira 1/3 do setor (640) em vez de 3/8, deixando 1 280 domicílios para 8 recenseadores.",
+    "D": "180 tira 1/4 do setor (480) em vez de 3/8, deixando 1 440 domicílios para 8 recenseadores.",
+    "E": "240 divide o total de 1 920 por 8 e esquece de tirar os domicílios fechados."
    },
    "traps": {
     "A": "formula",
-    "B": "formula",
     "C": "formula",
-    "E": "conteudo"
-   },
-   "src": "Anexo III do edital, Matemática III (divisão proporcional)"
-  },
-  {
-   "tag": "Regra de três simples",
-   "cmd": "Um caminhão leva 12 sacas em cada viagem. Para transportar 180 sacas, quantas viagens são necessárias?",
-   "alts": [
-    "12",
-    "168",
-    "15",
-    "2 160",
-    "20"
-   ],
-   "ans": "C",
-   "ex": {
-    "A": "12 é o número de sacas por viagem, e não o número de viagens.",
-    "B": "168 subtrai 12 de 180, e a situação pede divisão em viagens.",
-    "C": "Correto: 1 viagem leva 12 sacas; x viagens levam 180 sacas. Então x = 180 ÷ 12 = 15.",
-    "D": "2 160 multiplica 180 por 12, invertendo a proporção.",
-    "E": "20 é erro de divisão. Conferindo, 12 × 20 = 240, mais que as 180 sacas."
-   },
-   "traps": {
-    "A": "detalhe",
-    "B": "formula",
     "D": "formula",
     "E": "formula"
    },
-   "src": "Anexo III do edital, Matemática III (regra de três simples)"
+   "src": "Anexo III do edital, Matemática III (razão e proporção)",
+   "dif": "difícil",
+   "ordem": true
+  },
+  {
+   "tag": "Divisão proporcional",
+   "cmd": "Uma cooperativa separa 1/4 de 1 000 sacas de feijão como reserva e divide o restante entre duas associações, em partes diretamente proporcionais a 2 e 3. Quantas sacas recebe a associação que ficou com a parte 3?",
+   "alts": [
+    "300",
+    "450",
+    "500",
+    "600",
+    "750"
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "300 é a parte da associação de 2, porque inverte as partes: 2/5 de 750.",
+    "B": "Correto: 1/4 de 1 000 = 250 de reserva; restam 750; 2 + 3 = 5 partes de 150; quem tem 3 partes recebe 450.",
+    "C": "500 é 1 000 ÷ 2: esquece a reserva e também a proporção entre as associações.",
+    "D": "600 usa 3/5 do total, sem tirar a reserva.",
+    "E": "750 é o restante inteiro, entregue a uma só associação sem divisão proporcional."
+   },
+   "traps": {
+    "A": "oposto",
+    "C": "formula",
+    "D": "formula",
+    "E": "conteudo"
+   },
+   "src": "Anexo III do edital, Matemática III (divisão proporcional)",
+   "dif": "difícil",
+   "ordem": true
+  },
+  {
+   "tag": "Regra de três simples",
+   "cmd": "Um caminhão carrega 45 sacas em cada viagem, sempre com a mesma carga. Para levar 2/3 de uma safra de 1 620 sacas ao armazém, quantas viagens são necessárias?",
+   "alts": [
+    "24",
+    "27",
+    "30",
+    "36",
+    "45"
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: 2/3 de 1 620 = 1 080 sacas; 1 080 ÷ 45 = 24 viagens.",
+    "B": "27 usa 3/4 da safra (1 215 sacas), fração que não foi pedida.",
+    "C": "30 usa 5/6 da safra (1 350 sacas), fração que não foi pedida.",
+    "D": "36 divide a safra inteira por 45, esquecendo a fração de 2/3.",
+    "E": "45 é a carga de uma viagem, e não o número de viagens."
+   },
+   "traps": {
+    "B": "formula",
+    "C": "formula",
+    "D": "formula",
+    "E": "unidade"
+   },
+   "src": "Anexo III do edital, Matemática III (regra de três simples)",
+   "dif": "difícil",
+   "ordem": true
   },
   {
    "tag": "Regra de três inversa",
-   "cmd": "Uma equipe de 4 recenseadores termina uma coleta em 15 dias. Mantendo o mesmo ritmo, quantos dias levaria uma equipe de 6 recenseadores?",
+   "cmd": "Uma equipe de 9 recenseadores concluiria a coleta de um conjunto de setores em 20 dias, trabalhando no mesmo ritmo. Ao fim de 4 dias, a equipe foi reduzida a 6 recenseadores, mantido o ritmo de cada um. Quantos dias, contados desde o início, levará a coleta?",
    "alts": [
-    "9",
-    "15",
-    "22,5",
-    "6",
-    "10"
+    "20",
+    "24",
+    "28",
+    "30",
+    "36"
    ],
-   "ans": "E",
+   "ans": "C",
    "ex": {
-    "A": "9 subtrai 6 de 15, operação sem relação com a proporção.",
-    "B": "15 diz que o prazo não muda com mais gente, o que não corresponde à relação entre as grandezas.",
-    "C": "22,5 aumenta o prazo com mais recenseadores, o contrário do que acontece. Usa a proporção direta por engano.",
-    "D": "6 confunde o número de recenseadores com o número de dias.",
-    "E": "Correto: a relação é inversa, então 4 × 15 = 60 é constante. Logo, 6 × x = 60 e x = 10 dias."
+    "A": "20 mantém o prazo original, como se a redução não mudasse nada.",
+    "B": "24 conta só os dias restantes e esquece os 4 já trabalhados.",
+    "C": "Correto: 9 × 20 = 180 recenseador-dia; 9 × 4 = 36 já feitos; restam 144; 144 ÷ 6 = 24 dias; 4 + 24 = 28.",
+    "D": "30 divide os 180 recenseador-dia por 6, ignorando o trabalho já feito.",
+    "E": "36 é o trabalho já feito em recenseador-dia (9 × 4), tomado como se fossem dias."
+   },
+   "traps": {
+    "A": "conteudo",
+    "B": "detalhe",
+    "D": "formula",
+    "E": "unidade"
+   },
+   "src": "Anexo III do edital, Matemática III (grandezas inversamente proporcionais)",
+   "dif": "difícil",
+   "ordem": true
+  },
+  {
+   "tag": "Porcentagem de domicílios",
+   "cmd": "Um setor tem 1 800 domicílios e, na primeira visita, 20% deles estavam vazios. Dos domicílios ocupados, 1/3 recusou-se a responder. Quantos domicílios ocupados aceitaram responder?",
+   "alts": [
+    "360",
+    "480",
+    "720",
+    "960",
+    "1080"
+   ],
+   "ans": "D",
+   "ex": {
+    "A": "360 são os domicílios vazios, e não os ocupados que aceitaram.",
+    "B": "480 é o número que recusou, e não o que aceitou.",
+    "C": "720 supõe que metade dos ocupados aceitou, em vez de dois terços.",
+    "D": "Correto: 20% de 1 800 = 360 vazios; ocupados = 1 440; 1/3 deles, 480, recusou; aceitaram 960.",
+    "E": "1 080 supõe que só 1/4 dos ocupados recusou, em vez de 1/3."
+   },
+   "traps": {
+    "A": "detalhe",
+    "B": "oposto",
+    "C": "formula",
+    "E": "formula"
+   },
+   "src": "Anexo III do edital, Matemática III (porcentagem)",
+   "dif": "difícil",
+   "ordem": true
+  },
+  {
+   "tag": "Aumento percentual",
+   "cmd": "Um produto custava R$ 640,00. Sofreu um aumento de 25% e, depois, um desconto de 10% sobre o novo preço. Qual é o preço final?",
+   "alts": [
+    "R$ 576,00",
+    "R$ 640,00",
+    "R$ 720,00",
+    "R$ 800,00",
+    "R$ 880,00"
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "R$ 576,00 aplica o desconto de 10% ao preço inicial e deixa o aumento de fora.",
+    "B": "R$ 640,00 é o preço inicial, como se o aumento e o desconto se cancelassem.",
+    "C": "Correto: 640 × 1,25 = 800; depois, 800 × 0,90 = 720. O desconto incide sobre o preço já aumentado.",
+    "D": "R$ 800,00 é o preço depois do aumento: o desconto de 10% foi esquecido.",
+    "E": "R$ 880,00 soma 10% ao preço aumentado, em vez de descontar 10%."
    },
    "traps": {
     "A": "formula",
     "B": "conteudo",
-    "C": "oposto",
-    "D": "formula"
+    "D": "detalhe",
+    "E": "formula"
    },
-   "src": "Anexo III do edital, Matemática III (grandezas inversamente proporcionais)"
-  },
-  {
-   "tag": "Porcentagem de domicílios",
-   "cmd": "Em uma coleta, 20% dos 650 domicílios de um setor estavam vazios. Quantos domicílios estavam vazios?",
-   "alts": [
-    "13",
-    "130",
-    "65",
-    "325",
-    "520"
-   ],
-   "ans": "B",
-   "ex": {
-    "A": "13 confunde 20% com 2%, deslocando a vírgula do percentual.",
-    "B": "Correto: 20% = 0,20 = 1/5. 650 ÷ 5 = 130.",
-    "C": "65 é 10% de 650; o cálculo parou em 10% e esqueceu de dobrar para chegar a 20%.",
-    "D": "325 é a metade de 650, o que corresponde a 50%.",
-    "E": "520 é 80% de 650. Usou o complemento, que são os domicílios que não estavam vazios."
-   },
-   "traps": {
-    "A": "unidade",
-    "C": "formula",
-    "D": "formula",
-    "E": "conteudo"
-   },
-   "src": "Anexo III do edital, Matemática III (porcentagem)"
-  },
-  {
-   "tag": "Aumento percentual",
-   "cmd": "Um produto custa R$ 80,00. Após um aumento de 25%, qual é o novo preço?",
-   "alts": [
-    "R$ 100,00",
-    "R$ 105,00",
-    "R$ 90,00",
-    "R$ 120,00",
-    "R$ 20,00"
-   ],
-   "ans": "A",
-   "ex": {
-    "A": "Correto: 25% de 80 é 20, e 80 + 20 = 100. Ou então 80 × 1,25 = 100.",
-    "B": "R$ 105,00 soma 25 reais em vez de 25%.",
-    "C": "R$ 90,00 soma só 10 reais, como se o aumento fosse de 12,5%.",
-    "D": "R$ 120,00 soma 50% em vez de 25%.",
-    "E": "R$ 20,00 é apenas o valor do acréscimo, e não o preço final."
-   },
-   "traps": {
-    "B": "unidade",
-    "C": "formula",
-    "D": "formula",
-    "E": "detalhe"
-   },
-   "src": "Anexo III do edital, Matemática III (porcentagem)"
+   "src": "Anexo III do edital, Matemática III (porcentagem)",
+   "dif": "difícil",
+   "ordem": true
   },
   {
    "tag": "Afirmação incorreta",
-   "cmd": "Qual afirmação sobre porcentagem está INCORRETA?",
+   "cmd": "Em um setor, o número de domicílios ocupados subiu 20% em um mês e caiu 20% no mês seguinte. Qual afirmação sobre porcentagem está INCORRETA?",
    "alts": [
-    "25% de 200 é igual a 50.",
-    "50% é o mesmo que a metade de um valor.",
-    "Para calcular 10% de um número, basta dividi-lo por 10.",
-    "Um aumento de 10% seguido de uma redução de 10% não devolve o valor inicial.",
-    "Um aumento de 100% triplica o valor inicial."
+    "Um aumento de 20% seguido de uma queda de 20% deixa o valor final abaixo do inicial.",
+    "Um aumento de 50% seguido de uma queda de 50% deixa o valor 25% abaixo do inicial.",
+    "Para tirar 25% de um valor, basta multiplicá-lo por 0,75.",
+    "Um aumento de 100% dobra o valor inicial.",
+    "Dois aumentos sucessivos de 10% equivalem a um único aumento de 20%."
    ],
    "ans": "E",
    "ex": {
-    "A": "Essa afirmação está correta: 25% de 200 é 200 ÷ 4 = 50.",
-    "B": "Essa afirmação está correta: 50% é a metade do valor.",
-    "C": "Essa afirmação está correta: 10% é 1/10 do valor, e dividir por 10 dá esse resultado.",
-    "D": "Essa afirmação está correta: 100 + 10% = 110, e 110 − 10% = 99, diferente de 100.",
-    "E": "Esta é a afirmação incorreta. Um aumento de 100% dobra o valor (100 + 100 = 200), não o triplica."
+    "A": "Está correta: 1,20 × 0,80 = 0,96, ou seja, 4% abaixo do inicial, porque a queda incide sobre o valor já aumentado.",
+    "B": "Está correta: 1,50 × 0,50 = 0,75, ou seja, 25% abaixo do inicial.",
+    "C": "Está correta: tirar 25% deixa 75%, e 75% é o mesmo que 0,75.",
+    "D": "Está correta: aumento de 100% é somar o próprio valor, o que dobra o número.",
+    "E": "Correto: a afirmação é a incorreta. 1,10 × 1,10 = 1,21, um aumento de 21%, e não de 20%: aumentos sucessivos não se somam."
    },
    "traps": {
     "A": "detalhe",
-    "B": "detalhe",
-    "C": "detalhe",
-    "D": "detalhe"
+    "B": "formula",
+    "C": "conteudo",
+    "D": "formula"
    },
-   "src": "Anexo III do edital, Matemática III (porcentagem)"
+   "src": "Anexo III do edital, Matemática III (porcentagem)",
+   "dif": "média"
   },
   {
    "tag": "Ritmo de coleta",
-   "cmd": "Em um setor, 40% da coleta foi concluída em 8 dias. Mantido o mesmo ritmo, quantos dias, no total, contados desde o início, leva a coleta do setor inteiro?",
-   "alts": [
-    "12",
-    "16",
-    "20",
-    "32",
-    "40"
-   ],
-   "ans": "C",
-   "ex": {
-    "A": "12 são os dias que ainda faltam (20 − 8), e não o prazo total pedido.",
-    "B": "16 dobra o prazo, como se 40% fosse 50%.",
-    "C": "Correto: 40% em 8 dias. Regra de três: 100% = 8 × 100 ÷ 40 = 20 dias.",
-    "D": "32 multiplica 8 por 4, usando 25% em vez de 40%.",
-    "E": "40 confunde o percentual com o número de dias."
-   },
-   "traps": {
-    "A": "detalhe",
-    "B": "formula",
-    "D": "formula",
-    "E": "conteudo"
-   },
-   "src": "Anexo III do edital, Matemática III (regra de três e porcentagem)"
-  },
-  {
-   "tag": "Divisão proporcional de verba",
-   "cmd": "Três recenseadores dividem R$ 900,00 em partes diretamente proporcionais ao número de questionários entregues: 2, 3 e 4. Quanto recebe quem entregou 4 questionários?",
-   "alts": [
-    "R$ 200,00",
-    "R$ 300,00",
-    "R$ 400,00",
-    "R$ 600,00",
-    "R$ 900,00"
-   ],
-   "ans": "C",
-   "ex": {
-    "A": "R$ 200,00 é a parte de quem entregou 2 questionários.",
-    "B": "R$ 300,00 é a parte de quem entregou 3 questionários.",
-    "C": "Correto: 2 + 3 + 4 = 9 partes. Cada parte vale 900 ÷ 9 = 100. Quem entregou 4 recebe 400.",
-    "D": "R$ 600,00 é a soma das partes de quem entregou 2 e 4, mas essa soma não é o valor pedido.",
-    "E": "R$ 900,00 é o total, que seria dado a uma só pessoa."
-   },
-   "traps": {
-    "A": "detalhe",
-    "B": "detalhe",
-    "D": "formula",
-    "E": "conteudo"
-   },
-   "src": "Anexo III do edital, Matemática III (divisão proporcional)"
-  },
-  {
-   "tag": "Preço proporcional",
-   "cmd": "Uma loja vende 3 sacos de adubo por R$ 120,00, sempre no mesmo preço unitário. Quanto custam 7 sacos?",
-   "alts": [
-    "R$ 240,00",
-    "R$ 260,00",
-    "R$ 280,00",
-    "R$ 840,00",
-    "R$ 320,00"
-   ],
-   "ans": "C",
-   "ex": {
-    "A": "R$ 240,00 é o preço de 6 sacos (2 × 120), e não de 7.",
-    "B": "R$ 260,00 soma 140 ao preço de 120, sem usar o preço unitário.",
-    "C": "Correto: preço de 1 saco = 120 ÷ 3 = 40. Para 7 sacos: 7 × 40 = 280.",
-    "D": "R$ 840,00 multiplica 120 por 7, tratando R$ 120,00 como o preço de um saco, e não de 3.",
-    "E": "R$ 320,00 soma 200 ao preço de 120, sem usar o preço por saco."
-   },
-   "traps": {
-    "A": "formula",
-    "B": "formula",
-    "D": "formula",
-    "E": "formula"
-   },
-   "src": "Anexo III do edital, Matemática III (regra de três simples)"
-  },
-  {
-   "tag": "Rendimento de lavoura",
-   "cmd": "Uma lavoura rende 12 sacas por hectare. Mantido esse rendimento, quantas sacas se esperam de uma área de 35 hectares?",
-   "alts": [
-    "47",
-    "23",
-    "420",
-    "432",
-    "3 500"
-   ],
-   "ans": "C",
-   "ex": {
-    "A": "47 soma 12 e 35, operação sem sentido para rendimento.",
-    "B": "23 subtrai 12 de 35, o que não representa a produção.",
-    "C": "Correto: grandezas diretamente proporcionais. 12 sacas por hectare × 35 hectares = 420 sacas.",
-    "D": "432 é erro de conta: usaria 36 hectares no lugar de 35 (12 × 36).",
-    "E": "3 500 multiplica 35 por 100 e confunde a unidade, deixando de usar o rendimento por hectare."
-   },
-   "traps": {
-    "A": "formula",
-    "B": "formula",
-    "D": "formula",
-    "E": "unidade"
-   },
-   "src": "Anexo III do edital, Matemática III (proporção e grandezas)"
-  },
-  {
-   "tag": "Percentual em tabela",
-   "cmd": "Um município tem 4 000 domicílios. Em uma pesquisa, 1 200 estavam desocupados. Que percentual dos domicílios estava desocupado?",
-   "alts": [
-    "3%",
-    "30%",
-    "12%",
-    "33,3%",
-    "70%"
-   ],
-   "ans": "B",
-   "ex": {
-    "A": "3% desloca a vírgula de 30% e divide o resultado por 10.",
-    "B": "Correto: 1 200 ÷ 4 000 = 0,30 = 30%.",
-    "C": "12% divide 1 200 por 10 000, que não é o total de domicílios.",
-    "D": "33,3% divide 1 200 por 3 600, uma base que não é o total de domicílios.",
-    "E": "70% é o percentual de domicílios ocupados (2 800 de 4 000), e não o de desocupados."
-   },
-   "traps": {
-    "A": "unidade",
-    "C": "formula",
-    "D": "formula",
-    "E": "conteudo"
-   },
-   "src": "Anexo III do edital, Matemática III (porcentagem); Matemática VII (tabelas)"
-  },
-  {
-   "tag": "Proporção em campo",
-   "cmd": "Três recenseadores fazem 90 entrevistas em um dia, todos no mesmo ritmo. Quantas entrevistas farão 5 recenseadores, no mesmo ritmo, em um dia?",
+   "cmd": "Uma equipe concluiu 5/8 da coleta de um setor em 15 dias, trabalhando sempre no mesmo ritmo. Mantido esse ritmo, quantos dias, no total, contados desde o início, levará a coleta do setor inteiro?",
    "alts": [
     "15",
-    "30",
-    "135",
-    "150",
-    "450"
+    "18",
+    "20",
+    "24",
+    "30"
    ],
    "ans": "D",
    "ex": {
-    "A": "15 divide 90 por 6, conta sem relação com 5 recenseadores.",
-    "B": "30 é o que um recenseador faz sozinho. Esqueceu de multiplicar por 5.",
-    "C": "135 é 90 + 45: um acréscimo sem relação com a proporção.",
-    "D": "Correto: 1 recenseador faz 90 ÷ 3 = 30 entrevistas. Com 5, faz-se 5 × 30 = 150.",
-    "E": "450 multiplica 90 por 5, misturando o total com o número de recenseadores."
+    "A": "15 é o tempo gasto para fazer 5/8, e não o tempo da coleta inteira.",
+    "B": "18 usa 5/6 em vez de 5/8 como a fração feita em 15 dias.",
+    "C": "20 usa 3/4 em vez de 5/8 como a fração feita em 15 dias.",
+    "D": "Correto: 5/8 em 15 dias significa 1/8 em 3 dias; o setor inteiro leva 8 × 3 = 24 dias.",
+    "E": "30 supõe que 15 dias correspondem à metade da coleta, quando são 5/8."
    },
    "traps": {
-    "A": "formula",
+    "A": "detalhe",
     "B": "formula",
     "C": "formula",
     "E": "formula"
    },
-   "src": "Anexo III do edital, Matemática III (regra de três simples)"
+   "src": "Anexo III do edital, Matemática III (regra de três e porcentagem)",
+   "dif": "difícil",
+   "ordem": true
+  },
+  {
+   "tag": "Divisão proporcional de verba",
+   "cmd": "Três recenseadores dividem R$ 1 260,00 em partes diretamente proporcionais aos questionários entregues: 2, 3 e 4. Depois, quem recebeu a menor parte cede R$ 120,00 a quem recebeu a maior. Quanto fica com quem entregou 4 questionários?",
+   "alts": [
+    "R$ 420,00",
+    "R$ 440,00",
+    "R$ 560,00",
+    "R$ 620,00",
+    "R$ 680,00"
+   ],
+   "ans": "E",
+   "ex": {
+    "A": "R$ 420,00 é a parte de quem entregou 3 questionários, e não a de quem entregou 4.",
+    "B": "R$ 440,00 tira os R$ 120,00 de quem tinha a maior parte, invertendo a transferência.",
+    "C": "R$ 560,00 é a parte proporcional de quem entregou 4, mas esquece a transferência de R$ 120,00.",
+    "D": "R$ 620,00 soma só R$ 60,00, metade da transferência real.",
+    "E": "Correto: 2 + 3 + 4 = 9 partes de R$ 140,00; quem entregou 4 tinha R$ 560,00; ao receber R$ 120,00 de quem tinha R$ 280,00, fica com R$ 680,00."
+   },
+   "traps": {
+    "A": "detalhe",
+    "B": "oposto",
+    "C": "formula",
+    "D": "formula"
+   },
+   "src": "Anexo III do edital, Matemática III (divisão proporcional)",
+   "dif": "difícil",
+   "ordem": true
+  },
+  {
+   "tag": "Preço proporcional",
+   "cmd": "Uma loja vende 8 sacos de adubo por R$ 360,00, sempre no mesmo preço unitário. Para compras de 12 sacos ou mais, dá 10% de desconto sobre o total. Quanto paga quem compra 15 sacos?",
+   "alts": [
+    "R$ 607,50",
+    "R$ 665,00",
+    "R$ 675,00",
+    "R$ 742,50",
+    "R$ 810,00"
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: R$ 360 ÷ 8 = R$ 45 por saco; 15 × 45 = R$ 675; 10% de 675 é R$ 67,50; paga R$ 607,50.",
+    "B": "R$ 665,00 desconta R$ 10,00 do total, como se o desconto fosse de reais e não de 10%.",
+    "C": "R$ 675,00 é o total sem desconto: esquece o abatimento de 10%.",
+    "D": "R$ 742,50 soma 10% ao total, em vez de descontar.",
+    "E": "R$ 810,00 soma 20% ao total, em vez de descontar 10%."
+   },
+   "traps": {
+    "B": "unidade",
+    "C": "detalhe",
+    "D": "oposto",
+    "E": "formula"
+   },
+   "src": "Anexo III do edital, Matemática III (regra de três simples)",
+   "dif": "difícil",
+   "ordem": true
+  },
+  {
+   "tag": "Rendimento de lavoura",
+   "cmd": "Uma lavoura rende 15 sacas por hectare. Três quartos de uma área de 48 hectares foram plantados, e o restante ficou sem plantio. Mantido esse rendimento, quantas sacas se esperam da área plantada?",
+   "alts": [
+    "180",
+    "480",
+    "540",
+    "600",
+    "720"
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "180 são as sacas da área não plantada (12 hectares), e não da área plantada.",
+    "B": "480 usa 2/3 da área em vez de 3/4, ou seja, 32 hectares.",
+    "C": "Correto: 3/4 de 48 = 36 hectares; 36 × 15 = 540 sacas.",
+    "D": "600 usa 5/6 da área em vez de 3/4, ou seja, 40 hectares.",
+    "E": "720 usa a área total de 48 hectares, esquecendo que parte não foi plantada."
+   },
+   "traps": {
+    "A": "detalhe",
+    "B": "formula",
+    "D": "formula",
+    "E": "formula"
+   },
+   "src": "Anexo III do edital, Matemática III (proporção e grandezas)",
+   "dif": "difícil",
+   "ordem": true
+  },
+  {
+   "tag": "Percentual em tabela",
+   "cmd": "Um município tem 5 000 domicílios. Em uma pesquisa, 1/4 deles estavam ocupados e os demais estavam desocupados. Que percentual do total de domicílios estava desocupado?",
+   "alts": [
+    "25%",
+    "33,3%",
+    "50%",
+    "60%",
+    "75%"
+   ],
+   "ans": "E",
+   "ex": {
+    "A": "25% é o percentual de domicílios ocupados, justamente o oposto do que foi perguntado.",
+    "B": "33,3% inverte a razão: 1 250 ocupados ÷ 3 750 desocupados.",
+    "C": "50% toma metade do total como desocupada, sem seguir a fração de 1/4 informada.",
+    "D": "60% usa 3/5 como fração desocupada, valor que não aparece no enunciado.",
+    "E": "Correto: 1/4 de 5 000 = 1 250 ocupados; desocupados = 3 750; 3 750 ÷ 5 000 = 75%."
+   },
+   "traps": {
+    "A": "oposto",
+    "B": "formula",
+    "C": "formula",
+    "D": "conteudo"
+   },
+   "src": "Anexo III do edital, Matemática III (porcentagem); Matemática VII (tabelas)",
+   "dif": "média",
+   "ordem": true
+  },
+  {
+   "tag": "Proporção em campo",
+   "cmd": "Três recenseadores fazem 90 entrevistas por dia, trabalhando cada um no mesmo ritmo. Quantas entrevistas farão 5 recenseadores, no mesmo ritmo, em 4 dias de trabalho?",
+   "alts": [
+    "150",
+    "360",
+    "450",
+    "600",
+    "750"
+   ],
+   "ans": "D",
+   "ex": {
+    "A": "150 considera um único dia de trabalho dos 5 recenseadores, esquecendo os 4 dias.",
+    "B": "360 mantém os 3 recenseadores originais e só aumenta os dias.",
+    "C": "450 é 90 × 5: trata as 90 entrevistas do grupo como se fossem de cada recenseador e ainda esquece os 4 dias.",
+    "D": "Correto: 90 ÷ 3 = 30 entrevistas por recenseador por dia; 5 × 4 × 30 = 600.",
+    "E": "750 usa 5 dias em vez dos 4 pedidos."
+   },
+   "traps": {
+    "A": "formula",
+    "B": "formula",
+    "C": "conteudo",
+    "E": "unidade"
+   },
+   "src": "Anexo III do edital, Matemática III (regra de três simples)",
+   "dif": "difícil",
+   "ordem": true
   }
  ]
 }

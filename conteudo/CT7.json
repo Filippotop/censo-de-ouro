@@ -130,73 +130,406 @@
  "qs": [
   {
    "tag": "Indústrias",
-   "cmd": "Um estabelecimento agropecuário pertence a uma indústria cuja atividade principal é a própria indústria. O que o Censo Agropecuário, Florestal e Aquícola deve investigar?",
+   "dif": "difícil",
+   "cmd": "Um estabelecimento agropecuário pertence a uma indústria de laticínios, cuja atividade principal é a própria indústria. Na área há uma unidade de criação de vacas, e a indústria também tem vendas, trabalhadores e salários. Ao recensear essa unidade, o recenseador precisa definir o que o Censo Agropecuário, Florestal e Aquícola deve investigar.",
    "alts": [
-    "Somente a parte diretamente ligada à atividade agropecuária, florestal e aquícola.",
-    "Toda a produção industrial, incluindo vendas, trabalhadores e salários.",
-    "Nada, porque a unidade fica excluída do censo em qualquer caso.",
-    "Apenas os salários e os trabalhadores da indústria.",
-    "Somente a parte industrial, para compor o censo agropecuário."
+    "Toda a produção industrial da empresa, incluindo vendas, trabalhadores e salários da indústria.",
+    "Nada, pois a unidade fica excluída do censo quando estiver ligada a uma indústria.",
+    "Os dados de vendas e salários da indústria, deixando a criação de vacas para outra pesquisa do IBGE.",
+    "A parte diretamente ligada à atividade agropecuária, como a criação de vacas, sem os dados da atividade industrial.",
+    "Os dados industriais e agropecuários juntos, em um só questionário, porque os dois compõem a mesma unidade."
    ],
-   "ans": "A",
+   "ans": "D",
    "ex": {
-    "A": "Correta: o censo investiga apenas a parte agropecuária, florestal e aquícola dessa unidade (p. 59).",
-    "B": "Ideia contrária: dados como produção industrial, vendas e salários são coletados por outras pesquisas do IBGE (p. 59).",
-    "C": "Não há exclusão total: a parte ligada à atividade agropecuária continua sendo investigada (p. 59).",
-    "D": "Salários e trabalhadores da indústria são dados de outras pesquisas do IBGE, e não do censo agropecuário.",
-    "E": "A parte industrial é justamente a que não é investigada. O foco do censo é a parte agropecuária (p. 59)."
+    "A": "Errado: vendas, trabalhadores e salários industriais são coletados por outras pesquisas do IBGE, e não pelo censo agropecuário (p. 59).",
+    "B": "Não há exclusão total. A parte ligada à atividade agropecuária continua sendo investigada (p. 59).",
+    "C": "Trocado: os dados industriais é que ficam para outras pesquisas. A criação de vacas é a parte investigada pelo censo (p. 59).",
+    "D": "Correta: o censo investiga a parte agropecuária, florestal e aquícola da unidade; os dados da atividade industrial ficam com outras pesquisas (p. 59).",
+    "E": "Os dados industriais não entram no censo agropecuário, mesmo na mesma unidade. Cada conjunto tem sua pesquisa do IBGE (p. 59)."
    },
    "traps": {
-    "B": "oposto",
-    "C": "exagero",
-    "D": "conteudo",
-    "E": "oposto"
-   },
-   "src": "apostila p. 59"
-  },
-  {
-   "tag": "Confinamento de gado",
-   "cmd": "Segundo a apostila, quando uma unidade especializada em confinamento de gado (boitel) é considerada estabelecimento agropecuário?",
-   "alts": [
-    "Somente se possuir animais próprios ou desenvolver outra atividade agropecuária.",
-    "Sempre, porque é unidade dedicada exclusivamente à pecuária.",
-    "Somente se os animais pertencerem a terceiros.",
-    "Quando tiver mais de mil cabeças de gado.",
-    "Quando estiver localizada em área urbana."
-   ],
-   "ans": "A",
-   "ex": {
-    "A": "Correta: esse é o critério dado pela apostila para o confinamento de gado (p. 59).",
-    "B": "Não é sempre. O critério é ter animais próprios ou outra atividade agropecuária (p. 59).",
-    "C": "Animais de terceiros são contados no estabelecimento dos proprietários, e não fazem a unidade de confinamento ser estabelecimento.",
-    "D": "A apostila não define estabelecimento por número de cabeças. O critério é a posse de animais próprios ou outra atividade.",
-    "E": "A localização rural ou urbana não é o critério dado pela apostila para o confinamento (p. 59)."
-   },
-   "traps": {
+    "A": "oposto",
     "B": "exagero",
     "C": "oposto",
-    "D": "conteudo",
     "E": "conteudo"
    },
    "src": "apostila p. 59"
   },
   {
-   "tag": "Propriedade x estabelecimento",
-   "cmd": "Segundo a apostila, qual afirmação sobre propriedade rural e estabelecimento agropecuário está INCORRETA?",
+   "tag": "Confinamento de gado",
+   "dif": "difícil",
+   "cmd": "Um boitel é uma unidade especializada em confinamento de gado. Considere as afirmações: I. Todo boitel é estabelecimento agropecuário, por ser unidade especializada em confinamento. II. Um boitel sem animais próprios é estabelecimento se desenvolver outra atividade agropecuária. III. Os animais de terceiros guardados no boitel são contados no próprio boitel. Qual combinação está correta, segundo a apostila?",
    "alts": [
-    "Nem toda propriedade rural é estabelecimento agropecuário.",
-    "Um sítio de lazer pode ser propriedade rural sem ser estabelecimento agropecuário.",
-    "Uma única propriedade rural pode abrigar mais de um estabelecimento agropecuário.",
-    "Mais de uma propriedade rural pode formar um único estabelecimento, quando um mesmo produtor explora áreas de diferentes proprietários.",
-    "Toda propriedade rural é, sem exceção, um estabelecimento agropecuário."
+    "Apenas I",
+    "Apenas II",
+    "I e II",
+    "II e III",
+    "I, II e III"
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "Considera correta só a ideia de que todo boitel é estabelecimento. Essa é falsa: a condição é ter animais próprios ou outra atividade agropecuária (p. 59).",
+    "B": "Correta: só a ideia de que o boitel sem animais próprios é estabelecimento, se tiver outra atividade agropecuária, está certa. A de que terceiros são contados no boitel é falsa (p. 59).",
+    "C": "Inclui a ideia de que todo boitel é estabelecimento, o que a apostila contraria (p. 59).",
+    "D": "Inclui a ideia de que os animais de terceiros são contados no boitel. Pela apostila, eles são contados nos estabelecimentos dos proprietários (p. 59).",
+    "E": "Inclui duas afirmações erradas: a de que todo boitel é estabelecimento e a de que terceiros são contados no boitel (p. 59)."
+   },
+   "traps": {
+    "A": "conteudo",
+    "C": "exagero",
+    "D": "oposto",
+    "E": "exagero"
+   },
+   "src": "apostila p. 59",
+   "ordem": true
+  },
+  {
+   "tag": "Propriedade x estabelecimento",
+   "dif": "difícil",
+   "cmd": "Um recenseador revisa três afirmações sobre propriedade rural e estabelecimento agropecuário. I. Toda propriedade rural é, por definição, um estabelecimento agropecuário. II. Uma única propriedade rural pode abrigar mais de um estabelecimento agropecuário, quando produtores diferentes exploram partes distintas. III. Mais de uma propriedade rural pode formar um único estabelecimento, quando um mesmo produtor explora áreas de proprietários diferentes. Qual combinação está correta, segundo a apostila?",
+   "alts": [
+    "Apenas I",
+    "Apenas II",
+    "I e II",
+    "II e III",
+    "I, II e III"
+   ],
+   "ans": "D",
+   "ex": {
+    "A": "Aceita a ideia de que toda propriedade é estabelecimento, que a apostila contraria: sítios de lazer, por exemplo, não são estabelecimentos (p. 60).",
+    "B": "Ignora a afirmação sobre áreas de proprietários diferentes explorados por um só produtor, que também está correta (p. 60).",
+    "C": "Aceita a afirmação falsa de que toda propriedade é estabelecimento. A combinação só acerta a parte sobre várias unidades numa propriedade (p. 60).",
+    "D": "Correta: uma propriedade pode ter vários estabelecimentos, e vários imóveis podem compor um só, conforme o produtor que explora (p. 60).",
+    "E": "Inclui a afirmação de que toda propriedade é estabelecimento, que a apostila contraria, e por isso a combinação está errada (p. 60)."
+   },
+   "traps": {
+    "A": "conteudo",
+    "B": "detalhe",
+    "C": "exagero",
+    "E": "oposto"
+   },
+   "src": "apostila p. 60",
+   "ordem": true
+  },
+  {
+   "tag": "Sede e setores",
+   "dif": "difícil",
+   "cmd": "Um estabelecimento agropecuário tem área de 90 ha, distribuída entre dois setores censitários do mesmo município. No setor 1 estão 80 ha, e no setor 2, que tem a sede, estão só 10 ha. A sede é o local onde se administram os trabalhos e fica na área do estabelecimento. Em qual setor o recenseador deve registrar o estabelecimento?",
+   "alts": [
+    "No setor 2, onde está a sede, mesmo havendo só 10 ha da área nele.",
+    "Nos dois setores, com um questionário para cada um, por haver terras nos dois.",
+    "No setor 1, onde estão 80 ha, pois a maior parte das terras prevalece mesmo quando há sede.",
+    "No setor 2, registrando só os 10 ha desse setor, e os 80 ha do setor 1 em outro questionário.",
+    "No setor que o produtor escolher no dia da coleta, conforme a conveniência da visita."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correta: o estabelecimento que se estende por mais de um setor é recenseado no setor da sede, ainda que nele estejam poucas terras (p. 61).",
+    "B": "Não há dois questionários por setor: o estabelecimento que se estende por setores é recenseado no setor da sede (p. 61).",
+    "C": "A maior parte das terras só decide quando não há sede. Havendo sede, ela define o setor (p. 61).",
+    "D": "Errado: o estabelecimento é um só e é recenseado inteiro no setor da sede; a parte do setor 1 não vira outro questionário (p. 61).",
+    "E": "A escolha do produtor não é critério. O setor é definido pela sede do estabelecimento (p. 61)."
+   },
+   "traps": {
+    "B": "conteudo",
+    "C": "formula",
+    "D": "formula",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 61"
+  },
+  {
+   "tag": "Sede e municípios",
+   "dif": "difícil",
+   "cmd": "Um produtor tem a sede no município X. Parte da sua área, de 60 ha, fica no município X, e outros 25 ha ficam no município Y, em setor censitário diferente. As duas partes pertencem ao mesmo estabelecimento, que se estende por setores de dois municípios. Segundo a apostila, em qual município toda a produção deve ser computada?",
+   "alts": [
+    "Dividida entre X e Y, proporcionalmente à área que cada município tem no estabelecimento.",
+    "Em Y, por ser o município com a área menor, mais fácil de atender na coleta.",
+    "No município X, onde está a sede, com toda a produção computada nele.",
+    "Duplicada, com a produção informada em X e também em Y, para não perder dados da operação.",
+    "No município com maior população, sem considerar em qual deles fica a sede."
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "Errado: a produção não é dividida pela área. Quando os setores são de municípios distintos, a produção vai ao município da sede (p. 61).",
+    "B": "Errado: a área menor não é critério. A sede é que define o município da produção (p. 61).",
+    "C": "Correta: no caso de setores de municípios distintos, toda a produção é computada no município onde está a sede (p. 61).",
+    "D": "Errado: a produção não é duplicada. Ela é computada em um só município, o da sede (p. 61).",
+    "E": "Errado: o tamanho da população não é critério citado. O que vale é onde está a sede (p. 61)."
+   },
+   "traps": {
+    "A": "formula",
+    "B": "conteudo",
+    "D": "exagero",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 61"
+  },
+  {
+   "tag": "Áreas não contínuas",
+   "dif": "difícil",
+   "cmd": "Um produtor explora áreas separadas e quer que sejam registradas como um único estabelecimento. Considere as afirmações: I. As áreas devem estar no mesmo município para formar um único estabelecimento. II. Devem usar os mesmos recursos técnicos e humanos e estar subordinadas a uma única administração. III. Um rio ou uma estrada que corta as terras já torna as áreas descontínuas. Qual combinação está correta, segundo a apostila?",
+   "alts": [
+    "Apenas I",
+    "Apenas II",
+    "I e II",
+    "II e III",
+    "I, II e III"
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "Considera só a condição do município, que é verdadeira, mas deixa de fora a de recursos e administração, que também são exigidas (p. 61 e 62).",
+    "B": "Considera só a parte de recursos e administração, mas deixa de fora a do município, que também é exigida (p. 61).",
+    "C": "Correta: as áreas precisam estar no mesmo município e cumprir as condições de recursos e de administração única. Rios e estradas não quebram a continuidade (p. 61 e 62).",
+    "D": "Aceita que rio ou estrada torna as áreas descontínuas, o que a apostila nega. A parte de recursos e administração está certa (p. 62).",
+    "E": "Inclui a afirmação sobre rios e estradas, que a apostila nega, e por isso a combinação está errada (p. 62)."
+   },
+   "traps": {
+    "A": "detalhe",
+    "B": "detalhe",
+    "D": "oposto",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 61 e 62",
+   "ordem": true
+  },
+  {
+   "tag": "Rios e estradas",
+   "dif": "difícil",
+   "cmd": "Duas margens de uma mesma fazenda são separadas por um rio e por uma estrada de terra. Considere as afirmações: I. Rio ou estrada que corta as terras caracteriza descontinuidade da área. II. As margens podem formar um só estabelecimento, se estiverem no mesmo município, com os mesmos recursos técnicos e humanos e uma só administração. III. Uma ferrovia que corta a área anula o estabelecimento, que não deve ser recenseado. Qual combinação está correta?",
+   "alts": [
+    "Apenas I",
+    "Apenas II",
+    "I e II",
+    "II e III",
+    "I, II e III"
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "Aceita que rio ou estrada quebra a continuidade. A apostila diz o contrário: esses elementos não caracterizam a descontinuidade (p. 62).",
+    "B": "Correta: só a afirmação de que as margens podem formar um só estabelecimento, nas condições exigidas, está certa (p. 62).",
+    "C": "Inclui a ideia de que rio ou estrada caracteriza descontinuidade, o que a apostila nega (p. 62).",
+    "D": "Inclui a ideia de que a ferrovia anula o estabelecimento. A apostila diz que ferrovias não caracterizam descontinuidade (p. 62).",
+    "E": "Inclui duas afirmações erradas, a de descontinuidade e a de anulação do estabelecimento, e por isso está errada (p. 62)."
+   },
+   "traps": {
+    "A": "oposto",
+    "C": "oposto",
+    "D": "conteudo",
+    "E": "exagero"
+   },
+   "src": "apostila p. 62",
+   "ordem": true
+  },
+  {
+   "tag": "Áreas em municípios diferentes",
+   "dif": "difícil",
+   "cmd": "Um produtor explora duas áreas não contínuas, cada uma totalmente dentro de um município diferente, com os mesmos recursos e uma só administração. Considere as afirmações: I. Cada área, nesse caso, é considerada um estabelecimento diferente. II. As duas áreas formam um só estabelecimento, porque pertencem ao mesmo produtor. III. Nessa situação, o recenseador deve registrar as mesmas informações em cada um dos estabelecimentos, para não ter falhas. Qual combinação está correta?",
+   "alts": [
+    "Apenas I",
+    "Apenas II",
+    "I e II",
+    "II e III",
+    "I, II e III"
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correta: estando em municípios distintos, cada área é um estabelecimento, mesmo com o mesmo produtor (p. 62).",
+    "B": "Aceita a união pelo mesmo produtor, mas o critério do município falha. A apostila exige o mesmo município para formar um só (p. 62).",
+    "C": "Inclui a união pelo mesmo produtor, que a apostila nega para municípios diferentes (p. 62).",
+    "D": "Inclui a união e a orientação de repetir as informações, ambas erradas (p. 62).",
+    "E": "Inclui duas afirmações erradas: a união pelo mesmo produtor e a repetição das informações (p. 62)."
+   },
+   "traps": {
+    "B": "detalhe",
+    "C": "oposto",
+    "D": "conteudo",
+    "E": "exagero"
+   },
+   "src": "apostila p. 62",
+   "ordem": true
+  },
+  {
+   "tag": "Cálculo de área",
+   "dif": "difícil",
+   "cmd": "Um produtor é dono de áreas não contínuas. No município X ele tem três áreas, de 18 ha, 22 ha e 12 ha, que atendem às quatro condições: mesmo município, mesmos recursos técnicos e humanos e uma só administração. Ele tem ainda uma área de 9 ha no município Y, separada das outras. Qual é a área total a informar para o estabelecimento formado pelas áreas do município X?",
+   "alts": [
+    "Somam-se só as áreas de 22 ha e 12 ha do município X, o que dá 34 ha no total do estabelecimento.",
+    "Soma-se também a área de 9 ha do município Y, para dar 61 ha no mesmo estabelecimento.",
+    "Deixa-se de fora a área de 18 ha, e a conta fica com 9 ha, mais 22 ha e 12 ha, dando 43 ha.",
+    "Soma-se a área de 18 ha duas vezes, por ser a maior do conjunto, chegando a 70 ha no total.",
+    "Os três pedaços do município X somam 52 ha; a área de 9 ha do município Y fica de fora desse estabelecimento."
    ],
    "ans": "E",
    "ex": {
-    "A": "Essa afirmação está correta: a apostila diz que há propriedades rurais sem atividade a recensear (p. 60).",
-    "B": "Essa afirmação está correta: sítios de lazer são exemplo de propriedade que não é estabelecimento (p. 60).",
-    "C": "Essa afirmação está correta: diferentes produtores podem explorar partes distintas de uma mesma propriedade (p. 60).",
-    "D": "Essa afirmação está correta: a exploração de áreas de diferentes proprietários por um mesmo produtor pode formar um único estabelecimento (p. 60).",
-    "E": "Esta é a afirmação incorreta. Propriedade rural e estabelecimento não são a mesma coisa, e há propriedades que não são recenseadas (p. 60)."
+    "A": "Errado: deixa de fora a área de 18 ha, que também atende às condições e pertence ao mesmo estabelecimento (p. 63).",
+    "B": "Errado: a área do município Y forma outro estabelecimento, porque está em outro município (p. 62 e 63).",
+    "C": "Errado: a conta soma 9 ha, que é de outro município, e deixa de fora a área de 18 ha (p. 62 e 63).",
+    "D": "Errado: a área de 18 ha é contada uma só vez no estabelecimento, e não duas (p. 63 e 64).",
+    "E": "Correta: as áreas do mesmo município que atendem às condições formam um estabelecimento. Com 18, 22 e 12 ha, a soma é 52 ha (p. 63 e 64)."
+   },
+   "traps": {
+    "A": "detalhe",
+    "B": "conteudo",
+    "C": "formula",
+    "D": "formula"
+   },
+   "src": "apostila p. 63 e 64"
+  },
+  {
+   "tag": "Área contínua",
+   "dif": "média",
+   "cmd": "Um estabelecimento de área contínua, em um só setor, tem 15,5 ha de terras próprias, 4,5 ha de terras arrendadas e 0,5 ha cedidos em comodato ao produtor. Segundo a apostila, um estabelecimento pode ter áreas com diferentes formas de posse da terra, e a área total deve ser informada. Qual é a área total?",
+   "alts": [
+    "A área total é de 15,5 ha, pois só as terras próprias são informadas como área do estabelecimento.",
+    "A área total é de 20 ha, mas o comodato de 0,5 ha foi deixado de fora da soma.",
+    "A área total é de 20,5 ha, somando as terras próprias, as arrendadas e as cedidas em comodato.",
+    "A área total é de 205 ha, pois a vírgula dos decimais é desconsiderada na soma das áreas.",
+    "A área total é de 21 ha, arredondando os 20,5 ha para cima, porque a apostila pede número inteiro."
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "Errado: as terras arrendadas e as cedidas também entram no estabelecimento, e só as próprias não bastam (p. 63).",
+    "B": "Errado: o comodato também é área do estabelecimento e entra na soma. Ficam 20 ha só se deixar o comodato de fora (p. 62 e 63).",
+    "C": "Correta: a área contínua com diferentes formas de posse é um só estabelecimento, e a área total é a soma das partes, 20,5 ha (p. 62 e 63).",
+    "D": "Errado: a vírgula é a casa decimal, e 20,5 ha não vira 205 ha (p. 63).",
+    "E": "Errado: a apostila não pede arredondamento. A área total é informada com a soma exata (p. 63)."
+   },
+   "traps": {
+    "A": "detalhe",
+    "B": "detalhe",
+    "D": "unidade",
+    "E": "formula"
+   },
+   "src": "apostila p. 62 e 63"
+  },
+  {
+   "tag": "Partilha",
+   "dif": "média",
+   "cmd": "Após a morte de um produtor, os herdeiros começaram a dividir entre si os bens do estabelecimento e as receitas da lavoura. Em uma reunião com o recenseador, alguém diz que o estabelecimento está em partilha. Segundo o vocabulário da apostila, o que significa esse termo?",
+   "alts": [
+    "Transmissão de direitos, obrigações e bens de uma pessoa para outra, após a sua morte.",
+    "Divisão de bens, de herança ou de lucros, que é o significado do termo no material do IBGE.",
+    "Disputa judicial ou pendência sobre a posse da terra, que suspende a coleta de dados.",
+    "Arrendamento de terras entre produtor e proprietário, por aluguel ou parceria, sem divisão de bens.",
+    "Registro da produção do estabelecimento feito antes da morte do produtor, para fins de inventário."
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "Errado: essa é a definição de sucessão. A partilha é a divisão de bens, herança ou lucros (p. 64).",
+    "B": "Correta: partilha é a divisão de bens, de herança ou de lucros, conforme o glossário da apostila (p. 65).",
+    "C": "Errado: essa é a definição de litígio. Partilha não é disputa (p. 64 e 65).",
+    "D": "Errado: arrendamento é forma de acesso à terra, não o significado de partilha (p. 60 e 62).",
+    "E": "Errado: nada no material associa partilha a registro de produção antes da morte (p. 64)."
+   },
+   "traps": {
+    "A": "conteudo",
+    "C": "conteudo",
+    "D": "detalhe",
+    "E": "formula"
+   },
+   "src": "apostila p. 64 e 65"
+  },
+  {
+   "tag": "Litígio",
+   "dif": "difícil",
+   "cmd": "Um estabelecimento está em disputa judicial entre dois irmãos. Na data de referência, o irmão A era quem explorava a área e respondia economicamente pela produção, enquanto o irmão B era o inventariante, que apenas guardava os documentos do espólio. Ao iniciar a coleta, o recenseador precisa definir quem deve ser considerado produtor para o censo. Qual é a orientação correta?",
+   "alts": [
+    "O inventariante, que tem a guarda dos documentos e responde pelo espólio em qualquer caso.",
+    "O mais velho dos irmãos, pela regra de que o mais velho responde pelo terreno da família.",
+    "O juiz responsável pelo processo, que decide a titularidade e indica o produtor para o censo.",
+    "Quem aparece como proprietário no cartório, mesmo que não tenha explorado a área na data de referência.",
+    "O irmão A, por ser a pessoa que, na data de referência, era responsável economicamente pela exploração."
+   ],
+   "ans": "E",
+   "ex": {
+    "A": "Errado: o inventariante cuida dos documentos, mas o produtor é quem respondia economicamente pela exploração (p. 65).",
+    "B": "Errado: a idade não é critério. O produtor é definido pela exploração na data de referência (p. 65).",
+    "C": "Errado: o juiz não é o produtor para o censo. A apostila define pela responsabilidade econômica (p. 65).",
+    "D": "Errado: o registro em cartório não define o produtor quando a área não foi explorada por ele (p. 65).",
+    "E": "Correta: em disputa judicial, é considerada produtora a pessoa que, na data de referência, era responsável economicamente pela exploração (p. 65)."
+   },
+   "traps": {
+    "A": "conteudo",
+    "B": "conteudo",
+    "C": "conteudo",
+    "D": "oposto"
+   },
+   "src": "apostila p. 65"
+  },
+  {
+   "tag": "Consenso entre herdeiros",
+   "dif": "difícil",
+   "cmd": "Um estabelecimento agropecuário está em fase de partilha e os herdeiros estão de acordo. Considere as afirmações: I. Com consenso entre os herdeiros, o estabelecimento é recenseado como um único estabelecimento. II. As informações são prestadas pelo supervisor do IBGE, no lugar dos responsáveis do estabelecimento. III. Cada herdeiro deve prestar informações em questionário separado, mesmo havendo consenso. Qual combinação está correta, segundo a apostila?",
+   "alts": [
+    "Apenas I",
+    "Apenas II",
+    "I e II",
+    "II e III",
+    "I, II e III"
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correta: só a afirmação de que, com consenso, o estabelecimento é único, está certa (p. 65).",
+    "B": "Aceita que o supervisor presta as informações, o que a apostila nega. Quem informa é o inventariante, o representante legal ou o condômino (p. 65).",
+    "C": "Inclui a afirmação do supervisor, que a apostila nega, mesmo com a regra do consenso correta (p. 65).",
+    "D": "Inclui duas afirmações erradas: a do supervisor e a de questionário separado por herdeiro, mesmo com consenso (p. 65).",
+    "E": "Inclui as afirmações de que o supervisor informa e de que cada herdeiro preenche um questionário, ambas erradas (p. 65)."
+   },
+   "traps": {
+    "B": "oposto",
+    "C": "detalhe",
+    "D": "conteudo",
+    "E": "exagero"
+   },
+   "src": "apostila p. 65",
+   "ordem": true
+  },
+  {
+   "tag": "Sem produção",
+   "dif": "difícil",
+   "cmd": "Dois estabelecimentos aparecem no levantamento. O primeiro existia na data de referência e não teve produção no período por razões climáticas, embora tenha pés em idade não produtiva. O segundo começou a exploração em março do período de referência, também sem produção, e existia na data de referência. Segundo a apostila, quais devem ser recenseados?",
+   "alts": [
+    "Só o segundo, pois estabelecimentos sem produção no período não entram no censo de forma alguma.",
+    "Os dois, e o motivo da ausência de produção deve ser registrado no campo Observações do DMC.",
+    "Nenhum, pois a perda de produção por razões climáticas suspende o recenseamento até a próxima safra.",
+    "Os dois, mas o motivo da ausência de produção é levado ao supervisor por escrito, sem registro no DMC.",
+    "Só o primeiro, pois pés em idade não produtiva são excluídos do censo até entrarem em produção."
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "Errado: estabelecimento existente na data de referência é recenseado mesmo sem produção no período (p. 65).",
+    "B": "Correta: estabelecimentos existentes na data de referência entram, e a ausência de produção é registrada no campo Observações do DMC (p. 65 e 66).",
+    "C": "Errado: a perda de produção por razões climáticas não suspende o recenseamento. Esse caso é recenseado (p. 65).",
+    "D": "Errado: o motivo da ausência é anotado no campo Observações do DMC, e não só levado por escrito ao supervisor (p. 66).",
+    "E": "Errado: pés em idade não produtiva são recenseados, e não excluídos (p. 65)."
+   },
+   "traps": {
+    "A": "oposto",
+    "C": "exagero",
+    "D": "conteudo",
+    "E": "oposto"
+   },
+   "src": "apostila p. 65 e 66"
+  },
+  {
+   "tag": "Exploração comunitária",
+   "dif": "difícil",
+   "cmd": "Uma área de exploração comunitária é usada coletivamente por produtores diferentes, como em terras indígenas e reservas extrativistas. Considere as afirmações: I. Quando famílias trabalham juntas na área e dividem a produção, preenche-se um só questionário. II. Quando cada família decide o que produzir e o destino da produção, preenche-se um questionário para cada família. III. Terras indígenas e reservas extrativistas são exemplos de exploração comunitária. Qual combinação está correta?",
+   "alts": [
+    "Apenas I",
+    "Apenas II",
+    "I e II",
+    "II e III",
+    "I, II e III"
+   ],
+   "ans": "E",
+   "ex": {
+    "A": "Deixa de fora as afirmações sobre produção individual e sobre exemplos de exploração comunitária, que também são verdadeiras (p. 66).",
+    "B": "Deixa de fora a regra da produção coletiva e o exemplo de terras indígenas e reservas extrativistas, ambos corretos (p. 66).",
+    "C": "Deixa de fora a afirmação sobre exemplos de exploração comunitária, que é verdadeira (p. 66).",
+    "D": "Deixa de fora a regra da produção coletiva, que é verdadeira (p. 66).",
+    "E": "Correta: as três afirmações conferem com a apostila, sobre produção coletiva, produção individual e os exemplos de exploração comunitária (p. 66)."
    },
    "traps": {
     "A": "detalhe",
@@ -204,337 +537,27 @@
     "C": "detalhe",
     "D": "detalhe"
    },
-   "src": "apostila p. 60"
-  },
-  {
-   "tag": "Sede e setores",
-   "cmd": "Um estabelecimento tem área que se estende por dois setores censitários. A sede fica em um deles. Em qual setor ele deve ser recenseado?",
-   "alts": [
-    "No setor onde estiver a sede.",
-    "Nos dois setores, com um questionário para cada um.",
-    "No setor onde estiver a maior parte das terras, mesmo havendo sede.",
-    "No setor de menor área, por ser mais simples de visitar.",
-    "No setor que o produtor escolher no dia da coleta."
-   ],
-   "ans": "A",
-   "ex": {
-    "A": "Correta: o estabelecimento é recenseado no setor onde está a sede (p. 61).",
-    "B": "O estabelecimento não é dividido por setor. Ele é recenseado no setor da sede.",
-    "C": "A maior parte das terras só é critério quando não existe sede (p. 61).",
-    "D": "Essa regra não existe. O critério é a localização da sede.",
-    "E": "A escolha não é do produtor. A regra é a localização da sede (p. 61)."
-   },
-   "traps": {
-    "B": "oposto",
-    "C": "conteudo",
-    "D": "conteudo",
-    "E": "conteudo"
-   },
-   "src": "apostila p. 61"
-  },
-  {
-   "tag": "Sede e municípios",
-   "cmd": "Um estabelecimento tem áreas em setores de dois municípios distintos, com sede em um deles. Onde toda a produção é computada?",
-   "alts": [
-    "No município onde estiver a sede.",
-    "Dividida igualmente entre os dois municípios.",
-    "No município com maior população.",
-    "Duplicada, em cada município, para não perder informações.",
-    "No município da capital do estado."
-   ],
-   "ans": "A",
-   "ex": {
-    "A": "Correta: toda a produção é computada no município onde está a sede (p. 61).",
-    "B": "Não há divisão igual. Toda a produção vai para o município da sede (p. 61).",
-    "C": "População não é critério de registro do censo. O critério é a sede.",
-    "D": "Duplicar é justamente o erro que o recenseador deve evitar (p. 62).",
-    "E": "Não há regra de capital. O critério é a localização da sede (p. 61)."
-   },
-   "traps": {
-    "B": "formula",
-    "C": "conteudo",
-    "D": "oposto",
-    "E": "conteudo"
-   },
-   "src": "apostila p. 61"
-  },
-  {
-   "tag": "Áreas não contínuas",
-   "cmd": "Quantas condições devem ser atendidas simultaneamente para que áreas não contínuas formem um único estabelecimento?",
-   "alts": [
-    "2",
-    "3",
-    "4",
-    "5",
-    "6"
-   ],
-   "ans": "C",
-   "ex": {
-    "A": "São quatro condições, e não apenas duas: município, recursos técnicos, recursos humanos e administração única.",
-    "B": "Faltou uma das condições. São quatro: mesmo município, mesmos recursos técnicos, mesmos recursos humanos e uma única administração (p. 61).",
-    "C": "Correta: são quatro condições que devem ser atendidas ao mesmo tempo (p. 61).",
-    "D": "São quatro, e não cinco. A apostila não traz uma quinta condição.",
-    "E": "Não há seis condições. A apostila lista quatro (p. 61)."
-   },
-   "traps": {
-    "A": "formula",
-    "B": "formula",
-    "D": "formula",
-    "E": "formula"
-   },
-   "src": "apostila p. 61"
-  },
-  {
-   "tag": "Rios e estradas",
-   "cmd": "Um rio ou uma estrada corta as terras de um estabelecimento agropecuário. O que isso significa para a continuidade da área?",
-   "alts": [
-    "Não caracteriza descontinuidade da área.",
-    "Caracteriza descontinuidade, e cada lado vira um estabelecimento.",
-    "Obriga a dividir a área por município, mesmo sendo a mesma propriedade.",
-    "Anula o estabelecimento, que não deve ser recenseado.",
-    "Exige dois questionários obrigatoriamente, um para cada margem."
-   ],
-   "ans": "A",
-   "ex": {
-    "A": "Correta: rios, estradas e ferrovias cortando as terras não quebram a continuidade (p. 62).",
-    "B": "Ideia contrária: a apostila diz que esses elementos não caracterizam descontinuidade (p. 62).",
-    "C": "A divisão por município só se aplica quando há áreas separadas em municípios diferentes, e não por causa de um rio ou estrada.",
-    "D": "Não há anulação. O estabelecimento continua a ser recenseado normalmente.",
-    "E": "A apostila não prevê dois questionários por causa de rio ou estrada."
-   },
-   "traps": {
-    "B": "oposto",
-    "C": "conteudo",
-    "D": "exagero",
-    "E": "conteudo"
-   },
-   "src": "apostila p. 62"
-  },
-  {
-   "tag": "Áreas em municípios diferentes",
-   "cmd": "As áreas não contínuas de um produtor estão totalmente localizadas em municípios diferentes. Qual é o procedimento correto?",
-   "alts": [
-    "Cada área é um estabelecimento diferente, e o recenseador deve contatar o supervisor.",
-    "As áreas formam um só estabelecimento, porque pertencem ao mesmo produtor.",
-    "Cada área é um estabelecimento, e as mesmas informações devem ser repetidas em todas.",
-    "Somente a maior área é recenseada, e a outra é descartada.",
-    "O recenseador não precisa avisar ninguém, pois tudo é resolvido no campo."
-   ],
-   "ans": "A",
-   "ex": {
-    "A": "Correta: cada área é um estabelecimento, e o recenseador deve contatar o supervisor (p. 62).",
-    "B": "Municípios diferentes impedem a união das áreas. Cada uma é um estabelecimento (p. 62).",
-    "C": "O erro é repetir informações. O recenseador deve evitar registrar os mesmos dados em mais de um estabelecimento (p. 62).",
-    "D": "Nenhuma área é descartada. Cada uma é recenseada como estabelecimento diferente (p. 62).",
-    "E": "Nessa situação o recenseador deve contatar o supervisor, e não resolver sozinho (p. 62)."
-   },
-   "traps": {
-    "B": "oposto",
-    "C": "oposto",
-    "D": "conteudo",
-    "E": "exagero"
-   },
-   "src": "apostila p. 62"
-  },
-  {
-   "tag": "Cálculo de área",
-   "cmd": "Um produtor é proprietário de áreas não contínuas que atendem às quatro condições: 20 ha, 25 ha, 10 ha, 5 ha e 15 ha. Qual é a área total do estabelecimento a informar?",
-   "alts": [
-    "65 ha",
-    "70 ha",
-    "75 ha",
-    "80 ha",
-    "85 ha"
-   ],
-   "ans": "C",
-   "ex": {
-    "A": "Desconsiderar a área de 10 ha dá 65 ha. As cinco áreas entram na soma.",
-    "B": "Retirar a área de 5 ha dá 70 ha, mas todas as áreas entram no total.",
-    "C": "Correta: 20 + 25 + 10 + 5 + 15 = 75 ha, que é a área total a informar (p. 64).",
-    "D": "Contar a área de 5 ha duas vezes dá 80 ha. Cada área entra uma única vez.",
-    "E": "Contar a área de 10 ha duas vezes dá 85 ha. Cada área entra uma única vez."
-   },
-   "traps": {
-    "A": "formula",
-    "B": "formula",
-    "D": "formula",
-    "E": "formula"
-   },
-   "src": "apostila p. 64"
-  },
-  {
-   "tag": "Cálculo de área",
-   "cmd": "Um estabelecimento de área contínua tem 15,5 ha de terras próprias e 4,5 ha de terras arrendadas. Qual é a área total a informar?",
-   "alts": [
-    "11 ha",
-    "19,5 ha",
-    "20 ha",
-    "15,5 ha",
-    "4,5 ha"
-   ],
-   "ans": "C",
-   "ex": {
-    "A": "Subtrair em vez de somar dá 11 ha. A área total é a soma das duas partes.",
-    "B": "Ignorar a parte de 0,5 ha da área própria dá 19,5 ha. A soma correta é 15,5 + 4,5.",
-    "C": "Correta: 15,5 + 4,5 = 20 ha. Áreas contínuas, mesmo com formas de posse diferentes, são somadas (p. 63).",
-    "D": "Considerar só as terras próprias dá 15,5 ha; as arrendadas também compõem o estabelecimento (p. 63).",
-    "E": "Considerar só as terras arrendadas dá 4,5 ha; a área total soma as duas partes (p. 63)."
-   },
-   "traps": {
-    "A": "formula",
-    "B": "formula",
-    "D": "formula",
-    "E": "formula"
-   },
-   "src": "apostila p. 63"
-  },
-  {
-   "tag": "Partilha",
-   "cmd": "Segundo a apostila, o que significa partilha?",
-   "alts": [
-    "Divisão de bens, de herança ou de lucros.",
-    "Transmissão de bens de uma pessoa para outra após a sua morte.",
-    "Disputa judicial ou pendência sobre a posse da terra.",
-    "Arrendamento de terras entre produtores e proprietários.",
-    "Registro da produção do estabelecimento antes da morte do produtor."
-   ],
-   "ans": "A",
-   "ex": {
-    "A": "Correta: partilha é a divisão de bens, de herança ou de lucros (p. 65).",
-    "B": "Essa é a definição de sucessão, e não de partilha (p. 64).",
-    "C": "Essa é a definição de litígio, e não de partilha (p. 65).",
-    "D": "Arrendamento é uma forma de acesso à terra (p. 57 e 63), e não o conceito de partilha.",
-    "E": "Esse registro não tem relação com o conceito de partilha."
-   },
-   "traps": {
-    "B": "conteudo",
-    "C": "conteudo",
-    "D": "conteudo",
-    "E": "conteudo"
-   },
-   "src": "apostila p. 64 e 65"
-  },
-  {
-   "tag": "Litígio",
-   "cmd": "Havendo disputa judicial sobre um estabelecimento, quem deve ser considerado produtor para o censo?",
-   "alts": [
-    "O herdeiro mais velho da família.",
-    "O juiz responsável pelo processo.",
-    "O inventariante, sempre, independentemente da exploração.",
-    "A pessoa que, na data de referência, era responsável economicamente pela exploração.",
-    "Quem estiver registrado como proprietário no cartório, mesmo sem explorar a área."
-   ],
-   "ans": "D",
-   "ex": {
-    "A": "Idade não é critério. A referência é a responsabilidade econômica pela exploração na data de referência (p. 65).",
-    "B": "O juiz não é o produtor. O censo considera quem explorava economicamente a área (p. 65).",
-    "C": "O inventariante responde quando há consenso entre herdeiros. Em disputa judicial, o critério é a responsabilidade econômica (p. 65).",
-    "D": "Correta: na disputa judicial, considera-se produtor quem era responsável economicamente pela exploração na data de referência (p. 65).",
-    "E": "O critério não é o registro, e sim a responsabilidade econômica pela exploração (p. 65)."
-   },
-   "traps": {
-    "A": "conteudo",
-    "B": "conteudo",
-    "C": "exagero",
-    "E": "oposto"
-   },
-   "src": "apostila p. 65"
-  },
-  {
-   "tag": "Consenso entre herdeiros",
-   "cmd": "Um estabelecimento está em partilha, e há consenso entre os herdeiros. Quem presta as informações ao recenseador?",
-   "alts": [
-    "O inventariante, o representante legal ou o condômino responsável.",
-    "Qualquer vizinho que conheça a área.",
-    "Cada herdeiro, obrigatoriamente, em questionário separado, mesmo havendo consenso.",
-    "O supervisor do IBGE, no lugar de qualquer responsável.",
-    "O recenseador, sem nenhum informante."
-   ],
-   "ans": "A",
-   "ex": {
-    "A": "Correta: nesse caso, essas pessoas prestam as informações, e o estabelecimento é recenseado como único (p. 65).",
-    "B": "A apostila não indica vizinhos como informantes do estabelecimento.",
-    "C": "Havendo consenso, o estabelecimento é recenseado como único, e não por herdeiro (p. 65).",
-    "D": "O supervisor não é informante do estabelecimento. Ele é acionado em situações específicas (p. 62).",
-    "E": "A apostila indica quem presta as informações (inventariante, representante legal ou condômino responsável); o recenseador não responde sozinho (p. 65)."
-   },
-   "traps": {
-    "B": "conteudo",
-    "C": "oposto",
-    "D": "conteudo",
-    "E": "exagero"
-   },
-   "src": "apostila p. 65"
-  },
-  {
-   "tag": "Sem produção",
-   "cmd": "Um estabelecimento existia na data de referência, mas não teve produção no período. Deve ser recenseado?",
-   "alts": [
-    "Sim, e o motivo da ausência de produção deve ser registrado no campo Observações do DMC.",
-    "Não, somente estabelecimentos com produção no período são recenseados.",
-    "Não, pois só entram no censo lavouras permanentes já em produção.",
-    "Sim, mas somente se a exploração tiver começado antes do período de referência.",
-    "Só se o produtor pedir por escrito ao supervisor."
-   ],
-   "ans": "A",
-   "ex": {
-    "A": "Correta: estabelecimentos existentes na data de referência entram no censo, e o motivo deve ser anotado no campo Observações do DMC (p. 65 e 66).",
-    "B": "Estabelecimentos existentes na data de referência são recenseados mesmo sem produção no período (p. 65).",
-    "C": "A apostila diz o contrário: entram também estabelecimentos que ainda não tinham lavouras permanentes ou silvicultura em produção (p. 65).",
-    "D": "A apostila diz que também entram os que iniciaram a exploração durante o período de referência (p. 65).",
-    "E": "A apostila não condiciona o registro a pedido escrito."
-   },
-   "traps": {
-    "B": "oposto",
-    "C": "exagero",
-    "D": "oposto",
-    "E": "conteudo"
-   },
-   "src": "apostila p. 65 e 66"
-  },
-  {
-   "tag": "Exploração comunitária",
-   "cmd": "Famílias de uma mesma área de exploração comunitária trabalham juntas e dividem a produção entre si. Quantos questionários devem ser preenchidos?",
-   "alts": [
-    "Um questionário para cada família do grupo.",
-    "Apenas um questionário.",
-    "Nenhum, porque a área é de uso coletivo.",
-    "Dois, um para o líder e outro para o grupo.",
-    "Um questionário para cada hectare da área comunitária."
-   ],
-   "ans": "B",
-   "ex": {
-    "A": "Esse caso é da produção individual, em que cada família decide o que produzir. Aqui a produção é coletiva (p. 66).",
-    "B": "Correta: na produção coletiva preenche-se apenas um questionário (p. 66).",
-    "C": "Mesmo em área comunitária há coleta. A área de uso coletivo é recenseada (p. 66).",
-    "D": "A apostila não prevê dois questionários nessa situação. É um só (p. 66).",
-    "E": "O número de questionários não depende do tamanho da área, e sim da forma de produção (p. 66)."
-   },
-   "traps": {
-    "A": "oposto",
-    "C": "exagero",
-    "D": "conteudo",
-    "E": "formula"
-   },
-   "src": "apostila p. 66"
+   "src": "apostila p. 66",
+   "ordem": true
   },
   {
    "tag": "Encerramento",
-   "cmd": "Segundo a última página da apostila, para que ela serve?",
+   "dif": "média",
+   "cmd": "Um candidato ao Processo Seletivo Simplificado termina a leitura da apostila de conhecimentos básicos e pergunta à equipe para que o material serve. A equipe lembra que o conteúdo será avaliado no processo seletivo e depois aprofundado no treinamento presencial. Segundo a apostila, qual é a finalidade do material?",
    "alts": [
     "Apoiar a preparação dos candidatos aos Processos Seletivos Simplificados de pessoal temporário censitário.",
-    "Substituir o treinamento presencial do recenseador.",
-    "Habilitar o recenseador a coletar dados sem acionar o supervisor.",
-    "Definir o cronograma de pagamento dos recenseadores.",
-    "Descrever os questionários do Censo Demográfico."
+    "Substituir o treinamento presencial, que fica dispensado para quem estudar o material com atenção.",
+    "Habilitar o recenseador a coletar dados sem acionar o supervisor, em qualquer situação de campo.",
+    "Definir o cronograma de pagamento dos recenseadores durante toda a operação do censo.",
+    "Descrever os questionários do Censo Demográfico, que é uma pesquisa diferente desta."
    ],
    "ans": "A",
    "ex": {
-    "A": "Correta: a apostila tem como objetivo apoiar a preparação dos candidatos aos processos seletivos (p. 68).",
-    "B": "A apostila não substitui o treinamento presencial: o conteúdo será aprofundado nele (p. 67).",
-    "C": "A apostila manda acionar o supervisor em situações específicas (p. 62 e 63).",
-    "D": "Pagamento não é tema da apostila.",
-    "E": "A apostila trata do Censo Agropecuário, Florestal e Aquícola, e não do Censo Demográfico."
+    "A": "Correta: a apostila apoia a preparação dos candidatos aos processos seletivos de pessoal temporário censitário (p. 68).",
+    "B": "Errado: o treinamento presencial continua, e a apostila diz que o conteúdo será aprofundado nele (p. 67).",
+    "C": "Errado: a apostila diz que o recenseador deve contar com o supervisor nas situações de atenção especial (p. 59 e 67).",
+    "D": "Errado: pagamento não é tema da apostila. Ela trata de conceitos da coleta do censo agropecuário (p. 67).",
+    "E": "Errado: a apostila trata do censo agropecuário, e não dos questionários do Censo Demográfico (p. 68)."
    },
    "traps": {
     "B": "oposto",
@@ -545,30 +568,32 @@
    "src": "apostila p. 67 e 68"
   },
   {
-   "tag": "Estabelecimento x propriedade",
-   "cmd": "Uma única propriedade rural tem dois produtores explorando partes distintas, cada um com sua própria produção. Segundo a apostila, como esses estabelecimentos devem ser considerados?",
+   "tag": "Propriedade x estabelecimento (sítio)",
+   "dif": "difícil",
+   "cmd": "Um recenseador encontra, em uma região rural, um sítio de lazer e uma unidade produtora de vacinas, ambos dentro de propriedades rurais. Considere as afirmações: I. Sítio de lazer é estabelecimento agropecuário, por estar dentro de uma propriedade rural. II. Propriedade rural que não exerce atividade agropecuária, florestal ou aquícola a ser recenseada não é estabelecimento agropecuário. III. Todo estabelecimento agropecuário é uma propriedade rural inteira, sem distinção de exploração. Qual combinação está correta, segundo a apostila?",
    "alts": [
-    "Um só, porque a propriedade é única.",
-    "Sempre um estabelecimento para cada hectare da propriedade.",
-    "Cada exploração poderá corresponder a um estabelecimento diferente.",
-    "Nenhum, pois propriedade rural nunca é estabelecimento agropecuário.",
-    "Um estabelecimento para cada proprietário registrado, independentemente de quem explora."
+    "Apenas I",
+    "Apenas II",
+    "I e II",
+    "II e III",
+    "I, II e III"
    ],
-   "ans": "C",
+   "ans": "B",
    "ex": {
-    "A": "Ideia contrária: cada exploração diferente pode corresponder a um estabelecimento próprio (p. 60).",
-    "B": "Não há regra por hectare. O critério é a exploração de partes distintas por produtores diferentes (p. 60).",
-    "C": "Correta: a apostila diz que cada exploração poderá corresponder a um estabelecimento diferente (p. 60).",
-    "D": "Falsa: nem toda propriedade é estabelecimento, mas uma propriedade pode abrigar um ou mais estabelecimentos (p. 60).",
-    "E": "O critério é a exploração, e não o registro de proprietário (p. 60)."
+    "A": "Aceita que o sítio de lazer é estabelecimento só por estar em propriedade rural, o que a apostila nega (p. 60).",
+    "B": "Correta: só a afirmação de que propriedade sem atividade a recensear não é estabelecimento está certa (p. 60).",
+    "C": "Inclui a ideia de que o sítio de lazer é estabelecimento, o que a apostila nega (p. 60).",
+    "D": "Inclui a ideia de que o estabelecimento é a propriedade inteira, o que a apostila nega, pois uma propriedade pode ter vários (p. 60).",
+    "E": "Inclui duas afirmações erradas: a do sítio de lazer e a de que o estabelecimento é a propriedade inteira (p. 60)."
    },
    "traps": {
     "A": "oposto",
-    "B": "exagero",
-    "D": "oposto",
-    "E": "conteudo"
+    "C": "oposto",
+    "D": "conteudo",
+    "E": "exagero"
    },
-   "src": "apostila p. 60"
+   "src": "apostila p. 60",
+   "ordem": true
   }
  ]
 }

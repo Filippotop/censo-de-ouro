@@ -130,285 +130,301 @@
  "qs": [
   {
    "tag": "Setor e sede",
-   "cmd": "Um estabelecimento tem área que se estende por dois setores censitários. A sede fica no setor vizinho ao seu, e a maior parte das terras está no seu setor. Onde o estabelecimento deve ser recenseado?",
+   "dif": "difícil",
+   "cmd": "Um estabelecimento agropecuário tem terras que se estendem por dois setores censitários. A sede do estabelecimento, que é a residência do produtor e o local da administração dos trabalhos, fica no setor vizinho ao seu, enquanto a maior parte das terras está no seu setor. Em qual setor o estabelecimento deve ser recenseado?",
    "alts": [
-    "No setor onde está a sede, mesmo que a maior parte das terras esteja em outro setor.",
-    "No seu setor, onde está a maior parte das terras.",
-    "Nos dois setores, com dois questionários.",
-    "No setor de menor área do município, para não sobrecarregar um recenseador.",
-    "No setor da sede, dividindo a produção pelo tamanho de cada setor."
+    "No seu setor, onde está a maior parte das terras, porque a localização da sede não define o setor.",
+    "Nos dois setores, com um questionário para cada parte das terras, porque a área atravessa a fronteira.",
+    "No setor vizinho, onde fica a sede, mesmo que a maior parte das terras esteja no seu setor.",
+    "No seu setor, dividindo a produção conforme o tamanho da área que cada setor ocupa no município.",
+    "No setor de menor área do município, para não sobrecarregar o recenseador responsável pela coleta."
    ],
-   "ans": "A",
+   "ans": "C",
    "ex": {
-    "A": "Correta: havendo sede, o estabelecimento é recenseado no setor onde ela está (p. 61).",
-    "B": "Essa é a regra para quando não há sede. Com sede, vale a localização da sede (p. 61).",
-    "C": "O estabelecimento não é recenseado em dois setores. Ele é recenseado em um só, o da sede (p. 61).",
-    "D": "A regra não considera o tamanho do setor nem a carga do recenseador. O critério é a sede (p. 61).",
-    "E": "A produção não é dividida pelo tamanho dos setores. O critério é a sede (p. 61)."
+    "A": "Com sede, a maior parte das terras não é o critério. Esse critério vale só quando não há sede (p. 61).",
+    "B": "O estabelecimento não é recenseado em dois setores. Ele é recenseado em um só, o da sede (p. 61).",
+    "C": "Correta: havendo sede, o estabelecimento é recenseado no setor onde ela está, mesmo que a maior parte das terras fique em outro (p. 61).",
+    "D": "A produção não é dividida pelo tamanho dos setores. O critério é a localização da sede (p. 61).",
+    "E": "O tamanho do setor e a carga do recenseador não entram na regra. O critério é a localização da sede (p. 61)."
    },
    "traps": {
-    "B": "formula",
-    "C": "conteudo",
-    "D": "conteudo",
-    "E": "formula"
+    "A": "oposto",
+    "B": "conteudo",
+    "D": "formula",
+    "E": "conteudo"
    },
-   "src": "apostila p. 20, 61"
+   "src": "apostila p. 61"
   },
   {
-   "tag": "Escala e deslocamento",
-   "cmd": "Um recenseador vai a pé até um estabelecimento. No mapa, de escala 1:50.000, a distância entre o posto e o estabelecimento mede 4 cm. Quanto mede no terreno?",
+   "tag": "Escala e soma de trechos",
+   "dif": "difícil",
+   "cmd": "Um recenseador parte do posto e caminha até a primeira entrada do setor, trecho que mede 3 cm no mapa de escala 1:50.000. Dali segue até o estabelecimento, outro trecho de 4 cm no mesmo mapa, em linha reta. Qual é a distância total no terreno, somando os dois trechos?",
    "alts": [
+    "7 m",
+    "350 m",
     "2.000 m",
-    "200 m",
-    "20.000 m",
-    "2.000 cm",
-    "800 m"
+    "3.500 m",
+    "35.000 m"
    ],
-   "ans": "A",
+   "ans": "D",
+   "ordem": true,
    "ex": {
-    "A": "Correta: 4 x 50.000 = 200.000 cm; dividindo por 100 dá 2.000 m (p. 24 e 25).",
-    "B": "Erro de unidade: 200.000 cm são 2.000 m, e não 200 m (p. 25).",
-    "C": "Essa conta usa a escala 1:500.000 em vez de 1:50.000 (p. 24).",
-    "D": "Dividir por 100 converte para metros. Ficar em centímetros dá 2.000 cm, que são 20 m, e não a distância (p. 25).",
-    "E": "Multiplicar 4 por 200 não corresponde à escala 1:50.000 (p. 24)."
+    "A": "Somar as medidas do mapa sem multiplicar pelo fator 50.000 da escala dá um valor sem sentido no terreno (p. 24).",
+    "B": "Erro de unidade: 7 x 50.000 = 350.000 cm, que são 3.500 m; dividir por 1.000 em vez de 100 dá 350 m (p. 25).",
+    "C": "Considera só o trecho de 4 cm e deixa de fora o de 3 cm; 4 x 50.000 = 200.000 cm, ou 2.000 m, é só parte do percurso (p. 24 e 25).",
+    "D": "Correta: 3 + 4 = 7 cm; 7 x 50.000 = 350.000 cm, que são 3.500 m, ou 3,5 km, na escala 1:50.000 (p. 24 e 25).",
+    "E": "Usa a escala 1:500.000 em vez de 1:50.000; com ela a distância seria dez vezes maior (p. 24)."
    },
    "traps": {
+    "A": "formula",
     "B": "unidade",
-    "C": "formula",
-    "D": "unidade",
+    "C": "detalhe",
     "E": "formula"
    },
-   "src": "apostila p. 24, 25 e 26"
+   "src": "apostila p. 24 e 25"
   },
   {
-   "tag": "Endereço e sigilo",
-   "cmd": "Uma casa rural não tem número nem complemento que permitam localizá-la no logradouro. Qual componente deve ser registrado e qual cuidado é obrigatório?",
+   "tag": "Escala e captura da coordenada",
+   "dif": "difícil",
+   "cmd": "Em área rural, um recenseador mede 3 cm no mapa de escala 1:50.000 entre o posto e um estabelecimento que tem sede. Ao chegar, precisa capturar a coordenada geográfica da unidade. Qual é a distância no terreno e como a coordenada deve ser capturada?",
    "alts": [
-    "Ponto de referência, descrevendo um ponto fixo e estável, sem identificar pessoas no endereço.",
-    "Número e modificador, que são obrigatórios sempre, e o nome do morador como complemento.",
-    "Localidade e CEP, que dispensam o ponto de referência em qualquer caso.",
-    "Complemento, que substitui o número em todos os casos rurais, com o nome da família.",
-    "Ponto de referência, que pode conter o nome do morador para facilitar a identificação."
+    "150 metros, e a coordenada é capturada manualmente na entrada da sede, com o DMC posicionado no local correto.",
+    "1.500 metros, e a coordenada é capturada pelo GPS do DMC, dispensando o mapa de papel e o posicionamento do equipamento.",
+    "1.500 metros, e a coordenada é capturada no posto censitário, antes de o recenseador sair para o campo.",
+    "1.500 metros, e a coordenada é capturada manualmente na entrada da sede, com o DMC posicionado no local correto.",
+    "15.000 metros, e a coordenada é capturada no centro do terreno, para representar toda a área do estabelecimento."
    ],
-   "ans": "A",
+   "ans": "D",
    "ex": {
-    "A": "Correta: sem número e complemento, o ponto de referência é obrigatório. Ele deve ser fixo e estável, e não identifica pessoas (p. 46 e 47).",
-    "B": "Número pode existir ou não. E o nome do morador não é complemento, pois identificar pessoas fere o sigilo (p. 46 e 47).",
-    "C": "Localidade e CEP não substituem o ponto de referência nesse caso, que é obrigatório quando falta número ou complemento (p. 44, 45 e 47).",
-    "D": "Complemento só diferencia unidades com a mesma posição no logradouro. Sem número, ele não substitui o ponto de referência (p. 46).",
-    "E": "Não é permitido identificar pessoas nos componentes do endereço, e nome de morador não é ponto de referência (p. 47)."
+    "A": "Erro de unidade: 3 cm x 50.000 = 150.000 cm, que são 1.500 m, e não 150 m (p. 25).",
+    "B": "A distância está certa, mas nas áreas rurais a captura é manual, com o DMC posicionado no local correto, e não só pelo GPS (p. 49).",
+    "C": "A distância está certa, mas o posto não é local de captura da coordenada do estabelecimento; a captura é feita em campo (p. 19 e 49).",
+    "D": "Correta: 150.000 cm são 1.500 m (p. 25), e nas áreas rurais a captura é manual, na entrada da sede, com o DMC no local correto (p. 49).",
+    "E": "Usar a escala 1:500.000 em vez de 1:50.000 daria 15 km; e a coordenada também não fica no centro, mas na entrada da sede (p. 24 e 49)."
    },
    "traps": {
-    "B": "oposto",
-    "C": "exagero",
-    "D": "conteudo",
-    "E": "conteudo"
-   },
-   "src": "apostila p. 44, 45, 46 e 47"
-  },
-  {
-   "tag": "Coordenadas e sede",
-   "cmd": "Em área rural, um recenseador chega a um estabelecimento que tem sede. Como deve ser feita a captura da coordenada geográfica?",
-   "alts": [
-    "Manualmente, com o DMC posicionado no local correto, na entrada da edificação que representa a sede.",
-    "Somente pelo GPS, deixando de usar o mapa de papel.",
-    "No centro do terreno, para representar a área total do estabelecimento.",
-    "Pelo mapa de papel, sem usar o DMC, pois a coordenada é só para o posto.",
-    "Na sede do posto censitário, antes de sair para o campo."
-   ],
-   "ans": "A",
-   "ex": {
-    "A": "Correta: nas áreas rurais a captura é manual, no ponto de acesso à sede, com o DMC no local correto (p. 48 e 49).",
-    "B": "Confiar exclusivamente no GPS é erro, e o mapa de papel não deve ser deixado de lado (p. 50).",
-    "C": "A coordenada deve representar o ponto de acesso à unidade, e não o centro do terreno (p. 49).",
-    "D": "A captura é feita com o DMC, que tem GPS integrado. O mapa de papel complementa, mas não substitui (p. 48 e 49).",
-    "E": "A coordenada é do estabelecimento e é capturada em campo, e não no posto (p. 49)."
-   },
-   "traps": {
-    "B": "exagero",
+    "A": "unidade",
+    "B": "conteudo",
     "C": "conteudo",
-    "D": "conteudo",
-    "E": "conteudo"
+    "E": "formula"
    },
-   "src": "apostila p. 48, 49 e 50"
+   "src": "apostila p. 24, 25 e 49"
+  },
+  {
+   "tag": "Endereço rural sem número",
+   "dif": "difícil",
+   "cmd": "Uma casa rural não tem número nem complemento que a localizem no logradouro, mas o endereço já tem CEP e localidade cadastrados. Considere as afirmativas: I. O ponto de referência é obrigatório, porque falta número ou complemento que localize a unidade. II. O nome do morador pode ser registrado como ponto de referência, para facilitar a identificação. III. O ponto de referência deve ser registrado mesmo quando há número e complemento adequados. Está correto o que se afirma em:",
+   "alts": [
+    "Apenas I",
+    "Apenas II",
+    "I e II",
+    "II e III",
+    "I, II e III"
+   ],
+   "ans": "A",
+   "ordem": true,
+   "ex": {
+    "A": "Correta: a I é verdadeira, pois o ponto de referência é obrigatório sem número ou complemento; a II e a III são falsas (p. 46 e 47).",
+    "B": "Deixa de fora a I, que é verdadeira, e aceita a II, que fere o sigilo estatístico ao identificar pessoas no endereço (p. 47).",
+    "C": "Inclui a II, que é falsa: não se pode identificar pessoas nos componentes do endereço, pois isso fere o sigilo (p. 47).",
+    "D": "Deixa de fora a I, que é verdadeira, e inclui a II e a III, falsas: a II fere o sigilo e a III é uso redundante (p. 47).",
+    "E": "Inclui a II e a III, que são falsas; a combinação completa não está correta (p. 47)."
+   },
+   "traps": {
+    "B": "conteudo",
+    "C": "conteudo",
+    "D": "detalhe",
+    "E": "exagero"
+   },
+   "src": "apostila p. 44 a 47"
   },
   {
    "tag": "Quintal e questionário",
-   "cmd": "De fora da cerca, um recenseador vê uma horta e algumas galinhas no quintal de uma casa. Ao chegar ao portão, encontra uma pessoa. Qual é o procedimento correto?",
+   "dif": "difícil",
+   "cmd": "De fora da cerca, um recenseador vê uma horta, algumas galinhas e árvores frutíferas no quintal de uma casa. Considere as afirmativas: I. Pela aparência da cerca ou do muro, o recenseador pode decidir com segurança se a propriedade é recenseável. II. A classificação como unidade recenseável ou não é feita pelo questionário de abordagem inicial. III. A produção do quintal é investigada quando sua finalidade é a venda ou a subsistência da família. Está correto o que se afirma em:",
    "alts": [
-    "Perguntar à pessoa se existe alguma atividade agropecuária, florestal ou aquícola, deixando a classificação para o questionário de abordagem inicial.",
-    "Classificar a propriedade como não recenseável, pois horta e galinhas de quintal são sempre para consumo da casa.",
-    "Recensear a propriedade, pois todo animal caracteriza atividade agropecuária.",
-    "Registrar a horta no DMC sem falar com ninguém, para agilizar o trabalho de campo.",
-    "Desistir da propriedade, pois o quintal não é visitado na coleta."
+    "Apenas I",
+    "Apenas II",
+    "I e II",
+    "II e III",
+    "I, II e III"
    ],
-   "ans": "A",
+   "ans": "D",
+   "ordem": true,
    "ex": {
-    "A": "Correta: não é possível identificar só pela cerca, e a classificação é feita pelo questionário de abordagem inicial (p. 53).",
-    "B": "A classificação não é decisão direta do recenseador. Horta e galinhas podem ser só lazer, mas só o questionário define (p. 52 e 53).",
-    "C": "Criação de animal nem sempre é atividade agropecuária. Pássaros, cães e gatos não são (p. 54).",
-    "D": "O recenseador precisa perguntar. Registrar sem perguntar vai contra o procedimento da apostila (p. 53).",
-    "E": "O quintal é verificado com o morador, e não descartado sem consulta (p. 52 e 53)."
+    "A": "Considera verdadeira a I, que é falsa: não se identifica a atividade só olhando pela cerca. A II e a III também são verdadeiras (p. 53).",
+    "B": "Deixa de fora a III, que também é verdadeira, pois a finalidade de venda ou de subsistência define a investigação (p. 53 e 55).",
+    "C": "Inclui a I, que é falsa, pois a decisão não é do recenseador, e sim do questionário de abordagem inicial (p. 53).",
+    "D": "Correta: a II é verdadeira, pois a classificação vem do questionário de abordagem inicial; a III também, pois a finalidade de venda ou subsistência define a investigação (p. 53 e 55).",
+    "E": "Inclui a I, que é falsa, pois não é possível decidir só pela aparência da propriedade (p. 53)."
    },
    "traps": {
-    "B": "conteudo",
-    "C": "exagero",
-    "D": "oposto",
+    "A": "conteudo",
+    "B": "detalhe",
+    "C": "conteudo",
     "E": "conteudo"
    },
-   "src": "apostila p. 52, 53 e 54"
+   "src": "apostila p. 52, 53 e 55"
   },
   {
    "tag": "Área de Interesse Operacional",
-   "cmd": "Um setor censitário está total ou parcialmente dentro de uma Área de Interesse Operacional (AIO) de um povo tradicional. Segundo a apostila, o que acontece?",
+   "dif": "difícil",
+   "cmd": "Um setor censitário está total ou parcialmente dentro de uma Área de Interesse Operacional (AIO) de um povo tradicional. Antes da coleta, o recenseador quer saber como essa AIO aparece no mapa e no questionário, e como se negocia o acesso ao setor. Segundo a apostila, o que acontece nesse caso?",
    "alts": [
-    "A área é carregada no mapa digital do setor, perguntas específicas aparecem no DMC, e o acesso é negociado com as lideranças.",
-    "A AIO é ignorada, pois apenas setores censitários são recenseados.",
-    "A AIO tem sempre o mesmo tamanho do setor, o que facilita o acesso do recenseador.",
-    "O recenseador negocia sozinho o acesso no dia da coleta, sem consultar lideranças.",
-    "O recenseador confirma o pertencimento étnico de cada morador antes de registrar a resposta."
+    "A AIO é ignorada na coleta, pois só os setores censitários são recenseados e o mapa do setor não a mostra.",
+    "A AIO tem o mesmo tamanho do setor censitário, por isso o acesso do recenseador dispensa qualquer negociação.",
+    "O recenseador negocia sozinho o acesso no dia da coleta, sem consultar lideranças, para ganhar tempo no trajeto.",
+    "O recenseador confirma o pertencimento étnico de cada morador antes de registrar a resposta, junto com a liderança.",
+    "A área é carregada no mapa digital do setor, perguntas específicas aparecem no DMC, e o acesso é negociado previamente com as lideranças."
    ],
-   "ans": "A",
+   "ans": "E",
    "ex": {
-    "A": "Correta: a AIO é carregada no mapa do setor digital, com perguntas próprias no DMC, e o acesso é negociado previamente (p. 41 e 42).",
-    "B": "A AIO não é ignorada: ela é carregada no mapa e traz perguntas específicas no DMC (p. 41).",
-    "C": "As AIOs não seguem a setorização do IBGE. Podem ser menores ou maiores que um setor, e até cobrir um município (p. 41).",
-    "D": "A negociação é prévia e feita com lideranças comunitárias, associações e órgãos parceiros (p. 42).",
-    "E": "O pertencimento étnico é autodeclaratório: registra-se a declaração, sem questionamentos ou correções (p. 40)."
+    "A": "A AIO não é ignorada: ela é carregada no mapa e traz perguntas específicas no DMC (p. 41).",
+    "B": "As AIOs não seguem a setorização do IBGE: podem ser menores ou maiores que um setor, e a negociação de acesso continua valendo (p. 41 e 42).",
+    "C": "A negociação é prévia e feita com lideranças comunitárias, associações e órgãos parceiros, e não no dia da coleta (p. 41 e 42).",
+    "D": "O pertencimento é autodeclaratório: registra-se a declaração do informante, sem confirmação ou correção pelo recenseador (p. 40).",
+    "E": "Correta: a AIO é carregada no mapa do setor digital, com perguntas próprias no DMC, e o acesso é negociado previamente com lideranças e órgãos parceiros (p. 41 e 42)."
    },
    "traps": {
+    "A": "oposto",
     "B": "conteudo",
     "C": "oposto",
-    "D": "oposto",
-    "E": "oposto"
+    "D": "oposto"
    },
    "src": "apostila p. 40, 41 e 42"
   },
   {
    "tag": "Produtor sem área",
-   "cmd": "Um produtor que explorava terras tomadas em arrendamento já não estava mais na área na data de referência. O recenseador consegue localizá-lo. O que deve fazer?",
+   "dif": "difícil",
+   "cmd": "Um produtor explorava terras arrendadas no período de referência, mas a partir da data de referência já não estava mais nelas. O recenseador consegue localizá-lo. Considere as afirmativas: I. Ele deve ser coletado, com as informações da produção daquela área. II. Deve-se assinalar, no quadro próprio do questionário, o item que identifica o produtor sem área. III. Ele só deve ser recenseado se tiver produção durante a coleta de 2027. Está correto o que se afirma em:",
    "alts": [
-    "Apresentar-se, explicar o censo, coletar as informações da produção e assinalar, no quadro próprio do questionário, o item de produtor sem área.",
-    "Não coletar nada, pois o produtor não estava na área na data de referência.",
-    "Coletar, mas sem assinalar o item de produtor sem área, pois o questionário é igual para todos.",
-    "Recensear somente se ele tiver produção durante a coleta de 2027.",
-    "Recensear o estabelecimento arrendado como se o produtor ainda estivesse nele."
+    "Apenas I",
+    "Apenas II",
+    "I e II",
+    "II e III",
+    "I, II e III"
    ],
-   "ans": "A",
+   "ans": "C",
+   "ordem": true,
    "ex": {
-    "A": "Correta: esse é o caso de produtor sem área, que deve ser coletado e assinalado no quadro próprio (p. 57 e 58).",
-    "B": "Não coletar é o contrário do que a apostila manda: o questionário é aplicado ao produtor sem área (p. 57 e 58).",
-    "C": "O item de produtor sem área serve justamente para identificar esse caso (p. 58).",
-    "D": "Vale a situação na data de referência e a produção no período de referência, e não a coleta de 2027 (p. 9 e 51).",
-    "E": "A apostila não manda recensear como se o produtor ainda estivesse no estabelecimento. O caso é de produtor sem área (p. 57 e 58)."
+    "A": "Deixa de fora a II, que também é verdadeira: o item próprio do questionário identifica esse produtor sem área (p. 58).",
+    "B": "Deixa de fora a I, que é verdadeira: o produtor sem área é coletado, e não há regra que o exclua (p. 57 e 58).",
+    "C": "Correta: I e II descrevem a regra do produtor sem área (p. 57 e 58); a III é falsa, pois vale a situação na data de referência e a produção no período de referência, e não a coleta de 2027 (p. 51).",
+    "D": "Deixa de fora a I, que é verdadeira, e inclui a III, que é falsa, pois a coleta de 2027 não define a inclusão (p. 51 e 58).",
+    "E": "Inclui a III, que é falsa: a produção na coleta de 2027 não é o critério; o que importa é a situação na data de referência (p. 51)."
    },
    "traps": {
-    "B": "oposto",
-    "C": "oposto",
-    "D": "conteudo",
+    "A": "detalhe",
+    "B": "conteudo",
+    "D": "detalhe",
     "E": "conteudo"
    },
    "src": "apostila p. 51, 57 e 58"
   },
   {
    "tag": "Subsistência e lazer",
-   "cmd": "Uma família produz alimentos para consumo próprio e, eventualmente, vende o excedente ou troca parte com vizinhos. Segundo a apostila, como essa produção deve ser considerada?",
+   "dif": "média",
+   "cmd": "Uma família produz hortaliças, milho e frutas para comer, e às vezes vende parte da colheita ou troca alimentos com vizinhos. Segundo a apostila, como essa produção deve ser considerada pelo recenseador?",
    "alts": [
-    "Como produção de subsistência, que também é investigada, pois a finalidade pode ser venda ou subsistência.",
-    "Como lazer, pois consumo próprio não é atividade recenseável.",
-    "Como produção não recenseável, porque a venda eventual descaracteriza a subsistência.",
-    "Como produção recenseável apenas se houver venda regular, todo mês, para comércio.",
-    "Como atividade que o Censo Agro não investiga por ser produção de família."
+    "Como lazer, pois o consumo próprio da família não é atividade recenseável, mesmo quando há alguma venda.",
+    "Como produção de subsistência, que é investigada, pois parte dela pode ser vendida ou trocada para atender às necessidades da família.",
+    "Como produção não recenseável, porque a venda eventual descaracteriza a produção de subsistência da família.",
+    "Como produção recenseável só se houver venda regular, todo mês, com destino ao comércio da região.",
+    "Como atividade que o Censo Agropecuário não investiga, por ser produção de uma família e não de um estabelecimento."
    ],
-   "ans": "A",
+   "ans": "B",
    "ex": {
-    "A": "Correta: a finalidade pode ser venda ou subsistência, e a produção de subsistência também é investigada (p. 53 e 55).",
-    "B": "Lazer é o caso em que a produção serve só ao deleite do morador. Aqui há produção para necessidades vitais (p. 52 e 53).",
-    "C": "A venda eventual não descaracteriza a subsistência. A apostila diz que parte da produção pode ser comercializada (p. 53).",
-    "D": "A apostila não exige venda mensal ou regular. Basta a finalidade de venda ou de subsistência (p. 53 e 55).",
-    "E": "Ser produção de família não tira a investigação. A subsistência é justamente a produção da família (p. 53)."
+    "A": "Lazer é a produção só para deleite do morador. Aqui há produção para as necessidades vitais da família (p. 52 e 53).",
+    "B": "Correta: a finalidade pode ser venda ou subsistência, e a produção de subsistência também é investigada, mesmo quando parte dela é vendida ou trocada (p. 53 e 55).",
+    "C": "A venda eventual não descaracteriza a subsistência: a apostila admite que parte da produção seja comercializada (p. 53).",
+    "D": "A apostila não exige venda regular nem mensal. Basta a finalidade de venda ou de subsistência (p. 53 e 55).",
+    "E": "Produção de família também é investigada: a subsistência é justamente a produção da família (p. 53 e 55)."
    },
    "traps": {
-    "B": "conteudo",
+    "A": "conteudo",
     "C": "oposto",
-    "D": "exagero",
+    "D": "formula",
     "E": "conteudo"
    },
    "src": "apostila p. 52, 53 e 55"
   },
   {
    "tag": "Estabelecimento novo e perda climática",
-   "cmd": "Um estabelecimento existia na data de referência e, no período de referência, teve perda de produção por razões climáticas. Outro estabelecimento é novo e tem pés em idade não produtiva. Segundo a apostila, o que ocorre com os dois?",
+   "dif": "difícil",
+   "cmd": "Um estabelecimento existia na data de referência e, no período de referência, teve perda de produção por razões climáticas. Outro estabelecimento é novo, tem pés em idade não produtiva e não produziu no período. Segundo a apostila, o que o recenseador deve fazer com os dois casos?",
    "alts": [
-    "Ambos devem ser recenseados; no caso de ausência de produção, o motivo é registrado no campo Observações do DMC.",
-    "Nenhum deve ser recenseado, porque não tiveram produção no período de referência.",
-    "Somente o novo deve ser recenseado, pois o outro teve produção antes.",
-    "Ambos são excluídos, mas o motivo é informado ao supervisor, sem registro no DMC.",
-    "Somente o que teve perda deve ser recenseado, e o novo fica para outra coleta."
+    "Não recensear nenhum, porque nenhum dos dois teve produção registrada no período de referência.",
+    "Recensear só o novo, pois o outro teve produção antes da perda climática e já foi coletado.",
+    "Excluir os dois, mas informar o motivo ao supervisor, sem nenhum registro no DMC.",
+    "Recensear os dois, registrando no campo Observações do DMC o motivo da ausência de produção de cada um.",
+    "Recensear só o que teve perda, e deixar o estabelecimento novo para uma próxima coleta do censo."
    ],
-   "ans": "A",
+   "ans": "D",
    "ex": {
-    "A": "Correta: ambos entram, pois estabelecimento novo com pés novos e estabelecimento com perda climática devem ser recenseados (p. 65), e o motivo da ausência de produção vai ao DMC (p. 66).",
-    "B": "Ter ou não produção no período não é o critério. Existir na data de referência basta (p. 65).",
-    "C": "Esse não é o critério da apostila. O estabelecimento com perda climática também é recenseado (p. 65).",
-    "D": "Não há exclusão. E o motivo é registrado no campo Observações do DMC, e não só informado ao supervisor (p. 66).",
-    "E": "A apostila não trata de outra coleta para esses casos. Ambos entram nesta coleta (p. 65 e 66)."
+    "A": "Ter ou não produção no período não é o critério. Basta existir na data de referência (p. 65).",
+    "B": "Esse não é o critério: o estabelecimento com perda climática também deve ser recenseado, pois existia na data de referência (p. 65).",
+    "C": "Não há exclusão, e o motivo é registrado no DMC, no campo Observações, e não só informado ao supervisor (p. 66).",
+    "D": "Correta: estabelecimento existente na data de referência entra mesmo sem produção, e o motivo da ausência vai ao campo Observações do DMC (p. 65 e 66).",
+    "E": "A apostila não manda deixar para outra coleta. Os dois entram nesta coleta, por existirem na data de referência (p. 65 e 66)."
    },
    "traps": {
-    "B": "oposto",
-    "C": "conteudo",
-    "D": "oposto",
+    "A": "oposto",
+    "B": "conteudo",
+    "C": "oposto",
     "E": "conteudo"
    },
    "src": "apostila p. 51, 65 e 66"
   },
   {
    "tag": "Setor e perímetro",
-   "cmd": "Um recenseador percebe que o limite do setor, descrito no descritivo, não bate com o que vê em campo, por causa de uma construção nova. O que deve fazer?",
+   "dif": "difícil",
+   "cmd": "Um recenseador percebe que o limite do setor, descrito no descritivo, não bate com o que vê em campo, por causa de uma construção nova. Sobre o que ele deve fazer, considere as afirmativas: I. Pode seguir o mapa de satélite, sem consultar a supervisão, quando o descritivo não bater com o campo. II. Deve comunicar imediatamente à supervisão a inconsistência, sem alterar o perímetro do setor. III. Pode redesenhar o limite no próprio DMC para refletir a construção nova, depois de avisar a supervisão. Está correto o que se afirma em:",
    "alts": [
-    "Comunicar imediatamente à supervisão, sem alterar o perímetro do setor.",
-    "Redesenhar o limite no próprio DMC para refletir a construção nova.",
-    "Ignorar a diferença e seguir o mapa de satélite, sem consultar a supervisão.",
-    "Esperar a próxima coleta para comunicar, para não atrasar o cronograma.",
-    "Parar o trabalho de todo o setor até que a supervisão refaça o mapa."
+    "Apenas I",
+    "Apenas II",
+    "I e II",
+    "II e III",
+    "I, II e III"
    ],
-   "ans": "A",
+   "ans": "B",
+   "ordem": true,
    "ex": {
-    "A": "Correta: inconsistências devem ser comunicadas imediatamente à supervisão, e o perímetro não é alterado (p. 18 e 30).",
-    "B": "O recenseador não pode alterar o perímetro em hipótese alguma (p. 30).",
-    "C": "O mapa de satélite não substitui a consulta. Em caso de dificuldade, a supervisão é acionada (p. 18 e 30).",
-    "D": "A comunicação é imediata, e não para a próxima coleta (p. 30).",
-    "E": "A apostila não prevê parada geral do setor por causa disso. A dúvida vai à supervisão (p. 18 e 30)."
+    "A": "Considera verdadeira a I, que é falsa: o mapa de satélite não substitui a consulta, e em caso de dúvida a supervisão deve ser acionada (p. 28 e 30).",
+    "B": "Correta: a II é verdadeira, pois a inconsistência deve ser comunicada de imediato à supervisão, sem alteração do perímetro (p. 30); a I e a III são falsas.",
+    "C": "Inclui a I, que é falsa, pois o mapa de satélite não substitui a consulta à supervisão (p. 28 e 30).",
+    "D": "Inclui a III, que é falsa: o recenseador não pode alterar o perímetro em hipótese alguma, nem redesenhá-lo no DMC (p. 30).",
+    "E": "Inclui a I e a III, que são falsas; a combinação completa não está correta (p. 28 e 30)."
    },
    "traps": {
-    "B": "conteudo",
-    "C": "oposto",
-    "D": "conteudo",
+    "A": "oposto",
+    "C": "conteudo",
+    "D": "detalhe",
     "E": "exagero"
    },
-   "src": "apostila p. 18 e 30"
+   "src": "apostila p. 28 e 30"
   },
   {
    "tag": "Indústria e sigilo",
-   "cmd": "Um recenseador encontra uma indústria cuja atividade principal é a própria indústria, com uma parte agropecuária. Que dado ele investiga e qual é o seu dever quanto às informações?",
+   "dif": "média",
+   "cmd": "Um recenseador encontra um estabelecimento pertencente a uma indústria, cuja atividade principal é a própria indústria, mas que tem também uma parte dedicada à produção agropecuária. Que dados ele deve investigar e qual é o seu dever em relação às informações coletadas?",
    "alts": [
-    "Somente a parte agropecuária, florestal e aquícola; e ele deve zelar pela confidencialidade das informações coletadas.",
-    "Toda a produção industrial, com vendas e salários, já que a indústria é o foco da coleta.",
-    "Somente a parte industrial, para compor o censo agropecuário, sem regra de sigilo.",
-    "Apenas a folha de salários, que fica sob guarda do recenseador.",
-    "Tudo o que houver na indústria, sem qualquer limite, pois o censo cobre todas as unidades."
+    "A produção industrial inteira, com vendas e salários, e o dever de guardar esses dados em sigilo próprio.",
+    "A parte industrial, para compor o censo agropecuário, e nenhuma regra de sigilo sobre as informações.",
+    "A parte agropecuária, florestal e aquícola, e o dever de zelar pela confidencialidade das informações coletadas.",
+    "A folha de salários, que fica sob guarda do recenseador, e nenhum dever de sigilo sobre os dados.",
+    "Tudo o que houver na indústria, sem limite algum, e o dever de comunicar os dados a outras pesquisas."
    ],
-   "ans": "A",
+   "ans": "C",
    "ex": {
-    "A": "Correta: a investigação fica na parte diretamente ligada à atividade agropecuária, florestal e aquícola (p. 59), e o recenseador zela pela confidencialidade (p. 18).",
-    "B": "Produção industrial, vendas e salários são coletados por outras pesquisas do IBGE (p. 59).",
-    "C": "A parte industrial é justamente a que não é investigada. A confidencialidade é dever do recenseador (p. 18 e 59).",
-    "D": "Salários são dados de outras pesquisas. A apostila não traz essa regra de guarda (p. 18 e 59).",
-    "E": "O censo não investiga tudo o que há na indústria. Só a parte agropecuária, florestal e aquícola (p. 59)."
+    "A": "Produção industrial, vendas e salários são coletados por outras pesquisas do IBGE, e não por este censo (p. 59).",
+    "B": "A parte industrial é justamente a que não é investigada, e a confidencialidade é dever do recenseador (p. 18 e 59).",
+    "C": "Correta: a investigação fica na parte diretamente ligada à atividade agropecuária, florestal e aquícola (p. 59), e o recenseador zela pela confidencialidade (p. 18).",
+    "D": "Salários são dados de outras pesquisas do IBGE, e não são coletados por este censo (p. 59).",
+    "E": "O censo não investiga tudo o que há na indústria, mas só a parte agropecuária, florestal e aquícola (p. 59)."
    },
    "traps": {
-    "B": "conteudo",
-    "C": "oposto",
+    "A": "conteudo",
+    "B": "oposto",
     "D": "conteudo",
     "E": "exagero"
    },
@@ -416,21 +432,22 @@
   },
   {
    "tag": "Exploração comunitária e dúvidas",
-   "cmd": "Em uma área de exploração comunitária, famílias trabalham juntas e dividem a produção. O recenseador tem dúvida sobre quantos questionários preencher. A quem deve recorrer e quantos questionários são preenchidos?",
+   "dif": "difícil",
+   "cmd": "Em uma área de exploração comunitária, famílias trabalham juntas numa mesma área e dividem a produção entre si. O recenseador tem dúvida sobre quantos questionários preencher nesse caso. A quem deve recorrer e quantos questionários são preenchidos?",
    "alts": [
-    "Ao ACS, a quem se reporta sempre que tiver dúvida; um só questionário.",
-    "Ao posto censitário, por escrito; um questionário para cada família.",
-    "Ao inventariante; nenhum questionário, por se tratar de área de uso coletivo.",
-    "Ao supervisor de outro estado; um questionário para cada hectare.",
-    "Ao próprio produtor, que decide quantos questionários preencher."
+    "Ao ACS, a quem se reporta quando tem dúvida; um só questionário, porque a produção é coletiva e dividida.",
+    "Ao posto censitário, por escrito; um questionário para cada família, porque cada família trabalha por conta própria.",
+    "Ao inventariante; nenhum questionário, por se tratar de área de uso coletivo e não de estabelecimento.",
+    "Ao supervisor de outro estado; um questionário para cada hectare, conforme o tamanho da área explorada.",
+    "Ao próprio produtor, que decide quantos questionários preencher conforme a forma de posse da terra."
    ],
    "ans": "A",
    "ex": {
-    "A": "Correta: o recenseador reporta as dúvidas ao ACS (p. 18), e na produção coletiva preenche-se um questionário (p. 66).",
-    "B": "Na produção coletiva é um só. Um por família é o caso da produção individual (p. 66).",
-    "C": "A área de uso coletivo também é recenseada, e não há 'nenhum' questionário (p. 66).",
-    "D": "O número de questionários não depende da área, e sim da forma de produção (p. 66).",
-    "E": "A decisão não é do produtor. O número de questionários vem da forma de produção, e a dúvida vai ao ACS (p. 18 e 66)."
+    "A": "Correta: as dúvidas são reportadas ao ACS (p. 18), e na produção coletiva, em que as famílias dividem a produção, preenche-se um questionário (p. 66).",
+    "B": "Na produção coletiva é um só. Um por família é o caso da produção individual, em que cada família decide o que produzir (p. 66).",
+    "C": "A área de uso coletivo também é recenseada; o questionário não é dispensado por isso (p. 66).",
+    "D": "O número de questionários não depende do tamanho da área, e sim da forma de produção, coletiva ou individual (p. 66).",
+    "E": "A decisão não é do produtor: o número de questionários vem da forma de produção, e a dúvida vai ao ACS (p. 18 e 66)."
    },
    "traps": {
     "B": "conteudo",
@@ -442,24 +459,25 @@
   },
   {
    "tag": "Posto e setor",
-   "cmd": "Um recenseador precisa saber qual é o seu local de trabalho temporário e qual área lhe cabe percorrer. Qual é a resposta correta?",
+   "dif": "média",
+   "cmd": "Um recenseador novo precisa saber onde fica o local onde ele é lotado durante a coleta e qual área ele deve percorrer. Ele ouve colegas falando em posto e em setor e quer entender a diferença entre os dois termos. Qual das afirmações está correta, segundo a apostila?",
    "alts": [
+    "O setor é o local de lotação, e o posto é a área que o recenseador percorre a pé durante a coleta diária.",
     "O posto censitário é o local de lotação e apoio; o setor censitário é a área de trabalho que o recenseador percorre.",
-    "O setor é o local de lotação, e o posto é a área que o recenseador percorre.",
-    "O posto e o setor são a mesma coisa: ambos designam a área de coleta.",
-    "O posto é o mapa municipal, e o setor é a lista de endereços do DMC.",
-    "O posto é a sede do estabelecimento, e o setor é a área de produção."
+    "O posto e o setor são a mesma coisa, pois ambos designam a área de coleta sob responsabilidade de um recenseador.",
+    "O posto é o mapa municipal que fica fixado, e o setor é a lista de endereços que o recenseador consulta no DMC.",
+    "O posto é a sede do estabelecimento agropecuário, e o setor é a área de produção que o recenseador visita."
    ],
-   "ans": "A",
+   "ans": "B",
    "ex": {
-    "A": "Correta: o posto é o local de lotação e apoio do recenseador (p. 18 e 19); o setor é a área de trabalho (p. 20).",
-    "B": "Os conceitos foram invertidos: o posto é o local de trabalho temporário, e o setor é a área coletada (p. 19 e 20).",
-    "C": "Setor e posto são coisas diferentes: um é área, o outro é local de apoio (p. 19 e 20).",
-    "D": "O Mapa Municipal Estatístico mostra os setores do município, e a lista de endereços fica no DMC (p. 20 e 21).",
-    "E": "Sede é do estabelecimento. O posto é local temporário criado pelo IBGE para a operação (p. 19 e 61)."
+    "A": "Os conceitos estão invertidos: o posto é o local de lotação temporário, e o setor é a área que o recenseador percorre (p. 19 e 20).",
+    "B": "Correta: o posto é o local temporário de lotação e apoio do recenseador (p. 18 e 19); o setor censitário é a área de trabalho que ele percorre (p. 20).",
+    "C": "Setor e posto são coisas diferentes: um é a área de coleta e o outro é o local de apoio da equipe (p. 19 e 20).",
+    "D": "O posto não é um mapa: o MME fica fixado nele, mas o posto é o local de trabalho criado pelo IBGE; a lista de endereços fica no DMC (p. 19 a 21).",
+    "E": "Sede é do estabelecimento. O posto é local temporário criado pelo IBGE para a operação, e não propriedade do produtor (p. 19 e 61)."
    },
    "traps": {
-    "B": "oposto",
+    "A": "oposto",
     "C": "conteudo",
     "D": "conteudo",
     "E": "conteudo"
@@ -468,55 +486,58 @@
   },
   {
    "tag": "Setores a serem excluídos",
-   "cmd": "No descritivo do seu setor, o item Setores a serem excluídos indica um setor urbano dentro da área rural. O que o recenseador faz nele?",
+   "dif": "média",
+   "cmd": "No descritivo do seu setor, o item Setores a serem excluídos indica um setor urbano localizado dentro da área rural do seu setor de trabalho. Ao percorrer a área, o recenseador chega a esse setor excluído. O que ele deve fazer nele?",
    "alts": [
-    "Não realiza a coleta nele, pois outro recenseador é o responsável por esse setor.",
-    "Realiza a coleta normalmente, porque está dentro do perímetro do seu setor.",
-    "Altera o perímetro do seu setor para incluí-lo no próprio trabalho.",
-    "Faz a coleta só se o ACS autorizar por escrito.",
-    "Recenseia apenas os domicílios desse setor, com outro questionário."
+    "Realiza a coleta normalmente, porque o setor fica dentro do perímetro do seu setor de trabalho.",
+    "Altera o perímetro do seu setor para incluí-lo no próprio trabalho, de modo a cobrir toda a área.",
+    "Faz a coleta só se o ACS autorizar por escrito, em formulário próprio para setores urbanos.",
+    "Recenseia os domicílios desse setor com outro questionário, sem registrar nada no DMC, pois é área vizinha.",
+    "Não realiza a coleta nele, pois outro recenseador é o responsável por esse setor, mesmo estando dentro do perímetro."
    ],
-   "ans": "A",
+   "ans": "E",
    "ex": {
-    "A": "Correta: setores a excluir ficam fora do trabalho, pois outro recenseador é o responsável (p. 30).",
-    "B": "Está contido no perímetro, mas é excluído do seu trabalho. Por isso não é coletado por você (p. 30).",
-    "C": "O perímetro não pode ser alterado em hipótese alguma (p. 30).",
-    "D": "Não há autorização do ACS prevista para isso. A regra é não coletar nesse setor (p. 30).",
-    "E": "O setor excluído não é recenseado pelo seu trabalho, e a apostila não prevê outro questionário para ele (p. 30)."
+    "A": "Está contido no perímetro, mas é excluído do seu trabalho. Por isso não é coletado por você (p. 30).",
+    "B": "O perímetro não pode ser alterado em hipótese alguma, nem para incluir ou excluir setores (p. 30).",
+    "C": "Não há autorização do ACS prevista para isso. A regra é não coletar nesse setor (p. 30).",
+    "D": "A apostila não prevê outro questionário nem coleta própria para esse setor excluído (p. 30).",
+    "E": "Correta: setores a excluir não são coletados pelo seu trabalho, pois outro recenseador é o responsável por eles (p. 30)."
    },
    "traps": {
-    "B": "oposto",
-    "C": "oposto",
-    "D": "conteudo",
-    "E": "conteudo"
+    "A": "oposto",
+    "B": "conteudo",
+    "C": "conteudo",
+    "D": "conteudo"
    },
    "src": "apostila p. 28 e 30"
   },
   {
    "tag": "Ponto inicial e acesso fluvial",
-   "cmd": "O ponto inicial indicado no descritivo do setor não é de fácil acesso. Além disso, o descritivo registra acesso fluvial. Qual é a conduta correta?",
+   "dif": "difícil",
+   "cmd": "O ponto inicial indicado no descritivo do setor não é de fácil acesso, e o descritivo registra que o setor tem acesso fluvial, por rio. Sobre a conduta do recenseador, considere as afirmativas: I. Pode adotar outro ponto inicial de fácil acesso, desde que comunique o supervisor. II. Deve planejar com a supervisão o acesso fluvial antes de iniciar o trabalho de campo. III. Pode alterar o perímetro do setor para começar onde o acesso for mais fácil. Está correto o que se afirma em:",
    "alts": [
-    "Adotar outro ponto de fácil acesso, comunicar o supervisor e planejar o acesso fluvial com a supervisão.",
-    "Iniciar pelo ponto que quiser, sem comunicar ninguém, pois o descritivo é apenas informativo.",
-    "Alterar o perímetro para começar onde o acesso for mais fácil.",
-    "Interromper o setor inteiro até a supervisão refazer o descritivo.",
-    "Usar só o mapa de satélite, sem consultar a legenda nem o descritivo."
+    "Apenas I",
+    "Apenas II",
+    "I e II",
+    "II e III",
+    "I, II e III"
    ],
-   "ans": "A",
+   "ans": "C",
+   "ordem": true,
    "ex": {
-    "A": "Correta: o ponto inicial pode ser outro, desde que o supervisor seja comunicado (p. 28), e o acesso fluvial exige planejamento logístico prévio (p. 31).",
-    "B": "O descritivo define o percurso, e mudanças devem ser comunicadas ao supervisor (p. 28).",
-    "C": "O perímetro não pode ser alterado. A mudança é só no ponto inicial, com aviso (p. 28 e 30).",
-    "D": "Não há parada geral prevista. A mudança de ponto inicial é comunicada, e o trabalho segue (p. 28).",
-    "E": "Nunca se interpreta um símbolo sem consultar a legenda, e o mapa e o descritivo confirmam os limites (p. 23 e 29)."
+    "A": "Deixa de fora a II, que também é verdadeira: o acesso fluvial exige planejamento logístico prévio junto à supervisão (p. 31).",
+    "B": "Deixa de fora a I, que é verdadeira: o ponto inicial pode ser outro, desde que o supervisor seja comunicado (p. 28).",
+    "C": "Correta: I e II são verdadeiras (p. 28 e 31); a III é falsa, porque o recenseador não pode alterar o perímetro do setor em hipótese alguma (p. 30).",
+    "D": "Deixa de fora a I, que é verdadeira, e inclui a III, que é falsa: o perímetro não pode ser alterado (p. 30).",
+    "E": "Inclui a III, que contraria a regra do perímetro; por isso a combinação completa não está correta (p. 30)."
    },
    "traps": {
+    "A": "detalhe",
     "B": "conteudo",
-    "C": "oposto",
-    "D": "exagero",
-    "E": "conteudo"
+    "D": "detalhe",
+    "E": "exagero"
    },
-   "src": "apostila p. 23, 28, 29, 30 e 31"
+   "src": "apostila p. 28, 30 e 31"
   }
  ]
 }

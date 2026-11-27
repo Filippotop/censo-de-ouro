@@ -1,0 +1,53 @@
+**Revisão de MT1, MT2 e MT3, em ordem de gravidade**
+
+Recalculei todos os gabaritos e todos os distratores. Todos os gabaritos estão certos e não há questão com duas alternativas corretas. O que sobra são explicações falsas ou forçadas e um enunciado que dá acerto por raciocínio errado.
+
+1. **MT3 q10 (AJUSTE, explicação diz algo falso)** — A explicação da alternativa C diz que o fator 1.000 é "o das unidades de massa". Está errado: massa também varia de 10 em 10 (kg, hg, dag, g). → Trocar a explicação C por: "Usa o fator 1.000, que é o das unidades de volume (m³, dm³, cm³), e não o de comprimento. Entre unidades vizinhas de comprimento o fator é 10, e 1 decâmetro vale 10 metros."
+
+2. **MT3 q7 (AJUSTE, conta da explicação não fecha)** — A explicação A diz "subtrai 1.500 de 2,4". Essa conta dá −1.497,6, e não 0,9. → Trocar a explicação A por: "0,9 L converte o tanque para m³ (1.500 L = 1,5 m³) e faz 2,4 − 1,5 = 0,9. Mas esse 0,9 está em m³ e foi marcado como litros: 0,9 m³ = 900 L."
+
+3. **MT3.extra q11 (AJUSTE, conta da explicação não fecha)** — Se só o −4 for esquecido, a soma fica 4x + 8 = 96, e não 4x = 96. → Trocar a explicação D por: "44 ignora as constantes −4 e +8 na soma: 4x = 96, x = 24, e o 2º dia daria 2 × 24 − 4 = 44."
+
+4. **MT1.extra q1 (AJUSTE, acerto por raciocínio errado)** — Com 3/8 na primeira semana e 2/5 do resto na segunda, o que falta é sempre 5/8 × 3/5 = 3/8 do total. Ou seja, é igual ao recenseado na primeira semana (180). Quem calcula só "3/8 de 480" acerta sem resolver. → Trocar "2/5 do que restava" por "1/5 do que restava":
+   - alternativas: 96 / 180 / 240 / 300 / 384, com ans = C (240);
+   - A: 1/5 de 480, aplicado ao total;
+   - B: o que foi recenseado na primeira semana;
+   - C: "Correto: 3/8 de 480 = 180, e restam 300. 1/5 de 300 = 60; faltam 300 − 60 = 240.";
+   - D: esquece a segunda semana;
+   - E: 480 − 96.
+
+5. **MT2 q13 (AJUSTE, explicação errada)** — Tratar 90 como entrevistas de cada recenseador daria 90 × 5 × 4 = 1.800, e não 450. → Trocar a explicação C por: "450 é 90 × 5: trata as 90 entrevistas do grupo como se fossem de cada recenseador e ainda esquece os 4 dias."
+
+6. **MT1 q7 (AJUSTE, explicação imprecisa)** — A conta 20 − 6 − 8 + 2 respeita a prioridade das operações; só os parênteses foram ignorados. → Trocar a explicação B por: "8 ignora os parênteses: 20 − 2 × 3 − 8 + 6 ÷ 3 = 20 − 6 − 8 + 2 = 8."
+
+7. **MT1.extra q5 (AJUSTE, distrator sem sentido)** — A explicação "soma 60 e 45" descreve uma conta que ninguém faz. → Trocar a explicação E por: "105 é o total já recenseado (90 + 15), e não o que falta."
+
+8. **MT1.extra q9 (AJUSTE, mesmo problema)** — A explicação "fração que não aparece no problema" não diz de onde vem o 540. → Trocar a explicação E por: "540 é o total já recenseado (240 + 300), e não o que falta."
+
+9. **MT3.extra q2 (AJUSTE, letra não definida)** — O enunciado usa y, mas as explicações usam z sem dizer o que é. → Na explicação D, começar por: "Seja z = y − 10 o estoque depois da venda: 2z − 8 = 60…". Manter z no resto das explicações.
+
+10. **MT2.extra q1 (AJUSTE, explicação incompleta)** — Dividir 180.000 cm por 10 dá 18.000 m, mas essa conta ignora os 2/3. → Trocar a explicação E por: "18 000 m divide 180 000 cm por 10 em vez de 100 e ainda esquece de tomar 2/3."
+
+11. **MT3 q2 (AJUSTE, fonte errada)** — O `src` aponta "Matemática V (sistema métrico decimal e tempo)", mas a questão é uma equação. → Trocar por "Anexo III do edital, Matemática IV (equações do 1º grau)".
+
+12. **MT3 q14 (AJUSTE, distratores sem origem plausível)** — Os distratores C e E saem de dados que não estão no enunciado ("430 litros", "vazão de 10").
+    - C → trocar por 48: "48 divide os 240 L pela vazão do cano, 5 L/min, e ignora a bomba."
+    - E → trocar por 21: "21 parte de zero e não do volume inicial: 420 ÷ 20."
+    - Os novos valores ficam na mesma ordem crescente e, com `ordem: true`, o gabarito D (12) continua na mesma posição.
+
+13. **MT3, vf 9 (AJUSTE, explicação imprecisa)** — O litro mede volume em geral, não só de líquidos. → Trocar a explicação por: "O litro mede volume (capacidade); 1 litro equivale a 1 dm³."
+
+14. **MT2.extra q4 (AJUSTE, distratores fracos)** — As explicações A, C e D partem de 60 e 120 domicílios, números que ninguém tiraria do enunciado. → Sugestão de distratores com origem real:
+    - 25%: só os 120 domicílios da segunda semana sobre 480, com 180 lidos como 120;
+    - 37,5%: só a primeira semana;
+    - 62,5%: 3/8 + 1/4, com a segunda semana como fração errada;
+    - 87,5%: 3/8 + 180/360.
+
+**ESTAÇÕES COM ERRO:** nenhuma com gabarito ou fato do enunciado errado. As explicações falsas que um aluno pode decorar estão em MT3 q10, MT3 q7 e MT3.extra q11.
+
+**Sem problemas:** html, resumo, cartões e vf de MT1 e MT2 (incluindo os extras); html, resumo e cartões de MT3; cartões e vf de MT3.extra. As demais questões das seis listas estão corretas.
+
+**NÃO CONFERI:**
+- Os arquivos `.dificil.`, porque estavam fora do escopo.
+- O valor exato da arroba (≈14,7 kg) numa fonte oficial. Mantive 15 kg porque é a convenção usual em prova.
+- O comportamento do construtor ao reordenar as alternativas das questões sem `ordem` (MT1 q10 e q11, MT2 q7, MT3 q3, q10, q11 e q13). Conferi só a alternativa indicada em `ans`.

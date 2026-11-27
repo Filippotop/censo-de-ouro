@@ -123,31 +123,33 @@
   {
    "s": "O litro é uma unidade de volume.",
    "v": true,
-   "why": "Litro mede volume de líquidos; 1 litro equivale a 1 dm³."
+   "why": "O litro mede volume (capacidade); 1 litro equivale a 1 dm³."
   }
  ],
  "qs": [
   {
    "tag": "equação do 1º grau",
-   "cmd": "Em uma propriedade, o número de sacas colhidas em um talhão é x. Sabe-se que 4x - 6 = 18. Qual é o valor de x?",
+   "dif": "difícil",
+   "cmd": "Um depósito de cooperativa guarda sacas de milho em 3 lotes de mesmo tamanho, com x sacas em cada lote, além de 15 sacas avulsas. Uma entrega retirou 9 sacas do depósito, e restaram 75 sacas. Quantas sacas tem cada lote?",
    "alts": [
-    "3",
-    "6",
-    "9",
-    "12",
-    "24"
+    "17",
+    "20",
+    "23",
+    "28",
+    "33"
    ],
-   "ans": "B",
+   "ans": "C",
+   "ordem": true,
    "ex": {
-    "A": "O 3 vem de dividir 18 por 6, usando o número subtraído no lugar do coeficiente. A conta não resolve a equação.",
-    "B": "Correto: 4x - 6 = 18, então 4x = 24 e x = 24 ÷ 4 = 6. Confere: 4 × 6 - 6 = 18.",
-    "C": "O 9 vem de dividir 18 por 2, sem resolver a equação. Não há relação com o termo 4x.",
-    "D": "12 faz 18 − 6, passando o −6 sem trocar o sinal (4x = 12), e ainda esquece de dividir por 4.",
-    "E": "O 24 é o valor de 4x depois de somar 6. Falta dividir por 4 para achar x."
+    "A": "17 vem de somar as 9 sacas da entrega ao total: 3x + 15 + 9 = 75, logo 3x = 51. A entrega saiu do depósito, então precisa ser subtraída.",
+    "B": "20 esquece a entrega de 9 sacas: 3x + 15 = 75, logo 3x = 60 e x = 20. A retirada precisa entrar na conta.",
+    "C": "Correta: 3x + 15 − 9 = 75, então 3x = 69 e x = 23. Confere: 3 × 23 + 15 − 9 = 75.",
+    "D": "28 esquece as 15 sacas avulsas: 3x − 9 = 75, logo 3x = 84 e x = 28.",
+    "E": "33 troca o sinal das 15 sacas avulsas: 3x − 15 − 9 = 75, logo 3x = 99 e x = 33."
    },
    "traps": {
     "A": "formula",
-    "C": "formula",
+    "B": "formula",
     "D": "formula",
     "E": "formula"
    },
@@ -155,47 +157,50 @@
   },
   {
    "tag": "problema com equação",
-   "cmd": "Um recenseador percorreu, em um dia, 12 km a mais do que no dia anterior. Juntos, os dois dias somaram 52 km. Quantos quilômetros ele percorreu no dia anterior?",
+   "dif": "difícil",
+   "cmd": "Em uma semana de coleta, um recenseador percorreu 9 km a mais no segundo dia de trabalho do que no primeiro, por causa de um setor mais distante. Somando apenas os dois dias, ele andou 63 km. Quantos quilômetros percorreu no primeiro dia?",
    "alts": [
-    "12",
-    "26",
-    "32",
-    "40",
-    "20"
+    "27",
+    "31,5",
+    "36",
+    "45",
+    "54"
    ],
-   "ans": "E",
+   "ans": "A",
+   "ordem": true,
    "ex": {
-    "A": "O 12 é a diferença entre os dois dias, não a distância do dia anterior.",
-    "B": "O 26 é metade do total. Ele ignora que os dois dias são diferentes.",
-    "C": "O 32 é a distância do dia seguinte, e não do dia anterior, que a pergunta pede.",
-    "D": "O 40 vem de subtrair 12 do total e parar aí, sem dividir por 2.",
-    "E": "Correto: x + (x + 12) = 52, então 2x = 40 e x = 20. Confere: 20 + 32 = 52."
+    "A": "Correta: x + (x + 9) = 63, logo 2x = 54 e x = 27 km. No segundo dia foram 36 km. Confere: 27 + 36 = 63.",
+    "B": "31,5 divide 63 por 2 e ignora que o segundo dia foi 9 km mais longo que o primeiro.",
+    "C": "36 vem de trocar o sinal dos 9 km: 2x − 9 = 63, logo x = 36. É também o valor do segundo dia, que a pergunta não pede.",
+    "D": "45 subtrai os 9 km duas vezes do total (63 − 18) e para aí, sem dividir por 2.",
+    "E": "54 subtrai só os 9 km do total (63 − 9) e para aí, sem montar a relação entre os dois dias."
    },
    "traps": {
-    "A": "conteudo",
     "B": "formula",
-    "C": "detalhe",
-    "D": "formula"
+    "C": "formula",
+    "D": "formula",
+    "E": "formula"
    },
-   "src": "Anexo III do edital, Matemática V (sistema métrico decimal e tempo)"
+   "src": "Anexo III do edital, Matemática IV (equações do 1º grau)"
   },
   {
    "tag": "conceito de equação",
-   "cmd": "Qual das equações abaixo NÃO é uma equação do 1º grau?",
+   "dif": "média",
+   "cmd": "Ao calcular a produção de um galpão, um recenseador anotou cinco equações em seu caderno. Para organizar os cálculos, ele precisa separar as equações do 1º grau das demais. Qual delas NÃO é uma equação do 1º grau?",
    "alts": [
-    "2x + 7 = 15",
-    "x - 3 = 10",
-    "x² - 4 = 0",
-    "5y = 20",
-    "3 (x + 1) = 9"
+    "3 (x − 2) = x + 4",
+    "x/4 + 2 = 9",
+    "x (x − 3) = 0",
+    "5y − 2 = 3y + 8",
+    "2 (x + 1) − x = 7"
    ],
    "ans": "C",
    "ex": {
-    "A": "2x + 7 = 15 tem x com expoente 1. É do 1º grau, por isso não é a resposta pedida.",
-    "B": "x - 3 = 10 tem x com expoente 1. É do 1º grau e não serve como resposta.",
-    "C": "Correta: x² tem expoente 2, então a equação é do 2º grau.",
-    "D": "5y = 20 tem a incógnita com expoente 1. É do 1º grau.",
-    "E": "3 (x + 1) = 9 fica 3x + 3 = 9 após distribuir. Tem expoente 1; é do 1º grau."
+    "A": "3 (x − 2) = x + 4 fica 3x − 6 = x + 4 depois de distribuir. A incógnita tem expoente 1, por isso é do 1º grau.",
+    "B": "x/4 + 2 = 9 tem x com expoente 1, dividido por 4. É do 1º grau.",
+    "C": "Correta: x (x − 3) = x² − 3x = 0 tem x com expoente 2. Por isso é do 2º grau, e é a resposta pedida.",
+    "D": "5y − 2 = 3y + 8 tem a incógnita y com expoente 1, mesmo com letra diferente. É do 1º grau.",
+    "E": "2 (x + 1) − x = 7 fica x + 2 = 7 depois de simplificar. O x² não aparece; é do 1º grau."
    },
    "traps": {
     "A": "conteudo",
@@ -207,129 +212,139 @@
   },
   {
    "tag": "conversão de comprimento",
-   "cmd": "Um trecho de estrada rural tem 4,5 km de extensão. Quantos metros ele tem?",
+   "dif": "difícil",
+   "cmd": "Pela manhã, um recenseador percorreu 2,35 km de estrada rural para visitar um setor. À tarde, percorreu mais 850 m até o último domicílio do dia. Quantos metros ele percorreu no total?",
    "alts": [
-    "450 m",
-    "4.500 m",
-    "45.000 m",
-    "4,5 m",
-    "5.400 m"
+    "852,35 m",
+    "2.435 m",
+    "2.850 m",
+    "3.200 m",
+    "3.350 m"
    ],
-   "ans": "B",
+   "ans": "D",
+   "ordem": true,
    "ex": {
-    "A": "450 m multiplica 4,5 por 100 em vez de por 1.000. Erro de unidade.",
-    "B": "Correto: 1 km = 1.000 m, então 4,5 × 1.000 = 4.500 m.",
-    "C": "45.000 m resulta de multiplicar por 10.000. O fator de conversão está errado.",
-    "D": "4,5 m é o valor sem converter a unidade. O número está em km, e não em m.",
-    "E": "5.400 m troca a ordem dos algarismos 4 e 5 do resultado correto."
+    "A": "852,35 m soma 2,35 km com 850 m como se fossem da mesma unidade, sem converter.",
+    "B": "2.435 m divide 850 por 10 antes de somar: 2.350 m + 85 m.",
+    "C": "2.850 m trata 2,35 km como 2 km, perdendo a parte decimal, e soma 850 m: 2.000 + 850.",
+    "D": "Correta: 2,35 km = 2.350 m; 2.350 + 850 = 3.200 m. Confere: 2,35 km + 0,85 km = 3,2 km, ou seja, 3.200 m.",
+    "E": "3.350 m arredonda 850 m para 1.000 m e soma 2.350 m."
    },
    "traps": {
     "A": "unidade",
-    "C": "unidade",
-    "D": "unidade",
+    "B": "formula",
+    "C": "detalhe",
     "E": "formula"
    },
    "src": "Anexo III do edital, Matemática V (sistema métrico decimal e tempo)"
   },
   {
    "tag": "conversão de superfície",
-   "cmd": "Quantos metros quadrados há em 1 hectare?",
+   "dif": "difícil",
+   "cmd": "Um proprietário tem dois talhões de pastagem. O primeiro tem 1,25 hectare, e o segundo, 3.750 m². Para o cadastro, precisa informar a área total dos dois talhões em metros quadrados. Qual é esse total?",
    "alts": [
-    "100 m²",
-    "1.000 m²",
-    "10.000 m²",
-    "100.000 m²",
-    "1.000.000 m²"
-   ],
-   "ans": "C",
-   "ex": {
-    "A": "100 m² é a área de um quadrado de 10 m de lado. Não é a de 1 hectare.",
-    "B": "1.000 m² é só um décimo do hectare: usa 1.000 no lugar de 10.000.",
-    "C": "Correta: 1 hectare = 10.000 m², um quadrado de 100 m por 100 m.",
-    "D": "100.000 m² são 10 hectares: um zero a mais no fator de conversão.",
-    "E": "1.000.000 m² corresponde a 1 km². Confundir as duas unidades é o erro."
-   },
-   "traps": {
-    "A": "unidade",
-    "B": "unidade",
-    "D": "unidade",
-    "E": "conteudo"
-   },
-   "src": "Anexo III do edital, Matemática V (sistema métrico decimal e tempo)"
-  },
-  {
-   "tag": "conversão de massa",
-   "cmd": "Um saco de sementes pesa 60 kg. Quantos gramas ele tem?",
-   "alts": [
-    "60 g",
-    "600 g",
-    "6.000 g",
-    "60.000 g",
-    "600.000 g"
+    "3.751,25 m²",
+    "5.000 m²",
+    "12.500 m²",
+    "16.250 m²",
+    "128.750 m²"
    ],
    "ans": "D",
+   "ordem": true,
    "ex": {
-    "A": "60 g é o número sem converter a unidade. Erro de unidade.",
-    "B": "600 g representa 0,6 kg. Multiplicou-se por 10 em vez de por 1.000.",
-    "C": "6.000 g equivalem a 6 kg. Erro de fator de conversão.",
-    "D": "Correto: 1 kg = 1.000 g, então 60 × 1.000 = 60.000 g.",
-    "E": "600.000 g equivalem a 600 kg. Multiplicou-se por 10.000 em vez de 1.000."
+    "A": "3.751,25 m² soma 1,25 hectare com 3.750 m² sem converter a unidade do primeiro talhão.",
+    "B": "5.000 m² converte 1,25 hectare como 1.250 m², com fator 1.000 em vez de 10.000, e soma 3.750.",
+    "C": "12.500 m² é só o primeiro talhão convertido, e esquece o segundo.",
+    "D": "Correta: 1 hectare = 10.000 m², então 1,25 ha = 12.500 m²; 12.500 + 3.750 = 16.250 m².",
+    "E": "128.750 m² converte 1,25 hectare como 125.000 m², com fator de 100.000, e soma 3.750."
    },
    "traps": {
     "A": "unidade",
     "B": "unidade",
-    "C": "unidade",
-    "E": "formula"
-   },
-   "src": "Anexo III do edital, Matemática V (sistema métrico decimal e tempo)"
-  },
-  {
-   "tag": "conversão de volume",
-   "cmd": "Um tanque de irrigação guarda 3.500 litros de água. Quantos metros cúbicos ele tem?",
-   "alts": [
-    "0,35 m³",
-    "3,5 m³",
-    "35 m³",
-    "350 m³",
-    "3.500 m³"
-   ],
-   "ans": "B",
-   "ex": {
-    "A": "0,35 m³ resulta de dividir por 10.000. O fator de conversão está errado.",
-    "B": "Correto: 1 m³ = 1.000 litros, então 3.500 ÷ 1.000 = 3,5 m³.",
-    "C": "35 m³ resulta de dividir por 100. A conta não corresponde à relação entre litros e m³.",
-    "D": "350 m³ resulta de dividir por 10. O resultado fica 100 vezes maior que o correto.",
-    "E": "3.500 m³ é o próprio número de litros, sem converter. Erro de unidade."
-   },
-   "traps": {
-    "A": "formula",
-    "C": "formula",
-    "D": "unidade",
+    "C": "detalhe",
     "E": "unidade"
    },
    "src": "Anexo III do edital, Matemática V (sistema métrico decimal e tempo)"
   },
   {
-   "tag": "grandeza por área",
-   "cmd": "Uma lavoura de 2 hectares produziu 120 sacas. Qual é a produção média, em sacas por hectare?",
+   "tag": "conversão de massa",
+   "dif": "difícil",
+   "cmd": "Uma cooperativa embala sementes em sacas de 3,2 kg cada. Um lote completo tem 15 sacas, todas cheias e do mesmo peso. Para registrar o lote em gramas no formulário, quantos gramas tem o lote?",
    "alts": [
-    "2",
-    "60",
-    "120",
-    "122",
-    "240"
+    "3.200 g",
+    "4.800 g",
+    "48.000 g",
+    "51.200 g",
+    "480.000 g"
    ],
-   "ans": "B",
+   "ans": "C",
+   "ordem": true,
    "ex": {
-    "A": "2 é a área em hectares; a produção por hectare é as sacas divididas pela área.",
-    "B": "Correto: 120 sacas ÷ 2 hectares = 60 sacas por hectare.",
-    "C": "120 é a produção total, e não a média por hectare. Falta dividir pela área.",
-    "D": "122 é a soma de 120 com 2. Somar grandezas diferentes não dá a média.",
-    "E": "240 é o resultado de multiplicar 120 por 2, quando a média exige dividir."
+    "A": "3.200 g é o peso de uma saca só. O lote tem 15 sacas, então falta multiplicar.",
+    "B": "4.800 g usa 100 em vez de 1.000 ao converter os 48 kg do lote.",
+    "C": "Correta: 15 × 3,2 kg = 48 kg, e 48 kg = 48.000 g, pois 1 kg = 1.000 g.",
+    "D": "51.200 g conta 16 sacas: uma saca a mais que as 15 do lote.",
+    "E": "480.000 g multiplica 48 kg por 10.000 em vez de por 1.000."
    },
    "traps": {
-    "A": "conteudo",
+    "A": "detalhe",
+    "B": "unidade",
+    "D": "formula",
+    "E": "unidade"
+   },
+   "src": "Anexo III do edital, Matemática V (sistema métrico decimal e tempo)"
+  },
+  {
+   "tag": "conversão de volume",
+   "dif": "média",
+   "cmd": "Uma caixa-d'água tem capacidade de 2,4 m³, e um tanque da mesma propriedade guarda 1.500 litros. Quantos litros a caixa comporta a mais que o tanque?",
+   "alts": [
+    "0,9 L",
+    "900 L",
+    "1.500 L",
+    "2.400 L",
+    "3.900 L"
+   ],
+   "ans": "B",
+   "ordem": true,
+   "ex": {
+    "A": "0,9 L converte o tanque para m³ (1.500 L = 1,5 m³) e faz 2,4 − 1,5 = 0,9. Mas esse 0,9 está em m³ e foi marcado como litros: 0,9 m³ = 900 L.",
+    "B": "Correta: 1 m³ = 1.000 L, então 2,4 m³ = 2.400 L; 2.400 − 1.500 = 900 L.",
+    "C": "1.500 L é o volume do tanque, e a pergunta pede a diferença entre os dois.",
+    "D": "2.400 L é o volume da caixa convertido, mas a pergunta pede a diferença, não o volume dela.",
+    "E": "3.900 L soma 2.400 com 1.500, quando a pergunta pede a diferença."
+   },
+   "traps": {
+    "A": "unidade",
     "C": "detalhe",
+    "D": "detalhe",
+    "E": "formula"
+   },
+   "src": "Anexo III do edital, Matemática V (sistema métrico decimal e tempo)"
+  },
+  {
+   "tag": "grandeza por área",
+   "dif": "difícil",
+   "cmd": "Em um município, a lavoura A ocupou 4 hectares e produziu 200 sacas. A lavoura B ocupou 6 hectares e produziu 270 sacas. Qual foi a produção média por hectare, somando as duas lavouras?",
+   "alts": [
+    "20 sacas/ha",
+    "47 sacas/ha",
+    "47,5 sacas/ha",
+    "95 sacas/ha",
+    "117,5 sacas/ha"
+   ],
+   "ans": "B",
+   "ordem": true,
+   "ex": {
+    "A": "20 divide só a produção da lavoura A (200) pela soma das áreas (10 ha), misturando as duas lavouras.",
+    "B": "Correta: (200 + 270) ÷ (4 + 6) = 470 ÷ 10 = 47 sacas por hectare.",
+    "C": "47,5 faz a média das duas médias, (50 + 45) ÷ 2, e ignora o tamanho de cada lavoura.",
+    "D": "95 soma as duas médias (50 + 45), em vez de dividir a produção total pela área total.",
+    "E": "117,5 divide o total de 470 sacas pela área da lavoura A, que tem 4 hectares."
+   },
+   "traps": {
+    "A": "formula",
+    "C": "formula",
     "D": "formula",
     "E": "formula"
    },
@@ -337,111 +352,118 @@
   },
   {
    "tag": "tempo",
-   "cmd": "Quantos minutos são 2 horas e 30 minutos?",
+   "dif": "difícil",
+   "cmd": "Uma equipe de recenseadores trabalhou 1 h 25 min pela manhã e 2 h 50 min à tarde, em um mesmo setor. Ao final do dia, o supervisor precisa registrar o tempo total em minutos. Quantos minutos a equipe trabalhou no dia?",
    "alts": [
-    "150",
-    "90",
-    "230",
-    "120",
-    "250"
+    "170 min",
+    "245 min",
+    "255 min",
+    "335 min",
+    "375 min"
    ],
-   "ans": "A",
+   "ans": "C",
+   "ordem": true,
    "ex": {
-    "A": "Correto: 2 horas = 2 × 60 = 120 minutos; 120 + 30 = 150 minutos.",
-    "B": "90 faz 60 + 30, contando só 1 hora em vez de 2.",
-    "C": "230 soma 200 com 30, como se 2 horas valessem 200 minutos. Erro de conversão.",
-    "D": "120 conta apenas as 2 horas e esquece os 30 minutos.",
-    "E": "250 trata 2,5 horas como se fosse 250 minutos. Confunde unidades de tempo."
+    "A": "170 min conta só a tarde (2 h 50 min) e esquece as 1 h 25 min da manhã.",
+    "B": "245 min escreve 4 h 5 min no lugar de 4 h 15 min: troca 15 min por 5 min na soma.",
+    "C": "Correta: 1 h 25 min = 85 min e 2 h 50 min = 170 min; 85 + 170 = 255 min. Outra conta: 4 h 15 min = 4 × 60 + 15 = 255.",
+    "D": "335 lê 2 h 50 min como 2,50 h, ou seja 250 min, e soma com 85 min.",
+    "E": "375 soma as horas como se cada uma valesse 100 min: 3 × 100 + 75 min."
    },
    "traps": {
+    "A": "detalhe",
     "B": "formula",
-    "C": "formula",
-    "D": "detalhe",
-    "E": "unidade"
+    "D": "unidade",
+    "E": "formula"
    },
    "src": "Anexo III do edital, Matemática V (sistema métrico decimal e tempo)"
   },
   {
    "tag": "sistema métrico",
-   "cmd": "Sobre o sistema métrico decimal, qual afirmação está correta?",
+   "dif": "média",
+   "cmd": "Um recenseador precisa preencher um formulário com distâncias em diferentes unidades de comprimento. Antes de converter os trechos, ele revisa a regra do sistema métrico decimal. Qual afirmação sobre as unidades de comprimento está correta?",
    "alts": [
-    "O quilômetro é um submúltiplo do metro.",
-    "Cada passo de conversão de comprimento multiplica o valor por 100.",
-    "Todas as unidades do sistema métrico servem apenas para medir comprimento.",
-    "Nas unidades de comprimento, cada unidade vale 10 vezes a unidade imediatamente menor.",
-    "A tonelada é um submúltiplo do quilograma."
+    "Nas unidades de comprimento, cada unidade vale 100 vezes a unidade imediatamente menor, de modo que 1 decâmetro equivale a 100 metros.",
+    "Nas unidades de comprimento, cada unidade vale 10 vezes a unidade imediatamente maior, de modo que 1 metro equivale a 10 quilômetros.",
+    "Nas unidades de comprimento, cada unidade vale 1.000 vezes a unidade imediatamente menor, de modo que 1 decâmetro equivale a 1.000 metros.",
+    "Nas unidades de comprimento, cada unidade vale 10 vezes a unidade imediatamente menor, de modo que 1 decâmetro equivale a 10 metros.",
+    "Nas unidades de comprimento, cada unidade vale 10 vezes a unidade imediatamente menor, de modo que 1 quilômetro equivale a 100 metros."
    ],
    "ans": "D",
    "ex": {
-    "A": "O quilômetro é um múltiplo do metro, e não um submúltiplo. A afirmação inverte a relação.",
-    "B": "A conversão de comprimento usa potências de 10, e não 100 a cada passo. O fator está errado.",
-    "C": "Há unidades de superfície, volume e massa no sistema. A palavra apenas torna a frase incorreta.",
-    "D": "Correto: km, hm, dam, m, dm, cm e mm variam de 10 em 10.",
-    "E": "A tonelada é um múltiplo do quilograma, pois vale 1.000 quilogramas."
+    "A": "Erra o fator: entre unidades vizinhas o valor é 10, e não 100. Um decâmetro tem 10 metros.",
+    "B": "Inverte a relação: 1 metro é menor que 1 quilômetro, e não 10 quilômetros.",
+    "C": "Usa o fator 1.000, que é o das unidades de volume (m³, dm³, cm³), e não o de comprimento. Entre unidades vizinhas de comprimento o fator é 10, e 1 decâmetro vale 10 metros.",
+    "D": "Correta: km, hm, dam, m, dm, cm e mm variam de 10 em 10. Por isso 1 dam equivale a 10 m.",
+    "E": "1 quilômetro equivale a 1.000 metros, e não a 100. A afirmação dá o fator errado para a unidade mais distante."
    },
    "traps": {
-    "A": "oposto",
-    "B": "formula",
-    "C": "exagero",
-    "E": "oposto"
+    "A": "formula",
+    "B": "oposto",
+    "C": "formula",
+    "E": "formula"
    },
    "src": "Anexo III do edital, Matemática V (sistema métrico decimal e tempo)"
   },
   {
    "tag": "leitura de tabela",
-   "cmd": "Uma tabela informa: Município A, 3 km de estrada rural; Município B, 2.500 m; Município C, 4,2 km. Qual município tem o maior trajeto?",
+   "dif": "difícil",
+   "cmd": "Uma tabela de coleta registra os trajetos percorridos por três municípios: A, 2 km e 350 m; B, 2.300 m; C, 2,45 km. Qual município teve o maior trajeto?",
    "alts": [
-    "Município A, com 3 km.",
-    "Município B, com 2.500 m.",
-    "Município C, com 4,2 km.",
-    "Município A e Município B, empatados.",
-    "Município B, porque 2.500 é o maior número da tabela."
+    "Município A, porque 2 km é maior que 2.300 m.",
+    "Município B, com 2.300 m, que é o maior número escrito na tabela.",
+    "Município C, com 2,45 km, que equivale a 2.450 m e supera os outros dois.",
+    "Município A, com 2,35 km, que é o maior, porque 2 km e 350 m equivalem a 2,35 km.",
+    "Município B, porque 2.300 m equivalem a 2,3 km, e 2,3 é maior que 2,45."
    ],
    "ans": "C",
    "ex": {
-    "A": "3 km equivalem a 3.000 m, menos que 4.200 m do Município C. O valor é menor, não o maior.",
-    "B": "2.500 m é menos que 4.200 m. Comparar números sem converter as unidades leva ao erro.",
-    "C": "Correto: convertendo para metros, A = 3.000 m, B = 2.500 m e C = 4.200 m. O maior é o do Município C.",
-    "D": "Os trajetos de A e B não são iguais: 3.000 m e 2.500 m.",
-    "E": "2.500 é menor que 4.200, e a comparação feita sem converter unidades é a fonte do erro."
+    "A": "Compara o número 2 com 2.300 sem converter as unidades. Com os 350 m, A soma 2.350 m, menor que os 2.450 m de C.",
+    "B": "2.300 é o maior número cru da tabela, mas só é comparável depois de convertido. C tem 2.450 m.",
+    "C": "Correta: convertendo, A = 2.350 m, B = 2.300 m e C = 2.450 m. O maior trajeto é o de C.",
+    "D": "A soma 2 km + 350 m = 2,35 km está certa, mas 2,35 km é menor que 2,45 km de C.",
+    "E": "2.300 m equivalem a 2,3 km. A comparação correta é entre 2,30 e 2,45, e 2,30 é menor."
    },
    "traps": {
     "A": "unidade",
     "B": "unidade",
-    "D": "conteudo",
+    "D": "detalhe",
     "E": "formula"
    },
    "src": "Anexo III do edital, Matemática V (sistema métrico decimal e tempo)"
   },
   {
    "tag": "problema de divisão",
-   "cmd": "Um produtor dividiu 90 sacas entre duas cooperativas. A segunda recebeu o dobro da primeira. Quantas sacas recebeu a primeira?",
+   "dif": "difícil",
+   "cmd": "Um produtor separou 84 sacas de café para entregar a duas cooperativas. A segunda recebeu o triplo da primeira, mais 4 sacas. Quantas sacas recebeu a primeira cooperativa?",
    "alts": [
-    "45",
-    "60",
-    "18",
-    "90",
-    "30"
+    "19",
+    "20",
+    "21",
+    "22",
+    "28"
    ],
-   "ans": "E",
+   "ans": "B",
+   "ordem": true,
    "ex": {
-    "A": "45 é a metade do total. Essa divisão ignora que as partes são desiguais.",
-    "B": "60 é a parte da segunda cooperativa, e não da primeira, que a pergunta pede.",
-    "C": "18 vem de dividir 90 por 5, sem montar a relação entre as duas partes.",
-    "D": "90 é o total de sacas, não a parte recebida pela primeira cooperativa.",
-    "E": "Correto: x + 2x = 90, então 3x = 90 e x = 30. Confere: 30 + 60 = 90."
+    "A": "19 vem de (84 − 4 − 4) ÷ 4: as 4 sacas extras são descontadas duas vezes.",
+    "B": "Correta: x + (3x + 4) = 84, logo 4x = 80 e x = 20. Confere: 20 + 64 = 84, e a segunda recebe 3 × 20 + 4 = 64.",
+    "C": "21 esquece as 4 sacas extras da segunda cooperativa: 4x = 84, e x = 21.",
+    "D": "22 troca o sinal das 4 sacas: x + 3x − 4 = 84, logo 4x = 88 e x = 22.",
+    "E": "28 divide o total por 3, o multiplicador da segunda cooperativa, e ignora a primeira."
    },
    "traps": {
     "A": "formula",
-    "B": "detalhe",
     "C": "formula",
-    "D": "conteudo"
+    "D": "formula",
+    "E": "formula"
    },
    "src": "Anexo III do edital, Matemática IV (equações do 1º grau)"
   },
   {
    "tag": "unidade de massa",
-   "cmd": "Qual das unidades abaixo NÃO é uma unidade de massa?",
+   "dif": "média",
+   "cmd": "Ao preencher o formulário de uma fazenda, o recenseador anota quantidades em várias unidades: toneladas de milho, gramas de sementes, arrobas de boi e litros de óleo diesel. Qual das unidades abaixo NÃO serve para medir massa?",
    "alts": [
     "quilograma",
     "tonelada",
@@ -451,11 +473,11 @@
    ],
    "ans": "D",
    "ex": {
-    "A": "O quilograma é a unidade básica de massa do sistema métrico. Por isso não é a resposta.",
-    "B": "A tonelada mede massa, equivalente a 1.000 kg. Não é a resposta pedida.",
-    "C": "O grama é submúltiplo do quilograma e mede massa. Não é a resposta.",
-    "D": "Correta: o litro mede volume (capacidade), e não massa.",
-    "E": "A arroba é unidade de massa usada na pecuária, equivalente a 15 kg. Não é a resposta."
+    "A": "quilograma é a unidade básica de massa do sistema métrico, por isso não é a resposta.",
+    "B": "tonelada mede massa, equivalente a 1.000 kg. Não é a resposta pedida.",
+    "C": "grama é submúltiplo do quilograma e mede massa. Não é a resposta.",
+    "D": "Correta: o litro mede volume, a capacidade, e não massa. O óleo diesel do formulário é medido em litros.",
+    "E": "arroba é unidade de massa usada na pecuária, equivalente a 15 kg. Não é a resposta."
    },
    "traps": {
     "A": "conteudo",
@@ -467,27 +489,29 @@
   },
   {
    "tag": "equação em situação de campo",
-   "cmd": "Um tanque com 200 litros de água recebe 15 litros por minuto. Após quantos minutos ele terá 350 litros?",
+   "dif": "difícil",
+   "cmd": "Um tanque com 180 litros de água recebe 25 litros por minuto de uma bomba. Ao mesmo tempo, um cano retira 5 litros por minuto. Após quantos minutos o tanque terá 420 litros?",
    "alts": [
-    "5",
-    "10",
-    "15",
-    "150",
-    "350"
+    "8",
+    "9,6",
+    "12",
+    "21",
+    "48"
    ],
-   "ans": "B",
+   "ans": "C",
+   "ordem": true,
    "ex": {
-    "A": "5 resulta de dividir a diferença por 30, trocando a taxa de 15 litros por minuto. A conta está errada.",
-    "B": "Correto: 200 + 15m = 350, então 15m = 150 e m = 10 minutos.",
-    "C": "15 é a taxa de litros por minuto, e não o tempo. Confunde grandeza com resposta.",
-    "D": "150 é o acréscimo de litros. Falta dividir por 15 para achar o tempo.",
-    "E": "350 é o volume final, e não o tempo que o tanque leva para chegar lá."
+    "A": "8 soma as duas vazões (25 + 5 = 30) em vez de subtrair a saída: 240 ÷ 30 = 8.",
+    "B": "9,6 ignora o cano: divide 240 litros pela vazão da bomba, 25 L por minuto, sem descontar a saída.",
+    "C": "Correta: a variação líquida é 25 − 5 = 20 litros por minuto. Então 180 + 20m = 420, 20m = 240 e m = 12 minutos. Confere: 180 + 20 × 12 = 420.",
+    "D": "21 parte de zero e não do volume inicial: 420 ÷ 20.",
+    "E": "48 divide os 240 L pela vazão do cano, 5 L/min, e ignora a bomba."
    },
    "traps": {
     "A": "formula",
-    "C": "conteudo",
-    "D": "formula",
-    "E": "detalhe"
+    "B": "detalhe",
+    "D": "detalhe",
+    "E": "formula"
    },
    "src": "Anexo III do edital, Matemática V (sistema métrico decimal e tempo)"
   }

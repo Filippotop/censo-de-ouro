@@ -2,77 +2,83 @@
  "qs": [
   {
    "tag": "equação com parênteses",
-   "cmd": "Resolva a equação 3 (x − 2) = 2x + 1. Qual é o valor de x?",
+   "dif": "média",
+   "cmd": "Quatro caminhões saíram de um depósito, cada um levando x − 3 lotes de sacas. Conferindo a nota de saída, o total das cargas é igual a 3x + 2 lotes. Qual é o valor de x?",
    "alts": [
-    "3",
+    "−10",
     "5",
-    "7",
-    "−5",
-    "0"
+    "10",
+    "13",
+    "14"
    ],
-   "ans": "C",
+   "ans": "E",
+   "ordem": true,
    "ex": {
-    "A": "O 3 vem de deixar o −2 sem multiplicar pelo 3 (3x − 2 = 2x + 1). Essa distribuição incompleta não é a equação do enunciado.",
-    "B": "O 5 vem de trocar o sinal do 1 ao passar para o lado esquerdo: 3x − 6 = 2x − 1, que dá x = 5. Erro de sinal.",
-    "C": "Correta: 3x − 6 = 2x + 1, logo x = 7. Confere: 3 × (7 − 2) = 15 e 2 × 7 + 1 = 15.",
-    "D": "O −5 vem de transformar o −2 em +6 na distribuição: 3x + 6 = 2x + 1, logo x = −5.",
-    "E": "O 0 não é solução: substituindo, 3 × (0 − 2) = −6, que não é igual a 1. Zerar a incógnita não resolve a equação."
+    "A": "−10 vem de passar o −12 para o outro lado sem trocar o sinal: x = 2 − 12 = −10.",
+    "B": "5 vem de não distribuir o 4: 4x − 3 = 3x + 2, logo x = 5.",
+    "C": "10 troca o sinal do 2 ao passar para o lado esquerdo: 4x − 12 = 3x − 2, logo x = 10.",
+    "D": "13 vem de um erro de soma: 2 + 11 em vez de 2 + 12, na passagem do −12 para o outro lado.",
+    "E": "Correta: 4 (x − 3) = 4x − 12 = 3x + 2, então x = 14. Confere: 4 × 11 = 44 e 3 × 14 + 2 = 44."
    },
    "traps": {
     "A": "formula",
     "B": "formula",
-    "D": "formula",
-    "E": "conteudo"
+    "C": "formula",
+    "D": "formula"
    },
    "src": "Anexo III do edital, Matemática IV e V"
   },
   {
    "tag": "problema com equação",
-   "cmd": "Em um galpão há certa quantidade de sacas. Se o dobro dessa quantidade mais 15 sacas dá 85, quantas sacas há no galpão?",
+   "dif": "difícil",
+   "cmd": "Um depósito tinha y sacas de feijão. Depois de vender 10 sacas, o estoque restante foi contado de novo: o dobro desse estoque, menos 8 sacas, deu 60 sacas. Quantas sacas havia no depósito antes da venda?",
    "alts": [
-    "70",
-    "50",
-    "35",
-    "170",
-    "15"
+    "34",
+    "36",
+    "40",
+    "44",
+    "48"
    ],
-   "ans": "C",
+   "ans": "D",
+   "ordem": true,
    "ex": {
-    "A": "70 é 2 × 35, ou seja, o valor de 2y antes da divisão final. Esqueceu de dividir por 2.",
-    "B": "50 vem de trocar o sinal do 15: 2y − 15 = 85, então 2y = 100 e y = 50. Erro de sinal.",
-    "C": "Correta: 2y + 15 = 85, então 2y = 70 e y = 35. Confere: 2 × 35 + 15 = 85.",
-    "D": "170 é o dobro de 85. A conta dobrou o total, em vez de resolver a equação.",
-    "E": "15 é o valor somado ao dobro da quantidade. Não é a quantidade de sacas, que aparece dobrada."
+    "A": "34 é o estoque restante, e não o total de antes da venda. Esquece de somar as 10 sacas vendidas.",
+    "B": "36 troca o sinal do 8: 2z + 8 = 60, logo z = 26 e y = 26 + 10 = 36.",
+    "C": "40 esquece o −8: 2z = 60, z = 30 e y = 30 + 10 = 40.",
+    "D": "Correta: 2z − 8 = 60, então 2z = 68 e z = 34 sacas restantes. Antes da venda havia 34 + 10 = 44 sacas. Confere: 2 × 34 − 8 = 60.",
+    "E": "48 aplica o dobro ao total: 2 (z − 8) = 60, z = 38 e y = 38 + 10 = 48."
    },
    "traps": {
-    "A": "formula",
+    "A": "detalhe",
     "B": "formula",
-    "D": "formula",
-    "E": "detalhe"
+    "C": "formula",
+    "E": "formula"
    },
    "src": "Anexo III do edital, Matemática IV e V"
   },
   {
    "tag": "conversão de tempo",
-   "cmd": "Um recenseador trabalhou 7 horas e 20 minutos em um dia. Quantos minutos ele trabalhou?",
+   "dif": "média",
+   "cmd": "Um recenseador começou o trabalho às 8 h 40 min e terminou às 11 h 15 min, sem intervalo. Quantos minutos durou o expediente?",
    "alts": [
-    "420",
-    "720",
-    "440",
-    "140",
-    "7,33"
+    "135",
+    "155",
+    "165",
+    "195",
+    "235"
    ],
-   "ans": "C",
+   "ans": "B",
+   "ordem": true,
    "ex": {
-    "A": "420 conta só as 7 horas (7 × 60) e esquece os 20 minutos.",
-    "B": "720 trata a hora como se tivesse 100 minutos: 7 × 100 + 20 = 720.",
-    "C": "Correta: 7 × 60 = 420 minutos, mais 20 = 440 minutos.",
-    "D": "140 é 7 × 20: multiplica as horas pelos minutos, o que não converte nada.",
-    "E": "7,33 é o tempo em horas com decimal (7 h 20 min ≈ 7,33 h). A pergunta pede minutos, então a unidade está errada."
+    "A": "135 lê o minuto final, 15, como se fosse a duração: 2 h 15 min.",
+    "B": "Correta: 11 h 15 min = 10 h 75 min; 10 h 75 min − 8 h 40 min = 2 h 35 min = 155 min.",
+    "C": "165 é 3 h − 15 min: ignora os 40 min do início e subtrai só 15 min.",
+    "D": "195 é 3 h 15 min: subtrai só as horas (11 − 8) e ignora os minutos do início.",
+    "E": "235 lê 2 h 35 min como 2,35 h e converte esse decimal como 235 minutos."
    },
    "traps": {
-    "A": "detalhe",
-    "B": "conteudo",
+    "A": "formula",
+    "C": "formula",
     "D": "formula",
     "E": "unidade"
    },
@@ -80,103 +86,111 @@
   },
   {
    "tag": "conversão de área",
-   "cmd": "Um sítio tem 2 km² de área. Quantos hectares ele tem?",
+   "dif": "difícil",
+   "cmd": "Ao preencher o cadastro de uma propriedade rural, o recenseador precisa informar a área total de dois sítios em hectares. Um sítio tem 1,5 km² e o outro tem 45 hectares. Qual é a área total dos dois, em hectares?",
    "alts": [
-    "20 ha",
-    "200 ha",
-    "2.000 ha",
-    "20.000 ha",
-    "2.000.000 ha"
+    "60 ha",
+    "150 ha",
+    "195 ha",
+    "1.500 ha",
+    "1.545 ha"
    ],
-   "ans": "B",
+   "ans": "C",
+   "ordem": true,
    "ex": {
-    "A": "20 ha usa 1 km² = 10 ha, uma unidade errada. Cada km² tem 100 hectares.",
-    "B": "Correta: 1 km² = 100 ha, então 2 km² = 200 ha.",
-    "C": "2.000 ha usa 1 km² = 1.000 ha. A conversão correta é 100 ha por km².",
-    "D": "20.000 ha usa 1 km² = 10.000 ha, confundindo com 1 ha = 10.000 m².",
-    "E": "2.000.000 é o número de metros quadrados em 2 km² (2 × 1.000.000 m²), e não de hectares."
+    "A": "60 ha usa 1 km² = 10 ha, um fator errado: 1 km² tem 100 hectares.",
+    "B": "150 ha é só o sítio de 1,5 km² convertido, e esquece o segundo sítio de 45 hectares.",
+    "C": "Correta: 1 km² = 100 ha, então 1,5 km² = 150 ha; 150 + 45 = 195 ha.",
+    "D": "1.500 ha usa 1 km² = 1.000 ha e esquece o segundo sítio.",
+    "E": "1.545 ha usa 1 km² = 1.000 ha e soma 45 ha ao resultado."
    },
    "traps": {
     "A": "unidade",
-    "C": "unidade",
+    "B": "detalhe",
     "D": "unidade",
-    "E": "detalhe"
+    "E": "unidade"
    },
    "src": "Anexo III do edital, Matemática IV e V"
   },
   {
    "tag": "conversão com arroba",
-   "cmd": "Um produtor vendeu 8 arrobas de boi. Sabendo que 1 arroba equivale a 15 kg, quantos quilogramas foram vendidos?",
+   "dif": "média",
+   "cmd": "Um produtor entregou um lote de bois ao frigorífico. O peso do lote foi informado em 14 arrobas e 35 kg. Sabendo que 1 arroba equivale a 15 kg, quantos quilogramas pesa o lote?",
    "alts": [
-    "80 kg",
-    "120 kg",
-    "15 kg",
-    "135 kg",
-    "1.200 kg"
+    "49 kg",
+    "175 kg",
+    "210 kg",
+    "245 kg",
+    "280 kg"
    ],
-   "ans": "B",
+   "ans": "D",
+   "ordem": true,
    "ex": {
-    "A": "80 kg usa 10 kg por arroba. A arroba vale 15 kg, e 10 kg é um valor errado.",
-    "B": "Correta: 8 × 15 = 120 kg.",
-    "C": "15 kg é o peso de uma arroba só. A pergunta pede o peso de 8 arrobas.",
-    "D": "135 kg soma uma arroba a mais: 9 × 15 = 135. São 8 arrobas, e não 9.",
-    "E": "1.200 kg usa 150 kg por arroba, um erro de ordem de grandeza na conversão."
+    "A": "49 kg soma 14 arrobas com 35 kg, sem converter a arroba em quilogramas.",
+    "B": "175 kg usa 10 kg por arroba em vez de 15 kg: 14 × 10 = 140, mais 35.",
+    "C": "210 kg converte as 14 arrobas, mas esquece os 35 kg que completam o peso.",
+    "D": "Correta: 14 × 15 = 210 kg; 210 + 35 = 245 kg.",
+    "E": "280 kg usa 20 kg por arroba (14 × 20) e não soma os 35 kg."
    },
    "traps": {
     "A": "unidade",
+    "B": "unidade",
     "C": "detalhe",
-    "D": "formula",
     "E": "unidade"
    },
    "src": "Anexo III do edital, Matemática IV e V"
   },
   {
    "tag": "conversão de volume",
-   "cmd": "Um frasco de desinfetante tem 250 mL. Quantos litros têm 4 frascos cheios?",
+   "dif": "média",
+   "cmd": "Uma equipe de campo recebeu 6 frascos de desinfetante de 250 mL cada e mais um galão de 0,75 litro. Quantos litros de desinfetante a equipe recebeu ao todo?",
    "alts": [
-    "0,25 L",
-    "1 L",
-    "10 L",
-    "1.000 L",
-    "4 L"
+    "1,5 L",
+    "1,575 L",
+    "2,25 L",
+    "2,5 L",
+    "1.500,75 L"
    ],
-   "ans": "B",
+   "ans": "C",
+   "ordem": true,
    "ex": {
-    "A": "0,25 L é o volume de um frasco só. São 4 frascos, e não 1.",
-    "B": "Correta: 4 × 250 = 1.000 mL, e 1.000 mL = 1 L.",
-    "C": "10 L divide 1.000 por 100, em vez de por 1.000, ao converter mL para L.",
-    "D": "1.000 L esquece de converter mL para L: 1.000 mL são 1 L, e não 1.000.",
-    "E": "4 L é o número de frascos, e não o volume. A conta não usou os 250 mL."
+    "A": "1,5 L considera só os 6 frascos e esquece o galão de 0,75 litro.",
+    "B": "1,575 L trata 0,75 litro como 0,075 litro, um erro na casa decimal.",
+    "C": "Correta: 6 × 250 mL = 1.500 mL = 1,5 L; 1,5 + 0,75 = 2,25 L.",
+    "D": "2,5 L arredonda o galão de 0,75 litro para 1 litro, e o total fica impreciso.",
+    "E": "1.500,75 L soma 0,75 ao número de mililitros, sem converter 1.500 mL em litros."
    },
    "traps": {
     "A": "detalhe",
-    "C": "unidade",
-    "D": "unidade",
-    "E": "conteudo"
+    "B": "formula",
+    "D": "formula",
+    "E": "unidade"
    },
    "src": "Anexo III do edital, Matemática IV e V"
   },
   {
    "tag": "conversão de volume em cm³",
-   "cmd": "Um recipiente tem capacidade de 2.500 cm³. Sabendo que 1 litro equivale a 1.000 cm³, quantos litros ele comporta?",
+   "dif": "média",
+   "cmd": "Um recipiente de laboratório tem capacidade de 3.200 cm³, e outro tem capacidade de 1,7 litro. Sabendo que 1 litro equivale a 1.000 cm³, quantos litros os dois recipientes comportam juntos?",
    "alts": [
-    "25 L",
-    "2,5 L",
-    "0,25 L",
-    "250 L",
-    "2.500 L"
+    "4,9 L",
+    "5,2 L",
+    "20,2 L",
+    "33,7 L",
+    "3.201,7 L"
    ],
-   "ans": "B",
+   "ans": "A",
+   "ordem": true,
    "ex": {
-    "A": "25 L divide 2.500 por 100 em vez de por 1.000.",
-    "B": "Correta: 2.500 ÷ 1.000 = 2,5 litros.",
-    "C": "0,25 L divide por 10.000, fator que não é o da conversão de cm³ para litro.",
-    "D": "250 L divide por 10, deixando o valor 100 vezes maior que o correto.",
-    "E": "2.500 L apenas troca o número de cm³ por litros, sem fazer a conversão."
+    "A": "Correta: 3.200 cm³ = 3,2 litros; 3,2 + 1,7 = 4,9 litros.",
+    "B": "5,2 L arredonda 1,7 litro para 2 litros, e o total sai maior que o correto.",
+    "C": "20,2 L lê 1,7 litro como 17 litros, sem atenção à vírgula decimal.",
+    "D": "33,7 L divide 3.200 por 100 em vez de por 1.000 ao converter cm³ em litros.",
+    "E": "3.201,7 L soma 1,7 ao número de cm³, sem converter a unidade."
    },
    "traps": {
-    "A": "unidade",
-    "C": "unidade",
+    "B": "formula",
+    "C": "formula",
     "D": "unidade",
     "E": "unidade"
    },
@@ -184,24 +198,54 @@
   },
   {
    "tag": "tempo com decimal",
-   "cmd": "Uma equipe levou 1,5 hora para concluir a coleta de um setor. Quantos minutos durou esse trabalho?",
+   "dif": "média",
+   "cmd": "Uma equipe trabalhou 2,25 horas em um setor e, depois, mais 40 minutos em um segundo setor. Quantos minutos durou o trabalho todo?",
    "alts": [
-    "15 min",
-    "60 min",
-    "90 min",
-    "150 min",
-    "65 min"
+    "42,25 min",
+    "135 min",
+    "175 min",
+    "185 min",
+    "265 min"
    ],
    "ans": "C",
+   "ordem": true,
    "ex": {
-    "A": "15 min trata 1,5 hora como 15 minutos, sem multiplicar por 60.",
-    "B": "60 min considera só a hora inteira e ignora a meia hora.",
-    "C": "Correta: 1,5 h = 1 h + 0,5 h = 60 + 30 = 90 minutos. Outra conta: 1,5 × 60 = 90.",
-    "D": "150 min multiplica 1,5 por 100, como se a hora tivesse base decimal.",
-    "E": "65 min lê 1,5 hora como 1 hora e 5 minutos. Meia hora são 30 minutos, e não 5."
+    "A": "42,25 min soma 2,25 horas com 40 minutos, sem converter as horas em minutos.",
+    "B": "135 min esquece os 40 minutos do segundo setor.",
+    "C": "Correta: 2,25 h = 2 h + 0,25 h = 120 + 15 = 135 min; 135 + 40 = 175 min.",
+    "D": "185 min lê 2,25 h como 2 h 25 min, ou seja 145 min, e soma 40.",
+    "E": "265 min trata 2,25 horas como 225 minutos e soma 40."
    },
    "traps": {
     "A": "unidade",
+    "B": "detalhe",
+    "D": "unidade",
+    "E": "unidade"
+   },
+   "src": "Anexo III do edital, Matemática IV e V"
+  },
+  {
+   "tag": "equação com fração e área",
+   "dif": "difícil",
+   "cmd": "Um talhão foi dividido em duas partes: três oitavos da área são plantados com milho, e o restante é ocupado por pastagem. A pastagem tem 50 hectares. Qual é a área total do talhão, em hectares?",
+   "alts": [
+    "31,25 ha",
+    "50 ha",
+    "80 ha",
+    "100 ha",
+    "133,33 ha"
+   ],
+   "ans": "C",
+   "ordem": true,
+   "ex": {
+    "A": "31,25 ha multiplica 50 por 5/8 em vez de dividir. Falta achar o total de que 50 ha é a parte.",
+    "B": "50 ha é só a pastagem, e a pergunta pede a área do talhão inteiro.",
+    "C": "Correta: a pastagem é 5/8 do talhão (1 − 3/8). Então 5/8 de x = 50, logo x = 50 × 8 ÷ 5 = 80 ha. Confere: 3/8 de 80 = 30, e 30 + 50 = 80.",
+    "D": "100 ha supõe que a pastagem é metade do talhão, o que o enunciado não diz.",
+    "E": "133,33 ha divide 50 por 3/8, usando a fração do milho no lugar da fração da pastagem."
+   },
+   "traps": {
+    "A": "formula",
     "B": "detalhe",
     "D": "formula",
     "E": "formula"
@@ -209,48 +253,24 @@
    "src": "Anexo III do edital, Matemática IV e V"
   },
   {
-   "tag": "equação com fração e área",
-   "cmd": "Dois quintos de um talhão são de milho. Os 36 hectares restantes são de pastagem. Qual é a área total do talhão?",
+   "tag": "razão de partes",
+   "dif": "difícil",
+   "cmd": "Em um depósito de cooperativa, há sacas de café em duas partes: a parte maior tem quatro vezes as sacas da menor. Juntas, as duas partes somam 350 sacas. Quantas sacas há na parte menor?",
    "alts": [
-    "36 ha",
-    "60 ha",
-    "90 ha",
-    "72 ha",
-    "24 ha"
+    "58,33",
+    "70",
+    "87,5",
+    "280",
+    "350"
    ],
    "ans": "B",
+   "ordem": true,
    "ex": {
-    "A": "36 ha é a parte da pastagem, não o total do talhão.",
-    "B": "Correta: a pastagem é 3/5 do talhão (1 − 2/5). Logo, 3/5 de x = 36, x = 36 × 5 ÷ 3 = 60 ha. Confere: 2/5 de 60 = 24, e 24 + 36 = 60.",
-    "C": "90 ha multiplica 36 por 5/2, usando 2/5 em vez de 3/5 da pastagem.",
-    "D": "72 ha supõe que a pastagem é metade do talhão, ou seja, o dobro de 36.",
-    "E": "24 ha é a parte de milho, 2/5 de 60, e não o total pedido."
-   },
-   "traps": {
-    "A": "detalhe",
-    "C": "formula",
-    "D": "formula",
-    "E": "detalhe"
-   },
-   "src": "Anexo III do edital, Matemática IV e V"
-  },
-  {
-   "tag": "equação com razão de partes",
-   "cmd": "Em duas partes de um galpão há sacas de café. A parte maior tem o triplo da menor. Juntas, as duas têm 480 sacas. Quantas sacas há na parte menor?",
-   "alts": [
-    "160",
-    "120",
-    "240",
-    "360",
-    "480"
-   ],
-   "ans": "B",
-   "ex": {
-    "A": "160 divide 480 por 3, mas o total são 1 + 3 = 4 partes, e não 3.",
-    "B": "Correta: menor = x; maior = 3x; x + 3x = 480, logo 4x = 480 e x = 120. Confere: 120 + 360 = 480.",
-    "C": "240 divide o total ao meio, supondo que as partes são iguais. O enunciado diz que são diferentes.",
-    "D": "360 é a parte maior, o triplo de 120, e não a menor.",
-    "E": "480 é o total, e não a parte menor."
+    "A": "58,33 divide o total por 6, como se houvesse seis partes; são 1 + 4 = 5 partes.",
+    "B": "Correta: menor = x, maior = 4x; x + 4x = 350, logo 5x = 350 e x = 70. Confere: 70 + 280 = 350.",
+    "C": "87,5 divide o total por 4, usando o multiplicador da parte maior como divisor.",
+    "D": "280 é a parte maior (4 × 70), e não a menor que a pergunta pede.",
+    "E": "350 é o total das duas partes, e não a parte menor."
    },
    "traps": {
     "A": "formula",
@@ -262,53 +282,57 @@
   },
   {
    "tag": "equação em situação de campo",
-   "cmd": "Um recenseador percorreu, em três dias, as distâncias: no 1º dia, x km; no 2º dia, 2x − 5 km; no 3º dia, x + 10 km. O total foi de 85 km. Quantos quilômetros ele percorreu no 2º dia?",
+   "dif": "difícil",
+   "cmd": "Um recenseador percorreu três dias de trabalho: no 1º dia, x km; no 2º dia, 2x − 4 km; e no 3º dia, x + 8 km. O total dos três dias foi de 96 km. Quantos quilômetros ele percorreu no 2º dia?",
    "alts": [
-    "20",
-    "35",
-    "30",
-    "40",
-    "85"
+    "31",
+    "38",
+    "42",
+    "44",
+    "46"
    ],
-   "ans": "B",
+   "ans": "C",
+   "ordem": true,
    "ex": {
-    "A": "20 km é o percurso do 1º dia (x), e não do 2º dia.",
-    "B": "Correta: x + (2x − 5) + (x + 10) = 85, então 4x + 5 = 85, 4x = 80 e x = 20. No 2º dia: 2 × 20 − 5 = 35 km. Confere: 20 + 35 + 30 = 85.",
-    "C": "30 km é o percurso do 3º dia (x + 10), e não do 2º.",
-    "D": "40 km é 2x, sem subtrair os 5 km da expressão do 2º dia.",
-    "E": "85 km é o total dos três dias, e não o percurso de um dia."
+    "A": "31 km é o percurso do 3º dia (23 + 8), e não do 2º dia que a pergunta pede.",
+    "B": "38 troca o sinal do −4: x + 2x + 4 + x + 8 = 96, logo x = 21 e o 2º dia tem 2 × 21 − 4 = 38 km.",
+    "C": "Correta: x + (2x − 4) + (x + 8) = 96, logo 4x + 4 = 96, x = 23 e 2 × 23 − 4 = 42 km. Confere: 23 + 42 + 31 = 96.",
+    "D": "44 ignora as constantes −4 e +8 na soma: 4x = 96, x = 24, e o 2º dia daria 2 × 24 − 4 = 44.",
+    "E": "46 é 2 × 23, e esquece de subtrair os 4 km da expressão do 2º dia."
    },
    "traps": {
     "A": "detalhe",
-    "C": "detalhe",
+    "B": "formula",
     "D": "formula",
-    "E": "conteudo"
+    "E": "formula"
    },
    "src": "Anexo III do edital, Matemática IV e V"
   },
   {
    "tag": "conversão de massa e divisão com resto",
-   "cmd": "Uma cooperativa armazena 3 toneladas e 400 quilogramas de grãos. Os grãos são embalados em sacas cheias de 60 kg. Quantas sacas cheias é possível fazer?",
+   "dif": "difícil",
+   "cmd": "Uma cooperativa recebeu 2 toneladas e 750 quilogramas de feijão, que serão embalados em sacas cheias de 45 kg. Quantas sacas cheias podem ser feitas com todo o feijão?",
    "alts": [
-    "57",
-    "56",
-    "3.400",
-    "340",
-    "60"
+    "60",
+    "61",
+    "62",
+    "275",
+    "2.750"
    ],
    "ans": "B",
+   "ordem": true,
    "ex": {
-    "A": "57 arredonda para cima 56,67. Mas sacas cheias são contadas para baixo: a 57ª ficaria com menos de 60 kg.",
-    "B": "Correta: 3 t = 3.000 kg; 3.000 + 400 = 3.400 kg. 3.400 ÷ 60 = 56,67. São 56 sacas cheias (56 × 60 = 3.360 kg), sobrando 40 kg.",
-    "C": "3.400 é o peso total em kg, e não a quantidade de sacas. A conta esquece de dividir por 60.",
-    "D": "340 divide 3.400 por 10, valor que não é o peso da saca.",
-    "E": "60 é o peso de uma saca, e não a quantidade de sacas que se pode encher."
+    "A": "60 lê 750 kg como 700 kg: 2.700 kg dá 60 sacas exatas, mas o peso total é maior.",
+    "B": "Correta: 2 t = 2.000 kg; 2.000 + 750 = 2.750 kg; 2.750 ÷ 45 = 61,1. Só sacas cheias contam: 61 sacas, que levam 2.745 kg.",
+    "C": "62 arredonda 61,1 para cima; a 62ª saca ficaria incompleta, pois 62 × 45 = 2.790 kg, mais que o total.",
+    "D": "275 divide 2.750 por 10 em vez de dividir pelo peso da saca de 45 kg.",
+    "E": "2.750 é o peso total em kg, e não o número de sacas; falta dividir por 45."
    },
    "traps": {
-    "A": "formula",
-    "C": "unidade",
+    "A": "unidade",
+    "C": "formula",
     "D": "formula",
-    "E": "detalhe"
+    "E": "unidade"
    },
    "src": "Anexo III do edital, Matemática IV e V"
   }

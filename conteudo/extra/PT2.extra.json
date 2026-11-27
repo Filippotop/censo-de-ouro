@@ -2,99 +2,123 @@
  "qs": [
   {
    "tag": "concordância verbal",
-   "cmd": "Complete a frase com a forma verbal adequada: Dois recenseadores ____ ao treinamento da semana passada.",
+   "cmd": "Assinale a alternativa que completa corretamente a lacuna com a forma verbal adequada: “Dois recenseadores ____ ao treinamento da semana passada.”",
    "alts": [
-    "faltaram",
-    "faltou",
-    "falta",
-    "faltará",
-    "faltava"
+    "Dois recenseadores faltará ao treinamento da semana passada, e o supervisor anotou os nomes.",
+    "Dois recenseadores faltava ao treinamento da semana passada, e o supervisor anotou os nomes.",
+    "Dois recenseadores faltaram ao treinamento da semana passada, e o supervisor anotou os nomes.",
+    "Dois recenseadores faltou ao treinamento da semana passada, e o supervisor anotou os nomes.",
+    "Dois recenseadores falta ao treinamento da semana passada, e o supervisor anotou os nomes."
    ],
-   "ans": "A",
+   "ans": "C",
    "ex": {
-    "A": "Correto: o sujeito, dois recenseadores, é plural, e o verbo concorda com ele. Faltar a algo significa não comparecer.",
-    "B": "Faltou é singular; o sujeito da frase é plural, e o verbo deve ir ao plural.",
-    "C": "Falta é presente do singular; o sujeito plural pede a terceira pessoa do plural.",
-    "D": "Faltará é futuro, e a frase fala de algo que já aconteceu na semana passada.",
-    "E": "Faltava é pretérito imperfeito do singular; não concorda com o sujeito plural."
+    "C": "Está correta: o sujeito, dois recenseadores, é plural, e o verbo concorda com ele; faltar a algo é não comparecer.",
+    "D": "Está errada: faltou é singular; o sujeito é plural, e o verbo deveria ir ao plural.",
+    "E": "Está errada: falta é presente do singular; o sujeito plural pede a terceira pessoa do plural.",
+    "A": "Está errada: faltará é futuro, e a frase fala de algo que já aconteceu na semana passada.",
+    "B": "Está errada: faltava é pretérito imperfeito do singular, e não concorda com o sujeito plural."
    },
    "traps": {
-    "B": "formula",
-    "C": "formula",
     "D": "formula",
-    "E": "formula"
+    "E": "formula",
+    "A": "formula",
+    "B": "formula"
    },
+   "base": [
+    "O recenseador começa o dia cedo, com a lista de endereços e o mapa da sua área.",
+    "Na sede do posto, a equipe recebe o material e confere os crachás antes da saída.",
+    "Muitas famílias moram em casas afastadas, e a estrada de terra exige cuidado nas chuvas.",
+    "Por isso, o trabalho é planejado por etapas, e cada etapa tem um prazo definido.",
+    "Ao fim da semana, o supervisor reúne os dados e avalia o andamento da coleta."
+   ],
+   "dif": "média",
    "src": ""
   },
   {
    "tag": "concordância nominal",
-   "cmd": "Complete a frase: Ainda são ____ duas visitas para concluir a área, segundo o supervisor.",
+   "cmd": "Assinale a alternativa que completa corretamente a lacuna: “Ainda são ____ duas visitas para concluir a área, segundo o supervisor.”",
    "alts": [
-    "necessárias",
-    "necessário",
-    "necessária",
-    "necessariamente",
-    "necessitadas"
+    "Ainda são necessária duas visitas para concluir a área, segundo o supervisor.",
+    "Ainda são necessariamente duas visitas para concluir a área, segundo o supervisor.",
+    "Ainda são necessitadas duas visitas para concluir a área, segundo o supervisor.",
+    "Ainda são necessárias duas visitas para concluir a área, segundo o supervisor.",
+    "Ainda são necessário duas visitas para concluir a área, segundo o supervisor."
    ],
-   "ans": "A",
+   "ans": "D",
    "ex": {
-    "A": "Correto: o adjetivo concorda com o sujeito, duas visitas, que é plural feminino.",
-    "B": "O adjetivo está no singular masculino; o sujeito duas visitas é plural, e o adjetivo deve ir ao plural.",
-    "C": "Necessária está no singular feminino; o sujeito duas visitas é plural, e o adjetivo também deve ir ao plural.",
-    "D": "Necessariamente é advérbio, que indica modo; não qualifica o substantivo visitas.",
-    "E": "Necessitadas significa carentes, que passam necessidade; não tem o sentido de precisas."
+    "D": "Está correta: o adjetivo concorda com o sujeito, duas visitas, que é plural feminino.",
+    "E": "Está errada: o adjetivo está no singular masculino; o sujeito, duas visitas, é plural e feminino.",
+    "A": "Está errada: necessária está no singular feminino; o sujeito plural pede o adjetivo no plural.",
+    "B": "Está errada: necessariamente é advérbio, que indica modo; não qualifica o substantivo visitas.",
+    "C": "Está errada: necessitadas significa carentes, que passam necessidade; não tem o sentido de precisas."
    },
    "traps": {
-    "B": "formula",
-    "C": "formula",
-    "D": "conteudo",
-    "E": "conteudo"
+    "E": "formula",
+    "A": "formula",
+    "B": "conteudo",
+    "C": "conteudo"
    },
+   "base": [
+    "O recenseador começa o dia cedo, com a lista de endereços e o mapa da sua área.",
+    "Na sede do posto, a equipe recebe o material e confere os crachás antes da saída.",
+    "Muitas famílias moram em casas afastadas, e a estrada de terra exige cuidado nas chuvas.",
+    "Por isso, o trabalho é planejado por etapas, e cada etapa tem um prazo definido.",
+    "Ao fim da semana, o supervisor reúne os dados e avalia o andamento da coleta."
+   ],
+   "dif": "difícil",
    "src": ""
   },
   {
    "tag": "crase",
    "cmd": "Assinale a frase em que o uso da crase está correto.",
    "alts": [
-    "Ele chegou à tarde, como tinha combinado com o morador.",
-    "Ele chegou a tarde, como tinha combinado com o morador.",
-    "Ele respondeu à perguntas com calma e atenção.",
-    "Ele foi à Recife para o treinamento da equipe.",
-    "Ele visitou àquela casa logo cedo."
+    "Ele chegou a tarde, como tinha combinado com o morador, e começou a coleta.",
+    "Ele respondeu à perguntas com calma, como tinha combinado com o morador.",
+    "Ele foi à Recife para o treinamento, como tinha combinado com o morador.",
+    "Ele visitou àquela casa logo cedo, como tinha combinado com o morador.",
+    "Ele chegou à tarde, como tinha combinado com o morador, e começou a coleta."
    ],
-   "ans": "A",
+   "ans": "E",
    "ex": {
-    "A": "Correto: à tarde é locução adverbial feminina de tempo e leva acento grave.",
-    "B": "Falta a crase: a preposição a se junta ao artigo a de tarde, e a forma sem acento grave está errada.",
-    "C": "Perguntas é plural sem artigo: o a é só preposição, sem crase; a forma correta é a perguntas.",
-    "D": "Antes de nome de cidade sem artigo, como Recife, não ocorre crase; a forma correta é a Recife.",
-    "E": "Visitar pede complemento sem preposição, por isso o a não existe e não há crase em àquela."
+    "E": "Está correta: à tarde é locução adverbial feminina de tempo, e o acento grave indica a crase.",
+    "A": "Está errada: falta a crase, porque a preposição a se junta ao artigo a de tarde.",
+    "B": "Está errada: responder pede a preposição a, e com o plural perguntas a forma é às; à está no singular.",
+    "C": "Está errada: antes de nome de cidade sem artigo não há crase; a forma correta é a Recife.",
+    "D": "Está errada: visitar pede complemento sem preposição, por isso o a não existe e não há crase."
    },
    "traps": {
+    "A": "formula",
     "B": "formula",
     "C": "formula",
-    "D": "formula",
-    "E": "conteudo"
+    "D": "conteudo"
    },
+   "base": [
+    "O recenseador começa o dia cedo, com a lista de endereços e o mapa da sua área.",
+    "Na sede do posto, a equipe recebe o material e confere os crachás antes da saída.",
+    "Muitas famílias moram em casas afastadas, e a estrada de terra exige cuidado nas chuvas.",
+    "Por isso, o trabalho é planejado por etapas, e cada etapa tem um prazo definido.",
+    "Ao fim da semana, o supervisor reúne os dados e avalia o andamento da coleta."
+   ],
+   "dif": "média",
    "src": ""
   },
   {
    "tag": "futuro do subjuntivo",
-   "cmd": "Complete a frase: Quando o morador ____ à porta, o recenseador se apresentará e explicará a pesquisa.",
+   "cmd": "Assinale a alternativa que completa corretamente a lacuna: “Quando o morador ____ à porta, o recenseador se apresentará e explicará a pesquisa.”",
    "alts": [
-    "vier",
-    "vem",
-    "veio",
-    "vir",
-    "venha"
+    "Quando o morador vier à porta, o recenseador se apresentará e explicará a pesquisa.",
+    "Quando o morador vem à porta, o recenseador se apresentará e explicará a pesquisa.",
+    "Quando o morador veio à porta, o recenseador se apresentará e explicará a pesquisa.",
+    "Quando o morador vir à porta, o recenseador se apresentará e explicará a pesquisa.",
+    "Quando o morador venha à porta, o recenseador se apresentará e explicará a pesquisa."
    ],
    "ans": "A",
    "ex": {
-    "A": "Correto: com quando para ação futura e incerta, usa-se o futuro do subjuntivo, vier.",
-    "B": "Vem é presente do indicativo; a frase trata de ação ainda por acontecer, e o tempo não combina.",
-    "C": "Veio é pretérito perfeito, que indica ação já concluída, e não futura.",
-    "D": "Vir é infinitivo de vir; depois de “quando”, com ação futura, usa-se o futuro do subjuntivo, vier.",
-    "E": "Venha é presente do subjuntivo; para ação futura depois de quando, a forma correta é o futuro do subjuntivo."
+    "A": "Está correta: quando introduz ação futura e incerta, e a forma exigida é o futuro do subjuntivo, vier.",
+    "B": "Está errada: vem é presente do indicativo; a frase trata de ação ainda por acontecer, e o tempo não combina.",
+    "C": "Está errada: veio é pretérito perfeito, que indica ação já concluída, e não futura.",
+    "D": "Está errada: vir é infinitivo; a frase precisa de uma forma flexionada do futuro do subjuntivo.",
+    "E": "Está errada: venha é presente do subjuntivo; para ação futura depois de quando, a norma pede o futuro do subjuntivo."
    },
    "traps": {
     "B": "formula",
@@ -102,129 +126,165 @@
     "D": "conteudo",
     "E": "formula"
    },
+   "base": [
+    "O recenseador começa o dia cedo, com a lista de endereços e o mapa da sua área.",
+    "Na sede do posto, a equipe recebe o material e confere os crachás antes da saída.",
+    "Muitas famílias moram em casas afastadas, e a estrada de terra exige cuidado nas chuvas.",
+    "Por isso, o trabalho é planejado por etapas, e cada etapa tem um prazo definido.",
+    "Ao fim da semana, o supervisor reúne os dados e avalia o andamento da coleta."
+   ],
+   "dif": "difícil",
    "src": ""
   },
   {
    "tag": "regência",
-   "cmd": "Complete a frase: O recenseador sempre obedece ____ normas do IBGE durante a coleta.",
+   "cmd": "Assinale a alternativa que completa corretamente a frase quanto à regência do verbo obedecer.",
    "alts": [
-    "às",
-    "as",
-    "à",
-    "a",
-    "aos"
+    "O recenseador obedece aos normas do IBGE durante a coleta, em todas as visitas.",
+    "O recenseador obedece às normas do IBGE durante a coleta, em todas as visitas.",
+    "O recenseador obedece as normas do IBGE durante a coleta, em todas as visitas.",
+    "O recenseador obedece à normas do IBGE durante a coleta, em todas as visitas.",
+    "O recenseador obedece a as normas do IBGE durante a coleta, em todas as visitas."
    ],
-   "ans": "A",
+   "ans": "B",
    "ex": {
-    "A": "Correto: obedecer pede a preposição a; com as normas, plural feminino, a junção dá às.",
-    "B": "Falta a preposição: obedecer pede a, e a forma as sozinha não traz essa preposição.",
-    "C": "À é singular, e o complemento normas é plural; a forma não concorda com ele.",
-    "D": "Sem o artigo as, a preposição fica sozinha diante de normas, e a regência exige a junção.",
-    "E": "Aos é artigo masculino plural; normas é feminino, e aos não se aplica."
+    "B": "Está correta: obedecer pede a preposição a; com as normas, plural feminino, a junção dá às.",
+    "C": "Está errada: falta a preposição que obedecer exige; a forma as sozinha não traz essa preposição.",
+    "D": "Está errada: à é singular, e o complemento normas é plural; a forma não concorda com ele.",
+    "E": "Está errada: a preposição e o artigo se juntam em às; separados, a e as formam uma construção incorreta.",
+    "A": "Está errada: aos é a + os, com artigo masculino; normas é feminino e pede às."
    },
    "traps": {
-    "B": "formula",
     "C": "formula",
     "D": "formula",
-    "E": "conteudo"
+    "E": "formula",
+    "A": "conteudo"
    },
+   "base": [
+    "Antes de começar a coleta, o recenseador lê com atenção o manual de instruções.",
+    "A regra é clara: as normas do instituto devem ser seguidas em cada visita, sem improvisar.",
+    "Um domicílio pode ficar fora do cadastro se não for registrado, por isso a conferência é feita duas vezes.",
+    "Quando a família se mostra desconfiada, o recenseador explica o objetivo da pesquisa e mostra seus documentos."
+   ],
+   "dif": "difícil",
    "src": ""
   },
   {
    "tag": "que com preposição",
-   "cmd": "Complete a frase: O domicílio ____ o recenseador se referia ficava na esquina da praça.",
+   "cmd": "Assinale a alternativa que completa corretamente a frase com o pronome relativo exigido pelo verbo referir-se.",
    "alts": [
-    "a que",
-    "que",
-    "o que",
-    "do que",
-    "onde"
+    "O domicílio do que o recenseador se referia ficava na esquina da praça principal.",
+    "O domicílio onde o recenseador se referia ficava na esquina da praça principal.",
+    "O domicílio a que o recenseador se referia ficava na esquina da praça principal.",
+    "O domicílio que o recenseador se referia ficava na esquina da praça principal.",
+    "O domicílio o que o recenseador se referia ficava na esquina da praça principal."
    ],
-   "ans": "A",
+   "ans": "C",
    "ex": {
-    "A": "Correto: o verbo referir-se pede a preposição a, que vem antes do pronome relativo que.",
-    "B": "Falta a preposição que o verbo pede: referir-se exige a, e a forma sem preposição não serve.",
-    "C": "O que sem preposição não completa referir-se; o pronome não traz a preposição a.",
-    "D": "Do que junta de e que, mas referir-se pede a, e não de; a preposição está errada.",
-    "E": "Onde indica lugar; a frase pede o termo ao qual o recenseador se refere, não um lugar."
+    "C": "Está correta: referir-se pede a preposição a, que vem antes do pronome relativo que.",
+    "D": "Está errada: falta a preposição que o verbo exige; referir-se pede a, e a forma sem ela não serve.",
+    "E": "Está errada: o que sem preposição não completa referir-se, e a preposição a está ausente.",
+    "A": "Está errada: do junta de e que, mas referir-se pede a, e não de; a preposição está errada.",
+    "B": "Está errada: onde indica lugar; a frase pede o termo ao qual o recenseador se refere, não um lugar."
    },
    "traps": {
-    "B": "formula",
-    "C": "formula",
-    "D": "conteudo",
-    "E": "conteudo"
+    "D": "formula",
+    "E": "formula",
+    "A": "conteudo",
+    "B": "conteudo"
    },
+   "base": [
+    "Antes de começar a coleta, o recenseador lê com atenção o manual de instruções.",
+    "A regra é clara: as normas do instituto devem ser seguidas em cada visita, sem improvisar.",
+    "Um domicílio pode ficar fora do cadastro se não for registrado, por isso a conferência é feita duas vezes.",
+    "Quando a família se mostra desconfiada, o recenseador explica o objetivo da pesquisa e mostra seus documentos."
+   ],
+   "dif": "difícil",
    "src": ""
   },
   {
    "tag": "concordância com sujeito composto",
-   "cmd": "Complete a frase: Os dados e o mapa ____ no cadastro da área.",
+   "cmd": "Assinale a alternativa que completa corretamente a frase quanto à concordância do verbo.",
    "alts": [
-    "estão",
-    "está",
-    "esta",
-    "estar",
-    "estava"
+    "Os dados e o mapa esta no cadastro da área, conforme a conferência feita pela equipe.",
+    "Os dados e o mapa estar no cadastro da área, conforme a conferência feita pela equipe.",
+    "Os dados e o mapa estava no cadastro da área, conforme a conferência feita pela equipe.",
+    "Os dados e o mapa estão no cadastro da área, conforme a conferência feita pela equipe.",
+    "Os dados e o mapa está no cadastro da área, conforme a conferência feita pela equipe."
    ],
-   "ans": "A",
+   "ans": "D",
    "ex": {
-    "A": "Correto: o sujeito composto, dados e mapa, é plural, e o verbo fica no plural.",
-    "B": "Está é singular; com sujeito de dois termos, o verbo vai ao plural.",
-    "C": "Esta é pronome demonstrativo, e não forma de verbo; a frase precisa do verbo estar.",
-    "D": "Estar é o infinitivo, que não se flexiona para concordar com o sujeito.",
-    "E": "Estava é pretérito imperfeito do singular; não concorda com o sujeito plural."
+    "D": "Está correta: o sujeito composto, dados e mapa, é plural, e o verbo fica no plural.",
+    "E": "Está errada: está é singular; com sujeito de dois termos, o verbo vai ao plural.",
+    "A": "Está errada: esta é pronome demonstrativo, e não forma de verbo; a frase precisa do verbo estar.",
+    "B": "Está errada: estar é o infinitivo, que não se flexiona para concordar com o sujeito.",
+    "C": "Está errada: estava é pretérito imperfeito do singular; não concorda com o sujeito plural."
    },
    "traps": {
+    "E": "formula",
+    "A": "conteudo",
     "B": "formula",
-    "C": "conteudo",
-    "D": "formula",
-    "E": "formula"
+    "C": "formula"
    },
+   "base": [
+    "Antes de começar a coleta, o recenseador lê com atenção o manual de instruções.",
+    "A regra é clara: as normas do instituto devem ser seguidas em cada visita, sem improvisar.",
+    "Um domicílio pode ficar fora do cadastro se não for registrado, por isso a conferência é feita duas vezes.",
+    "Quando a família se mostra desconfiada, o recenseador explica o objetivo da pesquisa e mostra seus documentos."
+   ],
+   "dif": "média",
    "src": ""
   },
   {
    "tag": "voz passiva",
    "cmd": "Assinale a frase em que o verbo está na voz passiva.",
    "alts": [
-    "O questionário foi preenchido pelo morador.",
-    "O morador preencheu o questionário sozinho.",
-    "O recenseador entrevistou a família inteira.",
-    "A família se apresentou ao recenseador na porta.",
-    "O morador está preenchendo o formulário."
+    "O morador preencheu o questionário sozinho antes da chegada do recenseador à casa.",
+    "O recenseador entrevistou a família inteira antes da chegada do supervisor à casa.",
+    "A família se apresentou ao recenseador na porta antes da chegada do supervisor à casa.",
+    "O morador está preenchendo o formulário antes da chegada do recenseador à casa.",
+    "O questionário foi preenchido pelo morador antes da chegada do recenseador à casa."
    ],
-   "ans": "A",
+   "ans": "E",
    "ex": {
-    "A": "Correto: o sujeito, o questionário, recebe a ação, com o verbo ser e o particípio preenchido.",
-    "B": "Está na voz ativa: o sujeito, o morador, pratica a ação; é o contrário da passiva.",
-    "C": "Voz ativa: o sujeito, o recenseador, pratica a ação de entrevistar.",
-    "D": "Se apresentou é verbo pronominal, com sujeito que pratica a ação; não é passiva com o verbo ser.",
-    "E": "Está preenchendo é locução verbal de voz ativa; a passiva exigiria o verbo ser com o particípio."
+    "E": "Está correta: o sujeito, o questionário, recebe a ação, com o verbo ser e o particípio preenchido.",
+    "A": "Está errada: a frase está na voz ativa, com o sujeito, o morador, praticando a ação; é o contrário da passiva.",
+    "B": "Está errada: voz ativa, com o sujeito, o recenseador, praticando a ação de entrevistar.",
+    "C": "Está errada: se apresentou é verbo pronominal, com sujeito que pratica a ação; não é passiva com ser.",
+    "D": "Está errada: está preenchendo é locução verbal de voz ativa; a passiva exigiria ser com o particípio."
    },
    "traps": {
-    "B": "oposto",
+    "A": "oposto",
+    "B": "conteudo",
     "C": "conteudo",
-    "D": "conteudo",
-    "E": "conteudo"
+    "D": "conteudo"
    },
+   "base": [
+    "Antes de começar a coleta, o recenseador lê com atenção o manual de instruções.",
+    "A regra é clara: as normas do instituto devem ser seguidas em cada visita, sem improvisar.",
+    "Um domicílio pode ficar fora do cadastro se não for registrado, por isso a conferência é feita duas vezes.",
+    "Quando a família se mostra desconfiada, o recenseador explica o objetivo da pesquisa e mostra seus documentos."
+   ],
+   "dif": "difícil",
    "src": ""
   },
   {
    "tag": "classes de palavras",
    "cmd": "Assinale a alternativa em que a palavra em MAIÚSCULAS é advérbio.",
    "alts": [
-    "A visita foi feita ONTEM, pela manhã.",
-    "O recenseador trouxe o MAPA da área.",
-    "A família é ATENCIOSA com a equipe.",
-    "O morador ABRIU a porta para o recenseador.",
-    "Ele conferiu os dados MAS esqueceu o endereço."
+    "A equipe visitou a área ONTEM, pela manhã, e conferiu cada domicílio do setor.",
+    "A equipe visitou o MAPA da área pela manhã, e conferiu cada domicílio do setor.",
+    "A família foi ATENCIOSA com a equipe, que conferiu cada domicílio do setor pela manhã.",
+    "A equipe ABRIU a porta da área pela manhã, e conferiu cada domicílio do setor.",
+    "A equipe visitou a área pela manhã, MAS conferiu cada domicílio do setor à tarde."
    ],
    "ans": "A",
    "ex": {
-    "A": "Correto: ontem modifica o verbo foi feita, indicando tempo; é advérbio.",
-    "B": "Mapa é substantivo: nomeia o objeto que o recenseador trouxe.",
-    "C": "Atenciosa qualifica o substantivo família, portanto é adjetivo.",
-    "D": "Abriu é verbo, no pretérito perfeito, e indica ação do morador.",
-    "E": "Mas liga duas ideias de sentidos contrários; é conjunção, não advérbio."
+    "A": "Está correta: ontem modifica o verbo visitou, indicando tempo; é advérbio.",
+    "B": "Está errada: mapa é substantivo, que nomeia um objeto e não modifica verbo.",
+    "C": "Está errada: atenciosa qualifica o substantivo família, portanto é adjetivo.",
+    "D": "Está errada: abriu é verbo, no pretérito perfeito, e indica a ação de quem abre a porta.",
+    "E": "Está errada: mas liga duas ideias de sentidos contrários; é conjunção, não advérbio."
    },
    "traps": {
     "B": "conteudo",
@@ -232,84 +292,112 @@
     "D": "conteudo",
     "E": "conteudo"
    },
+   "base": [
+    "Na área rural, o recenseador encontra casas afastadas e caminhos de terra difíceis de percorrer.",
+    "Certo dia, o mapa indicava uma estrada nova, mas um morador disse que ela ainda não tinha sido aberta.",
+    "O recenseador anotou a informação, voltou ao posto e pediu a atualização do cadastro.",
+    "Naquela semana, surgiram muitas dúvidas sobre os limites do setor, e a equipe consultou o supervisor."
+   ],
+   "dif": "difícil",
    "src": ""
   },
   {
    "tag": "pronome oblíquo",
-   "cmd": "Assinale a alternativa em que o pronome substitui corretamente ‘ao morador’ na frase: Entregou o questionário ao morador.",
+   "cmd": "Assinale a alternativa em que o pronome substitui corretamente ‘ao morador’ na frase: “Entregou o questionário ao morador.”",
    "alts": [
-    "Entregou-lhe o questionário.",
-    "Entregou-o o questionário.",
-    "Entregou-lhes o questionário.",
-    "Entregou-a o questionário.",
-    "Entregou-se o questionário."
+    "Entregou-se o questionário, e o morador assinou a folha de controle no mesmo dia.",
+    "Entregou-lhe o questionário, e o morador assinou a folha de controle no mesmo dia.",
+    "Entregou-o o questionário, e o morador assinou a folha de controle no mesmo dia.",
+    "Entregou-lhes o questionário, e o morador assinou a folha de controle no mesmo dia.",
+    "Entregou-a o questionário, e o morador assinou a folha de controle no mesmo dia."
    ],
-   "ans": "A",
+   "ans": "B",
    "ex": {
-    "A": "Correto: ao morador é objeto indireto, e o pronome que o substitui é lhe, com o sentido de a ele.",
-    "B": "O pronome o é de objeto direto; ao morador é indireto, por isso o pronome muda.",
-    "C": "Lhes é plural; o morador é um só, e o pronome deve concordar com ele.",
-    "D": "A é pronome de objeto direto feminino; o termo substituído é indireto e masculino.",
-    "E": "Se é reflexivo e não substitui o objeto indireto da frase."
+    "B": "Está correta: ao morador é objeto indireto, e o pronome que o substitui é lhe, com o sentido de a ele.",
+    "C": "Está errada: o é pronome de objeto direto; ao morador é indireto, por isso o pronome muda.",
+    "D": "Está errada: lhes é plural; o morador é um só, e o pronome deve concordar com ele.",
+    "E": "Está errada: a é pronome de objeto direto feminino; o termo substituído é indireto e masculino.",
+    "A": "Está errada: se é reflexivo e não substitui o objeto indireto; o pronome muda de sentido."
    },
    "traps": {
-    "B": "formula",
-    "C": "conteudo",
+    "C": "formula",
     "D": "formula",
-    "E": "conteudo"
+    "E": "formula",
+    "A": "conteudo"
    },
+   "base": [
+    "Na área rural, o recenseador encontra casas afastadas e caminhos de terra difíceis de percorrer.",
+    "Certo dia, o mapa indicava uma estrada nova, mas um morador disse que ela ainda não tinha sido aberta.",
+    "O recenseador anotou a informação, voltou ao posto e pediu a atualização do cadastro.",
+    "Naquela semana, surgiram muitas dúvidas sobre os limites do setor, e a equipe consultou o supervisor."
+   ],
+   "dif": "difícil",
    "src": ""
   },
   {
    "tag": "hífen",
    "cmd": "Assinale a alternativa com a grafia oficial correta quanto ao hífen e aos acentos.",
    "alts": [
-    "pré-escolar e pós-graduação.",
-    "préescolar e pós-graduação.",
-    "pre-escolar e pos-graduação.",
-    "pré-escolar e pósgraduação.",
-    "pre-escolar e pós-graduação."
+    "O recenseador ouviu a opinião de um pré-escolar e de um pósgraduado sobre a pesquisa.",
+    "O recenseador ouviu a opinião de um pre-escolar e de um pos-graduado sobre a pesquisa.",
+    "O recenseador ouviu a opinião de um pré-escolar e de um pós-graduado sobre a pesquisa.",
+    "O recenseador ouviu a opinião de um préescolar e de um pós-graduado sobre a pesquisa.",
+    "O recenseador ouviu a opinião de um pre-escolar e de um pós-graduado sobre a pesquisa."
    ],
-   "ans": "A",
+   "ans": "C",
    "ex": {
-    "A": "Correto: pré e pós são prefixos acentuados que levam hífen antes de escolar e de graduação.",
-    "B": "Sem hífen, a forma préescolar sai da grafia oficial; a palavra leva hífen.",
-    "C": "Falta o acento: os prefixos tônicos pré e pós são acentuados.",
-    "D": "Pós-graduação leva hífen; a forma pósgraduação, sem ele, não é a oficial.",
-    "E": "Pre sem acento não é a grafia oficial; o prefixo pré leva acento e hífen."
+    "C": "Está correta: pré e pós são prefixos acentuados que levam hífen antes de escolar e de graduado.",
+    "D": "Está errada: sem hífen, a forma préescolar sai da grafia oficial; a palavra leva hífen.",
+    "E": "Está errada: falta o acento, porque os prefixos tônicos pré e pós são acentuados.",
+    "A": "Está errada: pósgraduado, sem hífen, não é a grafia oficial; pós-graduado leva hífen.",
+    "B": "Está errada: pre e pos sem acento não são a grafia oficial desses prefixos."
    },
    "traps": {
-    "B": "conteudo",
-    "C": "conteudo",
     "D": "conteudo",
-    "E": "conteudo"
+    "E": "conteudo",
+    "A": "conteudo",
+    "B": "conteudo"
    },
+   "base": [
+    "Na área rural, o recenseador encontra casas afastadas e caminhos de terra difíceis de percorrer.",
+    "Certo dia, o mapa indicava uma estrada nova, mas um morador disse que ela ainda não tinha sido aberta.",
+    "O recenseador anotou a informação, voltou ao posto e pediu a atualização do cadastro.",
+    "Naquela semana, surgiram muitas dúvidas sobre os limites do setor, e a equipe consultou o supervisor."
+   ],
+   "dif": "difícil",
    "src": ""
   },
   {
    "tag": "verbos impessoais",
-   "cmd": "Assinale a frase em que a concordância está correta.",
+   "cmd": "Assinale a frase em que a concordância verbal está correta.",
    "alts": [
-    "Faz dez anos que o cadastro não é atualizado naquela área.",
-    "Fazem dez anos que o cadastro não é atualizado naquela área.",
-    "Houveram dois recenseadores doentes na equipe.",
-    "Existe muitos domicílios sem número na rua.",
-    "Deve haver algum erros no cadastro da área."
+    "Houveram dois recenseadores doentes na equipe durante a semana de coleta.",
+    "Existe muitos domicílios sem número na rua principal da área de coleta.",
+    "Devem haver alguns erros no cadastro da área, por isso a conferência é feita duas vezes.",
+    "Faz dez anos que o cadastro daquela área não é atualizado pela equipe.",
+    "Fazem dez anos que o cadastro daquela área não é atualizado pela equipe."
    ],
-   "ans": "A",
+   "ans": "D",
    "ex": {
-    "A": "Correto: fazer com sentido de tempo decorrido é impessoal e fica no singular.",
-    "B": "Fazer com tempo decorrido é impessoal; por isso fica no singular: faz, e não fazem.",
-    "C": "Haver com sentido de existir é impessoal e não tem plural: houve, e não houveram.",
-    "D": "Existir concorda com o sujeito, que é plural, muitos domicílios; por isso a forma é existem.",
-    "E": "Algum concorda com o substantivo no singular: deve haver algum erro, e não algum erros."
+    "D": "Está correta: fazer com sentido de tempo decorrido é impessoal e fica no singular.",
+    "E": "Está errada: fazer, com sentido de tempo decorrido, é impessoal e fica no singular: faz.",
+    "A": "Está errada: haver com sentido de existir é impessoal e não tem plural: houve, e não houveram.",
+    "B": "Está errada: existir concorda com o sujeito, que é plural, muitos domicílios; a forma é existem.",
+    "C": "Está errada: haver no sentido de existir é impessoal e passa a impessoalidade ao auxiliar; o certo é deve haver alguns erros."
    },
    "traps": {
-    "B": "formula",
-    "C": "formula",
-    "D": "conteudo",
-    "E": "formula"
+    "E": "formula",
+    "A": "formula",
+    "B": "conteudo",
+    "C": "formula"
    },
+   "base": [
+    "Na área rural, o recenseador encontra casas afastadas e caminhos de terra difíceis de percorrer.",
+    "Certo dia, o mapa indicava uma estrada nova, mas um morador disse que ela ainda não tinha sido aberta.",
+    "O recenseador anotou a informação, voltou ao posto e pediu a atualização do cadastro.",
+    "Naquela semana, surgiram muitas dúvidas sobre os limites do setor, e a equipe consultou o supervisor."
+   ],
+   "dif": "média",
    "src": ""
   }
  ],

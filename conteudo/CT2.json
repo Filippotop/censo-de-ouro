@@ -130,21 +130,22 @@
  "qs": [
   {
    "tag": "Setor censitário",
-   "cmd": "Qual é a menor área geográfica definida pelo IBGE e a unidade territorial de coleta do Censo Agropecuário, Florestal e Aquícola?",
+   "dif": "média",
+   "cmd": "Um recenseador recebe o material de uma nova rodada de coleta e pergunta qual é a área de trabalho que lhe cabe. Ele quer saber também qual é a menor área geográfica definida pelo IBGE e usada como unidade territorial do Censo Agropecuário, Florestal e Aquícola. Segundo a apostila, qual é essa área?",
    "alts": [
-    "Posto censitário.",
-    "Município.",
-    "Setor censitário.",
-    "Unidade da Federação.",
-    "Superintendência Estadual (SES)."
+    "Posto censitário, local de trabalho criado temporariamente pelo IBGE para dar suporte à operação e reunir a equipe de uma área.",
+    "Município inteiro, que o recenseador percorre do início ao fim com a ajuda do supervisor e do Mapa Municipal Estatístico.",
+    "Setor censitário, a menor área geográfica definida pelo IBGE e unidade territorial de coleta do Censo Agropecuário, prioritariamente rural.",
+    "Unidade da Federação, dividida pelo IBGE em áreas de coleta de acordo com a população de cada estado e de cada região do País.",
+    "Superintendência Estadual (SES), que coordena a coleta de cada área a partir da sua sede na capital do estado e da sua estrutura."
    ],
    "ans": "C",
    "ex": {
-    "A": "O posto é a base operacional de apoio da equipe, e não a área de coleta. Confundir os dois é o erro.",
-    "B": "O município é uma divisão político-administrativa maior. Não é a menor área definida pelo IBGE para a coleta.",
+    "A": "O posto censitário é o local de trabalho que reúne a equipe de uma área. Não é a menor área geográfica nem a unidade de coleta (p. 19).",
+    "B": "O MME traz a visão geral dos setores do município, mas o município não é a menor área definida para a coleta (p. 20).",
     "C": "Correto: o setor censitário é a menor área geográfica definida pelo IBGE e a unidade territorial de coleta, prioritariamente rural (p. 20).",
-    "D": "A Unidade da Federação é um nível político maior, que não define a unidade de coleta do censo.",
-    "E": "A SES é uma unidade administrativa do IBGE, ligada à presidência, e não a área de trabalho do recenseador."
+    "D": "Unidade da Federação é uma área bem maior. A apostila não define a unidade de coleta por população (p. 20).",
+    "E": "A SES é unidade da estrutura permanente, vinculada à presidência do IBGE. Não é a menor área geográfica de coleta (p. 12 e 20)."
    },
    "traps": {
     "A": "conteudo",
@@ -156,21 +157,22 @@
   },
   {
    "tag": "Equipe do posto",
-   "cmd": "Segundo a apostila, qual destes cargos NÃO faz parte da equipe do posto censitário?",
+   "dif": "difícil",
+   "cmd": "Uma SES vai instalar um posto censitário para atender a três municípios vizinhos. Ao montar a lista dos servidores temporários que compõem a equipe do posto, a coordenação quer conferir cada cargo com a apostila. Segundo a apostila, qual dos cargos abaixo NÃO faz parte da equipe do posto censitário?",
    "alts": [
-    "Agente Censitário Supervisor (ACS).",
-    "Recenseador.",
-    "Agente Censitário Administrativo (ACA).",
-    "Analista Censitário Nacional.",
-    "Agente Censitário de Informática (ACI)."
+    "Agente Censitário Supervisor (ACS), que supervisiona o trabalho dos recenseadores e ministra a eles o treinamento necessário.",
+    "Recenseador, responsável pela coleta presencial das informações pesquisadas pelo censo, em rotas diárias determinadas pelo IBGE.",
+    "Agente Censitário Administrativo (ACA), que apoia as atividades administrativas executadas pelo Assistente Operacional Regional no posto.",
+    "Analista Censitário Nacional, servidor com nível superior lotado no CNQ, responsável pela supervisão da qualidade em âmbito nacional.",
+    "Agente Censitário de Informática (ACI), que presta apoio em questões de tecnologia da informação ao Assistente Operacional Regional."
    ],
    "ans": "D",
    "ex": {
-    "A": "O ACS integra a equipe do posto e supervisiona os recenseadores. Verdadeiro, mas não é o cargo pedido.",
-    "B": "O recenseador integra a equipe do posto. Verdadeiro, mas não é o cargo que fica de fora.",
-    "C": "O ACA integra a equipe do posto e apoia o AOR. Verdadeiro, mas não é o cargo que fica de fora.",
-    "D": "Correto: o Analista Censitário Nacional atua no CNQ, vinculado à Sede, e não na equipe do posto (p. 12 e 13).",
-    "E": "O ACI integra a equipe do posto e presta apoio de informática ao AOR. Verdadeiro, mas não é o cargo que fica de fora."
+    "A": "O ACS integra a equipe do posto e supervisiona os recenseadores. Por isso não é o cargo procurado (p. 13 e 17).",
+    "B": "O recenseador é quem faz a coleta presencial e também integra a equipe do posto (p. 13 e 17).",
+    "C": "O ACA faz parte da equipe do posto e apoia o AOR nas tarefas administrativas (p. 13 e 15).",
+    "D": "Correto: o analista nacional é lotado no CNQ, vinculado à Sede, e não compõe a equipe do posto (p. 12, 13 e 15).",
+    "E": "O ACI é membro da equipe do posto e presta apoio de tecnologia da informação ao AOR (p. 13 e 15)."
    },
    "traps": {
     "A": "detalhe",
@@ -178,29 +180,31 @@
     "C": "detalhe",
     "E": "detalhe"
    },
-   "src": "apostila p. 12 a 13"
+   "src": "apostila p. 12 a 17"
   },
   {
    "tag": "Rede do IBGE",
-   "cmd": "Segundo a apostila, das 27 Superintendências Estaduais (SES) do IBGE, quantas ficam nas capitais dos estados?",
+   "dif": "difícil",
+   "cmd": "Um estudante lê sobre a rede nacional do IBGE: 27 Superintendências Estaduais (SES), sendo 26 nas capitais e 1 no Distrito Federal, além de 566 Agências municipais. Ele quer saber quantas unidades, somando SES e Agências, compõem essa rede. Segundo a apostila, qual é o total?",
    "alts": [
-    "27.",
-    "1.",
-    "26.",
-    "28.",
-    "566."
+    "566 unidades, contando só as Agências municipais.",
+    "592 unidades, somando as Agências com as 26 SES das capitais e deixando de fora a do Distrito Federal.",
+    "593 unidades, somando as 27 SES com as 566 Agências municipais.",
+    "594 unidades, somando as 27 SES com as 567 Agências municipais.",
+    "600 unidades, com a soma arredondada para o número redondo mais próximo."
    ],
    "ans": "C",
+   "ordem": true,
    "ex": {
-    "A": "27 é o total de SES, que inclui a do Distrito Federal. A pergunta pede só as que estão nas capitais.",
-    "B": "1 é a SES do Distrito Federal, que não fica em capital de estado. Verdadeiro, mas não responde.",
-    "C": "Correto: 27 SES menos a do Distrito Federal dá 26 nas capitais (p. 5).",
-    "D": "28 vem de somar 27 com 1, conta que inclui o DF duas vezes. O total informado é 27.",
-    "E": "566 é o número de agências municipais, outro tipo de unidade da rede."
+    "A": "Só as Agências somam 566. Falta contar as 27 SES, que também fazem parte da rede (p. 5).",
+    "B": "A conta esqueceu a SES do Distrito Federal. A rede tem 27 SES, e não 26 (p. 5).",
+    "C": "Correto: 27 SES mais 566 Agências dão 593 unidades (p. 5).",
+    "D": "567 não é número da apostila. A soma correta de 27 com 566 é 593 (p. 5).",
+    "E": "Arredondar a soma não corresponde à contagem da apostila. A conta exata é 593 (p. 5)."
    },
    "traps": {
-    "A": "detalhe",
-    "B": "detalhe",
+    "A": "formula",
+    "B": "formula",
     "D": "formula",
     "E": "conteudo"
    },
@@ -208,21 +212,22 @@
   },
   {
    "tag": "Atribuições do recenseador",
-   "cmd": "Segundo a apostila, qual das tarefas abaixo NÃO é atribuição do Recenseador?",
+   "dif": "difícil",
+   "cmd": "Durante a coleta em um setor rural, um recenseador precisa lembrar quais tarefas são suas e quais pertencem à supervisão. Ele revisa com o ACS o que cabe ao recenseador na coleta regular, na visita aos estabelecimentos e no contato com o informante. Segundo a apostila, qual das tarefas abaixo NÃO é atribuição do recenseador?",
    "alts": [
-    "Ir a campo diariamente, seguindo a rota definida.",
-    "Abordar as pessoas nos estabelecimentos e preencher os questionários.",
-    "Zelar pela integridade do Dispositivo Móvel de Coleta.",
-    "Definir o cronograma de coleta de todo o posto censitário.",
-    "Agendar entrevistas, se solicitado pelo informante."
+    "Ir a campo diariamente, seguindo a rota definida, para visitar e registrar os estabelecimentos agropecuários e suas coordenadas.",
+    "Abordar as pessoas responsáveis pelos estabelecimentos, realizar entrevistas e preencher os questionários com as respostas.",
+    "Zelar pela integridade do Dispositivo Móvel de Coleta e pela confidencialidade das informações coletadas em campo.",
+    "Definir o cronograma de coleta de todo o posto censitário, ajustando as rotas de cada equipe de recenseadores em campo.",
+    "Agendar entrevistas, se solicitado pelo informante, e gerenciar a sua realização durante o período da coleta."
    ],
    "ans": "D",
    "ex": {
-    "A": "Ir a campo diariamente é atribuição do recenseador. Verdadeiro, mas não responde à pergunta (p. 18).",
-    "B": "Abordar pessoas e preencher questionários é atribuição do recenseador. Verdadeiro, mas não responde (p. 18).",
-    "C": "Zelar pela integridade do DMC é atribuição do recenseador. Verdadeiro, mas não responde (p. 18).",
-    "D": "Correto: o cronograma é monitorado e controlado pelo ACR e pelo ACS, e não é atribuição do recenseador (p. 16 e 17).",
-    "E": "Agendar entrevistas, se solicitado, é atribuição do recenseador. Verdadeiro, mas não responde (p. 18)."
+    "A": "Ir a campo com a rota definida é atribuição do recenseador (p. 18).",
+    "B": "Entrevistar e preencher os questionários é atribuição do recenseador (p. 18).",
+    "C": "Zelar pelo DMC e pela confidencialidade está na lista de atribuições do recenseador (p. 18).",
+    "D": "Correto: não é atribuição do recenseador. A apostila dá ao ACR \"monitorar a cobertura e cronograma\" e ao ACS \"controlar o cronograma da coleta\" (p. 16 e 17).",
+    "E": "Agendar entrevistas a pedido do informante é atribuição do recenseador (p. 18)."
    },
    "traps": {
     "A": "detalhe",
@@ -234,99 +239,104 @@
   },
   {
    "tag": "Dúvida em campo",
-   "cmd": "Durante a coleta, um recenseador tem dúvida sobre como preencher um quesito do questionário. A quem deve se reportar, segundo a apostila?",
+   "dif": "difícil",
+   "cmd": "No meio de uma entrevista, um recenseador percebe que não sabe como preencher um quesito do questionário, e o informante aguarda a resposta. Ele quer seguir a orientação da apostila sobre a quem deve recorrer nessa situação de campo. Segundo a apostila, a quem o recenseador deve se reportar?",
    "alts": [
-    "Ao Presidente do IBGE, diretamente.",
-    "Ao ACS, que lhe presta orientação técnica e assistência.",
-    "Ao informante, para que ele decida a resposta.",
-    "Ao Analista Censitário Nacional do CNQ.",
-    "Ao ACA, responsável pelas atividades administrativas."
+    "Ao Presidente do IBGE, diretamente, por meio do DMC, assim que surgir uma dúvida técnica ou operacional em campo.",
+    "Ao ACS, que lhe presta orientação técnica e assistência permanente durante o período de realização da coleta de dados.",
+    "Ao próprio informante, para que ele decida a resposta do quesito antes de a entrevista seguir adiante com o recenseador.",
+    "Ao Analista Censitário Nacional do CNQ, que responde individualmente a cada recenseador que estiver em campo.",
+    "Ao ACA, responsável pelas atividades administrativas do posto, que orienta a parte técnica do questionário preenchido."
    ],
    "ans": "B",
    "ex": {
-    "A": "A Presidência é o topo da estrutura. A apostila não manda o recenseador se reportar a ela nessas situações.",
-    "B": "Correto: é ao ACS que o recenseador deve se reportar sempre que tiver dificuldade ou dúvida (p. 18).",
-    "C": "O recenseador não transfere a decisão ao informante. Essa conduta não consta da apostila.",
-    "D": "O Analista Nacional coordena os ACQ no CNQ, mas o recenseador não se reporta a ele para dúvidas de campo (p. 12).",
-    "E": "O ACA apoia as atividades administrativas do AOR. Não é a quem o recenseador se reporta por dúvidas (p. 15)."
+    "A": "A apostila não manda o recenseador se reportar ao Presidente do IBGE em campo (p. 11 e 18).",
+    "B": "Correto: é ao ACS que o recenseador deve se reportar em caso de dúvida, pois ele presta orientação técnica e assistência (p. 18).",
+    "C": "O informante fornece as respostas, mas a dúvida técnica do recenseador é levada ao ACS (p. 18).",
+    "D": "O analista nacional coordena os ACQ do CNQ. Não é a quem o recenseador se reporta em campo (p. 14 e 18).",
+    "E": "O ACA apoia as atividades administrativas do AOR. A orientação técnica cabe ao ACS (p. 15 e 18)."
    },
    "traps": {
     "A": "conteudo",
     "C": "conteudo",
     "D": "conteudo",
-    "E": "conteudo"
+    "E": "detalhe"
    },
    "src": "apostila p. 18"
   },
   {
    "tag": "DMC",
-   "cmd": "Qual é a definição de Dispositivo Móvel de Coleta (DMC), segundo a apostila?",
+   "dif": "difícil",
+   "cmd": "Um recenseador recém-contratado quer entender o que é e o que faz o Dispositivo Móvel de Coleta (DMC), o instrumento que vai usar no setor. Um agente experiente faz três afirmações sobre o equipamento. Segundo a apostila, analise:\nI. O DMC é um tablet usado para o registro das informações coletadas em campo.\nII. O DMC é o equipamento em que as informações coletadas ficam armazenadas.\nIII. No DMC, o recenseador pode acessar o Mapa do Setor Censitário digital e a Lista de Endereços.\nQuais estão corretas?",
    "alts": [
-    "Mapa impresso com a descrição dos limites do setor no verso.",
-    "Tablet usado para registro e armazenamento das informações coletadas em campo.",
-    "Formulário de papel preenchido à mão em cada entrevista.",
-    "Texto que define todo o contorno do setor censitário.",
-    "Sistema que substitui o recenseador na coleta presencial."
+    "Apenas I.",
+    "Apenas II.",
+    "I e II.",
+    "II e III.",
+    "I, II e III."
    ],
-   "ans": "B",
+   "ans": "E",
+   "ordem": true,
    "ex": {
-    "A": "É a descrição do Mapa do Setor Censitário impresso, e não do DMC.",
-    "B": "Correto: o DMC é um tablet para registro e armazenamento das informações coletadas em campo (p. 21).",
-    "C": "O DMC é digital, não é formulário de papel. Essa afirmação é o contrário do que a apostila diz.",
-    "D": "É a definição do Descritivo do setor, e não do DMC.",
-    "E": "O DMC não substitui o recenseador. Ele é usado pelo recenseador durante a coleta."
+    "A": "A I está certa, mas a II e a III também estão: o DMC armazena dados e dá acesso ao mapa digital e à lista (p. 21).",
+    "B": "A II está certa, mas a I e a III também estão: o DMC é um tablet e dá acesso ao mapa digital e à lista (p. 21).",
+    "C": "I e II estão certas, mas a III também está, pois o DMC dá acesso ao mapa digital e à Lista de Endereços (p. 21).",
+    "D": "II e III estão certas, mas a I também está: o DMC é um tablet usado para registro e armazenamento (p. 21).",
+    "E": "Correto: o DMC é tablet (I), armazena as informações coletadas (II) e dá acesso ao mapa digital e à lista (III) (p. 21)."
    },
    "traps": {
-    "A": "conteudo",
-    "C": "oposto",
-    "D": "conteudo",
-    "E": "conteudo"
+    "A": "detalhe",
+    "B": "detalhe",
+    "C": "detalhe",
+    "D": "detalhe"
    },
-   "src": "apostila p. 20 e 21"
+   "src": "apostila p. 21"
   },
   {
    "tag": "Lista de Endereços",
-   "cmd": "Qual procedimento está de acordo com a apostila sobre a visita aos endereços do setor?",
+   "dif": "difícil",
+   "cmd": "Um recenseador chega a um setor em que a lista prévia do DMC traz os endereços de pesquisas anteriores. Em campo, ele encontra também estabelecimentos agropecuários que não aparecem nessa lista. Ele precisa decidir o que fazer com cada um deles e quer seguir o que a apostila diz sobre a visita aos endereços do setor. Segundo a apostila, o que ele deve fazer?",
    "alts": [
-    "Visitar apenas os endereços que já constam da lista prévia.",
-    "Visitar todos os endereços de estabelecimentos do setor, mesmo os que não estão na lista.",
-    "Deixar de visitar os endereços novos, que não estão na lista.",
-    "Considerar a lista prévia definitiva e nunca atualizá-la.",
-    "Visitar somente os estabelecimentos de grande porte."
+    "Visitar só os endereços que já constam da lista prévia, deixando os novos para outra rodada de coleta.",
+    "Visitar todos os endereços de estabelecimentos do setor, mesmo os que não estão na lista, e atualizar a lista no DMC.",
+    "Deixar de visitar os endereços novos, pois eles não constam da lista prévia e, por isso, não integram a pesquisa.",
+    "Considerar a lista prévia definitiva, sem alterá-la, e registrar no DMC só os endereços já conhecidos de pesquisas anteriores.",
+    "Visitar os estabelecimentos de grande porte e deixar os demais endereços para a supervisão do ACS decidir depois."
    ],
    "ans": "B",
    "ex": {
-    "A": "Restringir a visita à lista contraria a orientação de visitar todos os endereços do setor.",
-    "B": "Correto: o recenseador deve visitar todos os endereços do setor, mesmo que não estejam na lista (p. 21).",
-    "C": "O recenseador deve incluir os novos endereços encontrados. Deixar de visitá-los é o erro.",
-    "D": "A lista deve ser atualizada com o trabalho de campo: confirmar, incluir e excluir. Nunca atualizá-la é o erro (p. 21).",
-    "E": "A apostila não limita a coleta a estabelecimentos de grande porte. O tamanho não define o universo do censo (p. 6)."
+    "A": "Diz o contrário: o recenseador deve visitar todos os endereços do setor, inclusive os que não estão na lista (p. 21).",
+    "B": "Correto: o recenseador visita todos os endereços do setor e atualiza a lista prévia com os novos encontrados (p. 21).",
+    "C": "A lista prévia não limita a coleta: os endereços novos devem ser visitados e incluídos na relação (p. 21).",
+    "D": "A lista prévia é atualizada em campo: a apostila manda incluir novos endereços e excluir os não encontrados (p. 21).",
+    "E": "A apostila não usa porte para escolher quais endereços visitar: todos os do setor devem ser visitados (p. 21)."
    },
    "traps": {
     "A": "oposto",
     "C": "oposto",
-    "D": "exagero",
-    "E": "exagero"
+    "D": "conteudo",
+    "E": "conteudo"
    },
    "src": "apostila p. 21"
   },
   {
    "tag": "Endereço não encontrado",
-   "cmd": "Um recenseador encontra, em campo, um endereço da lista prévia que não existe mais. O que a apostila orienta?",
+   "dif": "média",
+   "cmd": "Um recenseador, ao atualizar a lista prévia de endereços no DMC, procura um estabelecimento que consta da lista e não o encontra em campo, pois o local deixou de existir. Ele pergunta ao ACS o que fazer com esse endereço. Segundo a apostila, qual é a orientação?",
    "alts": [
-    "Manter o endereço na lista, sem verificação, para não perder o registro.",
-    "Excluir o endereço da lista, por não ter sido encontrado em campo.",
-    "Encerrar a coleta do setor até que o Presidente do IBGE decida.",
-    "Confirmar o endereço sem sair a campo para verificá-lo.",
-    "Transferir o endereço para o Manual do Recenseador."
+    "Manter o endereço na lista, sem nova verificação, para preservar o histórico da pesquisa anterior no DMC.",
+    "Excluir o endereço da lista prévia, já que ele não foi encontrado em campo durante a atualização da lista.",
+    "Suspender a coleta do setor inteiro até que o Presidente do IBGE decida sobre o endereço que não foi localizado.",
+    "Confirmar o endereço na lista sem sair a campo, pois a lista prévia já foi validada pelos registros administrativos.",
+    "Transferir o endereço para o Manual do Recenseador, que passa a guardar os endereços que não existem mais."
    ],
    "ans": "B",
    "ex": {
-    "A": "Manter o endereço sem verificação contraria a atualização da lista pelo trabalho em campo.",
-    "B": "Correto: os endereços que não forem encontrados em campo devem ser excluídos da lista (p. 21).",
-    "C": "A apostila não prevê encerrar a coleta nesse caso. Esse procedimento é inventado.",
-    "D": "Confirmar sem verificação é o contrário do que a apostila pede. Confirmar exige que o endereço continue presente em campo.",
-    "E": "O manual reúne orientações de procedimento. Ele não recebe endereços da lista."
+    "A": "Manter o endereço não encontrado contraria a regra de excluir os endereços não encontrados em campo (p. 21).",
+    "B": "Correto: os endereços que não são encontrados em campo devem ser excluídos da lista prévia (p. 21).",
+    "C": "A apostila não prevê suspensão da coleta por endereço não encontrado. O caso é resolvido na lista prévia (p. 21).",
+    "D": "Confirmar sem verificar contraria a regra: só se confirma o endereço que continua presente após verificação (p. 21).",
+    "E": "O Manual do Recenseador reúne orientações de conceitos e procedimentos, e não é depósito de endereços (p. 22)."
    },
    "traps": {
     "A": "oposto",
@@ -338,25 +348,26 @@
   },
   {
    "tag": "ACR",
-   "cmd": "Quem, segundo a apostila, é subordinado ao AOR e responsável por gerenciar o trabalho dos ACS?",
+   "dif": "média",
+   "cmd": "Em um posto censitário, o ACS relata ao supervisor que precisa de decisões sobre a cobertura territorial e o cumprimento dos prazos da equipe de recenseadores. O supervisor quer identificar, na hierarquia do posto, o agente que é subordinado ao AOR e responsável por gerenciar o trabalho dos ACS. Segundo a apostila, quem é esse agente?",
    "alts": [
-    "Recenseador.",
-    "Agente Censitário Supervisor (ACS).",
-    "Agente Censitário Regional (ACR).",
-    "Agente Censitário de Informática (ACI).",
-    "Analista Censitário Estadual."
+    "Recenseador, responsável pela coleta presencial das informações em rotas diárias determinadas e sob a supervisão de um ACS.",
+    "Agente Censitário Supervisor (ACS), que supervisiona o trabalho dos recenseadores e ministra a eles os treinamentos necessários.",
+    "Agente Censitário Regional (ACR), que coordena as atividades censitárias no âmbito do seu posto e obedece às normas técnicas.",
+    "Agente Censitário de Informática (ACI), que presta apoio em questões de tecnologia da informação ao Assistente Operacional Regional.",
+    "Analista Censitário Estadual, servidor com nível superior que supervisiona a qualidade dos dados na Unidade da Federação da SES."
    ],
    "ans": "C",
    "ex": {
-    "A": "O recenseador faz a coleta presencial e está sob a supervisão do ACS. Não gerencia outros agentes.",
-    "B": "O ACS é o gerenciado, e não o gerente. Ele supervisiona os recenseadores e responde ao ACR.",
-    "C": "Correto: o ACR é subordinado ao AOR e gerencia o trabalho dos ACS (p. 16).",
-    "D": "O ACI presta apoio de tecnologia da informação ao AOR. Não gerencia os ACS.",
-    "E": "O Analista Estadual supervisiona a qualidade dos dados da Unidade da Federação. Não gerencia os ACS (p. 15)."
+    "A": "O recenseador coleta os dados e fica sob a supervisão do ACS. Não gerencia o trabalho dos ACS (p. 17).",
+    "B": "O ACS supervisiona recenseadores e não gerencia outros ACS. Ele é o elo entre coleta e gestão do posto (p. 17).",
+    "C": "Correto: o ACR é subordinado ao AOR e responsável por gerenciar o trabalho dos ACS (p. 16).",
+    "D": "O ACI apoia o AOR em tecnologia da informação e não gerencia os ACS (p. 15).",
+    "E": "O analista estadual supervisiona a qualidade da UF e coordena os ACQ, mas não gerencia os ACS do posto (p. 15)."
    },
    "traps": {
     "A": "conteudo",
-    "B": "conteudo",
+    "B": "detalhe",
     "D": "conteudo",
     "E": "conteudo"
    },
@@ -364,125 +375,133 @@
   },
   {
    "tag": "CNQ e CEQ",
-   "cmd": "Qual afirmação sobre os centros de qualidade do Censo Agropecuário está correta?",
+   "dif": "difícil",
+   "cmd": "Um servidor de uma SES quer entender como se organiza o monitoramento da qualidade do Censo Agropecuário. Ele faz três afirmações sobre os centros de qualidade. Segundo a apostila, analise:\nI. O CNQ é vinculado à Sede e monitora a qualidade dos dados coletados em nível nacional.\nII. O CEQ é vinculado às Superintendências Estaduais e monitora a qualidade dos dados em nível estadual.\nIII. O CNQ é vinculado às SES e monitora a qualidade dos dados de cada Unidade da Federação.\nQuais estão corretas?",
    "alts": [
-    "O CEQ é vinculado à Sede e o CNQ, às SES.",
-    "O CNQ é vinculado à Sede e monitora a qualidade em nível nacional.",
-    "O CEQ é composto por Analistas Censitários Nacionais.",
-    "O CNQ monitora a qualidade apenas em nível estadual.",
-    "Ambos são vinculados diretamente aos postos censitários."
+    "Apenas I.",
+    "Apenas II.",
+    "I e II.",
+    "II e III.",
+    "I, II e III."
    ],
-   "ans": "B",
+   "ans": "C",
+   "ordem": true,
    "ex": {
-    "A": "Os vínculos estão trocados: o CNQ fica na Sede, e o CEQ, nas SES (p. 12 e 13).",
-    "B": "Correto: o CNQ é vinculado à Sede e monitora a qualidade dos dados em nível nacional (p. 12).",
-    "C": "Os Analistas Censitários Nacionais são do CNQ, e não do CEQ (p. 12).",
-    "D": "O CNQ atua em nível nacional e orienta os CEQ. O nível estadual é do CEQ, e não do CNQ.",
-    "E": "Os centros não se vinculam aos postos. Os postos são ligados às SES e às Agências (p. 13)."
+    "A": "A I está certa, mas a II também está: o CEQ é vinculado às SES e monitora em nível estadual (p. 12 e 13).",
+    "B": "A II está certa, mas a I também está: o CNQ é vinculado à Sede e monitora em nível nacional (p. 12).",
+    "C": "Correto: I e II estão certas. A III não, pois o CNQ fica na Sede e monitora em nível nacional (p. 12 e 13).",
+    "D": "A II está certa, mas a III não: o CNQ é vinculado à Sede, e não às SES (p. 12).",
+    "E": "A III é falsa, e por isso as três afirmativas juntas não podem estar corretas (p. 12 e 13)."
    },
    "traps": {
-    "A": "oposto",
-    "C": "conteudo",
-    "D": "oposto",
+    "A": "detalhe",
+    "B": "detalhe",
+    "D": "conteudo",
     "E": "conteudo"
    },
    "src": "apostila p. 12 e 13"
   },
   {
    "tag": "Contratação temporária",
-   "cmd": "Segundo a apostila, quantos profissionais temporários serão contratados em 2027 para o 12º Censo Agropecuário?",
+   "dif": "difícil",
+   "cmd": "Uma rede de agências de emprego quer entender a dimensão do 12º Censo Agropecuário, Florestal e Aquícola antes de planejar o atendimento a candidatos. Ela sabe que a operação terá contratação temporária por processos seletivos simplificados e quer o número de profissionais previsto para 2027. Segundo a apostila, quantos profissionais temporários serão contratados?",
    "alts": [
-    "Cerca de 3,6 mil.",
-    "Cerca de 36 mil.",
-    "Cerca de 360 mil.",
-    "Cerca de 566 mil.",
-    "Cerca de 27 mil."
+    "Cerca de 3,6 mil profissionais temporários, contratados pelos processos seletivos simplificados.",
+    "Cerca de 27 mil profissionais temporários, o mesmo número de Superintendências Estaduais do IBGE.",
+    "Cerca de 36 mil profissionais temporários, contratados em 2027 por meio de processos seletivos simplificados.",
+    "Cerca de 38 mil profissionais temporários, contratados em 2027 por meio de processos seletivos simplificados.",
+    "Cerca de 360 mil profissionais temporários, contratados nas unidades do IBGE espalhadas pelo País."
    ],
-   "ans": "B",
+   "ans": "C",
+   "ordem": true,
    "ex": {
-    "A": "3,6 mil é dez vezes menor que o número da apostila, que informa cerca de 36 mil (p. 11).",
-    "B": "Correto: a apostila informa cerca de 36 mil profissionais temporários contratados por processos seletivos simplificados (p. 11).",
-    "C": "360 mil é dez vezes o número da apostila, que informa cerca de 36 mil (p. 11).",
-    "D": "566 é o número de agências municipais, e não de contratações temporárias (p. 5).",
-    "E": "27 é o número de SES, e não de profissionais contratados (p. 5)."
+    "A": "Erro de unidade: são cerca de 36 mil, e não 3,6 mil (p. 11).",
+    "B": "27 é o número de SES, dado de outro trecho, e não o da contratação temporária (p. 5 e 11).",
+    "C": "Correto: a apostila prevê cerca de 36 mil temporários contratados em 2027 (p. 11).",
+    "D": "A apostila fala em cerca de 36 mil, e não em 38 mil (p. 11).",
+    "E": "Erro de unidade: o número citado é de cerca de 36 mil, e não 360 mil (p. 11)."
    },
    "traps": {
     "A": "unidade",
-    "C": "unidade",
-    "D": "detalhe",
-    "E": "conteudo"
+    "B": "conteudo",
+    "D": "conteudo",
+    "E": "unidade"
    },
-   "src": "apostila p. 11"
+   "src": "apostila p. 5 e 11"
   },
   {
    "tag": "Posto e supervisão",
-   "cmd": "Um recenseador foi chamado ao posto censitário, e a supervisão indicou a necessidade de corrigir um dado coletado. O que deve ocorrer?",
+   "dif": "média",
+   "cmd": "Um recenseador foi convocado ao posto censitário para que o supervisor avalie seu trabalho. Durante a avaliação, o ACS indica que um dado já coletado precisa ser corrigido. Segundo a apostila, o que o recenseador deve fazer em seguida?",
    "alts": [
-    "O recenseador deve retornar a campo para corrigir o dado.",
-    "O dado deve ser mantido, pois já foi transmitido.",
-    "O recenseador nunca mais precisa voltar a campo após o treinamento.",
-    "A supervisão não avalia o trabalho, então o recenseador não precisa comparecer.",
-    "O caso deve ser comunicado diretamente ao Presidente do IBGE."
+    "Retornar a campo para corrigir o dado indicado pela supervisão, conforme a orientação recebida no posto censitário.",
+    "Manter o dado como está, porque ele já foi transmitido ao DMC e não pode mais ser alterado pelo recenseador.",
+    "Encerrar o trabalho do dia no posto e aguardar um novo treinamento antes de retornar a campo para fazer a correção.",
+    "Deixar de comparecer ao posto, pois a supervisão avalia o trabalho diretamente pelo DMC, sem presença física.",
+    "Comunicar o caso diretamente ao Presidente do IBGE, que decide sobre a correção do dado em cada setor censitário."
    ],
    "ans": "A",
    "ex": {
-    "A": "Correto: se a supervisão indicar a correção de algum dado, o recenseador deve retornar a campo (p. 19).",
-    "B": "A apostila manda corrigir quando a supervisão indica. Manter o dado é o contrário do previsto.",
-    "C": "Nunca mais voltar é exagero. A apostila prevê retorno a campo quando houver necessidade de correção (p. 19).",
-    "D": "A apostila diz que o recenseador deve comparecer ao posto quando requisitado, para que a supervisão avalie seu trabalho (p. 19).",
-    "E": "A apostila não prevê comunicação direta ao Presidente nesse caso. O fluxo é o posto e a supervisão."
+    "A": "Correto: quando a supervisão indica a correção de algum dado, o recenseador deve voltar a campo (p. 19).",
+    "B": "A supervisão serve para corrigir falhas. O dado indicado deve ser corrigido, e não mantido (p. 19).",
+    "C": "A apostila não exige novo treinamento para a correção. O recenseador deve retornar a campo (p. 19).",
+    "D": "A apostila manda o recenseador comparecer ao posto quando requisitado, para que o supervisor avalie seu trabalho (p. 19).",
+    "E": "A correção é orientada pela supervisão do posto. A apostila não manda levar o caso ao Presidente (p. 18 e 19)."
    },
    "traps": {
     "B": "oposto",
-    "C": "exagero",
+    "C": "conteudo",
     "D": "oposto",
     "E": "conteudo"
    },
-   "src": "apostila p. 19"
+   "src": "apostila p. 18 e 19"
   },
   {
    "tag": "Mapa digital",
-   "cmd": "Qual recurso do DMC exibe uma imagem obtida por satélite, com os limites do setor destacados em cor?",
+   "dif": "difícil",
+   "cmd": "Um recenseador quer usar o DMC para localizar a área do seu setor e os arredores antes de sair a campo. Um colega faz três afirmações sobre os recursos desse equipamento e sobre os mapas do setor. Segundo a apostila, analise:\nI. O DMC substitui o Mapa Municipal Estatístico, que deixa de ser fixado no posto de coleta.\nII. O DMC exibe uma imagem obtida por satélites, com os limites do setor destacados em cor.\nIII. O DMC é um formulário de papel, preenchido à mão em cada entrevista.\nQuais estão corretas?",
    "alts": [
-    "Mapa Municipal Estatístico, fixado no posto.",
-    "Descritivo do setor, com o texto dos limites.",
-    "Lista de Endereços, com os estabelecimentos.",
-    "Mapa do Setor Censitário digital.",
-    "Manual do Recenseador, com os procedimentos de coleta."
+    "Apenas I.",
+    "Apenas II.",
+    "I e II.",
+    "II e III.",
+    "I, II e III."
    ],
-   "ans": "D",
+   "ans": "B",
+   "ordem": true,
    "ex": {
-    "A": "O MME mostra todos os setores do município e fica fixado no posto. Não é a imagem de satélite do DMC.",
-    "B": "O descritivo é um texto que define o contorno do setor. Não é imagem de satélite.",
-    "C": "A lista reúne endereços de estabelecimentos. Não é um mapa.",
-    "D": "Correto: o mapa do setor digital é exibido no DMC por imagem de satélite, com os limites destacados em cor (p. 21).",
-    "E": "O Manual do Recenseador é material de treinamento e consulta, e não um recurso de mapa do DMC (p. 22)."
+    "A": "A I é falsa: o MME continua fixado no posto de coleta, e o DMC não o substitui (p. 20).",
+    "B": "Correto: só a II está certa. O DMC exibe o mapa digital por satélite; a I e a III são falsas (p. 20 e 21).",
+    "C": "A I é falsa, e isso invalida a combinação com a II (p. 20 e 21).",
+    "D": "A II está certa, mas a III é falsa: o DMC é um tablet, e não um formulário de papel (p. 21).",
+    "E": "Inclui I e III, que são falsas. O DMC é tablet (p. 21), e o MME continua no posto (p. 20)."
    },
    "traps": {
-    "A": "conteudo",
-    "B": "conteudo",
-    "C": "conteudo",
-    "E": "detalhe"
+    "A": "oposto",
+    "C": "oposto",
+    "D": "conteudo",
+    "E": "conteudo"
    },
-   "src": "apostila p. 21"
+   "src": "apostila p. 20 e 21"
   },
   {
    "tag": "Quesitos do questionário",
-   "cmd": "Segundo a apostila, qual item NÃO é citado entre os quesitos do questionário?",
+   "dif": "média",
+   "cmd": "Um supervisor revisa com um recenseador o que deve constar do questionário preenchido para cada estabelecimento agropecuário. Ao comparar a lista de temas com o que a apostila traz sobre os quesitos, o recenseador precisa identificar qual item não aparece nela. Segundo a apostila, qual item NÃO é citado entre os quesitos do questionário?",
    "alts": [
-    "Área do estabelecimento.",
-    "Distribuição do uso das terras.",
-    "Identificação e características da produção.",
-    "Opinião política do produtor sobre o governo.",
-    "Identificação e características do produtor ou administradora."
+    "Área do estabelecimento agropecuário, um dos quesitos citados para o questionário do censo.",
+    "Distribuição do uso das terras no estabelecimento, que também aparece entre os quesitos do questionário censitário.",
+    "Identificação e características da produção do estabelecimento, um dos quesitos que o recenseador registra no questionário.",
+    "Opinião política do produtor sobre o governo federal e as políticas agrícolas do país, registrada no questionário censitário.",
+    "Identificação e características do produtor ou administradora do estabelecimento agropecuário, citadas no questionário."
    ],
    "ans": "D",
    "ex": {
-    "A": "A área do estabelecimento é um quesito citado pela apostila. Verdadeiro, mas não responde à pergunta (p. 22).",
-    "B": "A distribuição do uso das terras é um quesito citado. Verdadeiro, mas não é a resposta (p. 22).",
-    "C": "A identificação e as características da produção aparecem entre os quesitos. Verdadeiro, mas não responde (p. 22).",
-    "D": "Correto: a opinião política do produtor não é quesito do questionário; os quesitos citados tratam do estabelecimento e da produção (p. 21 e 22).",
-    "E": "A identificação do produtor ou administradora é um quesito citado (p. 21). Verdadeiro, mas não responde."
+    "A": "A área do estabelecimento é citada entre os quesitos do questionário (p. 22).",
+    "B": "A distribuição do uso das terras é quesito citado pela apostila (p. 22).",
+    "C": "Identificação e características da produção estão entre os quesitos citados (p. 22).",
+    "D": "Correto: a opinião política não está entre os quesitos. A apostila cita localização, produtor, produção, área e uso das terras (p. 21 e 22).",
+    "E": "Identificação e características do produtor ou administradora são quesitos citados (p. 21)."
    },
    "traps": {
     "A": "detalhe",

@@ -2,21 +2,26 @@
  "qs": [
   {
    "tag": "numeral",
-   "cmd": "Em qual frase a palavra entre aspas é numeral?",
+   "dif": "difícil",
+   "base": [
+    "Na sede, a recenseadora pegou o material da semana e um crachá. Pela manhã, chegou cedo à fazenda, pois a gente da região costuma sair para o trabalho antes das sete.",
+    "Ela trouxe os formulários e pediu ao morador que anotasse os dados da família, com calma."
+   ],
+   "cmd": "Em qual alternativa a palavra destacada entre aspas é numeral?",
    "alts": [
-    "Ela recebeu “dez” formulários para a área.",
-    "Ela chegou “cedo” à fazenda.",
-    "Ela trouxe “esses” formulários para a área.",
-    "Ela trouxe “meu” caderno para a área.",
-    "Ela foi “à” fazenda da área."
+    "Ela recebeu “dez” formulários para a área rural, um para cada família cadastrada no setor.",
+    "Ela chegou “cedo” à fazenda, antes que o morador saísse para o trabalho do dia.",
+    "Ela trouxe “esses” formulários para a área, guardados no mesmo envelope de papel.",
+    "Ela trouxe “meu” caderno para a área, junto com o crachá e o mapa da região.",
+    "Ela foi “à” fazenda da área, pois o caminho estava livre e a manhã estava fresca."
    ],
    "ans": "A",
    "ex": {
-    "A": "Dez indica quantidade exata: é numeral cardinal.",
-    "B": "Cedo indica tempo e modifica o verbo chegou: é advérbio.",
-    "C": "Esses aponta para os formulários: é pronome demonstrativo.",
-    "D": "Meu acompanha o substantivo caderno: é pronome possessivo.",
-    "E": "À é a união da preposição a com o artigo a: não é numeral."
+    "A": "Dez indica quantidade exata e é numeral cardinal.",
+    "B": "Cedo modifica o verbo chegou e indica tempo: é advérbio.",
+    "C": "Esses indica coisa determinada e acompanha formulários: é pronome demonstrativo.",
+    "D": "Meu indica posse e acompanha caderno: é pronome possessivo.",
+    "E": "À é contração de preposição com artigo: não é numeral."
    },
    "traps": {
     "B": "conteudo",
@@ -28,24 +33,29 @@
   },
   {
    "tag": "concordância verbal",
+   "dif": "difícil",
+   "base": [
+    "Na sede, a recenseadora pegou o material da semana e um crachá. Pela manhã, chegou cedo à fazenda, pois a gente da região costuma sair para o trabalho antes das sete.",
+    "Ela trouxe os formulários e pediu ao morador que anotasse os dados da família, com calma."
+   ],
    "cmd": "Assinale a alternativa em que a forma verbal concorda com o sujeito de acordo com a norma.",
    "alts": [
-    "A gente chegou cedo à fazenda.",
-    "A gente chegaram cedo à fazenda.",
-    "Eles chegou cedo à fazenda.",
-    "Vossa Senhoria chegaram cedo à fazenda.",
-    "Faltou dois formulários no envelope."
+    "A gente chegaram cedo à fazenda, antes do horário que o morador tinha marcado para a visita.",
+    "A gente chegou cedo à fazenda, antes do horário que o morador tinha marcado para a visita.",
+    "Eles chegou cedo à fazenda, antes do horário que o morador tinha marcado para a visita.",
+    "Vossa Senhoria chegaram cedo à fazenda, antes do horário que o morador tinha marcado para a visita.",
+    "Faltou dois formulários no envelope que a recenseadora levou para a área rural ontem."
    ],
-   "ans": "A",
+   "ans": "B",
    "ex": {
-    "A": "A gente leva o verbo à 3ª pessoa do singular, por isso se diz chegou.",
-    "B": "A gente pede verbo no singular: chegaram é plural.",
+    "A": "Com a gente, o verbo fica no singular: chegou, não chegaram.",
+    "B": "A gente leva o verbo à terceira pessoa do singular: chegou.",
     "C": "Eles é plural: o verbo deveria ser chegaram.",
-    "D": "Vossa Senhoria pede verbo na 3ª pessoa do singular: chegou.",
-    "E": "Dois formulários é sujeito plural; o verbo deveria ser faltaram."
+    "D": "Vossa Senhoria pede verbo no singular: chegou.",
+    "E": "Dois formulários é sujeito plural: o verbo deveria ser faltaram."
    },
    "traps": {
-    "B": "formula",
+    "A": "formula",
     "C": "formula",
     "D": "formula",
     "E": "formula"
@@ -54,25 +64,30 @@
   },
   {
    "tag": "classes de palavras",
-   "cmd": "Qual palavra é conjunção adversativa, ou seja, indica oposição entre duas ideias?",
-   "alts": [
-    "mas",
-    "porque",
-    "e",
-    "ou",
-    "para"
+   "dif": "difícil",
+   "base": [
+    "O recenseador saiu cedo da cidade e foi até a fazenda de um morador conhecido. A visita foi rápida, mas os formulários exigiram revisão, porque algumas respostas estavam incompletas.",
+    "Ao final, ele registrou no caderno o horário de cada etapa do trabalho."
    ],
-   "ans": "A",
+   "cmd": "No trecho “A visita foi rápida, mas os formulários exigiram revisão”, a palavra “mas” é classificada como:",
+   "alts": [
+    "conjunção aditiva, que soma a necessidade de revisão à rapidez da visita, sem contraste.",
+    "conjunção conclusiva, que resume o resultado do trabalho e indica a conclusão do relatório.",
+    "conjunção adversativa, que contrapõe a rapidez da visita à necessidade de revisar os formulários.",
+    "conjunção explicativa, que justifica a rapidez da visita pela revisão feita depois dela.",
+    "advérbio de oposição, que modifica o verbo “foi” e indica que a visita não foi completa."
+   ],
+   "ans": "C",
    "ex": {
-    "A": "Mas liga duas ideias que se opõem: o recenseador chegou, mas a casa estava fechada.",
-    "B": "Porque é conjunção subordinativa causal: indica a causa de um fato, sem oposição.",
-    "C": "E é conjunção aditiva: soma ideias, sem opor uma à outra.",
-    "D": "Ou é conjunção alternativa: indica escolha entre opções.",
-    "E": "Para é preposição, que liga termos; não é conjunção."
+    "A": "Aditiva soma ideias sem contraste; o trecho contrapõe, não soma.",
+    "B": "Conclusiva indica consequência; no trecho não há conclusão, há contraste.",
+    "C": "Mas contrapõe a rapidez da visita à exigência de revisão: relação de oposição.",
+    "D": "Explicativa justifica o que foi dito antes; o trecho opõe duas ideias.",
+    "E": "Mas não é advérbio: liga duas orações e não modifica o verbo foi."
    },
    "traps": {
+    "A": "conteudo",
     "B": "conteudo",
-    "C": "conteudo",
     "D": "conteudo",
     "E": "conteudo"
    },
@@ -80,73 +95,88 @@
   },
   {
    "tag": "concordância verbal",
+   "dif": "difícil",
+   "base": [
+    "O recenseador saiu cedo da cidade e foi até a fazenda de um morador conhecido. A visita foi rápida, mas os formulários exigiram revisão, porque algumas respostas estavam incompletas.",
+    "Ao final, ele registrou no caderno o horário de cada etapa do trabalho."
+   ],
    "cmd": "Assinale a alternativa em que a concordância com as horas está de acordo com a norma.",
    "alts": [
-    "Eram duas horas quando o recenseador chegou à fazenda.",
-    "Era duas horas quando o recenseador chegou à fazenda.",
-    "Foi duas horas quando o recenseador chegou à fazenda.",
-    "São uma hora quando o recenseador chegou à fazenda.",
-    "Eram uma hora quando o recenseador chegou à fazenda."
+    "Era duas horas quando o recenseador chegou à fazenda, e o morador já tinha saído.",
+    "Foi duas horas quando o recenseador chegou à fazenda, e o morador já tinha saído.",
+    "São uma hora quando o recenseador chegou à fazenda, e o morador já tinha saído.",
+    "Eram duas horas quando o recenseador chegou à fazenda, e o morador já tinha saído.",
+    "Eram uma hora quando o recenseador chegou à fazenda, e o morador já tinha saído."
    ],
-   "ans": "A",
+   "ans": "D",
    "ex": {
-    "A": "Com numeral acima de um, o verbo ser vai ao plural: eram duas horas.",
-    "B": "Duas horas é plural, e o verbo fica no plural: eram.",
-    "C": "Foi está no singular; com duas horas, o verbo vai ao plural.",
-    "D": "Com uma hora, o verbo fica no singular: é uma hora, e não são.",
-    "E": "Com uma hora, o verbo é singular: era uma hora."
+    "A": "Era fica no singular, mas com duas horas o verbo vai ao plural.",
+    "B": "Foi é singular e não concorda com duas horas, que pede o plural: eram.",
+    "C": "Uma hora é singular: o verbo deveria ser é, não são.",
+    "D": "Duas horas é plural: o verbo ser vai ao plural, eram.",
+    "E": "Uma hora pede verbo no singular: era, não eram."
    },
    "traps": {
+    "A": "formula",
     "B": "formula",
     "C": "formula",
-    "D": "formula",
     "E": "formula"
    },
    "src": ""
   },
   {
    "tag": "concordância nominal",
-   "cmd": "A recenseadora agradeceu ao morador ao final da visita: “___ pela atenção.” Qual forma completa a frase de acordo com a norma?",
-   "alts": [
-    "Obrigado.",
-    "Obrigada.",
-    "Obrigados.",
-    "Obrigadas.",
-    "Obrigar."
+   "dif": "média",
+   "base": [
+    "A recenseadora terminou a visita ao fim da tarde e agradeceu ao morador pela colaboração. Antes de se despedir, revisou as respostas e percebeu que alguns dados precisavam de nova conferência.",
+    "Ela marcou a volta para a manhã seguinte, antes de enviar o material à supervisora."
    ],
-   "ans": "B",
+   "cmd": "A recenseadora agradeceu ao morador ao final da visita. Assinale a fala dela que está de acordo com a norma.",
+   "alts": [
+    "Ela disse ao morador: “Obrigado pela atenção que o senhor deu à pesquisa.”",
+    "Ela disse ao morador: “Obrigadas pela atenção que o senhor deu à pesquisa.”",
+    "Ela disse ao morador: “Obrigados pela atenção que o senhor deu à pesquisa.”",
+    "Ela disse ao morador: “Obrigada pela atenções que o senhor deu à pesquisa.”",
+    "Ela disse ao morador: “Obrigada pela atenção que o senhor deu à pesquisa.”"
+   ],
+   "ans": "E",
    "ex": {
-    "A": "Obrigado é masculino singular, mas quem fala é mulher: a forma deve concordar com ela.",
-    "B": "Obrigada concorda com a recenseadora, que é mulher e fala no singular.",
-    "C": "Obrigados é plural: a frase fala de uma só pessoa.",
-    "D": "Obrigadas é plural; quem fala é uma só pessoa.",
-    "E": "Obrigar é verbo, que significa forçar; não completa o agradecimento."
+    "A": "Obrigado é masculino; quem fala é uma mulher, por isso o adjetivo vai ao feminino.",
+    "B": "Obrigadas é plural; a fala é de uma pessoa só, no singular.",
+    "C": "Obrigados é masculino plural e não se refere à recenseadora.",
+    "D": "Pela atenções mistura singular e plural: com atenções, o certo seria pelas.",
+    "E": "Obrigada concorda com a recenseadora, mulher, no feminino singular."
    },
    "traps": {
     "A": "formula",
+    "B": "formula",
     "C": "formula",
-    "D": "formula",
-    "E": "conteudo"
+    "D": "formula"
    },
    "src": ""
   },
   {
    "tag": "concordância nominal",
+   "dif": "difícil",
+   "base": [
+    "A recenseadora terminou a visita ao fim da tarde e agradeceu ao morador pela colaboração. Antes de se despedir, revisou as respostas e percebeu que alguns dados precisavam de nova conferência.",
+    "Ela marcou a volta para a manhã seguinte, antes de enviar o material à supervisora."
+   ],
    "cmd": "Assinale a alternativa em que a expressão “é necessário” está de acordo com a norma.",
    "alts": [
-    "É necessário conferir os dados antes do envio.",
-    "É necessária conferir os dados antes do envio.",
-    "São necessário conferir os dados antes do envio.",
-    "É necessários conferir os dados antes do envio.",
-    "Eram necessárias conferir os dados antes do envio."
+    "É necessário conferir os dados antes do envio, pois um erro pode alterar o total da região.",
+    "É necessária conferir os dados antes do envio, pois um erro pode alterar o total da região.",
+    "São necessário conferir os dados antes do envio, pois um erro pode alterar o total da região.",
+    "É necessários conferir os dados antes do envio, pois um erro pode alterar o total da região.",
+    "Eram necessárias conferir os dados antes do envio, pois um erro pode alterar o total da região."
    ],
    "ans": "A",
    "ex": {
-    "A": "Quando vem seguida de infinitivo, a expressão é invariável: é necessário conferir.",
-    "B": "Necessária não concorda com o infinitivo; antes de infinitivo, a forma fica no masculino singular.",
-    "C": "São é plural, mas a expressão com infinitivo não tem sujeito plural: fica no singular.",
-    "D": "Necessários é plural; antes de infinitivo, a forma é a do singular.",
-    "E": "Eram e necessárias são plural feminino; a expressão com infinitivo é invariável."
+    "A": "Com verbo no infinitivo como sujeito, necessário fica no masculino singular.",
+    "B": "Necessária concorda com substantivo feminino, mas o sujeito aqui é o infinitivo conferir.",
+    "C": "São pede plural, mas o sujeito é o infinitivo, que não tem plural.",
+    "D": "Necessários é plural: o sujeito é o infinitivo, sem plural.",
+    "E": "Eram usa o plural, e necessárias não concorda com o infinitivo conferir."
    },
    "traps": {
     "B": "formula",
@@ -158,47 +188,57 @@
   },
   {
    "tag": "pronome de tratamento",
+   "dif": "média",
+   "base": [
+    "Na carta, o instituto tratou o coordenador da área por Vossa Senhoria e pediu a lista dos formulários enviados.",
+    "Segundo um morador, os recenseadores teriam visitado as casas da área rural na semana passada; o relatório ainda não confirma a data, e a informação precisa ser verificada."
+   ],
    "cmd": "Assinale a alternativa em que a concordância verbal está de acordo com a norma.",
    "alts": [
-    "Vossa Senhoria recebeu o crachá e o mapa da área.",
-    "Vossa Senhoria receberam o crachá e o mapa da área.",
-    "Vossas Senhorias recebeu o crachá e o mapa da área.",
-    "Vossa Senhoria recebem o crachá e o mapa da área.",
-    "Vossa Senhoria receberão o crachá e o mapa da área."
+    "Vossa Senhoria receberam o crachá e o mapa da área, conforme o aviso enviado pelo instituto.",
+    "Vossa Senhoria recebeu o crachá e o mapa da área, conforme o aviso enviado pelo instituto.",
+    "Vossas Senhorias recebeu o crachá e o mapa da área, conforme o aviso enviado pelo instituto.",
+    "Vossa Senhoria recebem o crachá e o mapa da área, conforme o aviso enviado pelo instituto.",
+    "Vossa Senhoria receberão o crachá e o mapa da área, conforme o aviso enviado pelo instituto."
    ],
-   "ans": "A",
+   "ans": "B",
    "ex": {
-    "A": "Vossa Senhoria é tratamento usado com a 3ª pessoa: o verbo fica no singular, recebeu.",
-    "B": "Receberam é plural, e o tratamento pede o singular.",
-    "C": "Vossas Senhorias é plural: o verbo deveria ser receberam.",
-    "D": "Recebem é plural, e também não segue a 3ª pessoa do singular do tratamento.",
-    "E": "Receberão é futuro; a frase trata de algo já feito, no pretérito."
+    "A": "Receberam é plural, mas o sujeito Vossa Senhoria é singular.",
+    "B": "Vossa Senhoria leva o verbo à terceira pessoa do singular: recebeu.",
+    "C": "Vossas Senhorias é plural, e recebeu é singular: a concordância falha.",
+    "D": "Recebem é plural: com Vossa Senhoria, o verbo fica no singular.",
+    "E": "Receberão é futuro e plural: com Vossa Senhoria, o verbo fica no singular."
    },
    "traps": {
-    "B": "formula",
+    "A": "formula",
     "C": "formula",
     "D": "formula",
-    "E": "conteudo"
+    "E": "formula"
    },
    "src": ""
   },
   {
    "tag": "interpretação",
-   "cmd": "Texto: Segundo um morador, os recenseadores teriam visitado as casas da área rural na semana passada; o relatório ainda não confirma a data. Pergunta: ao usar a forma verbal “teriam visitado”, o texto apresenta a visita como:",
+   "dif": "difícil",
+   "base": [
+    "Na carta, o instituto tratou o coordenador da área por Vossa Senhoria e pediu a lista dos formulários enviados.",
+    "Segundo um morador, os recenseadores teriam visitado as casas da área rural na semana passada; o relatório ainda não confirma a data, e a informação precisa ser verificada."
+   ],
+   "cmd": "Ao usar a forma verbal “teriam visitado”, o texto apresenta a visita como:",
    "alts": [
-    "um fato confirmado, sem dúvida, pelo relatório.",
-    "uma ordem dada aos recenseadores para a próxima semana.",
-    "uma possibilidade, ainda sem confirmação.",
-    "uma tarefa que terminou por completo na semana passada.",
-    "uma visita marcada para o futuro, com data certa."
+    "um fato confirmado pelo relatório, sem qualquer dúvida sobre a data em que aconteceu.",
+    "uma ordem dada aos recenseadores para que visitem as casas na próxima semana, com data certa.",
+    "uma possibilidade ainda sem confirmação, pois a informação vem de um morador e não do relatório.",
+    "uma tarefa que terminou por completo na semana passada, com todas as casas já registradas.",
+    "uma visita marcada para o futuro, com data certa e responsável já escolhido pela supervisora."
    ],
    "ans": "C",
    "ex": {
-    "A": "O relatório ainda não confirma a data: a alternativa afirma o contrário do texto.",
-    "B": "Teriam não é forma de ordem, e o texto não fala de nenhuma ordem.",
-    "C": "Teriam visitado é o futuro do pretérito composto, que mostra suposição: a visita é possível, mas não confirmada.",
-    "D": "O texto não diz que a tarefa terminou por completo; a forma verbal mostra suposição.",
-    "E": "Teriam não é futuro do presente; é forma condicional, que indica hipótese, e não data marcada."
+    "A": "Ao contrário do que diz o texto, o relatório ainda não confirma a visita nem a data.",
+    "B": "O futuro do pretérito condicional não dá ordem; o trecho relata uma informação de morador.",
+    "C": "Teriam indica fato não confirmado, relatado por outra pessoa: é uma possibilidade.",
+    "D": "Teriam visitado não diz que a tarefa terminou; o texto não fala de registro completo.",
+    "E": "Não há data marcada nem responsável no trecho; a informação não tem futuro certo."
    },
    "traps": {
     "A": "oposto",
@@ -210,73 +250,88 @@
   },
   {
    "tag": "classes de palavras",
-   "cmd": "Na frase “Eles chegaram mais cedo que os outros.”, a palavra “mais” é classificada como:",
-   "alts": [
-    "advérbio de intensidade, que modifica o advérbio “cedo”.",
-    "pronome indefinido, que acompanha um substantivo.",
-    "adjetivo, que qualifica um substantivo.",
-    "conjunção, que liga duas orações.",
-    "substantivo, que nomeia uma quantidade."
+   "dif": "média",
+   "base": [
+    "A casa que o recenseador visitou fica perto da escola, e a família respondeu com paciência a todas as perguntas.",
+    "Eles chegaram mais cedo que os outros recenseadores da equipe, por isso conseguiram terminar a área antes do almoço. Na volta, o supervisor pediu um relatório curto sobre o trabalho do dia."
    ],
-   "ans": "A",
+   "cmd": "Na frase “Eles chegaram mais cedo que os outros”, a palavra “mais” é classificada como:",
+   "alts": [
+    "pronome indefinido, que acompanha um substantivo e indica uma quantidade maior de algo.",
+    "adjetivo, que qualifica um substantivo e concorda com ele em gênero e número.",
+    "conjunção, que liga duas orações e indica uma comparação entre a chegada e o trabalho.",
+    "advérbio, que modifica o advérbio “cedo” e indica em que grau a chegada foi antecipada.",
+    "substantivo, que nomeia uma quantidade maior de tempo gasto no início do trabalho."
+   ],
+   "ans": "D",
    "ex": {
-    "A": "Mais intensifica cedo, que é advérbio: a palavra modificadora é advérbio.",
-    "B": "Não há substantivo ao lado de mais; a palavra acompanha o advérbio, não um nome.",
-    "C": "Adjetivo qualifica substantivo; aqui não há substantivo qualificado.",
-    "D": "A conjunção que é que liga as orações; mais não liga nada.",
-    "E": "Mais não nomeia coisa alguma; não é substantivo."
+    "A": "Pronome indefinido acompanha um nome; mais aqui modifica cedo, e não há nome.",
+    "B": "Adjetivo qualifica substantivo; mais não qualifica nenhum nome na frase.",
+    "C": "Conjunção liga orações; mais fica dentro de uma oração e não as liga.",
+    "D": "Mais modifica cedo, um advérbio, e indica grau: é advérbio de intensidade.",
+    "E": "Substantivo nomeia coisa ou ser; mais não nomeia tempo nem quantidade."
    },
    "traps": {
+    "A": "conteudo",
     "B": "conteudo",
     "C": "conteudo",
-    "D": "conteudo",
     "E": "conteudo"
    },
    "src": ""
   },
   {
    "tag": "classes de palavras",
-   "cmd": "Na frase “A casa que o recenseador visitou fica perto da escola.”, a palavra “que” é classificada como:",
-   "alts": [
-    "conjunção integrante.",
-    "conjunção subordinativa causal.",
-    "pronome relativo.",
-    "advérbio de intensidade.",
-    "preposição."
+   "dif": "difícil",
+   "base": [
+    "A casa que o recenseador visitou fica perto da escola, e a família respondeu com paciência a todas as perguntas.",
+    "Eles chegaram mais cedo que os outros recenseadores da equipe, por isso conseguiram terminar a área antes do almoço. Na volta, o supervisor pediu um relatório curto sobre o trabalho do dia."
    ],
-   "ans": "C",
+   "cmd": "Na frase “A casa que o recenseador visitou fica perto da escola”, a palavra “que” é classificada como:",
+   "alts": [
+    "conjunção integrante, que introduz uma oração completiva ligada ao verbo “visitou” na frase.",
+    "conjunção subordinativa causal, que indica o motivo pelo qual a casa fica perto da escola.",
+    "advérbio de intensidade, que modifica o verbo “visitou” e indica o grau da visita feita.",
+    "preposição, que liga o termo “a casa” ao verbo “fica” e indica a localização da casa.",
+    "pronome relativo, que retoma “a casa” e introduz a oração em que o verbo “visitou” está."
+   ],
+   "ans": "E",
    "ex": {
-    "A": "Conjunção integrante introduz oração completiva, como em “explicou que a pesquisa é sigilosa”; aqui que retoma um termo.",
-    "B": "Causal indica a causa de um fato; a frase não trata de causa.",
-    "C": "Que retoma a casa e funciona como objeto direto do verbo visitou.",
-    "D": "Advérbio de intensidade modifica adjetivo ou advérbio; que não se liga a nenhum deles.",
-    "E": "Preposição liga termos; que aqui retoma um substantivo e introduz uma oração."
+    "A": "Integrante introduz oração que completa um termo e não retoma antecedente; aqui que retoma “a casa”.",
+    "B": "Causal indica motivo; o que do trecho não expressa causa.",
+    "C": "Advérbio modifica verbo ou adjetivo; que não modifica visitou nem indica grau.",
+    "D": "Preposição liga termos e não retoma antecedente; que retoma “a casa”, por isso não é preposição.",
+    "E": "Que retoma “a casa”, exerce função dentro da oração de visitou e introduz essa oração."
    },
    "traps": {
     "A": "conteudo",
     "B": "conteudo",
-    "D": "conteudo",
-    "E": "conteudo"
+    "C": "conteudo",
+    "D": "conteudo"
    },
    "src": ""
   },
   {
    "tag": "particípio",
-   "cmd": "Os recenseadores tinham ___ os formulários antes do prazo. Qual forma completa a frase de acordo com a norma?",
+   "dif": "difícil",
+   "base": [
+    "Na última semana, a equipe organizou os envelopes da área rural e conferiu cada formulário. Antes do prazo, o material seguiu para a sede, e a supervisora guardou uma cópia do relatório.",
+    "Os mapas da área ficaram com o coordenador, que os usou no planejamento da pesquisa seguinte."
+   ],
+   "cmd": "Assinale a alternativa em que a forma verbal está de acordo com a norma.",
    "alts": [
-    "enviado",
-    "enviados",
-    "enviadas",
-    "envio",
-    "enviando"
+    "Os recenseadores tinham enviado os formulários à supervisora antes do prazo final da pesquisa.",
+    "Os recenseadores tinham enviados os formulários à supervisora antes do prazo final da pesquisa.",
+    "Os recenseadores tinham enviadas os formulários à supervisora antes do prazo final da pesquisa.",
+    "Os recenseadores tinham envio os formulários à supervisora antes do prazo final da pesquisa.",
+    "Os recenseadores tinham enviando os formulários à supervisora antes do prazo final da pesquisa."
    ],
    "ans": "A",
    "ex": {
-    "A": "Com ter ou haver, o particípio fica invariável: tinham enviado.",
-    "B": "Enviados concorda com formulários, mas com ter o particípio fica invariável.",
-    "C": "Enviadas também concorda com o objeto, mas com ter a forma é invariável.",
-    "D": "Envio é forma do presente da 1ª pessoa, e a frase pede o particípio.",
-    "E": "Enviando é gerúndio, que não completa o sentido de ter com o particípio."
+    "A": "Com o verbo ter, o particípio fica invariável: tinham enviado.",
+    "B": "Com ter, o particípio não vai ao plural: enviados está errado.",
+    "C": "Com ter, o particípio não concorda com formulários: enviadas está errado.",
+    "D": "Envio é substantivo, e a frase pede a forma verbal de particípio.",
+    "E": "Enviando é gerúndio, que não completa o verbo ter nessa construção."
    },
    "traps": {
     "B": "formula",
@@ -288,24 +343,29 @@
   },
   {
    "tag": "adjetivo anexo",
+   "dif": "média",
+   "base": [
+    "Na última semana, a equipe organizou os envelopes da área rural e conferiu cada formulário. Antes do prazo, o material seguiu para a sede, e a supervisora guardou uma cópia do relatório.",
+    "Os mapas da área ficaram com o coordenador, que os usou no planejamento da pesquisa seguinte."
+   ],
    "cmd": "Assinale a alternativa em que o adjetivo anexo está de acordo com a norma.",
    "alts": [
-    "Seguem anexos os mapas da área rural.",
-    "Segue anexos os mapas da área rural.",
-    "Seguem anexo os mapas da área rural.",
-    "Seguem anexa os mapas da área rural.",
-    "Seguem anexar os mapas da área rural."
+    "Segue anexos os mapas da área rural, que foram conferidos pela supervisora na última semana.",
+    "Seguem anexos os mapas da área rural, que foram conferidos pela supervisora na última semana.",
+    "Seguem anexo os mapas da área rural, que foram conferidos pela supervisora na última semana.",
+    "Seguem anexa os mapas da área rural, que foram conferidos pela supervisora na última semana.",
+    "Seguem anexar os mapas da área rural, que foram conferidos pela supervisora na última semana."
    ],
-   "ans": "A",
+   "ans": "B",
    "ex": {
-    "A": "Anexo é adjetivo depois de seguem e concorda com mapas: masculino plural.",
-    "B": "Segue está no singular, mas o sujeito, os mapas, é plural: seguem.",
-    "C": "Anexo fica no singular, mas mapas é plural: anexos.",
-    "D": "Anexa é feminina, mas mapas é masculino: anexos.",
-    "E": "Anexar é verbo no infinitivo; a frase pede o adjetivo, não a ação."
+    "A": "Segue está no singular, e o sujeito mapas é plural: o verbo deveria ser seguem.",
+    "B": "Seguem concorda com mapas, plural; anexos concorda com mapas, masculino plural.",
+    "C": "Anexo está no singular, e mapas é plural: o adjetivo deveria ser anexos.",
+    "D": "Anexa é feminina, e mapas é masculino: o adjetivo deveria ser anexos.",
+    "E": "Anexar é infinitivo, que não concorda com mapas; o adjetivo é anexos."
    },
    "traps": {
-    "B": "formula",
+    "A": "formula",
     "C": "formula",
     "D": "formula",
     "E": "conteudo"
