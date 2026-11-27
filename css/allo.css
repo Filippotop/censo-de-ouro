@@ -1,13 +1,13 @@
 /* Allo: repaginada a partir da referência "Allo font website" (Josh Puckett, recent.design/i/40ga8dy).
    Fundo quase branco, tipografia grande e firme, um cartão escuro de cantos bem redondos com botões brancos em pílula.
    Só acabamento visual (tokens e estilos): nenhum texto, dado ou comportamento muda. Carrega depois de polish.css.
-   Fonte: Allo 1.1.0 (SIL OFL 1.1, vendor/allo/OFL.txt). As 7 cores das linhas e o ouro da marca seguem iguais. */
-@font-face{font-family:"Allo";src:url("../vendor/allo/AlloVariable.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap;size-adjust:88%;ascent-override:normal}
+   Fonte: Bricolage Grotesque (SIL OFL 1.1, vendor/bricolage/OFL.txt). As 7 cores das linhas e o ouro da marca seguem iguais. */
+@font-face{font-family:"Bricolage Grotesque";src:url("../vendor/bricolage/BricolageGrotesque.woff2") format("woff2");font-weight:200 800;font-stretch:75% 100%;font-style:normal;font-display:swap}
 
 /* ---------- Tokens: claro ---------- */
 :root{
-  --display:"Allo","Avenir Next","Segoe UI",system-ui,sans-serif;
-  --read:"Allo","Avenir Next","Segoe UI",system-ui,sans-serif;
+  --display:"Bricolage Grotesque","Avenir Next","Segoe UI",system-ui,sans-serif;
+  --read:"Bricolage Grotesque","Avenir Next","Segoe UI",system-ui,sans-serif;
   --bg:#FCFCFC; --surface:#FFFFFF; --sunk:#F3F3F1; --ink:#131313; --muted:#6A6A6A; --rule:#ECECEA;
   --ring:rgba(19,19,19,.07);
   --r:16px; --r-sm:12px; --r-lg:24px; --card-radius:24px;
