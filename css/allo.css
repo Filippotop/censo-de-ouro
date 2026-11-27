@@ -1,0 +1,135 @@
+/* Allo: repaginada a partir da referência "Allo font website" (Josh Puckett, recent.design/i/40ga8dy).
+   Fundo quase branco, tipografia grande e firme, um cartão escuro de cantos bem redondos com botões brancos em pílula.
+   Só acabamento visual (tokens e estilos): nenhum texto, dado ou comportamento muda. Carrega depois de polish.css.
+   Fonte: Bricolage Grotesque (SIL OFL 1.1, vendor/bricolage/OFL.txt). As 7 cores das linhas e o ouro da marca seguem iguais. */
+
+/* ---------- Tokens: claro ---------- */
+:root{
+  --display:"Bricolage Grotesque","Avenir Next","Segoe UI",system-ui,sans-serif;
+  --read:"Bricolage Grotesque","Avenir Next","Segoe UI",system-ui,sans-serif;
+  --bg:#FCFCFC; --surface:#FFFFFF; --sunk:#F3F3F1; --ink:#131313; --muted:#6A6A6A; --rule:#ECECEA;
+  --ring:rgba(19,19,19,.07);
+  --r:16px; --r-sm:12px; --r-lg:24px; --card-radius:24px;
+  --card-shadow:0 0 0 1px var(--ring);
+  --shadow-1:var(--card-shadow); --shadow:var(--card-shadow);
+  --next-bg:#131313; --next-ink:#FFFFFF; --next-sub:rgba(255,255,255,.62); --next-ring:rgba(255,255,255,.06);
+  --pill-bg:#FFFFFF; --pill-ink:#131313;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0E0E0E; --surface:#171717; --sunk:#1F1F1F; --ink:#F4F4F2; --muted:#9A9A97; --rule:#262626;
+  --ring:rgba(255,255,255,.08);
+  --next-bg:#F4F4F2; --next-ink:#131313; --next-sub:rgba(19,19,19,.62); --next-ring:rgba(0,0,0,.06);
+  --pill-bg:#131313; --pill-ink:#FFFFFF}}
+:root[data-theme="dark"]{
+  --bg:#0E0E0E; --surface:#171717; --sunk:#1F1F1F; --ink:#F4F4F2; --muted:#9A9A97; --rule:#262626;
+  --ring:rgba(255,255,255,.08);
+  --next-bg:#F4F4F2; --next-ink:#131313; --next-sub:rgba(19,19,19,.62); --next-ring:rgba(0,0,0,.06);
+  --pill-bg:#131313; --pill-ink:#FFFFFF}
+
+/* ---------- Base ---------- */
+body{font-family:var(--display);font-size:15px;line-height:1.5;font-optical-sizing:auto;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+body::before{background:var(--bg)}
+h1,h2,h3{font-family:var(--display);font-weight:700;letter-spacing:-.025em;text-wrap:balance}
+p,li{text-wrap:pretty}
+.eyebrow{font-size:13px;font-weight:500;letter-spacing:0;color:var(--muted)}
+.mono,.chip,.count,.tool,.sync{font-family:var(--mono)}
+
+/* ---------- Cabeçalho: sem linha, sem caixa ---------- */
+header.top{background:var(--bg);border-bottom:0}
+.brand{font-size:18px;font-weight:800;letter-spacing:-.04em}
+.brand em{color:var(--ink);font-style:normal;font-weight:800;opacity:.45}
+.tool,.count{border:0;background:var(--surface);box-shadow:0 0 0 1px var(--ring);color:var(--ink);font-family:var(--display);font-weight:600;font-size:13px}
+.count{background:var(--sunk);box-shadow:none;font-family:var(--mono);font-size:12px}
+.tool.on{background:var(--ink);color:var(--bg);box-shadow:none}
+@media (hover:hover){.tool:hover{box-shadow:0 0 0 1px var(--ink)}}
+.search input,#sq{border-radius:999px}
+
+/* ---------- Navegação: pílula ativa escura ---------- */
+nav.tabs button{font-family:var(--display);font-weight:600;letter-spacing:-.01em}
+nav.tabs button[aria-current="true"]{background:var(--ink);color:var(--bg)}
+nav.tabs button[aria-current="true"]:hover{color:var(--bg)}
+@media (max-width:759px){
+  nav.tabs{background:var(--bg);border-top:1px solid var(--rule)}
+  nav.tabs button{border-radius:999px}
+}
+
+/* ---------- Missão: título grande, como o "Allo." da referência ---------- */
+.mission h2{font-size:clamp(28px,8vw,48px);font-weight:700;letter-spacing:-.03em;line-height:1.02;margin-bottom:6px}
+.mission p.lead{font-size:clamp(15px,2.2vw,17px);line-height:1.5;color:var(--muted);max-width:44ch;margin:14px 0 22px}
+
+/* ---------- Cartão escuro: o bloco da referência ---------- */
+.next{border-radius:28px;padding:22px 22px;gap:6px;background:var(--next-bg);color:var(--next-ink);box-shadow:none}
+.next .eyebrow{color:var(--next-sub);font-size:13px}
+.next b{font-size:clamp(19px,4.8vw,24px);font-weight:700;letter-spacing:-.03em;line-height:1.1;color:var(--next-ink)}
+.next small{color:var(--next-sub);opacity:1;font-size:14px;line-height:1.45}
+.next .cta{align-self:flex-start;margin-top:14px;padding:12px 20px 12px 22px;border-radius:999px;background:var(--pill-bg);color:var(--pill-ink);font-weight:700;font-size:15px;gap:8px;transition:transform .18s var(--ease)}
+.next:active .cta{transform:scale(.97)}
+
+/* ---------- Superfícies ---------- */
+.panel,.stat,.line,.excard,.game,.err,.fc,.aula,.q{border-radius:var(--card-radius);box-shadow:var(--card-shadow);border-color:transparent}
+.panel{padding:22px}
+.task{border-radius:20px;padding:14px 16px;border-color:transparent;box-shadow:var(--card-shadow)}
+.task:hover{box-shadow:0 0 0 1px var(--ink)}
+.task b{font-weight:700;letter-spacing:-.02em}
+.task .ic{border-radius:50%}
+.stat{padding:18px 20px}
+.stat .n{font-family:var(--display);font-size:30px;font-weight:700;letter-spacing:-.03em}
+.stat .l{font-size:13px;font-weight:500}
+
+/* ---------- Botões: pílula, como Download / Copy / Visit ---------- */
+.btn,.chipbtn{border-radius:999px;border:0;background:var(--surface);box-shadow:0 0 0 1px var(--ring);font-weight:700;letter-spacing:-.01em;padding:11px 20px}
+.btn:hover,.chipbtn:hover{box-shadow:0 0 0 1px var(--ink)}
+.btn.primary{background:var(--ink);color:var(--bg);box-shadow:none}
+.btn.gold{background:var(--ink);color:var(--bg);box-shadow:none}
+:root[data-theme="dark"] .btn.gold{color:var(--bg)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .btn.gold{color:var(--bg)}}
+.btn:disabled{background:var(--sunk);box-shadow:none}
+.chipbtn{padding:8px 14px;font-size:13.5px}
+.chip{border-radius:999px;font-family:var(--display);font-weight:600;font-size:12px}
+
+/* ---------- Texto de estudo: Allo com respiro ---------- */
+.prose,.lede,.panel p,.q .stem{font-family:var(--read)}
+.prose,.lede{line-height:1.65}
+
+/* Telas largas: coluna central um pouco mais estreita, com mais ar */
+@media (min-width:760px){.mission h2{font-size:clamp(32px,3.6vw,42px)}}
+@media (prefers-reduced-motion:reduce){.next .cta{transition:none}}
+
+/* Tela em branco, sem papel pontilhado e sem manchas de cor atrás */
+body{background-image:none}
+.cdo-aurora{display:none}
+
+/* ---------- Aba ativa: contraste fixo nos dois temas (anula o fundo rebaixado e o filete dourado de polish.css) ---------- */
+nav.tabs button[aria-current="true"],nav.tabs button[aria-current="true"]:hover{background:var(--ink);color:var(--bg);box-shadow:none}
+nav.tabs button[aria-current="true"] .ni,nav.tabs button[aria-current="true"] svg{color:var(--bg);stroke:currentColor}
+
+/* ---------- Movimento (better-motion) ----------
+   Respeita prefers-reduced-motion e o "animações: desligado" do app (data-fx="off"). Hover e pressão usam `translate` e `scale`
+   (não `transform`) para não brigar com o GSAP de js/motion.js e para a pressão vencer o hover. Sem aninhamento CSS (iOS antigo). */
+@keyframes allo-in{from{opacity:0;translate:0 10px;filter:blur(3px)}}
+@keyframes allo-ok{from{opacity:.9;scale:1}to{opacity:0;scale:1.06}}
+@keyframes cdo-pop{0%{transform:scale(.8)}60%{transform:scale(1.2)}100%{transform:scale(1.08)}}
+@media (prefers-reduced-motion:no-preference){
+html[data-fx]:not([data-fx="off"]) .btn,html[data-fx]:not([data-fx="off"]) .chipbtn,html[data-fx]:not([data-fx="off"]) .tool,html[data-fx]:not([data-fx="off"]) .alt,html[data-fx]:not([data-fx="off"]) .at,html[data-fx]:not([data-fx="off"]) .next,html[data-fx]:not([data-fx="off"]) .task,html[data-fx]:not([data-fx="off"]) .game,html[data-fx]:not([data-fx="off"]) .excard,html[data-fx]:not([data-fx="off"]) .aula,html[data-fx]:not([data-fx="off"]) .panel,html[data-fx]:not([data-fx="off"]) .stat,html[data-fx]:not([data-fx="off"]) .line,html[data-fx]:not([data-fx="off"]) nav.tabs button{transition-property:translate,scale,box-shadow,background-color,color;transition-duration:.15s;transition-timing-function:cubic-bezier(.2,0,0,1)}
+html[data-fx]:not([data-fx="off"]) .task,html[data-fx]:not([data-fx="off"]) .game,html[data-fx]:not([data-fx="off"]) .excard,html[data-fx]:not([data-fx="off"]) .aula,html[data-fx]:not([data-fx="off"]) .panel,html[data-fx]:not([data-fx="off"]) .stat,html[data-fx]:not([data-fx="off"]) .line{transition-duration:.22s}
+html[data-fx]:not([data-fx="off"]) .task .go{transition:translate .2s cubic-bezier(.2,0,0,1),color .2s}
+html[data-fx]:not([data-fx="off"]) nav.tabs .ni{transition:scale .25s cubic-bezier(.2,0,0,1)}
+html[data-fx]:not([data-fx="off"]) nav.tabs button[aria-current="true"] .ni{scale:1.08}
+html[data-fx]:not([data-fx="off"]) #prose.estacao>*:nth-child(-n+6){animation:allo-in .36s cubic-bezier(.2,0,0,1) both}
+html[data-fx]:not([data-fx="off"]) #prose.estacao>*:nth-child(2){animation-delay:0.06s}
+html[data-fx]:not([data-fx="off"]) #prose.estacao>*:nth-child(3){animation-delay:0.12s}
+html[data-fx]:not([data-fx="off"]) #prose.estacao>*:nth-child(4){animation-delay:0.18s}
+html[data-fx]:not([data-fx="off"]) #prose.estacao>*:nth-child(5){animation-delay:0.24s}
+html[data-fx]:not([data-fx="off"]) #prose.estacao>*:nth-child(6){animation-delay:0.3s}
+html[data-fx]:not([data-fx="off"]) .alt.right.novo{position:relative}
+html[data-fx]:not([data-fx="off"]) .alt.right.novo::after{content:"";position:absolute;inset:-1px;border-radius:inherit;pointer-events:none;box-shadow:0 0 0 2px var(--ok);animation:allo-ok .55s cubic-bezier(.2,0,0,1) both}
+html[data-fx]:not([data-fx="off"]) .btn:not(:disabled):active,html[data-fx]:not([data-fx="off"]) .chipbtn:not(:disabled):active,html[data-fx]:not([data-fx="off"]) .alt:not(:disabled):active,html[data-fx]:not([data-fx="off"]) .tool:active,html[data-fx]:not([data-fx="off"]) .task:active,html[data-fx]:not([data-fx="off"]) .at:active,html[data-fx]:not([data-fx="off"]) nav.tabs button:active{scale:.96}
+html[data-fx]:not([data-fx="off"]) .next:active{scale:.985}
+}
+@media (hover:hover) and (prefers-reduced-motion:no-preference){
+html[data-fx]:not([data-fx="off"]) .task:hover,html[data-fx]:not([data-fx="off"]) .game:hover,html[data-fx]:not([data-fx="off"]) .excard:hover,html[data-fx]:not([data-fx="off"]) .aula:hover,html[data-fx]:not([data-fx="off"]) .next:hover{translate:0 -2px}
+html[data-fx]:not([data-fx="off"]) .panel:hover,html[data-fx]:not([data-fx="off"]) .stat:hover,html[data-fx]:not([data-fx="off"]) .line:hover{box-shadow:0 0 0 1px var(--rule),0 10px 24px -14px rgba(0,0,0,.28)}
+html[data-fx]:not([data-fx="off"]) .task:hover .go{translate:3px 0;color:var(--ink)}
+html[data-fx]:not([data-fx="off"]) .next:hover .cta{translate:2px 0}
+html[data-fx]:not([data-fx="off"]) nav.tabs button:not([aria-current="true"]):hover{background:var(--sunk);color:var(--ink)}
+}

@@ -34,8 +34,14 @@
     /* Só o que está na tela entra animado. Nada fica escondido à espera da rolagem: o axe lê texto com opacidade 0
        como contraste reprovado, e conteúdo invisível por falha de script seria pior que conteúdo sem animação. */
     const now=all.filter(e=>e.getBoundingClientRect().top<vh).slice(0,12);
+    const vtOn=!!root.dataset.vt; /* a própria transição de tela é a entrada: sem GSAP por cima dela */
     if(first){
-      if(now.length) gsap.from(now,{opacity:.001,y:8,duration:.32,ease:'power3.out',stagger:{amount:Math.min(.24,now.length*.03)},clearProps:'opacity,transform'});
+      if(now.length&&!vtOn){
+        /* Coluna da direita da Início: cortina (clip-path) de cima para baixo, em cascata; o resto sobe com desfoque curto */
+        const side=now.filter(e=>e.closest('.side-home')), rest=now.filter(e=>!side.includes(e));
+        if(rest.length) gsap.from(rest,{opacity:.001,y:12,filter:document.documentElement.dataset.fx==='full'?'blur(4px)':'blur(0px)',duration:.42,ease:'power3.out',stagger:{amount:Math.min(.42,now.length*.06)},clearProps:'opacity,transform,filter'});
+        if(side.length) gsap.from(side,{clipPath:'inset(0 0 100% 0 round 18px)',y:22,duration:.95,ease:'expo.out',stagger:{amount:.5},delay:.08,clearProps:'clipPath,transform'});
+      }
       if(io) all.filter(e=>e.matches('.line')&&!now.includes(e)).forEach(e=>io.observe(e)); // linha fora da tela liga quando aparecer
       now.filter(e=>e.matches('.line')).forEach((l,i)=>energize(l,.15+i*.08));
     }
@@ -46,9 +52,9 @@
     app.querySelectorAll('.bar2 i').forEach((i,idx)=>{
       const w=parseFloat(i.style.width); if(isNaN(w)||w<=0) return; const f=mudou(key+'|bar'+idx,w); if(f==null||f>=w) return;
       gsap.fromTo(i,{clipPath:`inset(0 ${100-f/w*100}% 0 0)`},{clipPath:'inset(0 0% 0 0)',duration:.6,delay:.1,ease:'power2.out',clearProps:'clipPath'}); });
-    app.querySelectorAll('.stat .n').forEach(n=>{ // contagem: só inteiros no início do texto, e só quando o valor mudou
+    app.querySelectorAll('.stat .n,.countdown .big').forEach(n=>{ // contagem: só inteiros no início do texto, e só quando o valor mudou
       const tn=n.firstChild; if(!tn||tn.nodeType!==3) return; const m=tn.nodeValue.match(/^(\d+)(%?)$/); if(!m) return;
-      const lab=(n.parentElement.querySelector('.l')||{}).textContent||'', f=mudou(key+'|'+lab,+m[1]); if(f==null||f===+m[1]) return;
+      const lab=(n.parentElement.querySelector('.l')||{}).textContent||(n.classList.contains('big')?'countdown':''), f=mudou(key+'|'+lab,+m[1]); if(f==null||f===+m[1]) return;
       const o={v:f}; gsap.to(o,{v:+m[1],duration:.6,delay:.1,ease:'power2.out',onUpdate:()=>{tn.nodeValue=Math.round(o.v)+m[2];},onComplete:()=>{tn.nodeValue=m[1]+m[2];}});
     });
     try{ sessionStorage.setItem('cdo-nums',JSON.stringify(nums)); }catch(e){}
@@ -183,7 +189,7 @@
 
   // Luz que segue o ponteiro (ver css/motion.css). Só com mouse.
   if(fine.matches) document.addEventListener('pointermove',e=>{
-    if(cur==='off') return; const c=e.target.closest&&e.target.closest('.panel,.task,.stat,.line'); if(!c) return;
+    if(cur==='off') return; const c=e.target.closest&&e.target.closest('.panel,.task,.stat,.mission .next'); if(!c) return;
     const r=c.getBoundingClientRect(); c.style.setProperty('--mx',(e.clientX-r.left)+'px'); c.style.setProperty('--my',(e.clientY-r.top)+'px');
   },{passive:true});
 
