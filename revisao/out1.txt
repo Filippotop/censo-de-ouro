@@ -1,0 +1,31 @@
+(a) Problemas encontrados
+
+- CT3 | questão 3 (escala 1 cm = 500 m) | ERRO | "ans" aponta "1:500." (C), que está errado: 1 cm = 500 m equivale a 50.000 cm, ou seja, 1:50.000. A explicação de B já diz "Correta" e a de C diz "Erro". Trocar "ans": "C" por "ans": "B". Trocar traps por {"A":"unidade","C":"unidade","D":"formula","E":"conteudo"}.
+- CT3 | questão 3, explicação E | AJUSTE | Está errada ("mapa muito maior que o terreno"). Novo texto: "Erro de unidade: 1:50 significa 1 cm para 50 cm no terreno, muito longe de 500 m."
+- CT4 | questão 3 (SES fora das capitais) | ERRO | Há duas respostas defensáveis. A SES do DF fica em Brasília, que é capital federal, então "0" também se sustenta. Além disso, o conteúdo é da p. 5, fora da fonte ct4. Correção: apagar a questão, ou trocar o enunciado por "Segundo a apostila, das 27 SES, quantas ficam no Distrito Federal?", com alternativas "1 / 26 / 27 / 2 / 566" e gabarito "1". Nesse caso, ajustar A: "26 é o número de SES nas capitais, e não no DF (p. 5)".
+- CT1 | questão 12, alternativa D | AJUSTE | "27, todas nas capitais, incluindo o Distrito Federal" se defende, porque Brasília é capital. A explicação responde a "capital de estado", termo que a alternativa não usa. Nova alternativa D: "27, sendo 25 nas capitais e 2 no Distrito Federal." Nova explicação: "A divisão está errada: a apostila informa 26 nas capitais e 1 no DF (p. 5)."
+- CT1 | questão 12, explicação E | AJUSTE | Novo texto: "28 conta o DF à parte das 27; a apostila informa 27 no total, já incluindo a do DF (p. 5)."
+- CT4 | questão 1, explicação E | AJUSTE | A explicação diz que a UF "engloba estados, DF e municípios". Isso contradiz o html da própria estação, que define UF como os 26 estados e o DF, e também a norma do IBGE. Novo texto: "Estados e DF não são criados por legislação municipal; quem é criado assim é o distrito (p. 32)."
+- CT4 | questão 2 e questão 4 | AJUSTE | "traps" traz a alternativa correta (E na questão 2, D na questão 4), contra docs/FORMATO-CONTEUDO.md, que pede traps só para as erradas. Remover "E" dos traps da questão 2 e "D" dos traps da questão 4.
+- CT4 | questão 13, explicação D | AJUSTE | Novo texto: "6,71% é erro de vírgula: o dado é 67,1% (p. 42)."
+- CT4 | resumo "Divisão do Brasil" | AJUSTE | Diz que subdistritos dividem o município. Novo texto: "UFs (26 estados e DF) e 5.569 municípios. Distritos dividem os municípios; subdistritos dividem distritos de grande população ou extensão (p. 32 e 33)."
+- CT4 | cartão 1 | AJUSTE | Trata das SES (p. 5), fora da fonte ct4. Trocar por: {"q":"Quantos subdistritos existem aproximadamente no Brasil?","a":"Cerca de 645; a maior parte dos municípios não os possui (p. 33)."}
+- CT4 | html, box Exemplo | AJUSTE | "registra as duas identificações" não está na fonte. A apostila diz só que o registro segue a declaração. Novo texto: "O recenseador registra conforme a declaração do informante, sem pedir comprovação e sem escolher por ele."
+- CT2 | html, box Exemplo | AJUSTE | "Os dois respondem ao AOR" é falso para o ACS. A fonte diz que o ACR é subordinado ao AOR e gerencia os ACS. Novo texto: "O ACS supervisiona os recenseadores. O ACR gerencia os ACS e é subordinado ao AOR, que gere o posto. A ordem é: AOR, ACR, ACS e recenseador."
+- CT2 | questão 3 | AJUSTE | O enunciado entrega a resposta ("26 nas capitais") e o tema é da p. 5, fora da fonte ct2. Trocar por uma questão da p. 11 a 22, ou tirar do enunciado a frase "26 nas capitais e 1 no Distrito Federal".
+- CT2 | cartão 1 | AJUSTE | SES (p. 5) está fora da fonte e repete o CT1. Trocar por: {"q":"O que é o posto censitário?","a":"Local de trabalho criado temporariamente pelo IBGE para dar suporte à operação censitária (p. 19)."}
+- CT2 | cartão 2 | AJUSTE | AOR é cargo, não órgão. Nova pergunta: "Qual cargo gere o posto censitário?"
+- CT2 | cartão 3 | AJUSTE | A p. 15 diz que o ACR também "supervisiona o trabalho dos recenseadores", e o próprio html repete isso. A pergunta fica ambígua. Nova pergunta: "Quem supervisiona os recenseadores e é o elo entre quem coleta e quem gerencia o posto?" (resposta: ACS, p. 17).
+- CT3 | questão 7, explicação C | AJUSTE | Novo texto: "Erro de unidade: 200.000 cm ÷ 10 dá 20.000 m (20 km); o certo é dividir por 100, o que dá 2.000 m."
+- CT3 | questão 12, explicação E | AJUSTE | Novo texto: "Coletar qualquer parte do setor excluído, mesmo só perto da estrada, invade a área de outro Recenseador (p. 30)."
+
+(b) Resumo
+
+ESTAÇÕES COM ERRO: CT3 (questão 3, gabarito errado), CT4 (questão 3, duas respostas defensáveis).
+
+NÃO CONFERI:
+- As figuras e o quadro da fonte que não estão no texto: o organograma da p. 12, a tabela do geocódigo da p. 34 e a figura com o número de unidades em 2025 da p. 33.
+- Os números da apostila (36 mil, 566, 5.569, 645, 67,1%) contra fontes externas ao IBGE. Conferi só contra o texto em fontes/ct*.txt.
+- Se o construtor aceita traps com a letra correta e se `npm test` passa.
+
+Não editei nenhum arquivo. O texto da apostila define UF como "26 estados, o Distrito Federal e os municípios", o que diverge da norma do IBGE. Se a banca seguir a apostila literalmente, uma questão sobre isso pode ter gabarito controverso.

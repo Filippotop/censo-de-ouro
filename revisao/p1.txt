@@ -1,0 +1,1 @@
+ESTAÇÕES A REVISAR: CT1, CT2, CT3, CT4 (fontes: fontes/ct1.txt a ct4.txt).

@@ -1,245 +1,470 @@
 {
-  "id": "MT2",
-  "line": "X",
-  "vol": "MT",
-  "title": "Proporção, regra de três e porcentagem",
-  "itens": "Anexo III: Matemática III",
-  "faixa": "A",
-  "note": "Regra de três e porcentagem aparecem em questões de campo: rendimento de lavoura, divisão de verba, ritmo de coleta e percentual de domicílios. Quem organiza a relação entre as grandezas acerta quase sem contas longas.",
-  "html": "<section class=\"block\"><h2>Proporção, regra de três e porcentagem</h2><p>Esta estação trata das comparações entre grandezas: quantas sacas rende cada hectare, quanto cada recenseador recebe em uma divisão, quantos dias levam para terminar uma coleta, qual percentual de domicílios está vazio. Quase todo problema desta matéria se resolve com uma ideia só: manter a relação entre os valores certa. Na prova não há calculadora, então as contas devem ser simples e conferidas.</p></section><section class=\"block\"><h2>Razão</h2><p>Razão é a comparação entre dois números por divisão. A razão de a para b é a/b, com b diferente de zero. Em um setor com 6 recenseadores e 240 domicílios, a razão de recenseadores para domicílios é 6/240, que simplificada dá 1/40: um recenseador para cada 40 domicílios. Cuidado com a ordem: a razão inversa, 240/6 = 40, responde outra pergunta.</p></section><section class=\"block\"><h2>Proporção e grandezas proporcionais</h2><p>Proporção é a igualdade entre duas razões. Duas grandezas são <b>diretamente proporcionais</b> quando, ao multiplicar uma por um número, a outra também é multiplicada por ele. Exemplo: se 1 hectare rende 12 sacas, 35 hectares rendem 35 × 12 = 420 sacas.</p><p>Duas grandezas são <b>inversamente proporcionais</b> quando, ao multiplicar uma, a outra é dividida. Nesse caso, o produto dos pares correspondentes é constante. Exemplo: 4 recenseadores terminam em 15 dias, o que dá 4 × 15 = 60. Com 6 recenseadores, o prazo cai para 60 ÷ 6 = 10 dias. Mais gente, menos dias.</p><div class=\"box pegadinha\"><b class=\"box-t\">Pegadinha</b><p>Nem todo problema é de proporção direta. Pergunte: se a primeira grandeza aumenta, a segunda aumenta ou diminui? Se diminui, a relação é inversa.</p></div></section><section class=\"block\"><h2>Regra de três simples</h2><p>A regra de três resolve os problemas de proporção. Monte uma tabela com as duas grandezas e a incógnita x. Na proporção direta, a conta é em cruz. Exemplo: um caminhão leva 12 sacas por viagem. Para 180 sacas, temos 1 viagem para 12 sacas e x viagens para 180 sacas. Logo, x = 180 ÷ 12 = 15 viagens.</p><div class=\"box exemplo\"><b class=\"box-t\">Exemplo</b><p>Uma loja vende 3 sacos de adubo por R$ 120,00. O preço de um saco é 120 ÷ 3 = 40. Para 7 sacos: 7 × 40 = R$ 280,00.</p></div></section><section class=\"block\"><h2>Divisão proporcional</h2><p>Dividir um total em partes proporcionais a números dados segue três passos: some as partes, calcule o valor de cada parte e multiplique pela parte de cada um. Com R$ 900,00 divididos em partes 2, 3 e 4, somam-se 9 partes; cada parte vale 900 ÷ 9 = 100; quem tem 4 partes recebe R$ 400,00.</p></section><section class=\"block\"><h2>Porcentagem</h2><p>Porcentagem é uma razão com denominador 100. 20% = 20/100 = 0,20 = 1/5. Para achar p% de um valor, multiplique o valor por p/100. 20% de 650 = 0,20 × 650 = 130.</p><ul><li><b>Aumento de p%:</b> multiplique por (1 + p/100). Um aumento de 25% em R$ 80,00 dá 80 × 1,25 = R$ 100,00.</li><li><b>Desconto de p%:</b> multiplique por (1 − p/100).</li><li><b>Descontos sucessivos:</b> não se somam. Dois descontos de 50% deixam 50% do valor e depois 25%: o total é 75%, não 100%.</li><li><b>Percentual de uma parte:</b> divida a parte pelo total. 1 200 de 4 000 domicílios são 30%.</li></ul><div class=\"box exemplo\"><b class=\"box-t\">Exemplo</b><p>Em um setor, 40% da coleta foi feita em 8 dias. Mantido o ritmo, 40% correspondem a 8 dias, então 100% correspondem a 8 × 100 ÷ 40 = 20 dias.</p></div></section><section class=\"block\"><h2>Conferindo a resposta</h2><p>Antes de marcar, veja se a resposta faz sentido. Se mais recenseadores são colocados na mesma coleta, o prazo deve cair. Se a lavoura rende 12 sacas por hectare, 420 sacas para 35 hectares é plausível, pois 12 × 30 = 360 e 12 × 40 = 480 delimitam o resultado. Confira a conta duas vezes e verifique a unidade: sacas, reais, dias ou porcentagem.</p></section>",
-  "resumo": [
-    ["Razão", "<span>Comparação por divisão: a/b, com b diferente de zero. A ordem importa.</span>"],
-    ["Proporção direta", "<span>Uma grandeza multiplica, a outra também. 1 ha com 12 sacas: 35 ha dão 420 sacas.</span>"],
-    ["Proporção inversa", "<span>Uma grandeza multiplica, a outra divide. O produto é constante: 4 × 15 = 6 × 10 = 60.</span>"],
-    ["Divisão proporcional", "<span>Some as partes, ache o valor de uma parte e multiplique. 900 em 2, 3 e 4: quem tem 4 recebe 400.</span>"],
-    ["Regra de três", "<span>Monte a tabela com as grandezas e a incógnita x; na direta, faça a conta em cruz.</span>"],
-    ["Porcentagem", "<span>p% de um valor é valor × p/100. Descontos sucessivos não se somam: 50% e 50% dão 75%.</span>"]
+ "id": "MT2",
+ "line": "X",
+ "vol": "MT",
+ "title": "Proporção, regra de três e porcentagem",
+ "itens": "Anexo III: Matemática III",
+ "faixa": "A",
+ "note": "Regra de três e porcentagem aparecem em questões de campo: rendimento de lavoura, divisão de verba, ritmo de coleta e percentual de domicílios. Quem organiza a relação entre as grandezas acerta quase sem contas longas.",
+ "html": "<section class=\"block\"><h2>Proporção, regra de três e porcentagem</h2><p>Esta estação trata das comparações entre grandezas: quantas sacas rende cada hectare, quanto cada recenseador recebe em uma divisão, quantos dias levam para terminar uma coleta, qual percentual de domicílios está vazio. Quase todo problema desta matéria se resolve com uma ideia só: manter a relação entre os valores certa. Na prova não há calculadora, então as contas devem ser simples e conferidas.</p></section><section class=\"block\"><h2>Razão</h2><p>Razão é a comparação entre dois números por divisão. A razão de a para b é a/b, com b diferente de zero. Em um setor com 6 recenseadores e 240 domicílios, a razão de recenseadores para domicílios é 6/240, que simplificada dá 1/40: um recenseador para cada 40 domicílios. Cuidado com a ordem: a razão inversa, 240/6 = 40, responde outra pergunta.</p></section><section class=\"block\"><h2>Proporção e grandezas proporcionais</h2><p>Proporção é a igualdade entre duas razões. Duas grandezas são <b>diretamente proporcionais</b> quando, ao multiplicar uma por um número, a outra também é multiplicada por ele. Exemplo: se 1 hectare rende 12 sacas, 35 hectares rendem 35 × 12 = 420 sacas.</p><p>Duas grandezas são <b>inversamente proporcionais</b> quando, ao multiplicar uma, a outra é dividida. Nesse caso, o produto dos pares correspondentes é constante. Exemplo: 4 recenseadores terminam em 15 dias, o que dá 4 × 15 = 60. Com 6 recenseadores, o prazo cai para 60 ÷ 6 = 10 dias. Mais gente, menos dias.</p><div class=\"box pegadinha\"><b class=\"box-t\">Pegadinha</b><p>Nem todo problema é de proporção direta. Pergunte: se a primeira grandeza aumenta, a segunda aumenta ou diminui? Se diminui, a relação é inversa.</p></div></section><section class=\"block\"><h2>Regra de três simples</h2><p>A regra de três resolve os problemas de proporção. Monte uma tabela com as duas grandezas e a incógnita x. Na proporção direta, a conta é em cruz. Exemplo: um caminhão leva 12 sacas por viagem. Para 180 sacas, temos 1 viagem para 12 sacas e x viagens para 180 sacas. Logo, x = 180 ÷ 12 = 15 viagens.</p><div class=\"box exemplo\"><b class=\"box-t\">Exemplo</b><p>Uma loja vende 3 sacos de adubo por R$ 120,00. O preço de um saco é 120 ÷ 3 = 40. Para 7 sacos: 7 × 40 = R$ 280,00.</p></div></section><section class=\"block\"><h2>Divisão proporcional</h2><p>Dividir um total em partes proporcionais a números dados segue três passos: some as partes, calcule o valor de cada parte e multiplique pela parte de cada um. Com R$ 900,00 divididos em partes 2, 3 e 4, somam-se 9 partes; cada parte vale 900 ÷ 9 = 100; quem tem 4 partes recebe R$ 400,00.</p></section><section class=\"block\"><h2>Porcentagem</h2><p>Porcentagem é uma razão com denominador 100. 20% = 20/100 = 0,20 = 1/5. Para achar p% de um valor, multiplique o valor por p/100. 20% de 650 = 0,20 × 650 = 130.</p><ul><li><b>Aumento de p%:</b> multiplique por (1 + p/100). Um aumento de 25% em R$ 80,00 dá 80 × 1,25 = R$ 100,00.</li><li><b>Desconto de p%:</b> multiplique por (1 − p/100).</li><li><b>Descontos sucessivos:</b> não se somam. Dois descontos de 50% deixam 50% do valor e depois 25%: o total é 75%, não 100%.</li><li><b>Percentual de uma parte:</b> divida a parte pelo total. 1 200 de 4 000 domicílios são 30%.</li></ul><div class=\"box exemplo\"><b class=\"box-t\">Exemplo</b><p>Em um setor, 40% da coleta foi feita em 8 dias. Mantido o ritmo, 40% correspondem a 8 dias, então 100% correspondem a 8 × 100 ÷ 40 = 20 dias.</p></div></section><section class=\"block\"><h2>Conferindo a resposta</h2><p>Antes de marcar, veja se a resposta faz sentido. Se mais recenseadores são colocados na mesma coleta, o prazo deve cair. Se a lavoura rende 12 sacas por hectare, 420 sacas para 35 hectares é plausível, pois 12 × 30 = 360 e 12 × 40 = 480 delimitam o resultado. Confira a conta duas vezes e verifique a unidade: sacas, reais, dias ou porcentagem.</p></section>",
+ "resumo": [
+  [
+   "Razão",
+   "<span>Comparação por divisão: a/b, com b diferente de zero. A ordem importa.</span>"
   ],
-  "cartoes": [
-    {"q": "O que é razão?", "a": "A comparação entre dois números por divisão."},
-    {"q": "Quando duas grandezas são diretamente proporcionais?", "a": "Quando, ao multiplicar uma por um número, a outra também é multiplicada por ele."},
-    {"q": "Em grandezas inversamente proporcionais, o que se mantém constante?", "a": "O produto dos pares correspondentes."},
-    {"q": "Quanto é 20% de 650?", "a": "130."},
-    {"q": "Qual fator multiplica um valor para dar um aumento de 25%?", "a": "1,25 (ou 1 + 25/100)."},
-    {"q": "Dois descontos sucessivos de 50% equivalem a qual desconto total?", "a": "75%."},
-    {"q": "Como se divide 100 em partes proporcionais a 1 e 4?", "a": "Divide-se o total pelo número de partes (5) e multiplica-se por cada parte: 20 e 80."},
-    {"q": "Na regra de três direta, como se monta a conta?", "a": "Em cruz: a/b = c/x, isto é, x = b × c ÷ a."},
-    {"q": "Se 2 de cada 5 domicílios estão ocupados, qual é o percentual?", "a": "40%."},
-    {"q": "Quanto é 40% de x igual a 8, em dias, para 100%?", "a": "20 dias (8 × 100 ÷ 40)."}
+  [
+   "Proporção direta",
+   "<span>Uma grandeza multiplica, a outra também. 1 ha com 12 sacas: 35 ha dão 420 sacas.</span>"
   ],
-  "vf": [
-    {"s": "Uma razão é o quociente entre dois números, com o segundo diferente de zero.", "v": true, "why": "A razão de a para b é a/b, com b diferente de zero."},
-    {"s": "Duas grandezas são diretamente proporcionais quando, ao dobrar uma, a outra também dobra.", "v": true, "why": "Esta é a ideia da proporção direta, como sacas e valor pago por sacas do mesmo preço."},
-    {"s": "Em grandezas inversamente proporcionais, o produto de cada par de valores correspondentes é constante.", "v": true, "why": "Por exemplo: 4 × 15 = 60 e 6 × 10 = 60."},
-    {"s": "Aumentar um valor em 20% equivale a multiplicá-lo por 1,2.", "v": true, "why": "100% + 20% = 120%, ou seja, 1,2 vezes o valor inicial."},
-    {"s": "Dois descontos sucessivos de 50% equivalem a um desconto único de 100%.", "v": false, "why": "Após o primeiro desconto, restam 50%. O segundo tira metade disso, restando 25%. O desconto total é 75%."},
-    {"s": "Para calcular 25% de um número, basta dividi-lo por 4.", "v": true, "why": "25% = 1/4."},
-    {"s": "Se 2 de cada 5 domicílios estão ocupados, então 40% estão ocupados.", "v": true, "why": "2/5 = 40/100 = 40%."},
-    {"s": "Dividir 100 em partes diretamente proporcionais a 1 e 4 resulta em 20 e 80.", "v": true, "why": "São 5 partes no total, então cada parte vale 20. Logo, 20 e 80."},
-    {"s": "Se 10 recenseadores terminam um trabalho em 6 dias, então 5 recenseadores terminam o mesmo trabalho em 3 dias.", "v": false, "why": "A relação é inversa: 10 × 6 = 60, então 5 recenseadores precisam de 12 dias."},
-    {"s": "Em uma tabela, as partes de 25% + 25% + 40% somam 100%.", "v": false, "why": "A soma é 90%, e não 100%. Para fechar 100%, a terceira parte deveria ser 50%."}
+  [
+   "Proporção inversa",
+   "<span>Uma grandeza multiplica, a outra divide. O produto é constante: 4 × 15 = 6 × 10 = 60.</span>"
   ],
-  "qs": [
-    {
-      "tag": "Razão",
-      "cmd": "Em um setor há 240 domicílios e 6 recenseadores. Qual é a razão entre o número de recenseadores e o número de domicílios?",
-      "alts": ["1/40", "40", "1/246", "1/6", "2/3"],
-      "ans": "A",
-      "ex": {
-        "A": "Correto: 6/240 = 1/40, dividindo numerador e denominador por 6.",
-        "B": "40 é a razão inversa, de domicílios para recenseadores (240/6). Trocar a ordem é o erro.",
-        "C": "1/246 soma 6 com 240 no denominador, o que não corresponde à razão.",
-        "D": "1/6 representa 1 recenseador para cada 6 domicílios, que é outra situação.",
-        "E": "2/3 não tem relação com os dados do setor."
-      },
-      "traps": {"B": "oposto", "C": "formula", "D": "formula", "E": "conteudo"},
-      "src": "Anexo III do edital, Matemática III (razão e proporção)"
-    },
-    {
-      "tag": "Divisão proporcional",
-      "cmd": "Uma cooperativa distribui 120 sacas de feijão entre duas associações, em partes diretamente proporcionais a 3 e 5. Quantas sacas recebe a associação de 5?",
-      "alts": ["45", "60", "65", "75", "120"],
-      "ans": "D",
-      "ex": {
-        "A": "45 é a parte da associação de 3 (3 partes de 15). Os papéis foram trocados.",
-        "B": "60 divide o total ao meio, ignorando as proporções 3 e 5.",
-        "C": "65 não corresponde a nenhuma parte da divisão proporcional.",
-        "D": "Correto: total de partes = 3 + 5 = 8. Cada parte vale 120 ÷ 8 = 15. A associação de 5 recebe 5 × 15 = 75 sacas.",
-        "E": "120 é o total inteiro, e não a parte de uma das associações."
-      },
-      "traps": {"A": "formula", "B": "formula", "C": "conteudo", "E": "conteudo"},
-      "src": "Anexo III do edital, Matemática III (divisão proporcional)"
-    },
-    {
-      "tag": "Regra de três simples",
-      "cmd": "Um caminhão leva 12 sacas em cada viagem. Para transportar 180 sacas, quantas viagens são necessárias?",
-      "alts": ["12", "168", "15", "2 160", "20"],
-      "ans": "C",
-      "ex": {
-        "A": "12 é o número de sacas por viagem, e não o número de viagens.",
-        "B": "168 subtrai 12 de 180, e a situação pede divisão em viagens.",
-        "C": "Correto: 1 viagem leva 12 sacas; x viagens levam 180 sacas. Então x = 180 ÷ 12 = 15.",
-        "D": "2 160 multiplica 180 por 12, invertendo a proporção.",
-        "E": "20 é erro de divisão. Conferindo, 12 × 20 = 240, mais que as 180 sacas."
-      },
-      "traps": {"A": "detalhe", "B": "formula", "D": "formula", "E": "formula"},
-      "src": "Anexo III do edital, Matemática III (regra de três simples)"
-    },
-    {
-      "tag": "Regra de três inversa",
-      "cmd": "Uma equipe de 4 recenseadores termina uma coleta em 15 dias. Mantendo o mesmo ritmo, quantos dias levaria uma equipe de 6 recenseadores?",
-      "alts": ["9", "15", "22,5", "6", "10"],
-      "ans": "E",
-      "ex": {
-        "A": "9 subtrai 6 de 15, operação sem relação com a proporção.",
-        "B": "15 diz que o prazo não muda com mais gente, o que não corresponde à relação entre as grandezas.",
-        "C": "22,5 aumenta o prazo com mais recenseadores, o contrário do que acontece. Usa a proporção direta por engano.",
-        "D": "6 confunde o número de recenseadores com o número de dias.",
-        "E": "Correto: a relação é inversa, então 4 × 15 = 60 é constante. Logo, 6 × x = 60 e x = 10 dias."
-      },
-      "traps": {"A": "formula", "B": "conteudo", "C": "oposto", "D": "formula"},
-      "src": "Anexo III do edital, Matemática III (grandezas inversamente proporcionais)"
-    },
-    {
-      "tag": "Porcentagem de domicílios",
-      "cmd": "Em uma coleta, 20% dos 650 domicílios de um setor estavam vazios. Quantos domicílios estavam vazios?",
-      "alts": ["13", "130", "150", "325", "520"],
-      "ans": "B",
-      "ex": {
-        "A": "13 confunde 20% com 2%, deslocando a vírgula do percentual.",
-        "B": "Correto: 20% = 0,20 = 1/5. 650 ÷ 5 = 130.",
-        "C": "150 não sai de nenhuma conta com 20% de 650.",
-        "D": "325 é a metade de 650, o que corresponde a 50%.",
-        "E": "520 é 80% de 650. Usou o complemento, que são os domicílios que não estavam vazios."
-      },
-      "traps": {"A": "unidade", "C": "formula", "D": "formula", "E": "conteudo"},
-      "src": "Anexo III do edital, Matemática III (porcentagem)"
-    },
-    {
-      "tag": "Aumento percentual",
-      "cmd": "Um produto custa R$ 80,00. Após um aumento de 25%, qual é o novo preço?",
-      "alts": ["R$ 100,00", "R$ 105,00", "R$ 90,00", "R$ 120,00", "R$ 20,00"],
-      "ans": "A",
-      "ex": {
-        "A": "Correto: 25% de 80 é 20, e 80 + 20 = 100. Ou então 80 × 1,25 = 100.",
-        "B": "R$ 105,00 soma 25 reais em vez de 25%.",
-        "C": "R$ 90,00 soma só 10 reais, como se o aumento fosse de 12,5%.",
-        "D": "R$ 120,00 soma 50% em vez de 25%.",
-        "E": "R$ 20,00 é apenas o valor do acréscimo, e não o preço final."
-      },
-      "traps": {"B": "unidade", "C": "formula", "D": "formula", "E": "detalhe"},
-      "src": "Anexo III do edital, Matemática III (porcentagem)"
-    },
-    {
-      "tag": "Afirmação incorreta",
-      "cmd": "Qual afirmação sobre porcentagem está INCORRETA?",
-      "alts": [
-        "25% de 200 é igual a 50.",
-        "50% é o mesmo que a metade de um valor.",
-        "Para calcular 10% de um número, basta dividi-lo por 10.",
-        "Um aumento de 10% seguido de uma redução de 10% não devolve o valor inicial.",
-        "Um aumento de 100% triplica o valor inicial."
-      ],
-      "ans": "E",
-      "ex": {
-        "A": "Essa afirmação está correta: 25% de 200 é 200 ÷ 4 = 50.",
-        "B": "Essa afirmação está correta: 50% é a metade do valor.",
-        "C": "Essa afirmação está correta: 10% é 1/10 do valor, e dividir por 10 dá esse resultado.",
-        "D": "Essa afirmação está correta: 100 + 10% = 110, e 110 − 10% = 99, diferente de 100.",
-        "E": "Esta é a afirmação incorreta. Um aumento de 100% dobra o valor (100 + 100 = 200), não o triplica."
-      },
-      "traps": {"A": "detalhe", "B": "detalhe", "C": "detalhe", "D": "detalhe"},
-      "src": "Anexo III do edital, Matemática III (porcentagem)"
-    },
-    {
-      "tag": "Ritmo de coleta",
-      "cmd": "Em um setor, 40% da coleta foi concluída em 8 dias, mantendo o mesmo ritmo. Em quantos dias a coleta do setor inteiro estará concluída?",
-      "alts": ["12", "16", "20", "32", "40"],
-      "ans": "C",
-      "ex": {
-        "A": "12 soma 4 dias à conta, como se 40% fosse 60%.",
-        "B": "16 dobra o prazo, como se 40% fosse 50%.",
-        "C": "Correto: 40% em 8 dias. Regra de três: 100% = 8 × 100 ÷ 40 = 20 dias.",
-        "D": "32 multiplica 8 por 4, usando 25% em vez de 40%.",
-        "E": "40 confunde o percentual com o número de dias."
-      },
-      "traps": {"A": "formula", "B": "formula", "D": "formula", "E": "conteudo"},
-      "src": "Anexo III do edital, Matemática III (regra de três e porcentagem)"
-    },
-    {
-      "tag": "Divisão proporcional de verba",
-      "cmd": "Três recenseadores dividem R$ 900,00 em partes diretamente proporcionais ao número de questionários entregues: 2, 3 e 4. Quanto recebe quem entregou 4 questionários?",
-      "alts": ["R$ 200,00", "R$ 300,00", "R$ 400,00", "R$ 600,00", "R$ 900,00"],
-      "ans": "C",
-      "ex": {
-        "A": "R$ 200,00 é a parte de quem entregou 2 questionários.",
-        "B": "R$ 300,00 é a parte de quem entregou 3 questionários.",
-        "C": "Correto: 2 + 3 + 4 = 9 partes. Cada parte vale 900 ÷ 9 = 100. Quem entregou 4 recebe 400.",
-        "D": "R$ 600,00 é a soma das partes de quem entregou 2 e 4, mas essa soma não é o valor pedido.",
-        "E": "R$ 900,00 é o total, que seria dado a uma só pessoa."
-      },
-      "traps": {"A": "detalhe", "B": "detalhe", "D": "formula", "E": "conteudo"},
-      "src": "Anexo III do edital, Matemática III (divisão proporcional)"
-    },
-    {
-      "tag": "Preço proporcional",
-      "cmd": "Uma loja vende 3 sacos de adubo por R$ 120,00, sempre no mesmo preço unitário. Quanto custam 7 sacos?",
-      "alts": ["R$ 240,00", "R$ 260,00", "R$ 280,00", "R$ 210,00", "R$ 320,00"],
-      "ans": "C",
-      "ex": {
-        "A": "R$ 240,00 é o preço de 6 sacos (2 × 120), e não de 7.",
-        "B": "R$ 260,00 soma 140 ao preço de 120, sem usar o preço unitário.",
-        "C": "Correto: preço de 1 saco = 120 ÷ 3 = 40. Para 7 sacos: 7 × 40 = 280.",
-        "D": "R$ 210,00 soma 120 com 90, sem nenhuma relação de proporção.",
-        "E": "R$ 320,00 soma 200 ao preço de 120, sem usar o preço por saco."
-      },
-      "traps": {"A": "formula", "B": "formula", "D": "conteudo", "E": "formula"},
-      "src": "Anexo III do edital, Matemática III (regra de três simples)"
-    },
-    {
-      "tag": "Rendimento de lavoura",
-      "cmd": "Uma lavoura rende 12 sacas por hectare. Mantido esse rendimento, quantas sacas se esperam de uma área de 35 hectares?",
-      "alts": ["47", "23", "420", "432", "3 500"],
-      "ans": "C",
-      "ex": {
-        "A": "47 soma 12 e 35, operação sem sentido para rendimento.",
-        "B": "23 subtrai 12 de 35, o que não representa a produção.",
-        "C": "Correto: grandezas diretamente proporcionais. 12 sacas por hectare × 35 hectares = 420 sacas.",
-        "D": "432 é erro de conta: usaria 36 hectares no lugar de 35 (12 × 36).",
-        "E": "3 500 multiplica 35 por 100 e confunde a unidade, deixando de usar o rendimento por hectare."
-      },
-      "traps": {"A": "formula", "B": "formula", "D": "formula", "E": "unidade"},
-      "src": "Anexo III do edital, Matemática III (proporção e grandezas)"
-    },
-    {
-      "tag": "Percentual em tabela",
-      "cmd": "Um município tem 4 000 domicílios. Em uma pesquisa, 1 200 estavam desocupados. Que percentual dos domicílios estava desocupado?",
-      "alts": ["3%", "30%", "12%", "33,3%", "70%"],
-      "ans": "B",
-      "ex": {
-        "A": "3% desloca a vírgula de 30% e divide o resultado por 10.",
-        "B": "Correto: 1 200 ÷ 4 000 = 0,30 = 30%.",
-        "C": "12% divide 1 200 por 10 000, que não é o total de domicílios.",
-        "D": "33,3% divide 1 200 por 3 600, uma base que não é o total de domicílios.",
-        "E": "70% é o percentual de domicílios ocupados (2 800 de 4 000), e não o de desocupados."
-      },
-      "traps": {"A": "unidade", "C": "formula", "D": "formula", "E": "conteudo"},
-      "src": "Anexo III do edital, Matemática III (porcentagem); Matemática VII (tabelas)"
-    },
-    {
-      "tag": "Proporção em campo",
-      "cmd": "Três recenseadores fazem 90 entrevistas em um dia, todos no mesmo ritmo. Quantas entrevistas farão 5 recenseadores, no mesmo ritmo, em um dia?",
-      "alts": ["15", "30", "135", "150", "450"],
-      "ans": "D",
-      "ex": {
-        "A": "15 divide 90 por 6, conta sem relação com 5 recenseadores.",
-        "B": "30 é o que um recenseador faz sozinho. Esqueceu de multiplicar por 5.",
-        "C": "135 soma 45 ao total, como se os 5 recenseadores fizessem 45 a mais.",
-        "D": "Correto: 1 recenseador faz 90 ÷ 3 = 30 entrevistas. Com 5, faz-se 5 × 30 = 150.",
-        "E": "450 multiplica 90 por 5, misturando o total com o número de recenseadores."
-      },
-      "traps": {"A": "formula", "B": "formula", "C": "formula", "E": "formula"},
-      "src": "Anexo III do edital, Matemática III (regra de três simples)"
-    }
+  [
+   "Divisão proporcional",
+   "<span>Some as partes, ache o valor de uma parte e multiplique. 900 em 2, 3 e 4: quem tem 4 recebe 400.</span>"
+  ],
+  [
+   "Regra de três",
+   "<span>Monte a tabela com as grandezas e a incógnita x; na direta, faça a conta em cruz.</span>"
+  ],
+  [
+   "Porcentagem",
+   "<span>p% de um valor é valor × p/100. Descontos sucessivos não se somam: 50% e 50% dão 75%.</span>"
   ]
+ ],
+ "cartoes": [
+  {
+   "q": "O que é razão?",
+   "a": "A comparação entre dois números por divisão."
+  },
+  {
+   "q": "Quando duas grandezas são diretamente proporcionais?",
+   "a": "Quando, ao multiplicar uma por um número, a outra também é multiplicada por ele."
+  },
+  {
+   "q": "Em grandezas inversamente proporcionais, o que se mantém constante?",
+   "a": "O produto dos pares correspondentes."
+  },
+  {
+   "q": "Quanto é 20% de 650?",
+   "a": "130."
+  },
+  {
+   "q": "Qual fator multiplica um valor para dar um aumento de 25%?",
+   "a": "1,25 (ou 1 + 25/100)."
+  },
+  {
+   "q": "Dois descontos sucessivos de 50% equivalem a qual desconto total?",
+   "a": "75%."
+  },
+  {
+   "q": "Como se divide 100 em partes proporcionais a 1 e 4?",
+   "a": "Divide-se o total pelo número de partes (5) e multiplica-se por cada parte: 20 e 80."
+  },
+  {
+   "q": "Na regra de três direta, como se monta a conta?",
+   "a": "Em cruz: a/b = c/x, isto é, x = b × c ÷ a."
+  },
+  {
+   "q": "Se 2 de cada 5 domicílios estão ocupados, qual é o percentual?",
+   "a": "40%."
+  },
+  {
+   "q": "Se 40% da coleta levou 8 dias, quantos dias leva a coleta inteira no mesmo ritmo?",
+   "a": "20 dias (8 × 100 ÷ 40)."
+  }
+ ],
+ "vf": [
+  {
+   "s": "Uma razão é o quociente entre dois números, com o segundo diferente de zero.",
+   "v": true,
+   "why": "A razão de a para b é a/b, com b diferente de zero."
+  },
+  {
+   "s": "Duas grandezas são diretamente proporcionais quando, ao dobrar uma, a outra também dobra.",
+   "v": true,
+   "why": "Esta é a ideia da proporção direta, como sacas e valor pago por sacas do mesmo preço."
+  },
+  {
+   "s": "Em grandezas inversamente proporcionais, o produto de cada par de valores correspondentes é constante.",
+   "v": true,
+   "why": "Por exemplo: 4 × 15 = 60 e 6 × 10 = 60."
+  },
+  {
+   "s": "Aumentar um valor em 20% equivale a multiplicá-lo por 1,2.",
+   "v": true,
+   "why": "100% + 20% = 120%, ou seja, 1,2 vezes o valor inicial."
+  },
+  {
+   "s": "Dois descontos sucessivos de 50% equivalem a um desconto único de 100%.",
+   "v": false,
+   "why": "Após o primeiro desconto, restam 50%. O segundo tira metade disso, restando 25%. O desconto total é 75%."
+  },
+  {
+   "s": "Para calcular 25% de um número, basta dividi-lo por 4.",
+   "v": true,
+   "why": "25% = 1/4."
+  },
+  {
+   "s": "Se 2 de cada 5 domicílios estão ocupados, então 40% estão ocupados.",
+   "v": true,
+   "why": "2/5 = 40/100 = 40%."
+  },
+  {
+   "s": "Dividir 100 em partes diretamente proporcionais a 1 e 4 resulta em 20 e 80.",
+   "v": true,
+   "why": "São 5 partes no total, então cada parte vale 20. Logo, 20 e 80."
+  },
+  {
+   "s": "Se 10 recenseadores terminam um trabalho em 6 dias, então 5 recenseadores terminam o mesmo trabalho em 3 dias.",
+   "v": false,
+   "why": "A relação é inversa: 10 × 6 = 60, então 5 recenseadores precisam de 12 dias."
+  },
+  {
+   "s": "Em uma tabela, as partes de 25% + 25% + 40% somam 100%.",
+   "v": false,
+   "why": "A soma é 90%, e não 100%. Para fechar 100%, a terceira parte deveria ser 50%."
+  }
+ ],
+ "qs": [
+  {
+   "tag": "Razão",
+   "cmd": "Em um setor há 240 domicílios e 6 recenseadores. Qual é a razão entre o número de recenseadores e o número de domicílios?",
+   "alts": [
+    "1/40",
+    "40",
+    "1/246",
+    "1/6",
+    "2/3"
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: 6/240 = 1/40, dividindo numerador e denominador por 6.",
+    "B": "40 é a razão inversa, de domicílios para recenseadores (240/6). Trocar a ordem é o erro.",
+    "C": "1/246 soma 6 com 240 no denominador, o que não corresponde à razão.",
+    "D": "1/6 representa 1 recenseador para cada 6 domicílios, que é outra situação.",
+    "E": "2/3 não tem relação com os dados do setor."
+   },
+   "traps": {
+    "B": "oposto",
+    "C": "formula",
+    "D": "formula",
+    "E": "conteudo"
+   },
+   "src": "Anexo III do edital, Matemática III (razão e proporção)"
+  },
+  {
+   "tag": "Divisão proporcional",
+   "cmd": "Uma cooperativa distribui 120 sacas de feijão entre duas associações, em partes diretamente proporcionais a 3 e 5. Quantas sacas recebe a associação de 5?",
+   "alts": [
+    "45",
+    "60",
+    "65",
+    "75",
+    "120"
+   ],
+   "ans": "D",
+   "ex": {
+    "A": "45 é a parte da associação de 3 (3 partes de 15). Os papéis foram trocados.",
+    "B": "60 divide o total ao meio, ignorando as proporções 3 e 5.",
+    "C": "65 não corresponde a nenhuma parte da divisão proporcional.",
+    "D": "Correto: total de partes = 3 + 5 = 8. Cada parte vale 120 ÷ 8 = 15. A associação de 5 recebe 5 × 15 = 75 sacas.",
+    "E": "120 é o total inteiro, e não a parte de uma das associações."
+   },
+   "traps": {
+    "A": "formula",
+    "B": "formula",
+    "C": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "Anexo III do edital, Matemática III (divisão proporcional)"
+  },
+  {
+   "tag": "Regra de três simples",
+   "cmd": "Um caminhão leva 12 sacas em cada viagem. Para transportar 180 sacas, quantas viagens são necessárias?",
+   "alts": [
+    "12",
+    "168",
+    "15",
+    "2 160",
+    "20"
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "12 é o número de sacas por viagem, e não o número de viagens.",
+    "B": "168 subtrai 12 de 180, e a situação pede divisão em viagens.",
+    "C": "Correto: 1 viagem leva 12 sacas; x viagens levam 180 sacas. Então x = 180 ÷ 12 = 15.",
+    "D": "2 160 multiplica 180 por 12, invertendo a proporção.",
+    "E": "20 é erro de divisão. Conferindo, 12 × 20 = 240, mais que as 180 sacas."
+   },
+   "traps": {
+    "A": "detalhe",
+    "B": "formula",
+    "D": "formula",
+    "E": "formula"
+   },
+   "src": "Anexo III do edital, Matemática III (regra de três simples)"
+  },
+  {
+   "tag": "Regra de três inversa",
+   "cmd": "Uma equipe de 4 recenseadores termina uma coleta em 15 dias. Mantendo o mesmo ritmo, quantos dias levaria uma equipe de 6 recenseadores?",
+   "alts": [
+    "9",
+    "15",
+    "22,5",
+    "6",
+    "10"
+   ],
+   "ans": "E",
+   "ex": {
+    "A": "9 subtrai 6 de 15, operação sem relação com a proporção.",
+    "B": "15 diz que o prazo não muda com mais gente, o que não corresponde à relação entre as grandezas.",
+    "C": "22,5 aumenta o prazo com mais recenseadores, o contrário do que acontece. Usa a proporção direta por engano.",
+    "D": "6 confunde o número de recenseadores com o número de dias.",
+    "E": "Correto: a relação é inversa, então 4 × 15 = 60 é constante. Logo, 6 × x = 60 e x = 10 dias."
+   },
+   "traps": {
+    "A": "formula",
+    "B": "conteudo",
+    "C": "oposto",
+    "D": "formula"
+   },
+   "src": "Anexo III do edital, Matemática III (grandezas inversamente proporcionais)"
+  },
+  {
+   "tag": "Porcentagem de domicílios",
+   "cmd": "Em uma coleta, 20% dos 650 domicílios de um setor estavam vazios. Quantos domicílios estavam vazios?",
+   "alts": [
+    "13",
+    "130",
+    "150",
+    "325",
+    "520"
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "13 confunde 20% com 2%, deslocando a vírgula do percentual.",
+    "B": "Correto: 20% = 0,20 = 1/5. 650 ÷ 5 = 130.",
+    "C": "150 não sai de nenhuma conta com 20% de 650.",
+    "D": "325 é a metade de 650, o que corresponde a 50%.",
+    "E": "520 é 80% de 650. Usou o complemento, que são os domicílios que não estavam vazios."
+   },
+   "traps": {
+    "A": "unidade",
+    "C": "formula",
+    "D": "formula",
+    "E": "conteudo"
+   },
+   "src": "Anexo III do edital, Matemática III (porcentagem)"
+  },
+  {
+   "tag": "Aumento percentual",
+   "cmd": "Um produto custa R$ 80,00. Após um aumento de 25%, qual é o novo preço?",
+   "alts": [
+    "R$ 100,00",
+    "R$ 105,00",
+    "R$ 90,00",
+    "R$ 120,00",
+    "R$ 20,00"
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: 25% de 80 é 20, e 80 + 20 = 100. Ou então 80 × 1,25 = 100.",
+    "B": "R$ 105,00 soma 25 reais em vez de 25%.",
+    "C": "R$ 90,00 soma só 10 reais, como se o aumento fosse de 12,5%.",
+    "D": "R$ 120,00 soma 50% em vez de 25%.",
+    "E": "R$ 20,00 é apenas o valor do acréscimo, e não o preço final."
+   },
+   "traps": {
+    "B": "unidade",
+    "C": "formula",
+    "D": "formula",
+    "E": "detalhe"
+   },
+   "src": "Anexo III do edital, Matemática III (porcentagem)"
+  },
+  {
+   "tag": "Afirmação incorreta",
+   "cmd": "Qual afirmação sobre porcentagem está INCORRETA?",
+   "alts": [
+    "25% de 200 é igual a 50.",
+    "50% é o mesmo que a metade de um valor.",
+    "Para calcular 10% de um número, basta dividi-lo por 10.",
+    "Um aumento de 10% seguido de uma redução de 10% não devolve o valor inicial.",
+    "Um aumento de 100% triplica o valor inicial."
+   ],
+   "ans": "E",
+   "ex": {
+    "A": "Essa afirmação está correta: 25% de 200 é 200 ÷ 4 = 50.",
+    "B": "Essa afirmação está correta: 50% é a metade do valor.",
+    "C": "Essa afirmação está correta: 10% é 1/10 do valor, e dividir por 10 dá esse resultado.",
+    "D": "Essa afirmação está correta: 100 + 10% = 110, e 110 − 10% = 99, diferente de 100.",
+    "E": "Esta é a afirmação incorreta. Um aumento de 100% dobra o valor (100 + 100 = 200), não o triplica."
+   },
+   "traps": {
+    "A": "detalhe",
+    "B": "detalhe",
+    "C": "detalhe",
+    "D": "detalhe"
+   },
+   "src": "Anexo III do edital, Matemática III (porcentagem)"
+  },
+  {
+   "tag": "Ritmo de coleta",
+   "cmd": "Em um setor, 40% da coleta foi concluída em 8 dias. Mantido o mesmo ritmo, quantos dias, no total, contados desde o início, leva a coleta do setor inteiro?",
+   "alts": [
+    "12",
+    "16",
+    "20",
+    "32",
+    "40"
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "12 são os dias que ainda faltam (20 − 8), e não o prazo total pedido.",
+    "B": "16 dobra o prazo, como se 40% fosse 50%.",
+    "C": "Correto: 40% em 8 dias. Regra de três: 100% = 8 × 100 ÷ 40 = 20 dias.",
+    "D": "32 multiplica 8 por 4, usando 25% em vez de 40%.",
+    "E": "40 confunde o percentual com o número de dias."
+   },
+   "traps": {
+    "A": "detalhe",
+    "B": "formula",
+    "D": "formula",
+    "E": "conteudo"
+   },
+   "src": "Anexo III do edital, Matemática III (regra de três e porcentagem)"
+  },
+  {
+   "tag": "Divisão proporcional de verba",
+   "cmd": "Três recenseadores dividem R$ 900,00 em partes diretamente proporcionais ao número de questionários entregues: 2, 3 e 4. Quanto recebe quem entregou 4 questionários?",
+   "alts": [
+    "R$ 200,00",
+    "R$ 300,00",
+    "R$ 400,00",
+    "R$ 600,00",
+    "R$ 900,00"
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "R$ 200,00 é a parte de quem entregou 2 questionários.",
+    "B": "R$ 300,00 é a parte de quem entregou 3 questionários.",
+    "C": "Correto: 2 + 3 + 4 = 9 partes. Cada parte vale 900 ÷ 9 = 100. Quem entregou 4 recebe 400.",
+    "D": "R$ 600,00 é a soma das partes de quem entregou 2 e 4, mas essa soma não é o valor pedido.",
+    "E": "R$ 900,00 é o total, que seria dado a uma só pessoa."
+   },
+   "traps": {
+    "A": "detalhe",
+    "B": "detalhe",
+    "D": "formula",
+    "E": "conteudo"
+   },
+   "src": "Anexo III do edital, Matemática III (divisão proporcional)"
+  },
+  {
+   "tag": "Preço proporcional",
+   "cmd": "Uma loja vende 3 sacos de adubo por R$ 120,00, sempre no mesmo preço unitário. Quanto custam 7 sacos?",
+   "alts": [
+    "R$ 240,00",
+    "R$ 260,00",
+    "R$ 280,00",
+    "R$ 210,00",
+    "R$ 320,00"
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "R$ 240,00 é o preço de 6 sacos (2 × 120), e não de 7.",
+    "B": "R$ 260,00 soma 140 ao preço de 120, sem usar o preço unitário.",
+    "C": "Correto: preço de 1 saco = 120 ÷ 3 = 40. Para 7 sacos: 7 × 40 = 280.",
+    "D": "R$ 210,00 soma 120 com 90, sem nenhuma relação de proporção.",
+    "E": "R$ 320,00 soma 200 ao preço de 120, sem usar o preço por saco."
+   },
+   "traps": {
+    "A": "formula",
+    "B": "formula",
+    "D": "conteudo",
+    "E": "formula"
+   },
+   "src": "Anexo III do edital, Matemática III (regra de três simples)"
+  },
+  {
+   "tag": "Rendimento de lavoura",
+   "cmd": "Uma lavoura rende 12 sacas por hectare. Mantido esse rendimento, quantas sacas se esperam de uma área de 35 hectares?",
+   "alts": [
+    "47",
+    "23",
+    "420",
+    "432",
+    "3 500"
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "47 soma 12 e 35, operação sem sentido para rendimento.",
+    "B": "23 subtrai 12 de 35, o que não representa a produção.",
+    "C": "Correto: grandezas diretamente proporcionais. 12 sacas por hectare × 35 hectares = 420 sacas.",
+    "D": "432 é erro de conta: usaria 36 hectares no lugar de 35 (12 × 36).",
+    "E": "3 500 multiplica 35 por 100 e confunde a unidade, deixando de usar o rendimento por hectare."
+   },
+   "traps": {
+    "A": "formula",
+    "B": "formula",
+    "D": "formula",
+    "E": "unidade"
+   },
+   "src": "Anexo III do edital, Matemática III (proporção e grandezas)"
+  },
+  {
+   "tag": "Percentual em tabela",
+   "cmd": "Um município tem 4 000 domicílios. Em uma pesquisa, 1 200 estavam desocupados. Que percentual dos domicílios estava desocupado?",
+   "alts": [
+    "3%",
+    "30%",
+    "12%",
+    "33,3%",
+    "70%"
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "3% desloca a vírgula de 30% e divide o resultado por 10.",
+    "B": "Correto: 1 200 ÷ 4 000 = 0,30 = 30%.",
+    "C": "12% divide 1 200 por 10 000, que não é o total de domicílios.",
+    "D": "33,3% divide 1 200 por 3 600, uma base que não é o total de domicílios.",
+    "E": "70% é o percentual de domicílios ocupados (2 800 de 4 000), e não o de desocupados."
+   },
+   "traps": {
+    "A": "unidade",
+    "C": "formula",
+    "D": "formula",
+    "E": "conteudo"
+   },
+   "src": "Anexo III do edital, Matemática III (porcentagem); Matemática VII (tabelas)"
+  },
+  {
+   "tag": "Proporção em campo",
+   "cmd": "Três recenseadores fazem 90 entrevistas em um dia, todos no mesmo ritmo. Quantas entrevistas farão 5 recenseadores, no mesmo ritmo, em um dia?",
+   "alts": [
+    "15",
+    "30",
+    "135",
+    "150",
+    "450"
+   ],
+   "ans": "D",
+   "ex": {
+    "A": "15 divide 90 por 6, conta sem relação com 5 recenseadores.",
+    "B": "30 é o que um recenseador faz sozinho. Esqueceu de multiplicar por 5.",
+    "C": "135 é 90 + 45: um acréscimo sem relação com a proporção.",
+    "D": "Correto: 1 recenseador faz 90 ÷ 3 = 30 entrevistas. Com 5, faz-se 5 × 30 = 150.",
+    "E": "450 multiplica 90 por 5, misturando o total com o número de recenseadores."
+   },
+   "traps": {
+    "A": "formula",
+    "B": "formula",
+    "C": "formula",
+    "E": "formula"
+   },
+   "src": "Anexo III do edital, Matemática III (regra de três simples)"
+  }
+ ]
 }

@@ -1,0 +1,674 @@
+{
+  "repo_path": "C:\\Users\\User\\censo-de-ouro",
+  "repo_label": "censo-de-ouro",
+  "generated_at": "2026-11-27T09:16:18Z",
+  "duration": "23.8677333s",
+  "extractors": [
+    "manifests",
+    "mdintent",
+    "python",
+    "typescript"
+  ],
+  "explainers": [
+    "cycles",
+    "layers",
+    "crossrepo",
+    "coverage",
+    "unused-routes",
+    "domain",
+    "query-loops",
+    "dead-methods",
+    "entry-points",
+    "messaging-coverage",
+    "god-class",
+    "hotspots",
+    "dependency-depth",
+    "exported-surface",
+    "complexity-outliers",
+    "intent",
+    "constraints",
+    "vendored-candidates",
+    "import-closure",
+    "package-metrics",
+    "dead-code",
+    "performance"
+  ],
+  "renderers": [
+    "llm_context"
+  ],
+  "file_hashes": [
+    {
+      "path": "docs/briefings/B09-MT3-MT4.md",
+      "hash": "ae0e38fa04796789c479276ea2d863ce152d8a6deacf51051f96efffe7c41e72",
+      "mod_time": "2026-11-27T08:58:44Z"
+    },
+    {
+      "path": "index.html",
+      "hash": "a196127714d40a5028f201c29d91f0d7c5e453a9c6a8a0f1f8720c4e78dbb7a3",
+      "mod_time": "2026-11-27T09:08:34Z"
+    },
+    {
+      "path": "revisao/p5.txt",
+      "hash": "be03e8a8f5eff1290b8b9ff576aa5b3272657a7c61ea2d4d29ea339200dadb15",
+      "mod_time": "2026-11-27T09:09:01Z"
+    },
+    {
+      "path": "revisao/r3.md",
+      "hash": "76889cf225c10f7eebc903773768852e36c1b0375208c603f8f3516f66b2aecc",
+      "mod_time": "2026-11-27T09:13:00Z"
+    },
+    {
+      "path": "revisao/r5.md",
+      "hash": "b78923dcfdc3e78227ae66a15a8590a3af05e06a8edf80fc590fca9178dab251",
+      "mod_time": "2026-11-27T09:12:50Z"
+    },
+    {
+      "path": ".gitignore",
+      "hash": "4d56952b0fb13bf8f9b6c13a6d4c34a075bac3af447636a1df4335d7576e2f97",
+      "mod_time": "2026-11-27T08:55:25Z"
+    },
+    {
+      "path": "icons/apple-touch-icon.png",
+      "hash": "71263e4c3b75c0d000732550e5a1810fa876c2bb6d98ab49d1608a4b769c1097",
+      "mod_time": "2026-11-27T08:50:12Z"
+    },
+    {
+      "path": "tests/merge.test.mjs",
+      "hash": "832fa99a133f5e8977220e5c207796c7fed8ac93aa0f9be0d328c2b4c9b927f4",
+      "mod_time": "2026-11-27T08:50:12Z"
+    },
+    {
+      "path": "tools/estacao.mjs",
+      "hash": "f2e8eadcc58aa1a9e115793631db13155463d3e3f2a8c9ab12a937c7e7ffc657",
+      "mod_time": "2026-11-27T08:50:12Z"
+    },
+    {
+      "path": ".novo-app.json",
+      "hash": "f0a5ff01079b75b335b8304e1f1cf9868e1083b31e3e6382e1319dd4b86513f7",
+      "mod_time": "2026-11-27T08:50:12Z"
+    },
+    {
+      "path": "css/motion.css",
+      "hash": "d93fcad14cbdc1c14810f3b14098080d3942f69a0a257df3497723331dd68d56",
+      "mod_time": "2026-11-27T08:50:12Z"
+    },
+    {
+      "path": "data/estacoes/PT3.js",
+      "hash": "41c8dc89a78e41753199016f7eec14abf2fe32853c18cf7f796a64b413448ada",
+      "mod_time": "2026-11-27T09:08:33Z"
+    },
+    {
+      "path": "fontes/apostila-12-censo-completa.txt",
+      "hash": "ca482a38ae1efc483dfb943faf06c25518f214c31b1ac553e6ad5128db9a3e7c",
+      "mod_time": "2026-11-27T08:51:47Z"
+    },
+    {
+      "path": "fontes/provas/2010-cesgranrio-recenseador-prova-branca.pdf",
+      "hash": "3fa3b229b4387d7a09d268ef12defd4f8877a883decd36d6160f9ef2fcb3af86",
+      "mod_time": "2026-11-27T09:07:45Z"
+    },
+    {
+      "path": "fontes/provas/2017-fgv-gabaritos-definitivos.pdf",
+      "hash": "5331180cbead373d9455a0077bdce2de789832189ea4afb5cd61c30fa115508a",
+      "mod_time": "2026-11-27T09:07:45Z"
+    },
+    {
+      "path": "revisao/r9.md",
+      "hash": "da81ba7bed0b95fc232bd7ef37f0b5d3a236a57646206bcf97d735353155fde4",
+      "mod_time": "2026-11-27T09:13:13Z"
+    },
+    {
+      "path": "data/estacoes/MT1.js",
+      "hash": "a1f0a46e7310e9cad41eedc4b2eb95b82f31ea76ace5191c6a19b5766846a0c6",
+      "mod_time": "2026-11-27T09:08:33Z"
+    },
+    {
+      "path": "docs/CALIBRACAO-PROVAS.md",
+      "hash": "b56268297fb727305e0abad57a5f6d642abb7b1e3653f3feebbe427e1b676950",
+      "mod_time": "2026-11-27T09:08:17Z"
+    },
+    {
+      "path": "gist-sync.js",
+      "hash": "059760e79204807704cd3a4788a6eab4a3568112db8fea3df9af479eb59ad72a",
+      "mod_time": "2026-11-27T08:50:12Z"
+    },
+    {
+      "path": "icons/icon.svg",
+      "hash": "a769995c3b1051bcdbf7765dec98ea2ec438af6fd5c359ca37bf7cbc8333568a",
+      "mod_time": "2026-11-27T08:50:12Z"
+    },
+    {
+      "path": "pwa.js",
+      "hash": "e112591f22f0f37fa669c0084492936c2c95d361edab8e5729c1cc1ac54d0716",
+      "mod_time": "2026-11-27T08:50:12Z"
+    },
+    {
+      "path": "revisao/out2.txt",
+      "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mod_time": "2026-11-27T09:15:40Z"
+    },
+    {
+      "path": "conteudo/CT4.json",
+      "hash": "f317286202c5829f7366d9d178f814004c44380a38bb6aa191d0034c154c0a46",
+      "mod_time": "2026-11-27T09:04:18Z"
+    },
+    {
+      "path": "conteudo/PT3.json",
+      "hash": "7169e6ab849769482164ea24cc4c6b45848036e82046df7c53ec33055818bc48",
+      "mod_time": "2026-11-27T09:05:11Z"
+    },
+    {
+      "path": "data/estacoes/CT7.js",
+      "hash": "be8b39d28de0bfc20f2a9f8166781f4d1066aa5df33cd968ecde266c8deb929b",
+      "mod_time": "2026-11-27T09:08:33Z"
+    },
+    {
+      "path": "docs/briefings/B03-CT4.md",
+      "hash": "6059ccf81eb7b2151f2a5a271512e435893094bc75df06ef3ce153b993aefb6b",
+      "mod_time": "2026-11-27T08:58:44Z"
+    },
+    {
+      "path": "docs/briefings/B08-MT1-MT2.md",
+      "hash": "a26e8818af9e80e3c8a8e316f831cd60370deaf88962e664982b3723fe0f2764",
+      "mod_time": "2026-11-27T08:58:44Z"
+    },
+    {
+      "path": "fontes/ct1.txt",
+      "hash": "21afc34524dd93ed99afe3313a836f36e1607a91fe67bea46d4c556ac4783cb8",
+      "mod_time": "2026-11-27T08:51:47Z"
+    },
+    {
+      "path": "revisao/p3.txt",
+      "hash": "fc39a9ac83ee6e7b87e63b568a9962bcf501fd7c097ec8dc672cf608efbf02bb",
+      "mod_time": "2026-11-27T09:09:01Z"
+    },
+    {
+      "path": "revisao/r8.md",
+      "hash": "2fdc208cdd64963c8b6253831643ee4e2d2e6f7349d46cd3d4385186ea8f4925",
+      "mod_time": "2026-11-27T09:12:32Z"
+    },
+    {
+      "path": "css/polish.css",
+      "hash": "0b5a431bd2267acc3ec4bc6a15d3a6b36892992102de3ff8e376b3bea91a5fd0",
+      "mod_time": "2026-11-27T08:50:12Z"
+    },
+    {
+      "path": "data/estacoes/MT5.js",
+      "hash": "c9e85c07cb6da90158e086432df243d88ccc5d685bb1894ef27d834873cbc894",
+      "mod_time": "2026-11-27T09:08:33Z"
+    },
+    {
+      "path": "data/estacoes/PT4.js",
+      "hash": "8d2fec2e334cd537c16032f69dc1f181ab2e9a30d95f9c9bbce9447f83360c61",
+      "mod_time": "2026-11-27T09:08:33Z"
+    },
+    {
+      "path": "fontes/ct3.txt",
+      "hash": "6d0360881c19936ec67cc5ae38428d71ce16f5402a0d9fe56c3be395a54100e8",
+      "mod_time": "2026-11-27T08:51:47Z"
+    },
+    {
+      "path": "revisao/r6.md",
+      "hash": "80fcde611d80177b6e98715e1bfe7a37c3602ba136a25ad3282cda8b8308caca",
+      "mod_time": "2026-11-27T09:12:27Z"
+    },
+    {
+      "path": "revisao/show.py",
+      "hash": "0ce4f2d62fd0e622598eb99f868b02294f44464ab6502603aaf3920c7fa9d265",
+      "mod_time": "2026-11-27T09:14:55Z"
+    },
+    {
+      "path": "conteudo/PT1.json",
+      "hash": "b2ac8c00f4034041ddf7e915a821ab2ed457184bd79e9779532dc354b278691b",
+      "mod_time": "2026-11-27T08:54:53Z"
+    },
+    {
+      "path": "data/base.js",
+      "hash": "5a89bede011c4858416e31d6be9272aa94726310db43927f2e4c167f5603ae0e",
+      "mod_time": "2026-11-27T08:50:12Z"
+    },
+    {
+      "path": "data/estacoes/CT6.js",
+      "hash": "3c2f105e5d57f784714505f14eac8d3ccd3305d62cd9bc1288ff9ba4db2295ee",
+      "mod_time": "2026-11-27T09:08:33Z"
+    },
+    {
+      "path": "data/estacoes/PT2.js",
+      "hash": "a9b8f5e0db013c799393c29a9f733b38ca18f13d9a437df7f91a167d3681e90f",
+      "mod_time": "2026-11-27T09:08:33Z"
+    },
+    {
+      "path": "docs/briefings/B02-CT3.md",
+      "hash": "069b2e023c36b50eb1e8fc84529240abdf128bc11679d521fb1289fe180a7ed9",
+      "mod_time": "2026-11-27T08:58:44Z"
+    },
+    {
+      "path": "docs/briefings/B05-CT7.md",
+      "hash": "e382ae9de4a93dca95507eced65fe27641196e54fb118e9efe3763ca8f1054aa",
+      "mod_time": "2026-11-27T08:58:44Z"
+    },
+    {
+      "path": "fontes/ct4.txt",
+      "hash": "9c826b32df0adc734a74a1925864a34c44882f24cd9d92727a160f28f9554ed8",
+      "mod_time": "2026-11-27T08:51:47Z"
+    },
+    {
+      "path": "fontes/ct6.txt",
+      "hash": "7c125f05846036710cd6ab56851fd9994a5dde1a734053be141676c5a19d5ccb",
+      "mod_time": "2026-11-27T08:51:47Z"
+    },
+    {
+      "path": "data/estacoes/CT4.js",
+      "hash": "9b1976a091ca975c0f74898efb8c5eed442904fda26abf667c5c278234e28f30",
+      "mod_time": "2026-11-27T09:08:33Z"
+    },
+    {
+      "path": "data/estacoes/PT1.js",
+      "hash": "8c07249d89104be0ba3e10c532889d88418a88a5e51af2be2a4e74da1e631ff1",
+      "mod_time": "2026-11-27T09:08:33Z"
+    },
+    {
+      "path": "docs/briefings/B07-PT3-PT4.md",
+      "hash": "7749cb6419e09a8ffe8155aae471fd8a45f068861b5d13787f8f514c3323a9b0",
+      "mod_time": "2026-11-27T08:58:44Z"
+    },
+    {
+      "path": "fontes/ct2.txt",
+      "hash": "7f2de491d08324edfe1704408fe89c52fe394902790d313d6b83a3063581c903",
+      "mod_time": "2026-11-27T08:51:47Z"
+    },
+    {
+      "path": "fontes/provas/2010-cesgranrio-gabarito-prova-branca.pdf",
+      "hash": "c9d4e12a92692402fdcee3e059b6d4bc46e9a30e445f48614ca95d47a57fe5b4",
+      "mod_time": "2026-11-27T09:07:45Z"
+    },
+    {
+      "path": "revisao/p4.txt",
+      "hash": "d0d36c5ef90ce9755c3ac9762dba9e49d31376ce8095820ced01c760972c71d8",
+      "mod_time": "2026-11-27T09:09:01Z"
+    },
+    {
+      "path": "tools/registra-estacoes.mjs",
+      "hash": "9ee5e4ed3d27f358da96d8aa2b2a732488d246c6c03c8b582da514a2ea75b513",
+      "mod_time": "2026-11-27T09:08:17Z"
+    },
+    {
+      "path": "conteudo/CT6.json",
+      "hash": "1c29e544c0ac039a0feca89fd2adad6883a3b1493e244391e1f3852bceb1a2a6",
+      "mod_time": "2026-11-27T09:04:18Z"
+    },
+    {
+      "path": "data/estacoes/CT2.js",
+      "hash": "60096bd8de6bd62eb3f1d9c9db373c8312537a7d68344fc60f21875f860aadc9",
+      "mod_time": "2026-11-27T09:08:33Z"
+    },
+    {
+      "path": "data/peso.js",
+      "hash": "8afc9b7136a9997d5a98c1650847179695300e72200d031a8a9f63faa7d1d2e1",
+      "mod_time": "2026-11-27T09:08:34Z"
+    },
+    {
+      "path": "fontes/ct5.txt",
+      "hash": "09e63ef5b5c78173c1056186d35bea1081b3c48ff79f0a4687122a409d3131f2",
+      "mod_time": "2026-11-27T08:51:47Z"
+    },
+    {
+      "path": "fontes/provas/gabaritos.json",
+      "hash": "f99c45716b78807e0733845f9d8d8edaf8e54f007a788746c8d6c53cd578625e",
+      "mod_time": "2026-11-27T09:07:45Z"
+    },
+    {
+      "path": "merge.js",
+      "hash": "6dd313c5bce5836a85edd43c8ba990cdb0f6bc292ddff56a3148504e86312311",
+      "mod_time": "2026-11-27T08:50:12Z"
+    },
+    {
+      "path": "revisao/p2.txt",
+      "hash": "1713ba0a47f55f3fda84efaa73d06ef118cbe7f540ab5568d8f46e4aa1cf4e5c",
+      "mod_time": "2026-11-27T09:09:01Z"
+    },
+    {
+      "path": "revisao/prompt-base.txt",
+      "hash": "cb430102cbfebc8c5ea89a4160b322e6de9612a5c16245cbcf8576b394c0d668",
+      "mod_time": "2026-11-27T09:09:01Z"
+    },
+    {
+      "path": "conteudo/CT7.json",
+      "hash": "57fa02cb6c056582e04988ca048221a05cc4dd273c446523fdbe53bb5f21fbe4",
+      "mod_time": "2026-11-27T09:04:05Z"
+    },
+    {
+      "path": "data/estacoes/MT4.js",
+      "hash": "f2162e5abbab4c1c5d87ed5766bb05cb6fdfdc875cf3ed8b3787dd7ce8eb18bb",
+      "mod_time": "2026-11-27T09:08:33Z"
+    },
+    {
+      "path": "fontes/LEIA.md",
+      "hash": "4021c50ea5d4b72178bf2d751fa016e36396904a6d793af5b83318e25a511812",
+      "mod_time": "2026-11-27T08:51:47Z"
+    },
+    {
+      "path": "fontes/provas/2017-fgv-recenseador-tipo1-branca.pdf",
+      "hash": "62875bf87b654b16e7d32a777ffd08fed558dd11b5af29e4727746be6ad24405",
+      "mod_time": "2026-11-27T09:07:45Z"
+    },
+    {
+      "path": "revisao/r2.md",
+      "hash": "c27120c8cdd53c912923e562c7870db467ad910fe9fa722c515ff6dc939b25cb",
+      "mod_time": "2026-11-27T09:12:57Z"
+    },
+    {
+      "path": "revisao/r4.md",
+      "hash": "30c4f23a40710f9b2b99b5d3fa9cd2b81357c7f92e45f2c3077b0f9f7cd9b7fc",
+      "mod_time": "2026-11-27T09:12:50Z"
+    },
+    {
+      "path": "sw.js",
+      "hash": "50a5d0553ce0e642d0380023dfbcac9893bf48c06303f53c709e3ab50b6ee383",
+      "mod_time": "2026-11-27T09:08:34Z"
+    },
+    {
+      "path": "conteudo/CT5.json",
+      "hash": "e717288cae7dac530ae750a5ebdca11eadf10bcad8e161c667607f0c81765ab9",
+      "mod_time": "2026-11-27T09:03:26Z"
+    },
+    {
+      "path": "conteudo/MT4.json",
+      "hash": "2281fbfa936be550d6304232d51d36b36e41380f977e7299cf650d8b2278ab33",
+      "mod_time": "2026-11-27T09:04:59Z"
+    },
+    {
+      "path": "conteudo/MT5.json",
+      "hash": "05f74ef6b133ec9688789aa43fcad582f1884cc522d8d630cbf9037267a43a63",
+      "mod_time": "2026-11-27T09:02:53Z"
+    },
+    {
+      "path": "data/biblioteca.js",
+      "hash": "7950fa35b443e3440a7dbe4e9a96cf9e63edf7d55200f2bc62eb51e5a91a4224",
+      "mod_time": "2026-11-27T08:50:12Z"
+    },
+    {
+      "path": "docs/briefings/B04-CT5-CT6.md",
+      "hash": "544c7d26c381690ca0c92a4d98274aa02cf2f3a62c6f6eaae82802ee872dff23",
+      "mod_time": "2026-11-27T08:58:44Z"
+    },
+    {
+      "path": "js/motion.js",
+      "hash": "714bf755a7d87c62a695add5ed725a77811f7cbc9ba5ed305c4c99435078d61b",
+      "mod_time": "2026-11-27T08:50:12Z"
+    },
+    {
+      "path": "revisao/r7.md",
+      "hash": "3bd725028bd8cc0a5ee74f88f406b129ce3c9a87d827c0bebcc3cf5f75cd7332",
+      "mod_time": "2026-11-27T09:13:06Z"
+    },
+    {
+      "path": "tools/build-conteudo.mjs",
+      "hash": "5a1a79dece3cce41c5b30d75ad3ceca2ad98bfcd75db8253c33dfe1ce79e8493",
+      "mod_time": "2026-11-27T08:52:13Z"
+    },
+    {
+      "path": "conteudo/MT3.json",
+      "hash": "f941099e7c20857303c190602820cfc247cc175e621cecfb622678175568e088",
+      "mod_time": "2026-11-27T09:04:23Z"
+    },
+    {
+      "path": "package-lock.json",
+      "hash": "30132e05e95f62d8e477f716186c9934beef6abbc867efe67749ac44d18f3185",
+      "mod_time": "2026-11-27T08:55:25Z"
+    },
+    {
+      "path": "revisao/p1.txt",
+      "hash": "e42289b844fb5b28635e68423d4aa48f9916464dc5fb26d86a3b88b6e8ede580",
+      "mod_time": "2026-11-27T09:09:01Z"
+    },
+    {
+      "path": "revisao/r1.md",
+      "hash": "ae4099322398c3a1a95783cb9f9f3d692c4c3703df6c59053ac281dde887f93a",
+      "mod_time": "2026-11-27T09:14:32Z"
+    },
+    {
+      "path": "tests/smoke.mjs",
+      "hash": "1e9ffa122bef9642c39e6dbe0def0c923605588472c88f4b8900c818caaf6ba2",
+      "mod_time": "2026-11-27T08:57:33Z"
+    },
+    {
+      "path": "PRODUCT.md",
+      "hash": "da8581ef1dcce3df72275cf6f04fbc5f985058a15a3587921eaea1406d2d43d5",
+      "mod_time": "2026-11-27T08:50:12Z"
+    },
+    {
+      "path": "data/estacoes/CT3.js",
+      "hash": "7cb4a43a5c2099e3bf6b3c07417d210b5eb9ecfa7e79350bad710768544ffa1e",
+      "mod_time": "2026-11-27T09:08:33Z"
+    },
+    {
+      "path": "data/estacoes/MT2.js",
+      "hash": "bdbf679ff82fb494d6643ac7ca2ba00e855a33d2ff2a349a5c61c6b3c4f1f221",
+      "mod_time": "2026-11-27T09:08:33Z"
+    },
+    {
+      "path": "data/estacoes/MT3.js",
+      "hash": "3ff1377beef2d6320392cfd4b3bf6bf00ead688f9b6d6ac0e21b7cac2d33dc32",
+      "mod_time": "2026-11-27T09:08:33Z"
+    },
+    {
+      "path": "fontes/ct7.txt",
+      "hash": "4ff1f83d1082caab0335198e19ffd5dcb8f1714cd261b03785b56cb9b8dd02c7",
+      "mod_time": "2026-11-27T08:51:47Z"
+    },
+    {
+      "path": "icons/icon-192.png",
+      "hash": "e3122e5f5daeb1b3b0b2be5aeb530c6c3e35d3d8b3b6801372c083827558cc91",
+      "mod_time": "2026-11-27T08:50:12Z"
+    },
+    {
+      "path": "revisao/out4.txt",
+      "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mod_time": "2026-11-27T09:15:40Z"
+    },
+    {
+      "path": "tools/ajusta-motor.mjs",
+      "hash": "24db4db5ce6bd953c88aa30264c7b0c9182a26664d6e1b48547b705d047a86d9",
+      "mod_time": "2026-11-27T08:56:56Z"
+    },
+    {
+      "path": "conteudo/MT1.json",
+      "hash": "dcdaec4a7eeef5c907930cd1c3e04d83965d52969d4b1d813d1f0804a48628bc",
+      "mod_time": "2026-11-27T09:04:38Z"
+    },
+    {
+      "path": "conteudo/MT2.json",
+      "hash": "83fa2d697ec6ac5a2b779003ae94a0108460e4f235c296432edaa6e44fe11925",
+      "mod_time": "2026-11-27T09:04:37Z"
+    },
+    {
+      "path": "css/tema.css",
+      "hash": "8be7f89e3994ab86a8a682d59706b765439bf979c5a6145bd45f639efd3f8b9b",
+      "mod_time": "2026-11-27T08:50:12Z"
+    },
+    {
+      "path": "data/estacoes/CT5.js",
+      "hash": "db3333f23df44cfd9e95a01c1b557ccecdadac2d96dcf232fb9f24bb4200c441",
+      "mod_time": "2026-11-27T09:08:33Z"
+    },
+    {
+      "path": "docs/FORMATO-CONTEUDO.md",
+      "hash": "5093103e746d5605849aad388241d082e81798a2fbaf1f069c2f714591c207de",
+      "mod_time": "2026-11-27T08:52:38Z"
+    },
+    {
+      "path": "docs/briefings/B06-PT2.md",
+      "hash": "9d29e90ba0c3d59b307acd3db26a9954ede5f628e9cf33400e59a969b2427426",
+      "mod_time": "2026-11-27T08:58:44Z"
+    },
+    {
+      "path": "js/calc.js",
+      "hash": "b2164f4ec3d820cccbf336f1e237a931a802a3fe819dbbdfacf12689a673512a",
+      "mod_time": "2026-11-27T08:50:12Z"
+    },
+    {
+      "path": "revisao/out3.txt",
+      "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mod_time": "2026-11-27T09:15:40Z"
+    },
+    {
+      "path": "README.md",
+      "hash": "e2c2affa199ba2a7552078c0fbdd3e4bfcb8f620007c3bc407ccdd2dc2b61c58",
+      "mod_time": "2026-11-27T08:50:12Z"
+    },
+    {
+      "path": "conteudo/CT3.json",
+      "hash": "9fe7f82c42cd9fc4fa09219101f0e81ce1ce454b03b24372d9f89bf0ebf0934a",
+      "mod_time": "2026-11-27T09:03:15Z"
+    },
+    {
+      "path": "conteudo/PT4.json",
+      "hash": "b330fd72e6d41e27a60067e18afe939ca3e263067941253905d79784aeb3d228",
+      "mod_time": "2026-11-27T09:05:01Z"
+    },
+    {
+      "path": "data/estacoes/CT1.js",
+      "hash": "0012aab4604f4bdb45e08c85843be21c477f1b3fe4be21d04ee0227f31a7f8cb",
+      "mod_time": "2026-11-27T09:08:33Z"
+    },
+    {
+      "path": "docs/briefings/B01-CT2.md",
+      "hash": "62a4d7b615b472c8bc5f7ad7625722ce8426aa05fa84b7861217f39efe2d718b",
+      "mod_time": "2026-11-27T08:58:44Z"
+    },
+    {
+      "path": "icons/icon-512.png",
+      "hash": "1783810924438814d87ed28514716e7747b01ad11bf94a5ca2fb0000803dced4",
+      "mod_time": "2026-11-27T08:50:12Z"
+    },
+    {
+      "path": "icons/icon-maskable-512.png",
+      "hash": "d82a79ec8735b1bf224a2702abbe7122bb42c116a0fca92d16bbc987ccad86a1",
+      "mod_time": "2026-11-27T08:50:12Z"
+    },
+    {
+      "path": "manifest.webmanifest",
+      "hash": "ecf165075aa3e86460db8187abf125e8daab2c9c0ed83aab7efb8dd9df7359ad",
+      "mod_time": "2026-11-27T08:50:12Z"
+    },
+    {
+      "path": "AGENTS.md",
+      "hash": "1acc0ef454dfe6002d68da1908e9dbabbb60905214f361bece462f13eb566890",
+      "mod_time": "2026-11-27T08:50:12Z"
+    },
+    {
+      "path": "conteudo/CT1.json",
+      "hash": "fe61566f9504972d91cdff5fd1e14b95061f946cb4c51d5ffdd113c80b68923e",
+      "mod_time": "2026-11-27T08:54:39Z"
+    },
+    {
+      "path": "conteudo/CT2.json",
+      "hash": "d557c3b7ebcbd7c42e609035080aa4445e9205057609e8a4e52907ef9739f8c1",
+      "mod_time": "2026-11-27T09:03:47Z"
+    },
+    {
+      "path": "conteudo/PT2.json",
+      "hash": "ae9afafcf4c023292d961312da472059f3db7c779c25ed754714800d0505e29e",
+      "mod_time": "2026-11-27T09:04:33Z"
+    },
+    {
+      "path": "docs/briefings/B10-MT5.md",
+      "hash": "99d175fcbb768a37de15ec29ad2b96c176fa4b444e403b2aff3983385967d69c",
+      "mod_time": "2026-11-27T08:58:44Z"
+    },
+    {
+      "path": "package.json",
+      "hash": "1644082af868b07661d3f8549eddb3eb446d4807bc8dfc8e465b7dad71d68aee",
+      "mod_time": "2026-11-27T08:57:49Z"
+    },
+    {
+      "path": "revisao/out1.txt",
+      "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mod_time": "2026-11-27T09:15:40Z"
+    },
+    {
+      "path": "revisao/out5.txt",
+      "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mod_time": "2026-11-27T09:15:40Z"
+    },
+    {
+      "path": "css/estacao.css",
+      "hash": "8f27930b8481113ca3d38f6b4df0051a31e21d823dc30bd6921a9be9dd3a4af9",
+      "mod_time": "2026-11-27T08:50:12Z"
+    }
+  ],
+  "fact_count": 244,
+  "insight_count": 11,
+  "enola_version": "0.4.21",
+  "snapshot_id": "sha256:e6ee8f5aeb643db393d56c70624bbc0c106fb0a1f69ba8448bd11ced38548bb0",
+  "git": {
+    "ref": "master",
+    "commit": "38cad71748fe6a78a0819fc2e02a272df2786b53",
+    "dirty": true
+  },
+  "config_hash": "sha256:73d78ea79f51e19979d4c7d00bd9463ae684ebcb909116abad86675323c32c05",
+  "extractor_version": "v270",
+  "files_seen": 112,
+  "files_parsed": 39,
+  "source_bytes": 228687,
+  "dirs_skipped": 3,
+  "skipped_sample": [
+    ".git/ (glob: **/.git/**)",
+    "node_modules/ (glob: **/node_modules/**)",
+    "vendor/ (glob: **/vendor/**)"
+  ],
+  "ignore_glob_hash": "sha256:7523cc6397a498e151125a682d28fbf6df20c6f51f6dfaf18fd8f5239a20d2d8",
+  "heuristic_insights": 11,
+  "coverage": {
+    "services_total": 0,
+    "coverage_gaps": 0,
+    "unresolved_edges": 0,
+    "extractors_reporting": 1,
+    "extraction_unresolved": 1
+  },
+  "census": {
+    "files_walked": 112,
+    "parsed": 39,
+    "excluded_by_ignore": 0,
+    "excluded_by_kind": 52,
+    "excluded_kinds": {
+      ".css": 4,
+      ".gitignore": 1,
+      ".json": 18,
+      ".pdf": 4,
+      ".png": 4,
+      ".svg": 1,
+      ".txt": 19,
+      ".webmanifest": 1
+    },
+    "skipped_with_cause": 21,
+    "top_skip_causes": [
+      {
+        "cause": "claimed by typescript, no facts emitted",
+        "count": 20
+      },
+      {
+        "cause": "claimed by manifests, no facts emitted",
+        "count": 1
+      }
+    ]
+  },
+  "output_hashes": {
+    "facts.jsonl": "sha256:a4621914f52da67cc6221ca2d67c002f12a402ca3cef41780bd547c3727a08e1",
+    "insights.json": "sha256:6e881a1f65f5425703aae8ef4d6cd7172be9f67a256d930dc6cd5772999849da",
+    "llm_context.md": "sha256:82db0c99dfae4b3851686f3aac65038614a8c7a4dd9a0b2a5d648cda125249d0"
+  },
+  "unseen": {
+    "files_excluded_by_ignore": 0,
+    "dirs_excluded_by_ignore": 3,
+    "outside_graph": {
+      "imports": 26
+    },
+    "outside_graph_prefixes": {
+      "node:assert": 1
+    },
+    "dead_exemptions": 0,
+    "dynamic_feature_classes": 0
+  }
+}

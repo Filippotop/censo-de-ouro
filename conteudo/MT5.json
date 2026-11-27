@@ -1,259 +1,491 @@
 {
-  "id": "MT5",
-  "line": "X",
-  "vol": "MT",
-  "title": "Tabelas, gráficos e mapas",
-  "itens": "Anexo III: Matemática VII e VIII",
-  "faixa": "B",
-  "note": "Tabelas de municípios, gráficos de produção e croquis aparecem em quase toda prova do censo. Quem lê o título, a unidade e o total antes da conta erra muito menos.",
-  "html": "<section class=\"block\"><h2>Tabelas, gráficos e mapas</h2><p>Esta estação cobre os itens VII e VIII de Matemática do Anexo III do edital: a leitura e a interpretação de tabelas, gráficos e quadros informativos, e de mapas, croquis, esquemas e representações gráficas. Como o material desta estação é apresentado em texto, os dados aparecem como linhas organizadas, e você precisa tirar deles a resposta com cálculos simples.</p></section><section class=\"block\"><h2>Como ler uma tabela</h2><p>Antes de qualquer conta, leia três coisas: o título, que diz o que está sendo medido; a unidade, como estabelecimentos, hectares, sacas ou litros; e a linha de total, quando existir. Uma tabela de municípios, por exemplo, pode trazer uma linha para cada município e uma coluna com o número de estabelecimentos. Responder “quantos” é ler um valor. Responder “quanto a mais” é fazer uma subtração. Responder “em média” é dividir a soma pelo número de valores.</p></section><section class=\"block\"><h2>Como ler um gráfico</h2><p>Em um gráfico de barras, a altura de cada barra representa o valor. Em um gráfico de linhas, a inclinação mostra se a grandeza subiu ou caiu entre dois anos. Quando o gráfico vem descrito em texto, a leitura é a mesma: o valor de cada ano é o dado, e a variação é a comparação entre dois anos consecutivos.</p><div class=\"box exemplo\"><b class=\"box-t\">Exemplo</b><p>Produção de sacas: 2022 com 400 sacas e 2023 com 480 sacas. A diferença é 480 - 400 = 80 sacas. O aumento percentual é 80 ÷ 400 = 0,2, ou seja, 20%.</p></div></section><section class=\"block\"><h2>Porcentagem e variação</h2><p>A variação percentual é calculada assim: diferença entre o valor final e o inicial, dividida pelo valor inicial, multiplicada por 100. O valor inicial é sempre o denominador. Se a diferença for negativa, a variação é uma queda.</p><p>Para saber a participação de uma parte no total, divide-se a parte pelo total e multiplica-se por 100. Por exemplo, se a lavoura tem 300 estabelecimentos em um total de 500, a participação é 300 ÷ 500 = 0,6, ou 60%.</p><div class=\"box pegadinha\"><b class=\"box-t\">Pegadinha</b><p>Dividir pelo valor final em vez do inicial dá um percentual diferente. Se a pergunta fala em aumento “de” um ano para outro, o ano-base é o inicial.</p></div></section><section class=\"block\"><h2>Média</h2><p>A média de vários valores é a soma de todos dividida pelo número de valores. Ela não é o maior valor, nem o menor, nem o valor do meio. Para conferir, some os valores de novo e confirme se a divisão bate.</p></section><section class=\"block\"><h2>Mapas, croquis e escalas</h2><p>Em um croqui, as distâncias entre pontos vêm escritas em quilômetros ou metros, com a direção de cada trecho. Quando o percurso passa por um ponto intermediário, a distância percorrida é a soma dos trechos. Já a distância em linha reta entre os pontos inicial e final é outra grandeza, e só será pedida quando o enunciado disser que é “em linha reta”.</p><p>Na escala de um mapa, uma medida no papel corresponde a uma medida no terreno. Na escala 1 cm para 1 km, cada centímetro do mapa vale 1 km no terreno. Para medir um terreno com área, a conversão é feita com a relação do hectare: 1 hectare equivale a 10.000 m².</p></section><section class=\"block\"><h2>Conversão de unidades</h2><p>Use as relações do sistema métrico: 1 km equivale a 1.000 m; 1 m³ equivale a 1.000 litros; 1 hectare equivale a 10.000 m². Converter errado é o erro mais comum: a conta está certa, mas a unidade do resultado não. Antes de responder, confira se a unidade pedida é a mesma da resposta que você calculou.</p><div class=\"box exemplo\"><b class=\"box-t\">Exemplo</b><p>Um tanque de 3.000 litros: 3.000 ÷ 1.000 = 3 m³. Um terreno de 2,5 hectares: 2,5 × 10.000 = 25.000 m².</p></div></section><section class=\"block\"><h2>Passo a passo</h2><ol><li>Leia o título, a unidade e o total.</li><li>Identifique o que a pergunta pede: valor, diferença, média, percentual ou distância.</li><li>Faça a conta com números redondos e confira o resultado refazendo a operação.</li><li>Confira a unidade antes de marcar a resposta.</li></ol></section>",
-  "resumo": [
-    ["Leitura", "<span>Título, unidade e linha de total antes de qualquer conta.</span>"],
-    ["Variação", "<span>(final - inicial) ÷ inicial × 100; o inicial é o denominador.</span>"],
-    ["Participação", "<span>parte ÷ total × 100.</span>"],
-    ["Média", "<span>soma dos valores ÷ quantidade de valores.</span>"],
-    ["Croqui", "<span>percurso é soma dos trechos; linha reta é outra grandeza.</span>"],
-    ["Conversões", "<span>1 km = 1.000 m; 1 m³ = 1.000 L; 1 ha = 10.000 m².</span>"]
+ "id": "MT5",
+ "line": "X",
+ "vol": "MT",
+ "title": "Tabelas, gráficos e mapas",
+ "itens": "Anexo III: Matemática VII e VIII",
+ "faixa": "B",
+ "note": "Tabelas de municípios, gráficos de produção e croquis aparecem em quase toda prova do censo. Quem lê o título, a unidade e o total antes da conta erra muito menos.",
+ "html": "<section class=\"block\"><h2>Tabelas, gráficos e mapas</h2><p>Esta estação cobre os itens VII e VIII de Matemática do Anexo III do edital: a leitura e a interpretação de tabelas, gráficos e quadros informativos, e de mapas, croquis, esquemas e representações gráficas. Como o material desta estação é apresentado em texto, os dados aparecem como linhas organizadas, e você precisa tirar deles a resposta com cálculos simples.</p></section><section class=\"block\"><h2>Como ler uma tabela</h2><p>Antes de qualquer conta, leia três coisas: o título, que diz o que está sendo medido; a unidade, como estabelecimentos, hectares, sacas ou litros; e a linha de total, quando existir. Uma tabela de municípios, por exemplo, pode trazer uma linha para cada município e uma coluna com o número de estabelecimentos. Responder “quantos” é ler um valor. Responder “quanto a mais” é fazer uma subtração. Responder “em média” é dividir a soma pelo número de valores.</p></section><section class=\"block\"><h2>Como ler um gráfico</h2><p>Em um gráfico de barras, a altura de cada barra representa o valor. Em um gráfico de linhas, a inclinação mostra se a grandeza subiu ou caiu entre dois anos. Quando o gráfico vem descrito em texto, a leitura é a mesma: o valor de cada ano é o dado, e a variação é a comparação entre os dois anos que a pergunta indicar.</p><div class=\"box exemplo\"><b class=\"box-t\">Exemplo</b><p>Produção de sacas: 2022 com 400 sacas e 2023 com 480 sacas. A diferença é 480 - 400 = 80 sacas. O aumento percentual é 80 ÷ 400 = 0,2, ou seja, 20%.</p></div></section><section class=\"block\"><h2>Porcentagem e variação</h2><p>A variação percentual é calculada assim: diferença entre o valor final e o inicial, dividida pelo valor inicial, multiplicada por 100. O valor inicial é sempre o denominador. Se a diferença for negativa, a variação é uma queda.</p><p>Para saber a participação de uma parte no total, divide-se a parte pelo total e multiplica-se por 100. Por exemplo, se a lavoura tem 300 estabelecimentos em um total de 500, a participação é 300 ÷ 500 = 0,6, ou 60%.</p><div class=\"box pegadinha\"><b class=\"box-t\">Pegadinha</b><p>Dividir pelo valor final em vez do inicial dá um percentual diferente. Se a pergunta fala em aumento “de” um ano para outro, o ano-base é o inicial.</p></div></section><section class=\"block\"><h2>Média</h2><p>A média de vários valores é a soma de todos dividida pelo número de valores. Ela não é o maior valor, nem o menor, nem o valor do meio. Para conferir, some os valores de novo e confirme se a divisão bate.</p></section><section class=\"block\"><h2>Mapas, croquis e escalas</h2><p>Nas questões, o croqui pode vir descrito em texto, com a distância e a direção de cada trecho. Quando o percurso passa por um ponto intermediário, a distância percorrida é a soma dos trechos. Já a distância em linha reta entre os pontos inicial e final é outra grandeza, e só será pedida quando o enunciado disser que é “em linha reta”.</p><p>Na escala de um mapa, uma medida no papel corresponde a uma medida no terreno. Na escala 1 cm para 1 km, cada centímetro do mapa vale 1 km no terreno. A escala também pode vir como 1:100.000: 1 cm no mapa equivale a 100.000 cm, ou 1 km, no terreno. A distância real é a medida no mapa vezes o denominador da escala.</p></section><section class=\"block\"><h2>Conversão de unidades</h2><p>Use as relações do sistema métrico: 1 km equivale a 1.000 m; 1 m³ equivale a 1.000 litros; 1 hectare equivale a 10.000 m². Converter errado é o erro mais comum: a conta está certa, mas a unidade do resultado não. Antes de responder, confira se a unidade pedida é a mesma da resposta que você calculou.</p><div class=\"box exemplo\"><b class=\"box-t\">Exemplo</b><p>Um tanque de 3.000 litros: 3.000 ÷ 1.000 = 3 m³. Um terreno de 2,5 hectares: 2,5 × 10.000 = 25.000 m².</p></div></section><section class=\"block\"><h2>Passo a passo</h2><ol><li>Leia o título, a unidade e o total.</li><li>Identifique o que a pergunta pede: valor, diferença, média, percentual ou distância.</li><li>Faça a conta com números redondos e confira o resultado refazendo a operação.</li><li>Confira a unidade antes de marcar a resposta.</li></ol></section>",
+ "resumo": [
+  [
+   "Leitura",
+   "<span>Título, unidade e linha de total antes de qualquer conta.</span>"
   ],
-  "cartoes": [
-    {"q": "Como se calcula a média de um conjunto de valores?", "a": "Soma-se todos os valores e divide-se pelo número de valores."},
-    {"q": "Qual é o denominador da variação percentual?", "a": "O valor inicial, e não o final."},
-    {"q": "Como se calcula a participação de uma parte no total?", "a": "Divide-se a parte pelo total e multiplica-se por 100."},
-    {"q": "Quanto vale 1 hectare em metros quadrados?", "a": "10.000 m²."},
-    {"q": "Quantos litros cabem em 1 m³?", "a": "1.000 litros."},
-    {"q": "Na escala 1 cm para 1 km, quantos quilômetros valem 6 cm no mapa?", "a": "6 km."},
-    {"q": "Em um croqui, como se calcula a distância percorrida por um trajeto com paradas?", "a": "Soma-se a distância de cada trecho."},
-    {"q": "Qual é a área de um retângulo?", "a": "Base multiplicada pela altura."},
-    {"q": "Qual é o perímetro de um retângulo?", "a": "Soma de todos os lados, ou 2 × (base + altura)."},
-    {"q": "Quando uma variação percentual é uma queda?", "a": "Quando o valor final é menor que o inicial."}
+  [
+   "Variação",
+   "<span>(final - inicial) ÷ inicial × 100; o inicial é o denominador.</span>"
   ],
-  "vf": [
-    {"s": "Para calcular a média de n valores, soma-se todos e divide-se a soma por n.", "v": true, "why": "É a definição de média aritmética usada nas tabelas do censo."},
-    {"s": "A variação percentual é calculada dividindo a diferença pelo valor inicial e multiplicando por 100.", "v": true, "why": "O valor inicial é o denominador; dividir pelo final dá outro resultado."},
-    {"s": "Para converter hectares em metros quadrados, multiplica-se por 10.000.", "v": true, "why": "Cada hectare tem 10.000 m²."},
-    {"s": "Um metro cúbico equivale a 100 litros.", "v": false, "why": "1 m³ equivale a 1.000 litros; 100 litros é o erro de unidade."},
-    {"s": "Na escala 1 cm para 1 km, 1 cm do mapa corresponde a 1 km no terreno.", "v": true, "why": "A escala fixa essa relação, e 6 cm valem 6 km."},
-    {"s": "Em um gráfico de barras, a altura da barra representa o valor medido.", "v": true, "why": "A altura (ou o comprimento, na horizontal) é que traduz a grandeza."},
-    {"s": "Para calcular o perímetro de um retângulo, multiplica-se a frente pelo fundo.", "v": false, "why": "Multiplicar dá a área; o perímetro é a soma dos lados."},
-    {"s": "A produtividade, em sacas por hectare, é obtida dividindo-se a produção pela área.", "v": true, "why": "Produção dividida por área dá o rendimento por unidade de área."},
-    {"s": "Para achar a distância real em um mapa, divide-se a distância do mapa pelo denominador da escala.", "v": false, "why": "A distância real é a do mapa multiplicada pelo denominador da escala."}
+  [
+   "Participação",
+   "<span>parte ÷ total × 100.</span>"
   ],
-  "qs": [
-    {
-      "tag": "diferença entre municípios",
-      "cmd": "Tabela de estabelecimentos agropecuários por município:<br>Alfa: 120<br>Beta: 80<br>Gama: 250<br>Delta: 150<br>Quantos estabelecimentos a mais tem o município Gama do que o município Beta?",
-      "alts": ["330", "170", "150", "1.700", "70"],
-      "ans": "B",
-      "ex": {
-        "A": "Somar 250 e 80 dá 330, mas a pergunta pede a diferença entre os dois valores, o que exige subtrair: 250 - 80 = 170.",
-        "B": "Correto: 250 - 80 = 170. Gama tem 170 estabelecimentos a mais que Beta.",
-        "C": "150 é o número de estabelecimentos de Delta, que não entra na comparação entre Gama e Beta.",
-        "D": "1.700 vem de deslocar a vírgula de uma conta correta; o resultado é 170, e não dez vezes maior.",
-        "E": "70 resulta de subtrair Beta de Delta (150 - 80), uma mistura de dois municípios que a pergunta não compara."
-      },
-      "traps": {"A": "formula", "C": "detalhe", "D": "unidade", "E": "formula"},
-      "src": ""
-    },
-    {
-      "tag": "média",
-      "cmd": "Quatro municípios têm, respectivamente, 120, 80, 250 e 150 estabelecimentos agropecuários. Qual é a média de estabelecimentos por município?",
-      "alts": ["600", "200", "150", "75", "120"],
-      "ans": "C",
-      "ex": {
-        "A": "600 é a soma dos quatro valores. Para a média, o total deve ser dividido pelo número de municípios, que é 4.",
-        "B": "200 resulta de dividir a soma por 3, quando são 4 municípios. O erro está no divisor.",
-        "C": "Correto: 120 + 80 + 250 + 150 = 600; 600 ÷ 4 = 150 estabelecimentos por município.",
-        "D": "75 vem de dividir a soma por 8, dobrando o divisor sem motivo. A conta correta usa 4.",
-        "E": "120 é o valor de um dos municípios, e não a média do conjunto."
-      },
-      "traps": {"A": "formula", "B": "formula", "D": "formula", "E": "detalhe"},
-      "src": ""
-    },
-    {
-      "tag": "variação percentual",
-      "cmd": "Um município teve 200 estabelecimentos agropecuários em um ano e 250 no ano seguinte. Qual foi a variação percentual do número de estabelecimentos nesse período?",
-      "alts": ["20%", "25%", "50%", "125%", "2,5%"],
-      "ans": "B",
-      "ex": {
-        "A": "20% sai de dividir o aumento (50) pelo valor final (250). A variação percentual usa o valor inicial, que é 200.",
-        "B": "Correto: 250 - 200 = 50; 50 ÷ 200 = 0,25; multiplicando por 100, dá 25%.",
-        "C": "50 é o aumento em estabelecimentos, e não o percentual. Confundir a diferença absoluta com a variação percentual é o erro.",
-        "D": "125% vem de dividir o valor final pelo inicial (250 ÷ 200) sem subtrair. Isso dá a razão, e não a variação.",
-        "E": "2,5% resulta de um erro de vírgula: o resultado 0,25 vira 25%, que é dez vezes maior."
-      },
-      "traps": {"A": "formula", "C": "formula", "D": "formula", "E": "unidade"},
-      "src": ""
-    },
-    {
-      "tag": "colheita por área",
-      "cmd": "Um talhão tem 3 hectares. Em cada hectare foram colhidas 60 sacas de milho. Quantas sacas foram colhidas no talhão inteiro?",
-      "alts": ["63", "20", "180", "18", "120"],
-      "ans": "C",
-      "ex": {
-        "A": "63 resulta de somar a área (3) com a produção por hectare (60). Produção por área se multiplica, e não se soma.",
-        "B": "20 vem de dividir 60 por 3. Isso inverte a lógica: a produção total cresce com a área, não diminui.",
-        "C": "Correto: 3 hectares × 60 sacas por hectare = 180 sacas.",
-        "D": "18 resulta de multiplicar 3 por 6, esquecendo um zero do 60. A conta correta é 3 × 60 = 180.",
-        "E": "120 sacas corresponde a multiplicar 60 por 2 hectares, considerando só dois dos três hectares do talhão."
-      },
-      "traps": {"A": "formula", "B": "formula", "D": "unidade", "E": "formula"},
-      "src": ""
-    },
-    {
-      "tag": "conversão de hectare",
-      "cmd": "Uma propriedade tem 2,5 hectares. Considerando que 1 hectare equivale a 10.000 m², qual é a área dessa propriedade em metros quadrados?",
-      "alts": ["2.500 m²", "25.000 m²", "250 m²", "250.000 m²", "12.500 m²"],
-      "ans": "B",
-      "ex": {
-        "A": "2.500 m² resulta de usar 1.000 m² por hectare, que é a relação errada. A relação correta é 10.000 m² por hectare.",
-        "B": "Correto: 2,5 × 10.000 = 25.000 m².",
-        "C": "250 m² corresponde a multiplicar por 100, em vez de por 10.000. A conversão foi feita com o fator errado.",
-        "D": "250.000 m² resulta de multiplicar por 100.000. O fator correto é 10.000.",
-        "E": "12.500 m² é metade de 25.000: houve divisão no lugar da multiplicação pela relação do hectare."
-      },
-      "traps": {"A": "unidade", "C": "unidade", "D": "unidade", "E": "formula"},
-      "src": ""
-    },
-    {
-      "tag": "conversão de volume",
-      "cmd": "Um tanque de água armazena 3.000 litros. Sabendo que 1 m³ equivale a 1.000 litros, quantos metros cúbicos o tanque comporta?",
-      "alts": ["30 m³", "3 m³", "0,3 m³", "300 m³", "3.000 m³"],
-      "ans": "B",
-      "ex": {
-        "A": "30 m³ resulta de dividir por 100, e não por 1.000.",
-        "B": "Correto: 3.000 ÷ 1.000 = 3 m³.",
-        "C": "0,3 m³ vem de dividir por 10.000. A relação de conversão é 1.000 litros por metro cúbico.",
-        "D": "300 m³ resulta de dividir por 10, e não por 1.000.",
-        "E": "3.000 m³ é o próprio número de litros: a unidade não foi convertida."
-      },
-      "traps": {"A": "unidade", "C": "unidade", "D": "unidade", "E": "unidade"},
-      "src": ""
-    },
-    {
-      "tag": "área de terreno",
-      "cmd": "Um terreno retangular de um sítio mede 40 m de frente por 75 m de fundo. Qual é a área desse terreno?",
-      "alts": ["230 m²", "1.500 m²", "3.000 m²", "300 m²", "115 m²"],
-      "ans": "C",
-      "ex": {
-        "A": "230 m² é o perímetro, 2 × (40 + 75), e não a área, que mede a superfície interna.",
-        "B": "1.500 m² é a metade da área: houve divisão por 2, como se a figura fosse um triângulo.",
-        "C": "Correto: área do retângulo = base × altura = 40 × 75 = 3.000 m².",
-        "D": "300 m² é resultado de erro de conta: 40 × 75 é 3.000, e não 300.",
-        "E": "115 m² resulta de somar 40 + 75, em vez de multiplicar. A soma serve ao perímetro, não à área."
-      },
-      "traps": {"A": "conteudo", "B": "formula", "D": "unidade", "E": "formula"},
-      "src": ""
-    },
-    {
-      "tag": "aumento percentual em gráfico",
-      "cmd": "Produção de sacas de café de uma fazenda:<br>2022: 400 sacas<br>2023: 480 sacas<br>2024: 360 sacas<br>Qual foi o aumento percentual da produção de 2022 para 2023?",
-      "alts": ["80%", "20%", "120%", "2%", "8%"],
-      "ans": "B",
-      "ex": {
-        "A": "80% é o aumento em sacas (80) apresentado como percentual, sem dividir pelo valor inicial de 400.",
-        "B": "Correto: 480 - 400 = 80; 80 ÷ 400 = 0,2; logo, 20%.",
-        "C": "120% é a razão 480 ÷ 400 (que dá 1,2) sem subtrair o valor inicial. A razão não é o aumento.",
-        "D": "2% resulta de deslocar a vírgula na conta: o percentual correto é 20%, dez vezes maior.",
-        "E": "8% vem de dividir 80 por 1.000, quando o denominador correto é o valor de 2022, que é 400."
-      },
-      "traps": {"A": "formula", "C": "formula", "D": "unidade", "E": "formula"},
-      "src": ""
-    },
-    {
-      "tag": "croqui de percurso",
-      "cmd": "Croqui de um percurso de recenseamento:<br>Ponto A (sede da unidade) até o ponto B: 4 km, em direção ao leste.<br>Ponto B até o ponto C: 3 km, em direção ao norte.<br>Qual é a distância total percorrida de A até C, passando por B?",
-      "alts": ["12 km", "7 km", "5 km", "1 km", "700 m"],
-      "ans": "B",
-      "ex": {
-        "A": "12 km é o produto 4 × 3. A distância percorrida soma os trechos, e não multiplica.",
-        "B": "Correto: 4 km + 3 km = 7 km, pois o trajeto passa pelo ponto B.",
-        "C": "5 km é a distância em linha reta entre A e C, uma grandeza diferente do que foi percorrido no trajeto.",
-        "D": "1 km vem de subtrair 3 de 4. Trechos não se subtraem para calcular a distância percorrida.",
-        "E": "700 m confunde quilômetros com metros: 7 km equivalem a 7.000 m, e não a 700 m."
-      },
-      "traps": {"A": "formula", "C": "detalhe", "D": "formula", "E": "unidade"},
-      "src": ""
-    },
-    {
-      "tag": "escala do mapa",
-      "cmd": "Em um mapa na escala de 1 cm para 1 km, a distância entre duas propriedades aparece como 6 cm. Qual é a distância real entre elas?",
-      "alts": ["60 m", "6 km", "60 km", "600 m", "3 km"],
-      "ans": "B",
-      "ex": {
-        "A": "60 m resulta de multiplicar 6 por 10 e converter km em m de forma errada. A escala diz 1 cm = 1 km.",
-        "B": "Correto: cada centímetro do mapa equivale a 1 km; 6 cm equivalem a 6 km.",
-        "C": "60 km erra ao multiplicar por 10 sem motivo. A escala 1 cm = 1 km não tem fator 10.",
-        "D": "600 m é 0,6 km, valor dez vezes menor que o correto.",
-        "E": "3 km resulta de dividir 6 por 2, como se a escala fosse de 2 cm para 1 km."
-      },
-      "traps": {"A": "unidade", "C": "formula", "D": "unidade", "E": "formula"},
-      "src": ""
-    },
-    {
-      "tag": "produtividade por hectare",
-      "cmd": "Três municípios informaram:<br>Município X: área de 40 hectares, produção de 2.000 sacas<br>Município Y: área de 50 hectares, produção de 2.000 sacas<br>Município Z: área de 25 hectares, produção de 1.500 sacas<br>Qual município teve a maior produtividade, ou seja, o maior número de sacas por hectare?",
-      "alts": [
-        "Município Y, por ter a maior área (50 hectares).",
-        "Município X, com 50 sacas por hectare.",
-        "Município Z, com 60 sacas por hectare.",
-        "Município Y, com 40 sacas por hectare.",
-        "Todos têm a mesma produtividade."
-      ],
-      "ans": "C",
-      "ex": {
-        "A": "Ter a maior área não define a produtividade. É preciso dividir a produção pela área.",
-        "B": "É verdade que X produz 50 sacas por hectare, mas Z produz mais, com 60. A pergunta quer o maior valor.",
-        "C": "Correto: 1.500 ÷ 25 = 60 sacas por hectare, o maior valor entre os três.",
-        "D": "Y produz 40 sacas por hectare, o menor valor da tabela. A afirmação é verdadeira, mas não responde à pergunta.",
-        "E": "As produtividades são 50, 40 e 60; elas não são iguais. A afirmação contradiz a tabela."
-      },
-      "traps": {"A": "conteudo", "B": "detalhe", "D": "detalhe", "E": "oposto"},
-      "src": ""
-    },
-    {
-      "tag": "média de três valores",
-      "cmd": "Em três municípios foram contados 120, 90 e 150 estabelecimentos de agricultura familiar. Qual é a média de estabelecimentos por município?",
-      "alts": ["360", "120", "90", "240", "150"],
-      "ans": "B",
-      "ex": {
-        "A": "360 é a soma dos três valores. A média exige dividir essa soma por 3.",
-        "B": "Correto: 120 + 90 + 150 = 360; 360 ÷ 3 = 120.",
-        "C": "90 é o menor valor da lista, e não a média. A média considera todos os municípios.",
-        "D": "240 resulta de subtrair o menor valor da soma (360 - 120), conta que não corresponde à média.",
-        "E": "150 é o maior valor da lista, e não a média. Confundir média com maior valor é o erro."
-      },
-      "traps": {"A": "formula", "C": "conteudo", "D": "formula", "E": "conteudo"},
-      "src": ""
-    },
-    {
-      "tag": "queda percentual",
-      "cmd": "Uma cidade tinha 500 estabelecimentos agropecuários em 2024 e passou a ter 400 em 2025. Qual foi a queda percentual nesse período?",
-      "alts": ["25%", "80%", "20%", "100 estabelecimentos", "0,2%"],
-      "ans": "C",
-      "ex": {
-        "A": "25% divide a queda (100) pelo valor final (400). A variação percentual usa o valor inicial, que é 500.",
-        "B": "80% é a razão 400 ÷ 500, que mostra o quanto restou, e não a queda.",
-        "C": "Correto: 500 - 400 = 100; 100 ÷ 500 = 0,2; logo, 20%.",
-        "D": "100 estabelecimentos é a queda absoluta, correta em número, mas a pergunta pede o percentual.",
-        "E": "0,2% vem de tratar 0,2 como percentual sem multiplicar por 100."
-      },
-      "traps": {"A": "formula", "B": "formula", "D": "detalhe", "E": "unidade"},
-      "src": ""
-    },
-    {
-      "tag": "participação no total",
-      "cmd": "Um município tem: lavoura, 300 estabelecimentos; pecuária, 150; mista, 50. Qual é o percentual de estabelecimentos de lavoura em relação ao total?",
-      "alts": ["30%", "60%", "150%", "6%", "10%"],
-      "ans": "B",
-      "ex": {
-        "A": "30% é o percentual da pecuária (150 ÷ 500), e não o da lavoura.",
-        "B": "Correto: total = 300 + 150 + 50 = 500; 300 ÷ 500 = 0,6, ou seja, 60%.",
-        "C": "150% divide a lavoura pelo total de pecuária e mista (300 ÷ 200). A base deve ser o total, não uma parte dele.",
-        "D": "6% decorre de deslocar a vírgula no resultado 0,6. O percentual correto é 60%.",
-        "E": "10% é o percentual da mista (50 ÷ 500), e não o da lavoura."
-      },
-      "traps": {"A": "detalhe", "C": "formula", "D": "unidade", "E": "detalhe"},
-      "src": ""
-    }
+  [
+   "Média",
+   "<span>soma dos valores ÷ quantidade de valores.</span>"
+  ],
+  [
+   "Croqui",
+   "<span>percurso é soma dos trechos; linha reta é outra grandeza.</span>"
+  ],
+  [
+   "Conversões",
+   "<span>1 km = 1.000 m; 1 m³ = 1.000 L; 1 ha = 10.000 m².</span>"
   ]
+ ],
+ "cartoes": [
+  {
+   "q": "Como se calcula a média de um conjunto de valores?",
+   "a": "Soma-se todos os valores e divide-se pelo número de valores."
+  },
+  {
+   "q": "Qual é o denominador da variação percentual?",
+   "a": "O valor inicial, e não o final."
+  },
+  {
+   "q": "Como se calcula a participação de uma parte no total?",
+   "a": "Divide-se a parte pelo total e multiplica-se por 100."
+  },
+  {
+   "q": "Quanto vale 1 hectare em metros quadrados?",
+   "a": "10.000 m²."
+  },
+  {
+   "q": "Quantos litros cabem em 1 m³?",
+   "a": "1.000 litros."
+  },
+  {
+   "q": "Na escala 1 cm para 1 km, quantos quilômetros valem 6 cm no mapa?",
+   "a": "6 km."
+  },
+  {
+   "q": "Em um croqui, como se calcula a distância percorrida por um trajeto com paradas?",
+   "a": "Soma-se a distância de cada trecho."
+  },
+  {
+   "q": "Qual é a área de um retângulo?",
+   "a": "Base multiplicada pela altura."
+  },
+  {
+   "q": "Qual é o perímetro de um retângulo?",
+   "a": "Soma de todos os lados, ou 2 × (base + altura)."
+  },
+  {
+   "q": "Quando uma variação percentual é uma queda?",
+   "a": "Quando o valor final é menor que o inicial."
+  }
+ ],
+ "vf": [
+  {
+   "s": "Para calcular a média de n valores, soma-se todos e divide-se a soma por n.",
+   "v": true,
+   "why": "É a definição de média aritmética usada nas tabelas do censo."
+  },
+  {
+   "s": "A variação percentual é calculada dividindo a diferença pelo valor inicial e multiplicando por 100.",
+   "v": true,
+   "why": "O valor inicial é o denominador; dividir pelo final dá outro resultado."
+  },
+  {
+   "s": "Para converter hectares em metros quadrados, multiplica-se por 10.000.",
+   "v": true,
+   "why": "Cada hectare tem 10.000 m²."
+  },
+  {
+   "s": "Um metro cúbico equivale a 100 litros.",
+   "v": false,
+   "why": "1 m³ equivale a 1.000 litros; 100 litros é o erro de unidade."
+  },
+  {
+   "s": "Na escala 1 cm para 1 km, 1 cm do mapa corresponde a 1 km no terreno.",
+   "v": true,
+   "why": "A escala fixa essa relação, e 6 cm valem 6 km."
+  },
+  {
+   "s": "Em um gráfico de barras, a altura da barra representa o valor medido.",
+   "v": true,
+   "why": "A altura (ou o comprimento, na horizontal) é que traduz a grandeza."
+  },
+  {
+   "s": "Para calcular o perímetro de um retângulo, multiplica-se a frente pelo fundo.",
+   "v": false,
+   "why": "Multiplicar dá a área; o perímetro é a soma dos lados."
+  },
+  {
+   "s": "A produtividade, em sacas por hectare, é obtida dividindo-se a produção pela área.",
+   "v": true,
+   "why": "Produção dividida por área dá o rendimento por unidade de área."
+  },
+  {
+   "s": "Para achar a distância real em um mapa, divide-se a distância do mapa pelo denominador da escala.",
+   "v": false,
+   "why": "A distância real é a do mapa multiplicada pelo denominador da escala."
+  }
+ ],
+ "qs": [
+  {
+   "tag": "diferença entre municípios",
+   "cmd": "Tabela de estabelecimentos agropecuários por município:<br>Alfa: 120<br>Beta: 80<br>Gama: 250<br>Delta: 150<br>Quantos estabelecimentos a mais tem o município Gama do que o município Beta?",
+   "alts": [
+    "330",
+    "170",
+    "150",
+    "1.700",
+    "70"
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "Somar 250 e 80 dá 330, mas a pergunta pede a diferença entre os dois valores, o que exige subtrair: 250 - 80 = 170.",
+    "B": "Correto: 250 - 80 = 170. Gama tem 170 estabelecimentos a mais que Beta.",
+    "C": "150 é o número de estabelecimentos de Delta, que não entra na comparação entre Gama e Beta.",
+    "D": "1.700 vem de deslocar a vírgula de uma conta correta; o resultado é 170, e não dez vezes maior.",
+    "E": "70 resulta de subtrair Beta de Delta (150 - 80), uma mistura de dois municípios que a pergunta não compara."
+   },
+   "traps": {
+    "A": "formula",
+    "C": "detalhe",
+    "D": "unidade",
+    "E": "formula"
+   },
+   "src": ""
+  },
+  {
+   "tag": "média",
+   "cmd": "Quatro municípios têm, respectivamente, 120, 80, 250 e 150 estabelecimentos agropecuários. Qual é a média de estabelecimentos por município?",
+   "alts": [
+    "600",
+    "200",
+    "150",
+    "75",
+    "120"
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "600 é a soma dos quatro valores. Para a média, o total deve ser dividido pelo número de municípios, que é 4.",
+    "B": "200 resulta de dividir a soma por 3, quando são 4 municípios. O erro está no divisor.",
+    "C": "Correto: 120 + 80 + 250 + 150 = 600; 600 ÷ 4 = 150 estabelecimentos por município.",
+    "D": "75 vem de dividir a soma por 8, dobrando o divisor sem motivo. A conta correta usa 4.",
+    "E": "120 é o valor de um dos municípios, e não a média do conjunto."
+   },
+   "traps": {
+    "A": "formula",
+    "B": "formula",
+    "D": "formula",
+    "E": "detalhe"
+   },
+   "src": ""
+  },
+  {
+   "tag": "variação percentual",
+   "cmd": "Um município teve 200 estabelecimentos agropecuários em um ano e 250 no ano seguinte. Qual foi a variação percentual do número de estabelecimentos nesse período?",
+   "alts": [
+    "20%",
+    "25%",
+    "50%",
+    "125%",
+    "2,5%"
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "20% sai de dividir o aumento (50) pelo valor final (250). A variação percentual usa o valor inicial, que é 200.",
+    "B": "Correto: 250 - 200 = 50; 50 ÷ 200 = 0,25; multiplicando por 100, dá 25%.",
+    "C": "50 é o aumento em estabelecimentos, e não o percentual. Confundir a diferença absoluta com a variação percentual é o erro.",
+    "D": "125% vem de dividir o valor final pelo inicial (250 ÷ 200) sem subtrair. Isso dá a razão, e não a variação.",
+    "E": "2,5% desloca a vírgula: 0,25 corresponde a 25%; 2,5% seria 0,025, dez vezes menor."
+   },
+   "traps": {
+    "A": "formula",
+    "C": "formula",
+    "D": "formula",
+    "E": "unidade"
+   },
+   "src": ""
+  },
+  {
+   "tag": "colheita por área",
+   "cmd": "Um talhão tem 3 hectares. Em cada hectare foram colhidas 60 sacas de milho. Quantas sacas foram colhidas no talhão inteiro?",
+   "alts": [
+    "63",
+    "20",
+    "180",
+    "18",
+    "120"
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "63 resulta de somar a área (3) com a produção por hectare (60). Produção por área se multiplica, e não se soma.",
+    "B": "20 vem de dividir 60 por 3. Isso inverte a lógica: a produção total cresce com a área, não diminui.",
+    "C": "Correto: 3 hectares × 60 sacas por hectare = 180 sacas.",
+    "D": "18 resulta de multiplicar 3 por 6, esquecendo um zero do 60. A conta correta é 3 × 60 = 180.",
+    "E": "120 sacas corresponde a multiplicar 60 por 2 hectares, considerando só dois dos três hectares do talhão."
+   },
+   "traps": {
+    "A": "formula",
+    "B": "formula",
+    "D": "unidade",
+    "E": "formula"
+   },
+   "src": ""
+  },
+  {
+   "tag": "conversão de hectare",
+   "cmd": "Uma propriedade tem 2,5 hectares. Considerando que 1 hectare equivale a 10.000 m², qual é a área dessa propriedade em metros quadrados?",
+   "alts": [
+    "2.500 m²",
+    "25.000 m²",
+    "250 m²",
+    "250.000 m²",
+    "12.500 m²"
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "2.500 m² resulta de usar 1.000 m² por hectare, que é a relação errada. A relação correta é 10.000 m² por hectare.",
+    "B": "Correto: 2,5 × 10.000 = 25.000 m².",
+    "C": "250 m² corresponde a multiplicar por 100, em vez de por 10.000. A conversão foi feita com o fator errado.",
+    "D": "250.000 m² resulta de multiplicar por 100.000. O fator correto é 10.000.",
+    "E": "12.500 m² é a metade do valor correto, como se 1 hectare tivesse 5.000 m²."
+   },
+   "traps": {
+    "A": "unidade",
+    "C": "unidade",
+    "D": "unidade",
+    "E": "formula"
+   },
+   "src": ""
+  },
+  {
+   "tag": "conversão de volume",
+   "cmd": "Um tanque de água armazena 3.000 litros. Sabendo que 1 m³ equivale a 1.000 litros, quantos metros cúbicos o tanque comporta?",
+   "alts": [
+    "30 m³",
+    "3 m³",
+    "0,3 m³",
+    "300 m³",
+    "3.000 m³"
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "30 m³ resulta de dividir por 100, e não por 1.000.",
+    "B": "Correto: 3.000 ÷ 1.000 = 3 m³.",
+    "C": "0,3 m³ vem de dividir por 10.000. A relação de conversão é 1.000 litros por metro cúbico.",
+    "D": "300 m³ resulta de dividir por 10, e não por 1.000.",
+    "E": "3.000 m³ é o próprio número de litros: a unidade não foi convertida."
+   },
+   "traps": {
+    "A": "unidade",
+    "C": "unidade",
+    "D": "unidade",
+    "E": "unidade"
+   },
+   "src": ""
+  },
+  {
+   "tag": "área de terreno",
+   "cmd": "Um terreno retangular de um sítio mede 40 m de frente por 75 m de fundo. Qual é a área desse terreno?",
+   "alts": [
+    "230 m²",
+    "1.500 m²",
+    "3.000 m²",
+    "300 m²",
+    "115 m²"
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "230 m² é o perímetro, 2 × (40 + 75), e não a área, que mede a superfície interna.",
+    "B": "1.500 m² é a metade da área: houve divisão por 2, como se a figura fosse um triângulo.",
+    "C": "Correto: área do retângulo = base × altura = 40 × 75 = 3.000 m².",
+    "D": "300 m² é resultado de erro de conta: 40 × 75 é 3.000, e não 300.",
+    "E": "115 m² resulta de somar 40 + 75, em vez de multiplicar. A soma serve ao perímetro, não à área."
+   },
+   "traps": {
+    "A": "conteudo",
+    "B": "formula",
+    "D": "unidade",
+    "E": "formula"
+   },
+   "src": ""
+  },
+  {
+   "tag": "aumento percentual em gráfico",
+   "cmd": "Produção de sacas de café de uma fazenda:<br>2022: 400 sacas<br>2023: 480 sacas<br>2024: 360 sacas<br>Qual foi o aumento percentual da produção de 2022 para 2023?",
+   "alts": [
+    "80%",
+    "20%",
+    "120%",
+    "2%",
+    "8%"
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "80% é o aumento em sacas (80) apresentado como percentual, sem dividir pelo valor inicial de 400.",
+    "B": "Correto: 480 - 400 = 80; 80 ÷ 400 = 0,2; logo, 20%.",
+    "C": "120% é a razão 480 ÷ 400 (que dá 1,2) sem subtrair o valor inicial. A razão não é o aumento.",
+    "D": "2% resulta de deslocar a vírgula na conta: o percentual correto é 20%, dez vezes maior.",
+    "E": "8% vem de dividir 80 por 1.000, quando o denominador correto é o valor de 2022, que é 400."
+   },
+   "traps": {
+    "A": "formula",
+    "C": "formula",
+    "D": "unidade",
+    "E": "formula"
+   },
+   "src": ""
+  },
+  {
+   "tag": "croqui de percurso",
+   "cmd": "Croqui de um percurso de recenseamento:<br>Ponto A (sede da unidade) até o ponto B: 4 km, em direção ao leste.<br>Ponto B até o ponto C: 3 km, em direção ao norte.<br>Qual é a distância total percorrida de A até C, passando por B?",
+   "alts": [
+    "12 km",
+    "7 km",
+    "5 km",
+    "1 km",
+    "700 m"
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "12 km é o produto 4 × 3. A distância percorrida soma os trechos, e não multiplica.",
+    "B": "Correto: 4 km + 3 km = 7 km, pois o trajeto passa pelo ponto B.",
+    "C": "5 km é a distância em linha reta entre A e C, uma grandeza diferente do que foi percorrido no trajeto.",
+    "D": "1 km vem de subtrair 3 de 4. Trechos não se subtraem para calcular a distância percorrida.",
+    "E": "700 m confunde quilômetros com metros: 7 km equivalem a 7.000 m, e não a 700 m."
+   },
+   "traps": {
+    "A": "formula",
+    "C": "detalhe",
+    "D": "formula",
+    "E": "unidade"
+   },
+   "src": ""
+  },
+  {
+   "tag": "escala do mapa",
+   "cmd": "Em um mapa na escala de 1 cm para 1 km, a distância entre duas propriedades aparece como 6 cm. Qual é a distância real entre elas?",
+   "alts": [
+    "60 m",
+    "6 km",
+    "60 km",
+    "600 m",
+    "3 km"
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "60 m usa 1 cm = 10 m (6 × 10). Pela escala, 1 cm = 1 km.",
+    "B": "Correto: cada centímetro do mapa equivale a 1 km; 6 cm equivalem a 6 km.",
+    "C": "60 km erra ao multiplicar por 10 sem motivo. A escala 1 cm = 1 km não tem fator 10.",
+    "D": "600 m é 0,6 km, valor dez vezes menor que o correto.",
+    "E": "3 km resulta de dividir 6 por 2, como se a escala fosse de 2 cm para 1 km."
+   },
+   "traps": {
+    "A": "unidade",
+    "C": "formula",
+    "D": "unidade",
+    "E": "formula"
+   },
+   "src": ""
+  },
+  {
+   "tag": "produtividade por hectare",
+   "cmd": "Três municípios informaram:<br>Município X: área de 40 hectares, produção de 2.000 sacas<br>Município Y: área de 50 hectares, produção de 2.000 sacas<br>Município Z: área de 25 hectares, produção de 1.500 sacas<br>Qual município teve a maior produtividade, ou seja, o maior número de sacas por hectare?",
+   "alts": [
+    "Município Y, por ter a maior área (50 hectares).",
+    "Município X, com 50 sacas por hectare.",
+    "Município Z, com 60 sacas por hectare.",
+    "Município Y, com 40 sacas por hectare.",
+    "Todos têm a mesma produtividade."
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "Ter a maior área não define a produtividade. É preciso dividir a produção pela área.",
+    "B": "É verdade que X produz 50 sacas por hectare, mas Z produz mais, com 60. A pergunta quer o maior valor.",
+    "C": "Correto: 1.500 ÷ 25 = 60 sacas por hectare, o maior valor entre os três.",
+    "D": "Y produz 40 sacas por hectare, o menor valor da tabela. A afirmação é verdadeira, mas não responde à pergunta.",
+    "E": "As produtividades são 50, 40 e 60; elas não são iguais. A afirmação contradiz a tabela."
+   },
+   "traps": {
+    "A": "conteudo",
+    "B": "detalhe",
+    "D": "detalhe",
+    "E": "oposto"
+   },
+   "src": ""
+  },
+  {
+   "tag": "média de três valores",
+   "cmd": "Em três municípios foram contados 120, 90 e 150 estabelecimentos de agricultura familiar. Qual é a média de estabelecimentos por município?",
+   "alts": [
+    "360",
+    "120",
+    "90",
+    "240",
+    "150"
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "360 é a soma dos três valores. A média exige dividir essa soma por 3.",
+    "B": "Correto: 120 + 90 + 150 = 360; 360 ÷ 3 = 120.",
+    "C": "90 é o menor valor da lista, e não a média. A média considera todos os municípios.",
+    "D": "240 resulta de subtrair o menor valor da soma (360 - 120), conta que não corresponde à média.",
+    "E": "150 é o maior valor da lista, e não a média. Confundir média com maior valor é o erro."
+   },
+   "traps": {
+    "A": "formula",
+    "C": "conteudo",
+    "D": "formula",
+    "E": "conteudo"
+   },
+   "src": ""
+  },
+  {
+   "tag": "queda percentual",
+   "cmd": "Uma cidade tinha 500 estabelecimentos agropecuários em 2024 e passou a ter 400 em 2025. Qual foi a queda percentual nesse período?",
+   "alts": [
+    "25%",
+    "80%",
+    "20%",
+    "100 estabelecimentos",
+    "0,2%"
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "25% divide a queda (100) pelo valor final (400). A variação percentual usa o valor inicial, que é 500.",
+    "B": "80% é a razão 400 ÷ 500, que mostra o quanto restou, e não a queda.",
+    "C": "Correto: 500 - 400 = 100; 100 ÷ 500 = 0,2; logo, 20%.",
+    "D": "100 estabelecimentos é a queda absoluta, correta em número, mas a pergunta pede o percentual.",
+    "E": "0,2% vem de tratar 0,2 como percentual sem multiplicar por 100."
+   },
+   "traps": {
+    "A": "formula",
+    "B": "formula",
+    "D": "detalhe",
+    "E": "unidade"
+   },
+   "src": ""
+  },
+  {
+   "tag": "participação no total",
+   "cmd": "Um município tem: lavoura, 300 estabelecimentos; pecuária, 150; mista, 50. Qual é o percentual de estabelecimentos de lavoura em relação ao total?",
+   "alts": [
+    "30%",
+    "60%",
+    "150%",
+    "6%",
+    "10%"
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "30% é o percentual da pecuária (150 ÷ 500), e não o da lavoura.",
+    "B": "Correto: total = 300 + 150 + 50 = 500; 300 ÷ 500 = 0,6, ou seja, 60%.",
+    "C": "150% divide a lavoura pelo total de pecuária e mista (300 ÷ 200). A base deve ser o total, não uma parte dele.",
+    "D": "6% decorre de deslocar a vírgula no resultado 0,6. O percentual correto é 60%.",
+    "E": "10% é o percentual da mista (50 ÷ 500), e não o da lavoura."
+   },
+   "traps": {
+    "A": "detalhe",
+    "C": "formula",
+    "D": "unidade",
+    "E": "detalhe"
+   },
+   "src": ""
+  }
+ ]
 }

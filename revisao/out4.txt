@@ -1,0 +1,31 @@
+Terminei a revisão de MT1, MT2 e MT3: refiz todas as contas, inclusive as dos distratores, e conferi as unidades. Todos os gabaritos indicados em `ans` estão certos. Há uma questão com duas respostas defensáveis (MT2 q8), uma alternativa correta que não vale em geral (MT3 q10) e três explicações com conta falsa (MT3 q1, q4 e q9).
+
+**(a) Problemas**
+
+- MT1 | html (seção "Números naturais") | AJUSTE | "o número que sai" pode ser lido como o número subtraído. Texto novo: "…a subtração, que só dá natural quando o primeiro número é maior ou igual ao que se tira."
+- MT1 | html (seção "Números inteiros") + resumo "Inteiros" | AJUSTE | "fica o sinal do maior" falha em casos como −450 + 320. Texto novo: "subtraem-se os valores absolutos e fica o sinal do número de maior valor absoluto."
+- MT1 | questão 6 | AJUSTE | "Um censo visitou" → "Uma equipe do censo visitou".
+- MT1 | questão 7, explicação do −24 | AJUSTE | Não diz de onde sai o número. Texto novo: "−24 erra a regra de sinais no último passo: faz 12 − (−12) como −12 − 12 = −24."
+- MT2 | questão 2, alternativa "65" | AJUSTE | Distrator sem origem. Trocar por "24", com a explicação: "24 divide 120 por 5 e esquece de somar as partes (3 + 5 = 8)." (traps: formula)
+- MT2 | questão 5, alternativa "150" | AJUSTE | Trocar por "65", com a explicação: "65 é 10% de 650, a metade do percentual pedido." (traps: formula)
+- MT2 | questão 8 | ERRO | "Em quantos dias a coleta… estará concluída?" pode ser lido como "daqui a quantos dias". Nessa leitura, 12 (= 20 − 8) também está certa. Novo enunciado: "Em um setor, 40% da coleta foi concluída em 8 dias. Mantido o mesmo ritmo, quantos dias, no total, contados desde o início, leva a coleta do setor inteiro?" Explicação do 12: "12 são os dias que ainda faltam (20 − 8), e não o prazo total pedido." (traps: detalhe)
+- MT2 | questão 10, alternativas 260/210/320 | AJUSTE | As explicações não apontam um erro real. Trocar 260 por "R$ 840,00": "multiplica 120 por 7 sem achar o preço de um saco". Explicação do 210: "7 × 30: divide 120 por 4 em vez de 3." Explicação do 320: "8 × 40: conta um saco a mais."
+- MT2 | questão 13, alternativa "15" | AJUSTE | Trocar por "54": "54 usa proporção inversa (90 × 3 ÷ 5), como se mais recenseadores fizessem menos entrevistas." (traps: oposto). Explicação do 135: "135 é 90 × 3 ÷ 2: usa a diferença de 2 recenseadores no lugar de 3."
+- MT2 | questão 1, alternativa "2/3" | AJUSTE | Distrator sem origem. Trocar por "6/246": "soma recenseadores e domicílios no denominador."
+- MT2 | cartão 10 | AJUSTE | Pergunta truncada. Texto novo: "Se 40% da coleta levou 8 dias, quantos dias leva a coleta inteira no mesmo ritmo?"
+- MT3 | questão 1, explicação do 12 | ERRO | Diz "12 é o valor de 4x", mas 4x = 24. Texto novo: "12 faz 18 − 6 (passa o −6 sem trocar o sinal) e ainda esquece de dividir por 4."
+- MT3 | questão 4, explicação do 450 m | ERRO | 4,5 ÷ 10 = 0,45, e não 450. Texto novo: "450 m multiplica 4,5 por 100 em vez de por 1.000." Explicação do 5.400 m: "troca a ordem dos algarismos 4 e 5."
+- MT3 | questão 9, alternativa "130" | ERRO | A explicação diz "trata a hora como 100 minutos", mas isso dá 230, que já é outra alternativa. Trocar por "90": "faz 60 + 30, contando só 1 hora." (traps: formula)
+- MT3 | questão 10 | ERRO | A alternativa dada como correta, "Os múltiplos e submúltiplos de uma unidade variam de 10 em 10 vezes", é falsa para superfície (×100, por exemplo de km² para hm²) e para volume (×1.000). Texto novo: "Nas unidades de comprimento, cada unidade vale 10 vezes a unidade imediatamente menor." Explicação: "Correto: km, hm, dam, m, dm, cm, mm variam de 10 em 10."
+- MT3 | resumo "Sistema métrico" | ERRO | Mesmo problema da questão 10. Texto novo: "Comprimento e massa: 10 em 10; superfície: 100 em 100; volume: 1.000 em 1.000. Converta antes de comparar."
+- MT3 | questão 5, explicações do 1.000 m² e do 100.000 m² | AJUSTE | Não dizem qual é o erro. Texto novo: "1.000 m² é só 1/10 de hectare: usa 1.000 no lugar de 10.000." e "100.000 m² são 10 ha: um zero a mais."
+- MT3 | questão 8, explicação do 2 | AJUSTE | "exige dividir pelas sacas" está invertido. Texto novo: "2 é a área; a produção por hectare é sacas ÷ área."
+- MT3 | todas as 14 questões | AJUSTE | O campo `src` está vazio. Preencher com "Anexo III do edital, Matemática IV (equações do 1º grau)" ou "Matemática V (sistema métrico, medidas de tempo)", conforme a questão.
+- MT3 | html, vf 2 e resumo | AJUSTE | "divide-se os dois lados" → "dividem-se os dois lados". A separação de milhar usa ponto ("1.000"), e MT1/MT2 usam espaço ("1 200"): padronizar.
+- MT1, MT2, MT3 | estrutura | AJUSTE | O AGENTS.md pede que toda conta de exemplo resolvido entre em `contas` e seja recalculada por teste. Nenhuma das três estações tem esse campo, e `tools/build-conteudo.mjs:82` grava `contas: []` sempre. Hoje nenhum exemplo resolvido é testado.
+
+**(b)**
+
+ESTAÇÕES COM ERRO: MT2 (questão 8), MT3 (questões 1, 4, 9 e 10; resumo "Sistema métrico").
+
+NÃO CONFERI: a numeração dos itens do Anexo III citada em `src` (Matemática I, II, III, VII), porque o edital não está em `fontes/`; a ordem em que o construtor coloca as alternativas; `npm test`. Não editei nenhum arquivo.

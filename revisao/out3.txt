@@ -1,0 +1,38 @@
+**(a) Problemas encontrados**
+
+**PT1**
+- PT1 | questão 11 (homófonos) | AJUSTE | No português do Brasil, "mas" é muito pronunciado como "mais", e há gramáticas que tratam o par como homófono na fala. Com isso, o distrator fica discutível. Trocar a alternativa por "comprido (longo) e cumprido (realizado)" e a explicação por: "Comprido e cumprido são parônimos: som e grafia parecidos, mas não iguais. Não são homófonos."
+
+**PT2**
+- PT2 | html (Acentuação, oxítonas) | ERRO | "Brasil" está na lista de oxítonas acentuadas, mas não tem acento. Trocar por "parabéns": "…em em, ens: “café”, “você”, “avô”, “parabéns”."
+- PT2 | questão 9 (proparoxítonas), explicação de "país, dói, Brasil" | ERRO | "Dói" é monossílabo tônico, não oxítona. Texto novo: "Está errada: país e Brasil são oxítonas e dói é monossílabo tônico; nenhuma é proparoxítona."
+- PT2 | html (paroxítonas) | AJUSTE | A lista de terminações deixa de fora o caso mais cobrado. Acrescentar: "…i, is, us, um, uns, ã, ãs, ão, ãos, ps, e ditongo oral seguido ou não de s (história, jóquei)."
+- PT2 | html ("por quê") + vf 10 + questão 5 (explicação de "por quê") | AJUSTE | "Por quê" não serve só para pergunta. Ele aparece em fim de frase afirmativa ("Não sei por quê.") e antes de pausa forte. Texto novo do html: "por quê: em fim de frase ou antes de pausa forte, inclusive em afirmação: “Saiu e não disse por quê.”". Novo why do vf 10: "Por quê só aparece em fim de frase ou antes de pausa; no meio da frase, sem pausa, usa-se por que." Nova explicação na questão 5: "Está errada: por quê só se usa em fim de frase ou antes de pausa; aqui a oração continua depois dele."
+- PT2 | questão 7 (exceção), explicação da correta | AJUSTE | A frase atual não faz sentido. Texto novo: "Está correta: exceção se escreve com xc e ç (vem de excetuar); quem tem ss é excesso."
+- PT2 | questão 11 (conectivos), explicação de "porque" | AJUSTE | Texto novo: "Está errada: porque introduz causa, mas a chuva já é a causa; a segunda oração é a consequência, e isso pede conclusão."
+- PT2 | questão 12, explicação de "assemblea" | AJUSTE | Texto novo: "Está errada: assemblea perde o i do ditongo ei; a grafia é assembleia."
+
+**PT3**
+- PT3 | html (Adjetivo) | ERRO | "Dois", em "dois mapas", é numeral, não adjetivo. Isso contradiz a própria estação (questão 8 e a lista de classes). Trocar o exemplo por "(rua estreita, mapa antigo)".
+- PT3 | vf 8 + cartão 4 + resumo "Gêneros misturados" | AJUSTE | A regra está absoluta demais. Adjetivo anteposto concorda com o substantivo mais próximo ("bela casa e terreno"), e o posposto também pode concordar com o mais próximo. Texto novo do vf: "Adjetivo predicativo que se refere a dois substantivos de gêneros diferentes vai ao masculino plural." Novo why: "Como predicativo, prevalece o masculino plural: a casa e o terreno estavam anotados." Fazer a mesma restrição ("como predicativo") no cartão e no resumo.
+- PT3 | questão 13, explicação de "Estava necessário muitas explicações" | AJUSTE | A explicação esquece o verbo. Texto novo: "O sujeito muitas explicações é plural e determinado: verbo e adjetivo vão ao plural, eram necessárias muitas explicações."
+- PT3 | questão 6, explicação de "chegou" | AJUSTE | Do jeito que está, parece enunciar a regra ao contrário. Texto novo: "O verbo está no singular, mas o sujeito tem dois núcleos ligados por “e”; o certo é chegaram."
+- PT3 | questão 6, explicação de "Vários moradores…respondeu" | AJUSTE | Texto novo: "Vários moradores é sujeito plural; o certo é responderam (às perguntas)."
+
+**PT4**
+- PT4 | questão 11 (pronomes oblíquos) | ERRO | Há duas respostas corretas. O enunciado não diz quem recebeu a explicação, então "lhes" é tão correto quanto "lhe". As explicações citam "o morador", que não aparece na frase. Além disso, o pronome em ênclise exige hífen. Novo enunciado: "Sobre o morador da casa 12, o recenseador escreveu no relatório: “Expliquei-___ a importância da pesquisa.” Qual pronome completa corretamente a frase?" Nova explicação de "lhes": "Lhes é plural; a frase se refere a um só morador."
+- PT4 | questão 3 (voz passiva), explicação de "se apresentaram" | AJUSTE | A explicação contradiz o html, que diz que na reflexiva o sujeito pratica e recebe a ação. Texto novo: "Voz reflexiva: o sujeito pratica e recebe a ação ao mesmo tempo; não há ser + particípio nem se apassivador."
+- PT4 | questão 5 (cujo), explicação de "que casa" | AJUSTE | A explicação atual está truncada. Texto novo: "“Que casa” não expressa posse; a relação de posse entre morador e casa exige o relativo cujo (cuja casa)."
+- PT4 | questão 6 (crase), explicação de "à ela" | AJUSTE | Texto novo: "Diante de pronome pessoal como ela, não há crase: pediu a ela (ou pediu-lhe)."
+- PT4 | html (Crase) | AJUSTE | "Pediu-lhe" não é um exemplo de "diante de pronome pessoal". Trocar por "(“pediu a ela”)". Acrescentar também: "também há crase com aquele, aquela, aquilo (àquele)".
+- PT4 | html (Regência nominal) | AJUSTE | "Cada termo tem a sua preposição" está absoluto demais: "útil a/para" e "atenção a/com/para" admitem mais de uma. Texto novo: "Cada termo admite uma ou poucas preposições; use uma delas, e não outra que apenas pareça combinar."
+
+**(b)**
+**ESTAÇÕES COM ERRO:** PT2 (html "Brasil"; questão 9, "dói"), PT3 (html "dois mapas"), PT4 (questão 11, duas corretas).
+PT1: só um AJUSTE; não encontrei ERRO.
+
+**NÃO CONFERI:**
+- Não consultei dicionário externo. O sentido regional de "manga" como curral/pastagem (PT1, questão 12) não está confirmado; se houver dúvida, marque com `confira` ou troque a frase.
+- Não verifiquei o campo `traps` (rótulos internos) nem se o construtor, depois de reordenar as alternativas, mantém o vínculo entre `ans` e `ex`.
+
+Não editei nenhum arquivo.

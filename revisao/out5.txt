@@ -1,0 +1,47 @@
+**(a) Problemas encontrados**
+
+MT4 | questão 3, alt. B | ERRO | A explicação está errada: usar metade da base dá (10÷2)×8 = 40, que é o gabarito, e não 20. Texto novo: "20 divide base e altura pela metade, (10÷2) × (8÷2) = 20, ou seja, divide o produto por 4 em vez de 2."
+
+MT4 | questão 3 (também questões 1 e 4) | AJUSTE | As alternativas não trazem unidade. Texto novo: Q3 "18 m², 20 m², 40 m², 80 m², 160 m²"; Q1 "65 m, 1.000 m², 130 m, 260 m, 105 m"; Q4 sem mudança (o enunciado já pede m²).
+
+MT4 | questão 8, alt. D | ERRO | A conta da explicação está errada: as 12 arestas somam 12 × 2 = 24 cm, e não 12. Duas saídas:
+- trocar a alternativa por "24 cm³", com a explicação "24 é a soma das 12 arestas, 12 × 2 = 24 cm; é comprimento, e não volume";
+- ou manter 12 cm³ com a explicação "12 cm³ é 6 × 2, número de faces vezes a aresta; não é volume".
+
+MT4 | questão 9, alt. E | ERRO | A explicação é falsa: os lados somam 20 + 30 + 10 = 60, e não 1.000. Texto novo: "1.000 m² usa o quadrado com 20 m de lado (600 + 20 × 20 = 1.000), mas o lado dele é 10 m."
+
+MT4 | questão 9, alt. D | AJUSTE | A explicação não diz qual erro leva a 800. Texto novo: "800 m² conta o quadrado duas vezes: 600 + 100 + 100."
+
+MT4 | questão 11, alt. A | ERRO | 1,2 ÷ 100 = 0,012, e não 120. Texto novo: "120 m² multiplica por 100 em vez de 10.000. Erro de fator."
+
+MT4 | questão 11, alt. B | AJUSTE | Dizer "sem converter" contradiz a conta 1,2 × 1.000. Texto novo: "1.200 m² multiplica por 1.000; o fator do hectare é 10.000."
+
+MT4 | questão 5, alt. B | AJUSTE | Texto novo: "300 litros usa 1 m³ = 100 L (3 × 100). O correto é 1.000 L."
+
+MT5 | questão 3, alt. E | AJUSTE | A explicação está invertida e confusa. Texto novo: "2,5% desloca a vírgula: 0,25 corresponde a 25%; 2,5% seria 0,025, dez vezes menor."
+
+MT5 | questão 5, alt. E | ERRO | A explicação é falsa: dividir 2,5 por 10.000 dá 0,00025, e não 12.500. Texto novo: "12.500 m² é a metade do valor correto, como se 1 ha tivesse 5.000 m²."
+
+MT5 | questão 1, alt. D | AJUSTE | Não há vírgula a deslocar em 170. Texto novo: "1.700 acrescenta um zero ao resultado correto, 170 × 10."
+
+MT5 | questão 7, alt. D | AJUSTE | "Erro de conta" não diz qual erro. Texto novo: "300 m² esquece um zero: calcula 4 × 75 em vez de 40 × 75." No campo traps, trocar "unidade" por "formula".
+
+MT5 | questão 8, alt. D | AJUSTE | Texto novo: "2% trata 0,2 como se fosse 0,02. 0,2 corresponde a 20%."
+
+MT5 | questão 10, alt. A | AJUSTE | Texto novo: "60 m usa 1 cm = 10 m (6 × 10). Pela escala, 1 cm = 1 km."
+
+MT5 | html, seção "Mapas, croquis e escalas" | AJUSTE | Há três problemas:
+- A frase "Para medir um terreno com área, a conversão é feita com a relação do hectare: 1 hectare equivale a 10.000 m²." está fora de lugar e não tem relação com escala. Retirar (o hectare já aparece em "Conversão de unidades").
+- "Em um croqui, as distâncias entre pontos vêm escritas…" generaliza demais. Texto novo: "Nas questões, o croqui pode vir descrito em texto, com a distância e a direção de cada trecho."
+- Falta a escala numérica, que o vf 9 cobra ("denominador da escala") sem que o html a explique. Acrescentar: "A escala também pode vir como 1:100.000: 1 cm no mapa equivale a 100.000 cm = 1 km no terreno. A distância real é a medida no mapa × o denominador."
+
+MT5 | html, seção "Como ler um gráfico" | AJUSTE | "a variação é a comparação entre dois anos consecutivos" está errado: a comparação pode ser entre quaisquer dois anos. Texto novo: "a variação é a comparação entre os dois anos que a pergunta indicar."
+
+MT5 | vf 9 | AJUSTE | A afirmação depende da escala numérica, que o html não ensina (ver a linha anterior). Resolve com o acréscimo no html; a afirmação em si está certa (é falsa, como marcado).
+
+**Conferido sem erro:** os gabaritos de todas as 27 questões (MT4: 13; MT5: 14). Recalculei cada conta: 130 m; 3 ha; 40 m²; 300 m²; 3.000 L; 10 m²; a alternativa D (cubo) como a única incorreta na questão 7; 8 cm³; 700 m²; 200 m; 12.000 m²; Lote 2 com 625 m²; 27.000 L; 170; 150; 25%; 180 sacas; 25.000 m²; 3 m³; 3.000 m²; 20%; 7 km (e 5 km em linha reta, por ser um triângulo 3-4-5); 6 km; Z com 60 sacas/ha; 120; 20%; 60%. Em nenhuma questão há uma segunda alternativa defensável. Os resumos, cartões e vf de MT4 e os resumos e cartões de MT5 conferem com a norma métrica.
+
+**(b)**
+ESTAÇÕES COM ERRO: MT4 (explicações das questões 3B, 8D, 9E e 11A com conta falsa), MT5 (explicação da questão 5E). Nenhum gabarito está errado; os erros estão nas explicações.
+
+NÃO CONFERI: a fonte "src" (vazia em todas as questões, o que é esperado em Matemática; não há apostila para confrontar), como o conteúdo aparece no app depois que o construtor reordena as alternativas, e o `npm test`.

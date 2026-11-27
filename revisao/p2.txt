@@ -1,0 +1,1 @@
+ESTAÇÕES A REVISAR: CT5, CT6, CT7 (fontes: fontes/ct5.txt a ct7.txt).
