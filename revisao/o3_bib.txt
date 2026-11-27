@@ -1,0 +1,45 @@
+Revisei `data/biblioteca.js` inteiro e conferi o glossário de CT contra `fontes/apostila-12-censo-completa.txt`. Há 2 problemas de gravidade ERRO e 22 de AJUSTE.
+
+**Fórmulas**
+- mt3-vel, erro 1 | AJUSTE | trocar "Multiplicar dá distância, e não velocidade." por "Multiplicar dá km·h, que não é velocidade; distância é v·t."
+- mt3-tempo, erro 1 | ERRO | "multiplicar dá distância" está errado (d·v dá km²/h). Trocar por "120 km a 60 km/h não levam 7.200 horas; d·v dá km²/h, que não é tempo."
+- mt4-circ-a, erro 3 | AJUSTE | trocar o motivo por "Elevou o raio ao cubo: o resultado sai em m³, unidade de volume, e não de área."
+- mt2-razao, sim | AJUSTE | a unidade "adimensional" só vale com a mesma unidade. Trocar a unidade de `a : b` por "adimensional se a e b têm a mesma unidade; senão, unidade de a por unidade de b (ex.: km/h)".
+
+**Unidades**
+- "razão entre duas medidas" | ERRO | contradiz a própria nota (razão de unidades diferentes tem unidade, ex.: km/h). Trocar a grandeza por "razão entre duas medidas na mesma unidade" e a nota por "Com a mesma unidade, as unidades se cancelam."
+
+**Glossário CT**
+- Estrutura temporária | AJUSTE | CNQ e CEQ são centros, e não funções. Trocar por "Departamentos e funções adicionais de caráter temporário, criados para a operação censitária, como o CNQ, os CEQ e os postos censitários (apostila p. 11 a 14)."
+- ACR | AJUSTE | a definição está na p. 15. Trocar "(apostila p. 16)" por "(apostila p. 15 e 16)".
+- Escala gráfica | AJUSTE | o trecho dos dedos está na p. 25. Trocar "(apostila p. 26)" por "(apostila p. 25)".
+- Agrovila | AJUSTE | "forte" não está na fonte. Escrever "com concentração de estabelecimentos agropecuários".
+- Pertencimento étnico | AJUSTE | está só na p. 40. Trocar "(apostila p. 40 e 41)" por "(apostila p. 40)".
+- Logradouro | AJUSTE | a definição está na p. 43 e os exemplos na p. 44. Trocar por "(apostila p. 43 e 44)".
+- Captura de coordenadas em área rural | AJUSTE | faltou a ressalva da fonte. Escrever "na entrada da edificação que representa a sede do estabelecimento, caso haja".
+- Aquicultura | AJUSTE | a p. 56 só lista as espécies; o ciclo de vida vem de "Aquícola" (p. 7). Escrever "Criação de peixes, camarões, moluscos, jacarés e rãs (apostila p. 56)."
+- Período de referência e âncora "2027" | AJUSTE | a própria apostila se contradiz: a p. 9 diz "referência os dados do ano 2026" e a p. 51 diz "31/12/2025" e "01/01/2025 a 31/12/2025". Envolver "de 2026" e "ano de 2025" em `<span class="confira">…</span>` e citar as duas páginas.
+
+**Âncoras**
+- "quatro condições" | AJUSTE | o texto lista três. Escrever "mesmo município, mesmos recursos técnicos, mesmos recursos humanos e uma única administração".
+- "60 questões" | AJUSTE | a fonte citada é o doc interno. Trocar "(docs/FORMATO-CONTEUDO.md)" pelo item do edital.
+
+**Glossário PT**
+- Oxítona | AJUSTE | faltam os plurais. Escrever "termina em a(s), e(s), o(s), em ou ens".
+- Paroxítona | AJUSTE | falta uma terminação cobrada. Acrescentar "ei(s), on(s) e ditongo oral (história)".
+- Homônimo | AJUSTE | Escrever "Palavra igual a outra na pronúncia e/ou na escrita, mas de sentido diferente (homógrafas, homófonas ou perfeitas), como manga (fruta) e manga (de camisa)."
+- Trema | AJUSTE | Escrever "desde o Acordo Ortográfico (de 1990, em vigor no Brasil desde 2009); continua em nomes estrangeiros e derivados, como Müller e mülleriano".
+- Hífen | AJUSTE | "pré" tem hífen sempre, então não serve de exemplo da regra do h. Usar "anti-higiênico, super-homem" e acrescentar "exceto co- e re-: coerdeiro, reeleição".
+
+**Glossário MT**
+- Sistema métrico decimal | AJUSTE | a regra de 10 vale só para comprimento. Escrever "Nas medidas de comprimento, cada unidade vale 10 vezes a menor seguinte".
+- Paralelepípedo | AJUSTE | faces retangulares só no reto. Trocar o termo por "Paralelepípedo retângulo (bloco retangular)".
+- Número inteiro | AJUSTE | trocar "2, ...." por "2, ...".
+
+Todas as demais contas de exemplo das fórmulas e das explicações erradas foram recalculadas e batem. As outras definições de CT e as âncoras da apostila (valor e página) conferem com a fonte.
+
+**NÃO CONFERI:**
+- As âncoras do edital (27.279 vagas, item 1.1, item 3.2, 40 h e item 3.3, 18 anos e item 3.8 e, 4 horas, desempate): não há texto do edital na pasta.
+- Os arquivos `fontes/ct1.txt` a `ct7.txt` (usei só a apostila completa).
+- O bloco `edital` (Anexo III).
+- Se `tests/biblioteca.test.mjs` passa.

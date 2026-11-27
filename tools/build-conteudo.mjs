@@ -93,6 +93,8 @@ for (const f of alvo) {
   const id = f.replace('.json', '');
   let c;
   try { c = JSON.parse(fs.readFileSync(path.join(DIR, f), 'utf8')); } catch (e) { err(id, 'JSON inválido: ' + e.message); continue; }
+  const xf = path.join(DIR, 'extra', id + '.extra.json');
+  if (fs.existsSync(xf)) { try { const x = JSON.parse(fs.readFileSync(xf, 'utf8')); c.qs = (c.qs || []).concat(x.qs || []); c.cartoes = (c.cartoes || []).concat(x.cartoes || []); c.vf = (c.vf || []).concat(x.vf || []); } catch (e) { err(id, 'extra inválido: ' + e.message); continue; } }
   if (c.id !== id) err(id, `o campo id (${c.id}) difere do nome do arquivo`);
   const antes = erros.length;
   valida(c, id);

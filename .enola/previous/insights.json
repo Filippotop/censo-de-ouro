@@ -1,0 +1,405 @@
+[
+  {
+    "title": "High cyclomatic complexity: ..mergeS (98)",
+    "source": "complexity-outliers",
+    "description": "\"..mergeS\" has a cyclomatic complexity of 98 — well above the repo average. Highly branched functions are hard to test fully and are frequent defect sites.",
+    "confidence": 0.7,
+    "evidence": [
+      {
+        "file": "merge.js",
+        "symbol": "..mergeS",
+        "detail": "cyclomatic complexity 98 at line 12",
+        "line": 12,
+        "fact_id": "57eedbd399fda4425e4c6fac55405782"
+      }
+    ],
+    "suggested_actions": [
+      "Extract guard clauses and nested branches into helper functions",
+      "Replace deep conditionals with table/strategy dispatch where possible",
+      "Add tests covering the distinct branches before refactoring"
+    ]
+  },
+  {
+    "title": "High cyclomatic complexity: tools.valida (63)",
+    "source": "complexity-outliers",
+    "description": "\"tools.valida\" has a cyclomatic complexity of 63 — well above the repo average. Highly branched functions are hard to test fully and are frequent defect sites.",
+    "confidence": 0.7,
+    "evidence": [
+      {
+        "file": "tools/build-conteudo.mjs",
+        "symbol": "tools.valida",
+        "detail": "cyclomatic complexity 63 at line 39",
+        "line": 39,
+        "fact_id": "0161c7649a63f82ea1a8176014c98b01"
+      }
+    ],
+    "suggested_actions": [
+      "Extract guard clauses and nested branches into helper functions",
+      "Replace deep conditionals with table/strategy dispatch where possible",
+      "Add tests covering the distinct branches before refactoring"
+    ]
+  },
+  {
+    "title": "Dead code candidate: function revisao/ed.save",
+    "source": "dead-code",
+    "description": "function \"revisao/ed.save\" is isolated — nothing in the snapshot graph references it (high confidence). References are matched by short name and biased conservative, so verify against dynamic/reflective dispatch and consumers outside the snapshot before removing.",
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "file": "revisao/ed.py",
+        "symbol": "revisao/ed.save",
+        "detail": "function · isolated · revisao/ed.py:43",
+        "line": 43,
+        "fact_id": "bdb9fb28ade6df06dccb629c256b3f62"
+      },
+      {
+        "symbol": "revisao/ed.save",
+        "detail": "exported — may be used outside this snapshot; verify before removal",
+        "fact_id": "bdb9fb28ade6df06dccb629c256b3f62"
+      }
+    ],
+    "suggested_actions": [
+      "Confirm no dynamic/reflective or out-of-snapshot callers, then remove the symbol"
+    ]
+  },
+  {
+    "title": "Dead code candidate: function revisao/ed.alt",
+    "source": "dead-code",
+    "description": "function \"revisao/ed.alt\" is unreferenced — nothing in the snapshot graph references it (high confidence). References are matched by short name and biased conservative, so verify against dynamic/reflective dispatch and consumers outside the snapshot before removing.",
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "file": "revisao/ed.py",
+        "symbol": "revisao/ed.alt",
+        "detail": "function · unreferenced · revisao/ed.py:10",
+        "line": 10,
+        "fact_id": "ea91227df4d5553311e7794d05862830"
+      },
+      {
+        "symbol": "revisao/ed.alt",
+        "detail": "exported — may be used outside this snapshot; verify before removal",
+        "fact_id": "ea91227df4d5553311e7794d05862830"
+      }
+    ],
+    "suggested_actions": [
+      "Confirm no dynamic/reflective or out-of-snapshot callers, then remove the symbol"
+    ]
+  },
+  {
+    "title": "Dead code candidate: function revisao/ed.ans",
+    "source": "dead-code",
+    "description": "function \"revisao/ed.ans\" is unreferenced — nothing in the snapshot graph references it (high confidence). References are matched by short name and biased conservative, so verify against dynamic/reflective dispatch and consumers outside the snapshot before removing.",
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "file": "revisao/ed.py",
+        "symbol": "revisao/ed.ans",
+        "detail": "function · unreferenced · revisao/ed.py:12",
+        "line": 12,
+        "fact_id": "bcc4c0e267d81331b19fe0c41b6fed76"
+      },
+      {
+        "symbol": "revisao/ed.ans",
+        "detail": "exported — may be used outside this snapshot; verify before removal",
+        "fact_id": "bcc4c0e267d81331b19fe0c41b6fed76"
+      }
+    ],
+    "suggested_actions": [
+      "Confirm no dynamic/reflective or out-of-snapshot callers, then remove the symbol"
+    ]
+  },
+  {
+    "title": "Dead code candidate: function revisao/ed.card",
+    "source": "dead-code",
+    "description": "function \"revisao/ed.card\" is unreferenced — nothing in the snapshot graph references it (high confidence). References are matched by short name and biased conservative, so verify against dynamic/reflective dispatch and consumers outside the snapshot before removing.",
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "file": "revisao/ed.py",
+        "symbol": "revisao/ed.card",
+        "detail": "function · unreferenced · revisao/ed.py:17",
+        "line": 17,
+        "fact_id": "b87476fe47bb5ca941f62160e5ade3ec"
+      },
+      {
+        "symbol": "revisao/ed.card",
+        "detail": "exported — may be used outside this snapshot; verify before removal",
+        "fact_id": "b87476fe47bb5ca941f62160e5ade3ec"
+      }
+    ],
+    "suggested_actions": [
+      "Confirm no dynamic/reflective or out-of-snapshot callers, then remove the symbol"
+    ]
+  },
+  {
+    "title": "Dead code candidate: function revisao/ed.cmd",
+    "source": "dead-code",
+    "description": "function \"revisao/ed.cmd\" is unreferenced — nothing in the snapshot graph references it (high confidence). References are matched by short name and biased conservative, so verify against dynamic/reflective dispatch and consumers outside the snapshot before removing.",
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "file": "revisao/ed.py",
+        "symbol": "revisao/ed.cmd",
+        "detail": "function · unreferenced · revisao/ed.py:11",
+        "line": 11,
+        "fact_id": "86aa0467ef60c9422b01a94a41ae5f3c"
+      },
+      {
+        "symbol": "revisao/ed.cmd",
+        "detail": "exported — may be used outside this snapshot; verify before removal",
+        "fact_id": "86aa0467ef60c9422b01a94a41ae5f3c"
+      }
+    ],
+    "suggested_actions": [
+      "Confirm no dynamic/reflective or out-of-snapshot callers, then remove the symbol"
+    ]
+  },
+  {
+    "title": "Dead code candidate: function revisao/ed.ex",
+    "source": "dead-code",
+    "description": "function \"revisao/ed.ex\" is unreferenced — nothing in the snapshot graph references it (high confidence). References are matched by short name and biased conservative, so verify against dynamic/reflective dispatch and consumers outside the snapshot before removing.",
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "file": "revisao/ed.py",
+        "symbol": "revisao/ed.ex",
+        "detail": "function · unreferenced · revisao/ed.py:9",
+        "line": 9,
+        "fact_id": "7e24c85461bf5f17b9203bfd45af743e"
+      },
+      {
+        "symbol": "revisao/ed.ex",
+        "detail": "exported — may be used outside this snapshot; verify before removal",
+        "fact_id": "7e24c85461bf5f17b9203bfd45af743e"
+      }
+    ],
+    "suggested_actions": [
+      "Confirm no dynamic/reflective or out-of-snapshot callers, then remove the symbol"
+    ]
+  },
+  {
+    "title": "Dead code candidate: function revisao/ed.trap",
+    "source": "dead-code",
+    "description": "function \"revisao/ed.trap\" is unreferenced — nothing in the snapshot graph references it (high confidence). References are matched by short name and biased conservative, so verify against dynamic/reflective dispatch and consumers outside the snapshot before removing.",
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "file": "revisao/ed.py",
+        "symbol": "revisao/ed.trap",
+        "detail": "function · unreferenced · revisao/ed.py:13",
+        "line": 13,
+        "fact_id": "e1c28e25fef4153017cae41b0a4929a5"
+      },
+      {
+        "symbol": "revisao/ed.trap",
+        "detail": "exported — may be used outside this snapshot; verify before removal",
+        "fact_id": "e1c28e25fef4153017cae41b0a4929a5"
+      }
+    ],
+    "suggested_actions": [
+      "Confirm no dynamic/reflective or out-of-snapshot callers, then remove the symbol"
+    ]
+  },
+  {
+    "title": "Additional dead-code candidates: 105 more (see find_orphans)",
+    "source": "dead-code",
+    "description": "0 further high/medium-confidence orphan(s) were omitted from individual insights and 105 low-confidence orphan(s) (methods/types/consts/vars — usage not edge-tracked) were not surfaced individually. Use the find_orphans tool (output_mode=full) for the complete list.",
+    "confidence": 0.4,
+    "evidence": null,
+    "suggested_actions": [
+      "Run find_orphans with confidence=high and visibility=unexported for the safest cleanup set"
+    ]
+  },
+  {
+    "title": "Performance risk (call-in-loop, O(n²)): ..warm",
+    "source": "performance",
+    "description": "Calls ..fetch inside a loop — a likely N+1 / per-iteration I/O pattern; batch or hoist out of the loop. Big-O is a deterministic estimate of structural worst case from parser facts, not a proof — treat as a lead to verify.",
+    "confidence": 0.9,
+    "evidence": [
+      {
+        "file": "sw.js",
+        "symbol": "..warm",
+        "detail": "Calls ..fetch inside a loop — a likely N+1 / per-iteration I/O pattern; batch or hoist out of the loop.",
+        "line": 57,
+        "fact_id": "4e32f21bcbb869e041984a36dd4be0de"
+      },
+      {
+        "symbol": "..warm",
+        "detail": "call_in_loop=..fetch",
+        "fact_id": "4e32f21bcbb869e041984a36dd4be0de"
+      }
+    ],
+    "suggested_actions": [
+      "Confirm the hot path with a profiler or benchmark before optimizing",
+      "Batch or hoist per-iteration I/O out of loops; add memoization or an iterative rewrite for recursion"
+    ]
+  },
+  {
+    "title": "Performance risk (compounded, O(n³)): tools.converte",
+    "source": "performance",
+    "description": "Loops here call other looping functions; worst-case nesting compounds across the call graph to about O(n³). Big-O is a deterministic estimate of structural worst case from parser facts, not a proof — treat as a lead to verify.",
+    "confidence": 0.55,
+    "evidence": [
+      {
+        "file": "tools/estacao.mjs",
+        "symbol": "tools.converte",
+        "detail": "Loops here call other looping functions; worst-case nesting compounds across the call graph to about O(n³).",
+        "line": 80,
+        "fact_id": "a2be9855252542154277c5148c9dd03f"
+      },
+      {
+        "symbol": "tools.converte",
+        "detail": "tools.balanced (loop_depth=1)",
+        "fact_id": "a2be9855252542154277c5148c9dd03f"
+      }
+    ],
+    "suggested_actions": [
+      "Confirm the hot path with a profiler or benchmark before optimizing",
+      "Batch or hoist per-iteration I/O out of loops; add memoization or an iterative rewrite for recursion"
+    ]
+  },
+  {
+    "title": "Performance risk (nested-loop, O(n²)): ..mergeS",
+    "source": "performance",
+    "description": "Loops nest 2 deep, so the body runs about O(n²) in the loop bounds. Big-O is a deterministic estimate of structural worst case from parser facts, not a proof — treat as a lead to verify.",
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "file": "merge.js",
+        "symbol": "..mergeS",
+        "detail": "Loops nest 2 deep, so the body runs about O(n²) in the loop bounds.",
+        "line": 12,
+        "fact_id": "57eedbd399fda4425e4c6fac55405782"
+      },
+      {
+        "symbol": "..mergeS",
+        "detail": "loop_depth=2, loop_count=8, cyclomatic=98",
+        "fact_id": "57eedbd399fda4425e4c6fac55405782"
+      }
+    ],
+    "suggested_actions": [
+      "Confirm the hot path with a profiler or benchmark before optimizing",
+      "Batch or hoist per-iteration I/O out of loops; add memoization or an iterative rewrite for recursion"
+    ]
+  },
+  {
+    "title": "Performance risk (nested-loop, O(n²)): ..warm",
+    "source": "performance",
+    "description": "Loops nest 2 deep, so the body runs about O(n²) in the loop bounds. Big-O is a deterministic estimate of structural worst case from parser facts, not a proof — treat as a lead to verify.",
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "file": "sw.js",
+        "symbol": "..warm",
+        "detail": "Loops nest 2 deep, so the body runs about O(n²) in the loop bounds.",
+        "line": 57,
+        "fact_id": "4e32f21bcbb869e041984a36dd4be0de"
+      },
+      {
+        "symbol": "..warm",
+        "detail": "loop_depth=2, loop_count=5, cyclomatic=9",
+        "fact_id": "4e32f21bcbb869e041984a36dd4be0de"
+      }
+    ],
+    "suggested_actions": [
+      "Confirm the hot path with a profiler or benchmark before optimizing",
+      "Batch or hoist per-iteration I/O out of loops; add memoization or an iterative rewrite for recursion"
+    ]
+  },
+  {
+    "title": "Performance risk (nested-loop, O(n²)): tools.converte",
+    "source": "performance",
+    "description": "Loops nest 2 deep, so the body runs about O(n²) in the loop bounds. Big-O is a deterministic estimate of structural worst case from parser facts, not a proof — treat as a lead to verify.",
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "file": "tools/estacao.mjs",
+        "symbol": "tools.converte",
+        "detail": "Loops nest 2 deep, so the body runs about O(n²) in the loop bounds.",
+        "line": 80,
+        "fact_id": "a2be9855252542154277c5148c9dd03f"
+      },
+      {
+        "symbol": "tools.converte",
+        "detail": "loop_depth=2, loop_count=6, cyclomatic=14",
+        "fact_id": "a2be9855252542154277c5148c9dd03f"
+      }
+    ],
+    "suggested_actions": [
+      "Confirm the hot path with a profiler or benchmark before optimizing",
+      "Batch or hoist per-iteration I/O out of loops; add memoization or an iterative rewrite for recursion"
+    ]
+  },
+  {
+    "title": "Performance risk (nested-loop, O(n²)): tools.exercicios",
+    "source": "performance",
+    "description": "Loops nest 2 deep, so the body runs about O(n²) in the loop bounds. Big-O is a deterministic estimate of structural worst case from parser facts, not a proof — treat as a lead to verify.",
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "file": "tools/estacao.mjs",
+        "symbol": "tools.exercicios",
+        "detail": "Loops nest 2 deep, so the body runs about O(n²) in the loop bounds.",
+        "line": 69,
+        "fact_id": "c089c4d18d7311ffd4a17bbe2aaae51d"
+      },
+      {
+        "symbol": "tools.exercicios",
+        "detail": "loop_depth=2, loop_count=2, cyclomatic=7",
+        "fact_id": "c089c4d18d7311ffd4a17bbe2aaae51d"
+      }
+    ],
+    "suggested_actions": [
+      "Confirm the hot path with a profiler or benchmark before optimizing",
+      "Batch or hoist per-iteration I/O out of loops; add memoization or an iterative rewrite for recursion"
+    ]
+  },
+  {
+    "title": "Performance risk (nested-loop, O(n²)): tools.valida",
+    "source": "performance",
+    "description": "Loops nest 2 deep, so the body runs about O(n²) in the loop bounds. Big-O is a deterministic estimate of structural worst case from parser facts, not a proof — treat as a lead to verify.",
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "file": "tools/build-conteudo.mjs",
+        "symbol": "tools.valida",
+        "detail": "Loops nest 2 deep, so the body runs about O(n²) in the loop bounds.",
+        "line": 39,
+        "fact_id": "0161c7649a63f82ea1a8176014c98b01"
+      },
+      {
+        "symbol": "tools.valida",
+        "detail": "loop_depth=2, loop_count=11, cyclomatic=63",
+        "fact_id": "0161c7649a63f82ea1a8176014c98b01"
+      }
+    ],
+    "suggested_actions": [
+      "Confirm the hot path with a profiler or benchmark before optimizing",
+      "Batch or hoist per-iteration I/O out of loops; add memoization or an iterative rewrite for recursion"
+    ]
+  },
+  {
+    "title": "Performance risk (compounded, O(n²)): tools.monta",
+    "source": "performance",
+    "description": "Loops here call other looping functions; worst-case nesting compounds across the call graph to about O(n²). Big-O is a deterministic estimate of structural worst case from parser facts, not a proof — treat as a lead to verify.",
+    "confidence": 0.55,
+    "evidence": [
+      {
+        "file": "tools/build-conteudo.mjs",
+        "symbol": "tools.monta",
+        "detail": "Loops here call other looping functions; worst-case nesting compounds across the call graph to about O(n²).",
+        "line": 75,
+        "fact_id": "ede093ca042fd9ed961029098e9fcb38"
+      },
+      {
+        "symbol": "tools.monta",
+        "detail": "tools.permuta (loop_depth=1)",
+        "fact_id": "ede093ca042fd9ed961029098e9fcb38"
+      }
+    ],
+    "suggested_actions": [
+      "Confirm the hot path with a profiler or benchmark before optimizing",
+      "Batch or hoist per-iteration I/O out of loops; add memoization or an iterative rewrite for recursion"
+    ]
+  }
+]

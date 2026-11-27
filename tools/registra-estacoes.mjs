@@ -6,10 +6,10 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const ORDEM = ['CT1', 'CT2', 'CT3', 'CT4', 'CT5', 'CT6', 'CT7', 'PT1', 'PT2', 'PT3', 'PT4', 'MT1', 'MT2', 'MT3', 'MT4', 'MT5'];
+const ORDEM = ['CT1', 'CT2', 'CT3', 'CT4', 'CT5', 'CT6', 'CT7', 'CT8', 'PT1', 'PT2', 'PT3', 'PT4', 'PT5', 'MT1', 'MT2', 'MT3', 'MT4', 'MT5', 'MT6'];
 /* Estimativa, não oficial: Conhecimentos Técnicos (30 questões) proporcional às páginas da apostila; Português (15) e Matemática (15)
    calibradas com as provas de 2010 e 2017 (docs/CALIBRACAO-PROVAS.md). O edital não informa quantas questões caem em cada assunto. */
-const PESO = { CT1: 4, CT2: 5, CT3: 4, CT4: 5, CT5: 4, CT6: 4, CT7: 4, PT1: 8, PT2: 2, PT3: 2, PT4: 3, MT1: 4, MT2: 4, MT3: 3, MT4: 2, MT5: 2 };
+const PESO = { CT1: 3, CT2: 4, CT3: 3, CT4: 4, CT5: 3, CT6: 4, CT7: 4, CT8: 5, PT1: 5, PT2: 2, PT3: 2, PT4: 3, PT5: 3, MT1: 3, MT2: 4, MT3: 2, MT4: 2, MT5: 2, MT6: 2 };
 
 const dir = path.join(ROOT, 'data', 'estacoes');
 const feitas = ORDEM.filter(id => fs.existsSync(path.join(dir, id + '.js')));
@@ -21,7 +21,7 @@ let n = 0; const mapa = {};
 feitas.forEach(id => { for (let i = 0; i < PESO[id]; i++) mapa[++n] = id; });
 fs.writeFileSync(path.join(ROOT, 'data', 'peso.js'), `/* Gerado por tools/registra-estacoes.mjs. ESTIMATIVA (não oficial) de quantas questões da prova caem em cada estação. */\nwindow.DATA = window.DATA || {};\nwindow.DATA.mapa2023 = ${JSON.stringify(mapa)};\n`);
 
-const arquivos = ['data/peso.js', ...feitas.map(id => `data/estacoes/${id}.js`)];
+const arquivos = ['data/peso.js', ...(fs.existsSync(path.join(ROOT, 'data', 'plano.js')) ? ['data/plano.js'] : []), ...feitas.map(id => `data/estacoes/${id}.js`)];
 
 const H = path.join(ROOT, 'index.html');
 let html = fs.readFileSync(H, 'utf8'); const crlf = html.includes('\r\n'); html = html.replace(/\r\n/g, '\n');
@@ -38,7 +38,7 @@ const S = path.join(ROOT, 'sw.js');
 let sw = fs.readFileSync(S, 'utf8');
 const m = sw.match(/const SHELL_FILES=(\[[\s\S]*?\]);/);
 if (!m) { console.error('sw.js sem SHELL_FILES'); process.exit(1); }
-const lista = JSON.parse(m[1]).filter(f => !/^data\/(estacoes\/|peso\.js)/.test(f)).concat(arquivos).sort();
+const lista = JSON.parse(m[1]).filter(f => !/^data\/(estacoes\/|peso\.js|plano\.js)/.test(f)).concat(arquivos).sort();
 sw = sw.replace(/const SHELL_FILES=\[[\s\S]*?\];/, () => `const SHELL_FILES=${JSON.stringify(lista)};`);
 fs.writeFileSync(S, sw);
 console.log(`registradas ${feitas.length} estação(ões): ${feitas.join(', ') || '(nenhuma)'}; ${n} questões no mapa de pesos`);

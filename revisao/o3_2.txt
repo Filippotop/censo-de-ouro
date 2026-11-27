@@ -1,0 +1,35 @@
+**(a) Problemas encontrados**
+
+**CT5 extra**
+- CT5 | questão 5, explicação A | AJUSTE | A apostila não dá "zona rural" como exemplo. Texto novo: "A apostila manda evitar expressões genéricas, que não permitem identificar a localidade; 'zona rural' é uma delas (p. 44)."
+- CT5 | questão 10, explicação A | AJUSTE | Do jeito que está, parece que a apostila erra. Texto novo: "A alternativa inverte as definições: segundo a apostila, o número é o valor numérico e o modificador é alfanumérico (p. 46)."
+- CT5 | questão 5, cartão 1, vf 5 e vf 6 | AJUSTE | Os quatro itens repetem a mesma regra ("perguntar o nome da localidade à população"). Trocar o vf 6 por: "Em áreas de alta demanda postal, um CEP pode corresponder a uma única edificação, em casos muito particulares." (v: true, p. 45)
+- CT5 | vf 4 e questão 12 | AJUSTE | Repetem assuntos que já estão em conteudo/CT5.json (captura manual na área rural; captura na entrada da sede). Trocar o vf 4 por: "A longitude vai de 0° a 180° e pode ser Leste ou Oeste." (v: true, p. 48)
+- CT5 | questão 7 | AJUSTE | Quase igual à questão 8 da estação principal (complemento). Mantenha a questão só se as duas não forem sorteadas juntas. Se não for possível, troque por uma questão sobre "ponto de referência não deve ser usado de forma redundante" (p. 47).
+
+**CT6 extra**
+- CT6 | cartão 2 | AJUSTE | Página errada. Texto novo da resposta: "Plantio, crescimento, colheita e pós-colheita (p. 56)."
+- CT6 | questão 12, alternativa B, e vf 3 | AJUSTE | As duas têm a mesma frase ("O produtor sem área precisa de área própria delimitada…"). Trocar o vf 3 por: "O pesque-pague que só compra peixes já criados não é estabelecimento agropecuário." (v: true, p. 56)
+- CT6 | questões 4, 10 e 11 | AJUSTE | Repetem a estação principal (criação não agropecuária, definição de subsistência, cerca e questionário). Não é erro, mas a questão 10 em especial é redundante. Sugestão para substituí-la: "Qual exemplo de lavoura temporária a apostila dá? → milho, feijão, arroz, soja (p. 55)."
+
+**CT7 extra**
+- CT7 | cartão 3 | AJUSTE | A fonte diz "o inventariante, **seu** representante legal ou o condômino responsável". Texto novo: "O inventariante, o representante legal dele ou o condômino responsável (p. 65)."
+- CT7 | questões 3, 7 e 10, vf 3 e vf 4 | AJUSTE | Cinco itens para a mesma regra de sede e setor, que já aparece nas questões 4 e 5 da estação principal. O vf 4 é o vf 3 escrito ao contrário. Trocar o vf 4 por: "Na Situação 1 de áreas em municípios diferentes, o recenseador deve contatar o supervisor." (v: true, p. 62)
+- CT7 | questão 2, cartão 1 e vf 6 | AJUSTE | Os três repetem "produção individual = um questionário por família". Trocar o vf 6 por: "Reservas extrativistas são áreas de populações cuja subsistência se baseia principalmente no extrativismo." (v: true, p. 66, nota 4)
+- CT7 | questão 1 | AJUSTE | Repete o vf "cada herdeiro ocupa uma parte" da estação principal. Não precisa mudar se os bancos não forem sorteados juntos.
+
+**CT8 (estação nova)**
+- CT8 | questão 7, explicação D | AJUSTE | A explicação cita a p. 51 para o ano de 2026, mas a p. 51 usa 31/12/2025 (a própria apostila é inconsistente: a p. 9 diz "referência os dados do ano 2026"). Texto novo: "Vale a situação na data de referência e a produção no período de referência, e não a coleta de 2027 (p. 9 e 51)."
+- CT8 | questão 7, enunciado | AJUSTE | "Tinha arrendado terras" é ambíguo: no exemplo da apostila, quem "havia arrendado sua terra" é o dono, o Sr. Mário. Texto novo: "Um produtor que explorava terras tomadas em arrendamento já não estava mais na área na data de referência. O recenseador consegue localizá-lo. O que deve fazer?"
+- CT8 | html, seção 6, item "Produtor" | AJUSTE | A apostila não define "produtor". Texto novo: `<b>Produtor</b>: <span class="confira">a apostila não traz definição geral</span>; em litígio, considera-se produtor quem, na data de referência, era responsável economicamente pela exploração (apostila p. 65).`
+- CT8 | html, seção 7 | AJUSTE | A apostila não fala em "fim do dia" nem em "final do trabalho"; registrar e transmitir aparece como atribuição durante a coleta. Novo título: "Registro, transmissão e correções". Nova frase: "Durante a coleta, o recenseador registra e transmite os dados levantados, incluindo fotos, parcelas, coordenadas e questionários respondidos (apostila p. 18)."
+- CT8 | html, seção 5 | AJUSTE | A regra está incompleta. Texto novo: "Em áreas em mais de um setor, vale o setor da sede; sem sede, o setor com a maior parte das terras. Em municípios distintos, toda a produção vai para o município da sede (apostila p. 61)."
+- CT8 | html, seção 6, "Endereço" | AJUSTE | Texto novo: "o endereço identifica a unidade construída ou em construção (apostila p. 43)".
+- CT8 | questão 6, explicações A e D | AJUSTE | A negociação prévia do acesso está na p. 41, não na p. 42. Na explicação D: "(p. 41)". Na explicação A: "(p. 41)".
+- CT8 | questão 15, explicação E | AJUSTE | A regra da legenda está na p. 24. Trocar "(p. 23 e 29)" por "(p. 24 e 29)".
+
+Nenhum gabarito errado e nenhuma questão com duas alternativas corretas em CT5, CT6, CT7 e CT8. Refiz as contas de CT7 (62 ha, 45 ha, 75 ha) e de CT8 (4 cm × 50.000 = 2.000 m) e confirmei a citação da p. 8 (mapas digitais) contra apostila-12-censo-completa.txt.
+
+**(b)**
+ESTAÇÕES COM ERRO: nenhuma (só AJUSTES em CT5, CT6, CT7 e CT8).
+NÃO CONFERI: a repetição de assunto entre CT8 e CT1–CT4. Como CT8 é uma revisão integrada, repetir as outras estações é esperado. Também não comparei CT8 com os extras de CT1–CT4. Também não há campo `contas` em nenhum arquivo e o FORMATO-CONTEUDO.md não fala nele, então o recálculo por teste que o AGENTS.md exige não acontece em lugar nenhum.

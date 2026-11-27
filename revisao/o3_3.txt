@@ -1,0 +1,44 @@
+Fiz só leitura, sem editar nada. Conferi os quatro arquivos extra (qs, cartões e vf), o PT5 inteiro e, para achar repetições, parte das estações PT1–PT4.
+
+**(a) Problemas**
+
+- **PT1 extra | questão 6 | ERRO** | Há duas corretas. A alternativa D ("os questionários eletrônicos substituíram, em grande parte, os de papel") repete o texto e também se sustenta como resposta. Trocar D por: "a entrevista passou a exigir dois recenseadores em cada domicílio." Explicação de D: "O texto não fala em número de recenseadores; a informação é inventada." trap: "conteudo".
+- **PT1 extra | questão 5 | AJUSTE** | Usa os mesmos quatro pares da questão "homônimos perfeitos" do PT1.json (sede, emergir/imergir, manga, cesta/sexta). Novas alternativas:
+  - A: "eminente (ilustre) e iminente (prestes a acontecer)."
+  - B: "colher (verbo) e colher (talher)." Explicação: homógrafos.
+  - C: "são (sadio) e são (forma de ser)." Explicação: homônimos perfeitos.
+  - D: "conserto (reparo) e concerto (apresentação musical)." Explicação: homófonos.
+  - E: "cela (cômodo de prisão) e sela (arreio)." Explicação: homófonos.
+- **PT1 extra | questão 11, explicação B | AJUSTE** | Diz "ficou alagada", mas o texto fala de lama. Novo texto: "Lama não forma um rio de verdade: a expressão compara a estrada a um rio para mostrar o excesso de lama."
+- **PT2 extra | questão 4 | ERRO** | "Quando o morador **vem** à porta, o recenseador se apresenta" também está correta: o presente vale para ação habitual. Novo enunciado: "Quando o morador ____ à porta, o recenseador se apresentará e explicará a pesquisa." Explicação de D: "Vir é infinitivo de vir (ou futuro do subjuntivo de ver); o futuro do subjuntivo de vir é vier."
+- **PT2 extra | questão 3, explicação A | AJUSTE** | A crase de "à tarde" não vem da regência de chegar. Nova explicação: "Correto: à tarde é locução adverbial feminina de tempo e leva acento grave."
+- **PT2 extra | questão 3, alternativa D | AJUSTE** | Recenseador admite artigo masculino ("o Recife"). Trocar por "Ele foi à Curitiba para o treinamento da equipe." Explicação: "Curitiba não admite artigo (venho de Curitiba); logo, a Curitiba, sem crase."
+- **PT2 extra | questão 2, explicação E | AJUSTE** | Necessitar também é transitivo direto, então o motivo dado está errado. Nova explicação: "Necessitadas significa carentes, que passam necessidade; não tem o sentido de precisas."
+- **PT2 extra | questão 11, explicação C | AJUSTE** | A alternativa C tem hífen, mas a explicação diz "sem hífen". Nova explicação: "Falta o acento: os prefixos tônicos pré e pós são acentuados."
+- **PT2 extra | cartão 5 | AJUSTE** | Do jeito que está, sugere que só esses dois prefixos levam hífen. Pergunta: "Os prefixos tônicos pré- e pós- levam hífen?" Resposta: "Sim: pré-escolar, pós-graduação. Os átonos se juntam: prever, pospor."
+- **PT2 extra | cartão 1 | AJUSTE** | "à casa" tem exceção: "voltou a casa", no sentido de lar, não leva crase. Exemplos novos: "à escola, à tarde".
+- **PT2 extra | questão 12 | AJUSTE** | Quase igual à questão "Faz dez anos / Houveram" do PT3.json. Trocar A e B por "Faz duas semanas que choveu na região" e "Fazem duas semanas que choveu na região".
+- **PT3 extra | questão 5, explicação D | AJUSTE** | Nova explicação: "Obrigadas é plural; quem fala é uma só pessoa."
+- **PT3 extra | questão 8 | AJUSTE** | Repete o assunto da questão 7 do PT1 extra ("teria") e da questão 15 do PT5. Recomendo trocar por outro assunto, por exemplo "embora" com outra relação de sentido.
+- **PT4 extra | questão 5, explicação C | AJUSTE** | Nova explicação: "Pronome pessoal não admite artigo, logo não há crase: o certo é a ela (ou entregou-lhe o formulário)."
+- **PT4 extra | questão 12, explicação C | AJUSTE** | "a que" sem acento estaria correto, e a explicação dá a entender que não. Nova explicação: "Que não admite artigo, por isso não há crase; o correto seria a que ou à qual."
+- **PT4 extra | questão 11, explicação C | AJUSTE** | Nova explicação: "Preocupar-se é verbo pronominal: o se faz parte do verbo. Não é passiva."
+- **PT4 extra | questão 6 | AJUSTE** | Duplica a questão 5 do PT2 extra ("obedece às normas do IBGE"). Trocar o verbo por aspirar, no sentido de desejar: "Os recenseadores aspiram ao cargo de supervisor."
+- **PT4 extra | questão 10 | AJUSTE** | Repete "pôs o crachá sobre a mesa" do PT4.json. Trocar por querer: "Eu quis / Eu quiz / Eu querei / Eu quiseram / Eu quisera". Gabarito: "Eu quis."
+- **PT5 | questão 4, explicação D | ERRO** | A frase "essa informação não é registrada pelo censo" é falsa na realidade: o Censo Agropecuário levanta valor da produção. Novo enunciado: "...o texto NÃO menciona como registrado pelo censo:". Nova explicação D: "Correto: o texto não cita preços entre os itens registrados."
+- **PT5 | questão 6 | ERRO** | A explicação B diz que "o esperado seria preço alto com colheita grande", o que é economicamente falso (mais oferta tende a baixar o preço). A alternativa A (causa) também é defensável pelos fatos.
+  - Novo texto: "Embora a chuva tenha atrasado o plantio, a colheita de milho foi a maior dos últimos cinco anos."
+  - A: "Causa: o atraso provocou a colheita recorde."
+  - B: "Concessão: a colheita foi recorde apesar do atraso, o que contraria o esperado."
+  - C: "Conclusão: a colheita recorde prova que não choveu."
+  - D: "Finalidade: o plantio foi atrasado para aumentar a colheita."
+  - E: "Comparação: a colheita foi igual à dos anos anteriores."
+- **PT5 | questão 13, alternativa E | AJUSTE** | "Por isso" é classificado como conjunção conclusiva, então o rótulo "conclusão" desta alternativa é defensável. Novo texto: "comparação: a safra de um ano é sempre igual à do ano seguinte." Acrescentar no cartão 4: "(consequência ou conclusão)".
+- **PT5 | questão 12 | AJUSTE** | Repete o texto da questão 6 do PT1 extra (digitação que levava semanas). Trocar o tema de um dos dois.
+- **PT5 | html (abertura) e "note" | AJUSTE** | "Mais da metade das questões..." e "o assunto que mais se repete" não estão conferidos. Envolver os dois trechos em `<span class="confira">…</span>` ou retirar.
+- **PT5 | cartão 3 | AJUSTE** | Nova resposta: "Concessão: admite um fato contrário que não impede o que diz a oração principal (Embora chovesse, ele saiu)."
+- **PT5 | questão 15, explicação D | AJUSTE** | Nova explicação: "A forma condicional expressa hipótese, e não certeza."
+
+**(b)**
+ESTAÇÕES COM ERRO: PT1 extra (questão 6), PT2 extra (questão 4), PT5 (questões 4 e 6).
+NÃO CONFERI: a seção "ideia central" do PT5 e as estações PT2.json–PT4.json só por amostragem, buscando repetição; o comando que listaria todos os temas pediu aprovação e não rodou. Também não conferi a fala "o assunto que mais se repete" contra as provas de 2010 e 2017.

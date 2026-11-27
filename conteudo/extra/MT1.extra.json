@@ -1,0 +1,374 @@
+{
+ "qs": [
+  {
+   "tag": "Fração de quantidade",
+   "cmd": "Dois quintos dos 300 domicílios de um setor foram recenseados na primeira semana. Quantos domicílios foram recenseados?",
+   "alts": [
+    "60",
+    "120",
+    "150",
+    "200",
+    "240"
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "60 é 1/5 de 300: a conta usa o denominador e esquece o numerador 2.",
+    "B": "Correto: 300 ÷ 5 = 60 (um quinto) e 2 × 60 = 120.",
+    "C": "150 é metade de 300, como se a fração fosse 1/2.",
+    "D": "200 é 2/3 de 300: usa 2/3 em vez de 2/5.",
+    "E": "240 é 4/5 de 300: troca o numerador 2 por 4. A parte que sobrou seria 3/5 de 300 = 180."
+   },
+   "traps": {
+    "A": "formula",
+    "C": "conteudo",
+    "D": "formula",
+    "E": "detalhe"
+   },
+   "src": "Anexo III do edital, Matemática I (frações de uma quantidade)"
+  },
+  {
+   "tag": "Múltiplos de dois algarismos",
+   "cmd": "Quantos números de dois algarismos são múltiplos de 7?",
+   "alts": [
+    "12",
+    "13",
+    "14",
+    "15",
+    "91"
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "12 esquece o 98 (7 × 14), que é o último múltiplo de dois algarismos.",
+    "B": "Correto: os múltiplos são 14, 21, 28 ... até 98, ou seja, 7 × 2 até 7 × 14. São 14 − 2 + 1 = 13 números.",
+    "C": "14 conta o 7, que tem apenas um algarismo e por isso não entra na lista.",
+    "D": "15 não confere com a lista: 7 × 15 = 105 já tem três algarismos, então ficou fora da contagem.",
+    "E": "91 é um múltiplo de 7 de dois algarismos (7 × 13), mas é um valor da lista, e não a quantidade pedida."
+   },
+   "traps": {
+    "A": "formula",
+    "C": "formula",
+    "D": "formula",
+    "E": "conteudo"
+   },
+   "src": "Anexo III do edital, Matemática I (múltiplos e divisores)"
+  },
+  {
+   "tag": "Unidades e decimais",
+   "cmd": "Um recenseador percorreu 2,5 km em um trecho e 750 m em outro. Quantos metros ele percorreu ao todo?",
+   "alts": [
+    "3,25 m",
+    "3 250 m",
+    "1 750 m",
+    "2 575 m",
+    "32 500 m"
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "3,25 m soma as medidas sem converter: 2,5 km são 2 500 m, e não 2,5 m.",
+    "B": "Correto: 2,5 km = 2 500 m; 2 500 + 750 = 3 250 m.",
+    "C": "1 750 m subtrai 750 de 2 500, quando a situação pede soma.",
+    "D": "2 575 m soma 75 m em vez de 750 m, um erro de casa decimal na conversão.",
+    "E": "32 500 m é 10 vezes o total, com erro de posição da vírgula ao converter."
+   },
+   "traps": {
+    "A": "unidade",
+    "C": "formula",
+    "D": "unidade",
+    "E": "unidade"
+   },
+   "src": "Anexo III do edital, Matemática II (números racionais e decimais)"
+  },
+  {
+   "tag": "Inteiros no dia a dia",
+   "cmd": "Às 6 horas, um termômetro marcava −4 °C. Até o meio-dia, a temperatura subiu 9 °C. Qual era a temperatura ao meio-dia?",
+   "alts": [
+    "−13 °C",
+    "−5 °C",
+    "5 °C",
+    "9 °C",
+    "13 °C"
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "−13 °C soma 4 e 9 e mantém o sinal negativo. Com sinais diferentes, subtrai-se o menor valor absoluto do maior.",
+    "B": "−5 °C troca o sinal do resultado: a temperatura subiu 9 graus e passou de zero.",
+    "C": "Correto: −4 + 9 = 5. Sobe 4 graus até zero e mais 5 graus, chegando a 5 °C.",
+    "D": "9 °C é só o aumento da temperatura, sem considerar o valor de partida.",
+    "E": "13 °C soma os valores absolutos (4 + 9) e ignora o sinal de −4 °C."
+   },
+   "traps": {
+    "A": "formula",
+    "B": "oposto",
+    "D": "detalhe",
+    "E": "formula"
+   },
+   "src": "Anexo III do edital, Matemática II (números inteiros)"
+  },
+  {
+   "tag": "Fração do que restou",
+   "cmd": "Uma equipe tinha 90 questionários para recensear. No primeiro dia, recenseou 2/3 deles. No segundo dia, recenseou 1/5 do que restava. Quantos questionários ainda faltam?",
+   "alts": [
+    "6",
+    "24",
+    "30",
+    "36",
+    "60"
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "6 é o que foi recenseado no segundo dia, e não o que falta.",
+    "B": "Correto: 2/3 de 90 = 60, sobram 30. 1/5 de 30 = 6, então faltam 30 − 6 = 24.",
+    "C": "30 é o que restava após o primeiro dia; a conta esqueceu o segundo dia.",
+    "D": "36 soma 30 com 6, quando o trabalho do segundo dia deveria ser subtraído.",
+    "E": "60 é o que foi feito no primeiro dia, e não o que resta."
+   },
+   "traps": {
+    "A": "detalhe",
+    "C": "detalhe",
+    "D": "formula",
+    "E": "detalhe"
+   },
+   "src": "Anexo III do edital, Matemática II (frações)"
+  },
+  {
+   "tag": "Subtração de frações",
+   "cmd": "Qual é o resultado de 2/3 − 1/4?",
+   "alts": [
+    "1/12",
+    "5/12",
+    "11/12",
+    "1/4",
+    "1"
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "1/12 subtrai os numeradores e multiplica os denominadores, misturando duas operações.",
+    "B": "Correto: com denominador comum 12, 2/3 = 8/12 e 1/4 = 3/12. Então 8/12 − 3/12 = 5/12.",
+    "C": "11/12 é a soma 2/3 + 1/4, quando a pergunta pede a diferença.",
+    "D": "1/4 é a segunda parcela; a subtração foi ignorada.",
+    "E": "1 subtrai numeradores e denominadores separadamente: (2 − 1)/(4 − 3) = 1/1 = 1."
+   },
+   "traps": {
+    "A": "formula",
+    "C": "formula",
+    "D": "detalhe",
+    "E": "conteudo"
+   },
+   "src": "Anexo III do edital, Matemática II (frações)"
+  },
+  {
+   "tag": "Divisão de frações",
+   "cmd": "Um terreno de 3/4 de hectare será dividido em lotes de 1/8 de hectare cada, sem sobra. Quantos lotes serão formados?",
+   "alts": [
+    "3/32",
+    "24",
+    "1/6",
+    "6",
+    "3/8"
+   ],
+   "ans": "D",
+   "ex": {
+    "A": "3/32 multiplica 3/4 por 1/8. A pergunta pede quantas vezes 1/8 cabe em 3/4, o que é uma divisão.",
+    "B": "24 é 3/4 × 8 sem a divisão por 4 final: 3/4 × 8 = 24/4 = 6.",
+    "C": "1/6 é 1/8 ÷ 3/4, com a divisão feita na ordem invertida.",
+    "D": "Correto: 3/4 ÷ 1/8 = 3/4 × 8 = 24/4 = 6 lotes.",
+    "E": "3/8 é 3/4 × 1/2: usa 1/2 no lugar do inverso de 1/8, que é 8."
+   },
+   "traps": {
+    "A": "formula",
+    "B": "formula",
+    "C": "formula",
+    "E": "formula"
+   },
+   "src": "Anexo III do edital, Matemática II (frações)"
+  },
+  {
+   "tag": "Multiplicação com inteiros",
+   "cmd": "Um controle de estoque registrou perda de 4 questionários por dia durante 6 dias seguidos. Qual foi a variação total do estoque no período, com sinal?",
+   "alts": [
+    "24",
+    "−10",
+    "−24",
+    "−2",
+    "0"
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "24 troca o sinal do resultado: a perda faz o estoque cair, e o produto de negativo por positivo é negativo.",
+    "B": "−10 soma 4 e 6, quando a perda se repete 6 vezes e deve ser multiplicada.",
+    "C": "Correto: (−4) × 6 = −24. Sinais diferentes dão negativo, e a perda total é de 24 questionários.",
+    "D": "−2 faz 4 − 6 (ou −4 + 2): subtrai em vez de multiplicar a perda diária pelos 6 dias.",
+    "E": "0 supõe que perda e ganho se anulam, mas aqui só houve perda em todos os dias."
+   },
+   "traps": {
+    "A": "oposto",
+    "B": "formula",
+    "D": "formula",
+    "E": "conteudo"
+   },
+   "src": "Anexo III do edital, Matemática II (números inteiros)"
+  },
+  {
+   "tag": "Frações sucessivas em setor",
+   "cmd": "Um setor tem 360 domicílios. No primeiro dia, foi recenseado 1/4 deles. No segundo dia, foram recenseados 2/3 do que restava. Quantos domicílios ainda faltam após o segundo dia?",
+   "alts": [
+    "60",
+    "90",
+    "120",
+    "180",
+    "270"
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "60 é 2/3 de 90, ou seja, aplica a fração do segundo dia ao que foi feito no primeiro, e não ao que restava.",
+    "B": "Correto: 1/4 de 360 = 90, sobram 270. 2/3 de 270 = 180 foram feitos no segundo dia, e faltam 270 − 180 = 90.",
+    "C": "120 é 1/3 de 360, fração que não corresponde a nenhuma etapa do problema.",
+    "D": "180 é o que foi recenseado no segundo dia, e não o que falta.",
+    "E": "270 é o que restava após o primeiro dia, sem considerar o segundo."
+   },
+   "traps": {
+    "A": "formula",
+    "C": "formula",
+    "D": "detalhe",
+    "E": "detalhe"
+   },
+   "src": "Anexo III do edital, Matemática II (frações de uma quantidade)"
+  },
+  {
+   "tag": "Fração de fração",
+   "cmd": "Dois terços de um setor foram percorridos pela equipe. Desse trecho, três quartos tinham domicílios vazios. Que fração do setor era trecho com domicílios vazios?",
+   "alts": [
+    "5/12",
+    "1/6",
+    "17/12",
+    "1/2",
+    "3/4"
+   ],
+   "ans": "D",
+   "ex": {
+    "A": "5/12 é 2/3 − 1/4: subtrai de 2/3 a parte não vazia (1/4), quando fração de fração pede multiplicação.",
+    "B": "1/6 é 2/3 × 1/4, usando 1/4 no lugar de 3/4 do trecho.",
+    "C": "17/12 soma as frações; além disso, uma fração de um setor não pode passar de 1.",
+    "D": "Correto: 2/3 × 3/4 = 6/12 = 1/2 do setor.",
+    "E": "3/4 é a fração do trecho percorrido com domicílios vazios, e não de todo o setor."
+   },
+   "traps": {
+    "A": "formula",
+    "B": "detalhe",
+    "C": "formula",
+    "E": "detalhe"
+   },
+   "src": "Anexo III do edital, Matemática II (frações)"
+  },
+  {
+   "tag": "Divisão em etapas",
+   "cmd": "Uma cooperativa tem 1 800 kg de sementes em três depósitos. 1/3 do total foi para o depósito A. Do que restou, 2/5 foram para o depósito B. O restante foi para o depósito C. Quantos quilos foram para o depósito C?",
+   "alts": [
+    "480",
+    "720",
+    "600",
+    "1 080",
+    "1 200"
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "480 é o que foi para o depósito B, e não o que foi para o C.",
+    "B": "Correto: 1/3 de 1 800 = 600 para A, sobram 1 200. 2/5 de 1 200 = 480 para B, e 1 200 − 480 = 720 para C.",
+    "C": "600 é o que foi para o depósito A, e não o do depósito C.",
+    "D": "1 080 é a soma de A e B (600 + 480), que não é a parte de C.",
+    "E": "1 200 é o que restou depois de A, antes de B receber a sua parte."
+   },
+   "traps": {
+    "A": "detalhe",
+    "C": "detalhe",
+    "D": "detalhe",
+    "E": "detalhe"
+   },
+   "src": "Anexo III do edital, Matemática II (frações)"
+  },
+  {
+   "tag": "Múltiplos de 4 ou de 6",
+   "cmd": "Quantos números de 1 a 100 são múltiplos de 4 ou múltiplos de 6?",
+   "alts": [
+    "25",
+    "16",
+    "8",
+    "33",
+    "41"
+   ],
+   "ans": "D",
+   "ex": {
+    "A": "25 conta só os múltiplos de 4 e deixa de fora os de 6.",
+    "B": "16 conta só os múltiplos de 6 e deixa de fora os de 4.",
+    "C": "8 conta os múltiplos de 12, que são os que aparecem nos dois grupos.",
+    "D": "Correto: 25 múltiplos de 4 + 16 múltiplos de 6 − 8 múltiplos de 12 (contados nos dois grupos) = 33.",
+    "E": "41 soma 25 e 16 sem descontar os múltiplos de 12, que foram contados duas vezes."
+   },
+   "traps": {
+    "A": "detalhe",
+    "B": "detalhe",
+    "C": "detalhe",
+    "E": "formula"
+   },
+   "src": "Anexo III do edital, Matemática I (múltiplos e divisores)"
+  }
+ ],
+ "cartoes": [
+  {
+   "q": "Como se calcula 2/5 de 300?",
+   "a": "300 ÷ 5 = 60, e 2 × 60 = 120."
+  },
+  {
+   "q": "Como se subtrai duas frações com denominadores diferentes?",
+   "a": "Reduz-se ao mesmo denominador e subtraem-se os numeradores."
+  },
+  {
+   "q": "Quanto é (−4) × 6?",
+   "a": "−24: sinais diferentes dão resultado negativo."
+  },
+  {
+   "q": "Quanto é 3/4 ÷ 1/8?",
+   "a": "6: multiplica-se 3/4 por 8, dando 24/4 = 6."
+  },
+  {
+   "q": "O que é uma dízima periódica?",
+   "a": "Um decimal infinito em que um grupo de algarismos (o período) se repete sem fim, como 0,333...; é um número racional."
+  },
+  {
+   "q": "Como se obtém a fração de um total?",
+   "a": "Divide-se o total pelo denominador e multiplica-se pelo numerador."
+  }
+ ],
+ "vf": [
+  {
+   "s": "O MDC de 8 e 12 é 4.",
+   "v": true,
+   "why": "Divisores de 8: 1, 2, 4, 8. Divisores de 12: 1, 2, 3, 4, 6, 12. O maior comum é 4."
+  },
+  {
+   "s": "Ao somar ou subtrair frações com denominador comum, o denominador também é somado ou subtraído.",
+   "v": false,
+   "why": "Com denominador comum, só os numeradores são operados; o denominador se mantém."
+  },
+  {
+   "s": "Zero pode ser dividido por 5, e o resultado é zero.",
+   "v": true,
+   "why": "0 ÷ 5 = 0. O que não existe é a divisão por zero."
+  },
+  {
+   "s": "Um número é divisível por 4 quando termina em 0, 2, 4, 6 ou 8.",
+   "v": false,
+   "why": "Para 4, olham-se os dois últimos algarismos: 10 termina em 0 e não é divisível por 4."
+  },
+  {
+   "s": "Em (−5) + (−3), o resultado é −8.",
+   "v": true,
+   "why": "Sinais iguais: soma-se 5 + 3 e mantém-se o sinal negativo."
+  },
+  {
+   "s": "Um terço de 240 domicílios é 60 domicílios.",
+   "v": false,
+   "why": "240 ÷ 3 = 80. Já 60 seria um quarto de 240."
+  }
+ ]
+}

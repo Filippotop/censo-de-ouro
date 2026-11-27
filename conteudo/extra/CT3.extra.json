@@ -1,0 +1,374 @@
+{
+ "qs": [
+  {
+   "tag": "Escala gráfica",
+   "cmd": "Um recenseador quer estimar a distância entre dois pontos do mapa sem fazer conta. Que recurso a apostila sugere?",
+   "alts": [
+    "Medir com os dedos (polegar e indicador) na escala gráfica e transferir a medida para o trecho.",
+    "Medir com um barbante e multiplicar pelo número de quadras do mapa.",
+    "Consultar o descritivo do setor, que traz a distância em quilômetros.",
+    "Usar a imagem de satélite, que mostra a distância exata entre os pontos.",
+    "Contar os símbolos da legenda e somar 100 m a cada um."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correta: a apostila sugere medir com polegar e indicador diretamente na escala gráfica e transferir essa medida para o trecho desejado (p. 25).",
+    "B": "A apostila não fala em barbante nem em quadras; a estimativa rápida é feita com os dedos sobre a escala gráfica (p. 25).",
+    "C": "O descritivo descreve o perímetro em texto. Ele não traz distâncias entre pontos do mapa (p. 27 e 28).",
+    "D": "A imagem de satélite mostra o terreno visto de cima e serve para reconhecer elementos. Não traz medida exata (p. 26).",
+    "E": "A legenda explica símbolos e cores. Somar 100 m a cada símbolo não tem base na apostila (p. 23)."
+   },
+   "traps": {
+    "B": "conteudo",
+    "C": "conteudo",
+    "D": "exagero",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 25"
+  },
+  {
+   "tag": "Rodovias como delimitador",
+   "cmd": "Segundo a apostila, em que condição uma rodovia ou estrada pode servir de delimitador de setor?",
+   "alts": [
+    "Somente se for asfaltada.",
+    "Independentemente de ser asfaltada ou não, seja federal, estadual ou municipal.",
+    "Somente se for federal e asfaltada.",
+    "Apenas se a estrada estiver fora da área rural.",
+    "Somente quando a supervisão autorizar por escrito."
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "Asfalto não é condição. A apostila diz que o tipo de pavimento não importa para servir de delimitador (p. 29).",
+    "B": "Correta: rodovias, estradas e ferrovias, federais, estaduais ou municipais, servem de delimitador independentemente do pavimento (p. 29).",
+    "C": "Restringir a federal e asfaltada é exagero. A apostila diz que nem a esfera nem o pavimento limitam esse uso (p. 29).",
+    "D": "Oposto do texto: rodovias e estradas são delimitadores bastante frequentes, e não se restringem a áreas fora do rural (p. 29).",
+    "E": "A apostila não fala em autorização da supervisão para isso. Esse controle não aparece no texto (p. 29)."
+   },
+   "traps": {
+    "A": "exagero",
+    "C": "exagero",
+    "D": "oposto",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 29"
+  },
+  {
+   "tag": "Imagem de satélite - tamanho",
+   "cmd": "Na imagem de satélite, qual critério ajuda a diferenciar um galpão de uma casa, segundo a apostila?",
+   "alts": [
+    "Tamanho, pois grandes construções ou galpões têm dimensões maiores que casas ou árvores.",
+    "Cor, pois galpões aparecem sempre em tons de azul.",
+    "Forma circular, como as rotatórias.",
+    "Localização, pois galpões ficam sempre à beira de estradas.",
+    "Legenda, que indica o nome do proprietário de cada construção."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correta: a apostila usa o tamanho como critério, pois grandes construções e galpões têm dimensões maiores que casas ou árvores (p. 26).",
+    "B": "A apostila cita cores de telhados (vermelho, laranja, cinza ou branco) e de pastagem (verde). Azul não é cor de galpão (p. 27).",
+    "C": "Forma circular é o critério das rotatórias, e não dos galpões (p. 26).",
+    "D": "Ficar sempre à beira de estradas é exagero. A localização mostra a relação entre elementos, mas não define galpões (p. 27).",
+    "E": "A legenda explica símbolos e cores do mapa. Ela não traz nome de proprietário (p. 23)."
+   },
+   "traps": {
+    "B": "conteudo",
+    "C": "conteudo",
+    "D": "exagero",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 26 e p. 27"
+  },
+  {
+   "tag": "Linha seca - exemplo",
+   "cmd": "Qual dos exemplos abaixo é uma linha seca, segundo a apostila?",
+   "alts": [
+    "O curso de um rio que serve de divisa entre dois setores.",
+    "Uma cerca de arame que separa duas propriedades.",
+    "Uma faixa de 10 km ao norte de um rio, sem nada materializado no terreno.",
+    "Uma rodovia federal pavimentada.",
+    "Um caminho de terra usado por tratores."
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "Rio é corpo hídrico, delimitador materializado no terreno. Linha seca não está materializada (p. 29).",
+    "B": "Cerca é elemento materializado. A apostila diz que a linha seca não está materializada no terreno (p. 29).",
+    "C": "Correta: linha seca é uma reta que define um limite sem estar materializada, podendo representar distância fixa a partir de um elemento visível (p. 29).",
+    "D": "Rodovia é delimitador materializado e facilmente identificável, e não linha seca (p. 29).",
+    "E": "Caminho de terra é delimitador materializado, usado por ser fácil de identificar em campo (p. 29)."
+   },
+   "traps": {
+    "A": "conteudo",
+    "B": "oposto",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 29"
+  },
+  {
+   "tag": "Escala - conta",
+   "cmd": "Em um mapa 1:50.000, a distância entre duas casas é de 6 cm. Qual é a distância real aproximada no terreno?",
+   "alts": [
+    "300 m.",
+    "3 km.",
+    "30 km.",
+    "6 km.",
+    "1,5 km."
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "Erro de unidade: 6 × 50.000 = 300.000 cm. Dividir por 1.000 dá 300 m, mas a conversão correta é dividir por 100, o que dá 3.000 m.",
+    "B": "Correta: 6 × 50.000 = 300.000 cm; 300.000 ÷ 100 = 3.000 m, ou 3 km (p. 24 e 25).",
+    "C": "Erro de unidade: 30 km é dez vezes o valor correto. A conta é 300.000 cm ÷ 100 = 3.000 m.",
+    "D": "Erro de escala: 6 km sai de usar 1:100.000 (6 × 100.000 = 600.000 cm = 6 km), e não 1:50.000.",
+    "E": "Erro de conta: 1,5 km é a metade do correto. Esse valor aparece se a conta for feita com 3 cm, e não com 6 cm (p. 25)."
+   },
+   "traps": {
+    "A": "unidade",
+    "C": "unidade",
+    "D": "formula",
+    "E": "formula"
+   },
+   "src": "apostila p. 24 e p. 25"
+  },
+  {
+   "tag": "Caminhos secundários - INCORRETA",
+   "cmd": "Segundo a apostila, qual afirmação sobre caminhos, ramais e acessos secundários está INCORRETA?",
+   "alts": [
+    "São geralmente menores que as rodovias e estradas principais.",
+    "Tendem a não possuir nenhum tipo de pavimentação.",
+    "Às vezes exigem veículos tracionados ou motocicletas para serem percorridos.",
+    "São proibidos como delimitadores de setores, por serem vias informais.",
+    "Permitem fácil identificação em campo."
+   ],
+   "ans": "D",
+   "ex": {
+    "A": "Afirmação correta: a apostila diz que esses caminhos costumam ser menores que as rodovias e estradas principais (p. 29).",
+    "B": "Afirmação correta: a apostila diz que eles tendem a não possuir pavimentação (p. 29).",
+    "C": "Afirmação correta: conforme as condições de tráfego, podem exigir veículos maiores (tracionados) ou menores (motocicletas) (p. 29).",
+    "D": "Esta é a incorreta: a apostila diz que esses caminhos também são utilizados como delimitadores de setores (p. 29).",
+    "E": "Afirmação correta: a apostila diz que eles permitem fácil identificação em campo (p. 29)."
+   },
+   "traps": {
+    "A": "detalhe",
+    "B": "detalhe",
+    "C": "detalhe",
+    "E": "detalhe"
+   },
+   "src": "apostila p. 29"
+  },
+  {
+   "tag": "Imagem de satélite - critério",
+   "cmd": "Ao analisar uma imagem de satélite, a apostila lembra que alguns elementos se reconhecem pela relação entre si, como estradas que acompanham rios. Qual critério é esse?",
+   "alts": [
+    "Localização.",
+    "Tamanho.",
+    "Forma.",
+    "Escala do mapa.",
+    "Cores."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correta: a localização considera a relação entre os elementos, como estradas que acompanham rios ou ligam propriedades (p. 27).",
+    "B": "Tamanho compara dimensões, como galpão e casa. Não trata da relação entre elementos (p. 26).",
+    "C": "Forma trata de contornos característicos, como o círculo das rotatórias. Não trata da relação entre elementos (p. 26).",
+    "D": "A escala relaciona a distância do mapa com a do terreno. Não é critério de interpretação da imagem (p. 24).",
+    "E": "Cores ajudam a identificar elementos, como pastagem e telhados, mas não tratam da relação entre eles (p. 27)."
+   },
+   "traps": {
+    "B": "detalhe",
+    "C": "detalhe",
+    "D": "conteudo",
+    "E": "detalhe"
+   },
+   "src": "apostila p. 26 e p. 27"
+  },
+  {
+   "tag": "Descritivo - acessibilidade",
+   "cmd": "Qual é a finalidade do item 'Acessibilidade e Observações' do descritivo do setor?",
+   "alts": [
+    "Registrar informações sobre o acesso e o percurso do setor.",
+    "Listar os setores vizinhos que fazem divisa com o seu setor.",
+    "Definir o ponto inicial e o ponto final do percurso.",
+    "Indicar os setores que devem ser excluídos da coleta.",
+    "Autorizar a ampliação do perímetro quando o acesso for difícil."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correta: este item registra informações sobre o acesso e o percurso, como restrições de acesso (p. 31).",
+    "B": "O descritivo não lista setores vizinhos. Essa não é a finalidade do item (p. 28 a 31).",
+    "C": "Essa é a função do item 'Ponto inicial e ponto final', que é outro item do descritivo (p. 28).",
+    "D": "Setores a serem excluídos é outro item do descritivo, com função própria (p. 30).",
+    "E": "O recenseador não pode alterar o perímetro do setor em hipótese alguma (p. 30)."
+   },
+   "traps": {
+    "B": "conteudo",
+    "C": "detalhe",
+    "D": "detalhe",
+    "E": "oposto"
+   },
+   "src": "apostila p. 28 a 31"
+  },
+  {
+   "tag": "Uso do mapa e do descritivo",
+   "cmd": "Segundo a apostila, para que o recenseador deve usar o mapa do setor e o descritivo durante todo o trabalho de campo?",
+   "alts": [
+    "Para confirmar a localização, reconhecer os limites da área e planejar deslocamentos com segurança.",
+    "Para registrar a produção de cada estabelecimento diretamente no mapa.",
+    "Para substituir a legenda por uma leitura livre dos símbolos.",
+    "Para decidir, caso a caso, o perímetro mais provável do setor.",
+    "Para calcular a quantidade de domicílios do setor sem visitá-los."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correta: a apostila diz que o mapa e o descritivo servem para confirmar a localização, reconhecer os limites e planejar os deslocamentos (p. 23).",
+    "B": "Produção de estabelecimento não é registrada no mapa. Essa não é a função do instrumento (p. 23).",
+    "C": "A apostila manda consultar a legenda antes de interpretar símbolos, e não substituí-la por leitura livre (p. 24).",
+    "D": "Decidir o perímetro por conta própria contraria a orientação de não alterar o perímetro (p. 30).",
+    "E": "A apostila não manda calcular domicílios sem visita. Os endereços devem ser visitados (p. 27)."
+   },
+   "traps": {
+    "B": "conteudo",
+    "C": "oposto",
+    "D": "oposto",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 23, p. 24 e p. 30"
+  },
+  {
+   "tag": "Escala - soma de trechos",
+   "cmd": "Em um mapa 1:50.000, um trajeto mede 2 cm e depois mais 3 cm, em linha reta, sem voltar. Qual é a distância total no terreno, aproximadamente?",
+   "alts": [
+    "250 m.",
+    "2,5 km.",
+    "25 km.",
+    "5 km.",
+    "1,25 km."
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "Erro de unidade: 250 m sai de dividir 250.000 cm por 1.000, quando a conversão correta é dividir por 100 (p. 25).",
+    "B": "Correta: 2 + 3 = 5 cm; 5 × 50.000 = 250.000 cm; 250.000 ÷ 100 = 2.500 m, ou 2,5 km (p. 24 e 25).",
+    "C": "Erro de vírgula: 25 km é dez vezes o valor correto. 2.500 m equivalem a 2,5 km (p. 25).",
+    "D": "Erro de escala: 5 km sai de multiplicar 5 cm por 100.000, e não por 50.000.",
+    "E": "Erro de conta: 1,25 km é a metade do correto. Dividir o resultado por dois não tem base na escala."
+   },
+   "traps": {
+    "A": "unidade",
+    "C": "unidade",
+    "D": "formula",
+    "E": "formula"
+   },
+   "src": "apostila p. 24 e p. 25"
+  },
+  {
+   "tag": "Escala - inversa",
+   "cmd": "Na escala 1:50.000, qual distância no mapa corresponde a 2,5 km no terreno?",
+   "alts": [
+    "0,5 cm.",
+    "2,5 cm.",
+    "5 cm.",
+    "50 cm.",
+    "1 cm."
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "Erro de conta: 2,5 km = 250.000 cm. Dividir por 500.000 em vez de 50.000 dá 0,5 cm, e a escala é 1:50.000.",
+    "B": "Erro de unidade: 2,5 é o valor em km, e não a medida no mapa. A conta correta dá 5 cm.",
+    "C": "Correta: 2,5 km = 250.000 cm; 250.000 ÷ 50.000 = 5 cm (p. 24 e 25).",
+    "D": "Erro de unidade: 50 cm sai de dividir por 5.000, em vez de 50.000. O resultado correto é 5 cm.",
+    "E": "Na escala 1:50.000, 1 cm no mapa equivale a 500 m, e não a 2,5 km. Tomar 1 cm como medida fixa de terreno é o erro (p. 24)."
+   },
+   "traps": {
+    "A": "formula",
+    "B": "unidade",
+    "D": "unidade",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 24 e p. 25"
+  },
+  {
+   "tag": "Linha seca - conferência",
+   "cmd": "Um trecho do limite do setor é uma linha seca: parte de um rio e segue 10 km ao norte, sem cerca nem muro. Como esse limite deve ser conferido em campo?",
+   "alts": [
+    "Confirmando-o no mapa e no descritivo, a partir do elemento visível de referência, já que a linha não está materializada.",
+    "Procurando uma cerca ou um muro que marque o limite no terreno.",
+    "Escolhendo o traçado mais provável, que parece natural na paisagem.",
+    "Considerando que não existe limite, pois só há limites materializados.",
+    "Ampliando o perímetro até o próximo rio visível."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correta: a apostila manda usar sempre o mapa e o descritivo para confirmar os limites, e a linha seca depende do elemento visível de referência (p. 29).",
+    "B": "Linha seca não está materializada no terreno. Procurar cerca ou muro é justamente o erro (p. 29).",
+    "C": "Escolher o traçado pela aparência é adivinhar. A apostila manda confirmar pelo mapa e pelo descritivo (p. 29).",
+    "D": "Exagero: linhas secas existem e são limites de setor, mesmo sem materialização no terreno (p. 29).",
+    "E": "O recenseador não pode alterar o perímetro do setor em hipótese alguma (p. 30)."
+   },
+   "traps": {
+    "B": "oposto",
+    "C": "conteudo",
+    "D": "exagero",
+    "E": "oposto"
+   },
+   "src": "apostila p. 29 e p. 30"
+  }
+ ],
+ "cartoes": [
+  {
+   "q": "Como estimar a distância entre dois pontos com a escala gráfica, segundo a apostila?",
+   "a": "Medindo com polegar e indicador na escala e transferindo a medida para o trecho (p. 25)."
+  },
+  {
+   "q": "Rodovias e estradas podem ser delimitadores de setor independentemente de quê?",
+   "a": "Do tipo de pavimento, asfaltadas ou não (p. 29)."
+  },
+  {
+   "q": "Qual critério distingue um galpão de uma casa na imagem de satélite?",
+   "a": "O tamanho: grandes construções ou galpões têm dimensões maiores que casas ou árvores (p. 26)."
+  },
+  {
+   "q": "Que veículos podem ser necessários para percorrer caminhos e ramais secundários?",
+   "a": "Veículos maiores (tracionados) ou menores (motocicletas), conforme as condições de tráfego (p. 29)."
+  },
+  {
+   "q": "O que pode conectar uma linha seca?",
+   "a": "Um ponto de referência visível a outro, ou uma distância fixa a partir de um elemento visível (p. 29)."
+  },
+  {
+   "q": "Qual é a finalidade do item 'Acessibilidade e Observações' do descritivo?",
+   "a": "Registrar informações sobre o acesso e o percurso do setor, como restrições de acesso (p. 31)."
+  }
+ ],
+ "vf": [
+  {
+   "s": "Estradas podem acompanhar rios ou ligar diferentes propriedades, e essa relação ajuda a reconhecer elementos na imagem de satélite.",
+   "v": true,
+   "why": "A apostila cita a localização, com estradas que acompanham rios ou ligam propriedades, como critério de interpretação (p. 27)."
+  },
+  {
+   "s": "Na escala gráfica, a distância é medida com régua de papel, e não com os dedos.",
+   "v": false,
+   "why": "A apostila sugere medir com polegar e indicador diretamente na escala gráfica (p. 25)."
+  },
+  {
+   "s": "Caminhos, ramais e acessos secundários costumam ser pavimentados e são sempre percorridos por carros de passeio.",
+   "v": false,
+   "why": "A apostila diz que esses caminhos tendem a não ter pavimento e, às vezes, exigem veículos tracionados ou motocicletas (p. 29)."
+  },
+  {
+   "s": "Uma linha seca pode ser definida por uma distância fixa a partir de um elemento visível, como 10 km ao norte de um rio.",
+   "v": true,
+   "why": "É o exemplo dado pela apostila para linhas secas (p. 29)."
+  },
+  {
+   "s": "Se o recenseador achar que o perímetro está errado, pode alterá-lo para facilitar a coleta.",
+   "v": false,
+   "why": "A apostila diz que o recenseador não pode alterar o perímetro do setor em hipótese alguma (p. 30)."
+  },
+  {
+   "s": "Se o ponto inicial do setor for de difícil acesso, o recenseador pode adotar outro ponto e deve comunicar o Supervisor.",
+   "v": true,
+   "why": "A apostila permite outro ponto de fácil acesso e pede a comunicação ao Supervisor (p. 28)."
+  }
+ ]
+}

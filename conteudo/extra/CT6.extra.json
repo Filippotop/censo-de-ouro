@@ -1,0 +1,374 @@
+{
+ "qs": [
+  {
+   "tag": "Unidades recenseadas",
+   "cmd": "Qual das unidades abaixo é recenseada pelo Censo Agropecuário, segundo a apostila?",
+   "alts": [
+    "Uma escola rural do município.",
+    "Um hospital do distrito.",
+    "Um estabelecimento agropecuário que produz verduras para venda.",
+    "Uma igreja localizada em área rural.",
+    "Uma residência com quintal e horta usados só para lazer dos moradores."
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "Escolas não fazem parte da coleta do Censo Agropecuário (p. 51).",
+    "B": "Hospitais também não são recenseados, pois só os estabelecimentos agropecuários entram na coleta (p. 51).",
+    "C": "Correto: o estabelecimento agropecuário, como a produção de verduras para venda, é recenseado (p. 51 e 55).",
+    "D": "Igrejas não são recenseadas, mesmo em área rural (p. 51).",
+    "E": "Sem exploração agropecuária, a residência com horta de lazer não é unidade recenseável (p. 52)."
+   },
+   "traps": {
+    "A": "conteudo",
+    "B": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 51 e 52"
+  },
+  {
+   "tag": "Lavoura temporária",
+   "cmd": "Segundo a apostila, qual característica define a lavoura temporária?",
+   "alts": [
+    "É plantada uma vez e produz frutos por muitos anos, como o café.",
+    "Nasce, cresce e é colhida no mesmo ano, e depois precisa ser replantada.",
+    "Consiste em criar peixes e camarões em tanques.",
+    "Cresce sem solo, com as raízes em solução nutritiva.",
+    "Produz legumes e verduras para consumo apenas da família."
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "Essa é a definição de lavoura permanente, que não precisa de replantio todo ano (p. 56).",
+    "B": "Correto: a lavoura temporária nasce, cresce e é colhida no mesmo ano, e depois é replantada (p. 55).",
+    "C": "Criação de peixes e camarões é aquicultura, e não lavoura temporária (p. 56).",
+    "D": "Esse é o conceito de hidroponia, cultivo sem solo, e não de lavoura temporária (p. 56).",
+    "E": "Legumes e verduras são exemplos de horticultura. A palavra apenas torna a afirmação falsa (p. 56)."
+   },
+   "traps": {
+    "A": "conteudo",
+    "C": "conteudo",
+    "D": "conteudo",
+    "E": "exagero"
+   },
+   "src": "apostila p. 55 e 56"
+  },
+  {
+   "tag": "Exploração florestal",
+   "cmd": "Segundo a apostila, qual exemplo corresponde à exploração de matas e florestas?",
+   "alts": [
+    "Coleta de frutos de matas nativas, como babaçu, açaí e buriti.",
+    "Criação de bois, porcos e galinhas.",
+    "Cultivo de cogumelos e plantas medicinais.",
+    "Criação de rãs e jacarés em tanques.",
+    "Produção de café e laranja."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: a coleta de frutos de matas nativas é exploração de matas e florestas (p. 56).",
+    "B": "Bois, porcos e galinhas são exemplos de criação de animais, outra atividade (p. 56).",
+    "C": "Cogumelos e plantas medicinais são exemplos de horticultura (p. 56).",
+    "D": "Rãs e jacarés são exemplos de aquicultura, e não de exploração florestal (p. 56).",
+    "E": "Café e laranja são exemplos de lavoura permanente (p. 56)."
+   },
+   "traps": {
+    "B": "conteudo",
+    "C": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 56"
+  },
+  {
+   "tag": "Criação de animais não recenseável",
+   "cmd": "Segundo a apostila, a criação de animais destinados a experiências de laboratório é considerada atividade agropecuária?",
+   "alts": [
+    "Sim, porque toda criação de animais é atividade agropecuária.",
+    "Sim, desde que o animal seja de médio porte.",
+    "Não, pois a apostila não considera atividade agropecuária a criação de animais destinados a experiências de laboratório, soros e vacinas.",
+    "Não, porque o laboratório fica em área urbana.",
+    "Sim, se o criador vender os animais para o mercado."
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "Nem toda criação é atividade agropecuária. A palavra toda torna a afirmação falsa (p. 54).",
+    "B": "O porte não é o critério de exclusão. Animais de médio porte podem ser agropecuários, e a exclusão vem da finalidade (p. 54 e 56).",
+    "C": "Correto: a apostila não considera atividade agropecuária a criação de animais destinados a experiências de laboratório, soros e vacinas (p. 54).",
+    "D": "A localização não define a atividade, rural ou urbana, segundo a apostila (p. 55).",
+    "E": "Vender os animais não é o critério. A exclusão vem da finalidade, como experiências ou produção de soros (p. 54)."
+   },
+   "traps": {
+    "A": "exagero",
+    "B": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 54 a 56"
+  },
+  {
+   "tag": "Produtor sem área: extrativista",
+   "cmd": "Um extrativista coleta castanha-do-brasil e lenha em matas, sem terra própria. Segundo a apostila, como esse caso deve ser tratado?",
+   "alts": [
+    "Como unidade não recenseável, por não ter área própria.",
+    "Como produtor sem área, com a atividade registrada e o questionário aplicado.",
+    "Como lavoura permanente, pois a coleta é feita no mesmo lugar.",
+    "Como estabelecimento urbano, por causa do local de moradia.",
+    "Como horticultor, pois coleta produtos vegetais."
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "Não ter área própria não torna a unidade não recenseável. A apostila manda registrar a atividade e aplicar o questionário (p. 57).",
+    "B": "Correto: o extrativista que coleta produtos de matas, como castanha-do-brasil e lenha, é produtor sem área (p. 57).",
+    "C": "Lavoura permanente é plantação colocada no solo, que dá frutos por anos. Coleta em matas não é esse caso (p. 56 e 57).",
+    "D": "A localização não define o estabelecimento, que independe de ser rural ou urbano (p. 55).",
+    "E": "Horticultura é a produção de legumes, verduras, plantas medicinais, condimentares e cogumelos, e não a coleta em matas (p. 56)."
+   },
+   "traps": {
+    "A": "oposto",
+    "C": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 56 e 57"
+  },
+  {
+   "tag": "Atividades eventuais",
+   "cmd": "Segundo a apostila, por que as atividades dos produtores sem área são chamadas de eventuais?",
+   "alts": [
+    "Porque não precisam de questionário.",
+    "Porque dependem da melhor época para ocorrer.",
+    "Porque só acontecem em áreas urbanas.",
+    "Porque não usam recursos naturais.",
+    "Porque não podem ser coletadas em nenhum caso."
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "Ao contrário: o questionário também deve ser aplicado a essas atividades (p. 57).",
+    "B": "Correto: a apostila diz que são atividades eventuais, que dependem da melhor época para ocorrer (p. 57).",
+    "C": "Matas, beiras de estradas e vazantes são locais citados pela apostila, e não áreas urbanas (p. 57).",
+    "D": "O produtor sem área utiliza recursos naturais ou áreas temporárias. Não usar recursos é o oposto do caso (p. 57).",
+    "E": "A palavra nenhum torna a afirmação falsa: em certos casos a produção deve ser coletada (p. 57 e 58)."
+   },
+   "traps": {
+    "A": "oposto",
+    "C": "conteudo",
+    "D": "oposto",
+    "E": "exagero"
+   },
+   "src": "apostila p. 57"
+  },
+  {
+   "tag": "Registro após caracterização",
+   "cmd": "Depois de a propriedade ser caracterizada como estabelecimento agropecuário, o que deve ser registrado, segundo a apostila?",
+   "alts": [
+    "Somente o nome do proprietário e o endereço da sede.",
+    "Apenas a área total da propriedade, em hectares.",
+    "Todos os efetivos de animais, todas as culturas temporárias e permanentes e todos os produtos coletados e extraídos.",
+    "Somente as unidades domiciliares e o número de moradores.",
+    "Somente os produtos vendidos no último mês."
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "A apostila manda registrar efetivos, culturas e produtos, e não apenas dados de identificação (p. 53).",
+    "B": "Área em hectares não é o registro descrito nesse momento. A apostila manda registrar a produção (p. 53).",
+    "C": "Correto: depois de caracterizar a propriedade, registram-se os efetivos, as culturas, os produtos coletados e extraídos e tudo mais que for produzido (p. 53).",
+    "D": "Unidades domiciliares não são recenseadas, e o número de moradores não é o registro descrito (p. 51 e 53).",
+    "E": "Restringir ao que foi vendido é indevido: a apostila manda registrar tudo o que é produzido (p. 53)."
+   },
+   "traps": {
+    "A": "conteudo",
+    "B": "unidade",
+    "D": "conteudo",
+    "E": "exagero"
+   },
+   "src": "apostila p. 53"
+  },
+  {
+   "tag": "Setor censitário",
+   "cmd": "Em um setor censitário, quantas unidades recenseáveis podem existir, segundo a apostila?",
+   "alts": [
+    "Exatamente uma, sempre.",
+    "Nenhuma, pois o setor é só urbano.",
+    "Uma ou mais.",
+    "Somente as unidades com área acima de determinado tamanho.",
+    "Apenas as que têm forma jurídica de empresa."
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "O número é variável: pode haver uma ou mais unidades recenseáveis (p. 51). A palavra sempre torna a afirmação falsa.",
+    "B": "A apostila não fala em setor só urbano. A localização não é critério de unidade recenseável (p. 51 e 55).",
+    "C": "Correto: em cada setor censitário pode haver uma ou mais unidades recenseáveis (p. 51).",
+    "D": "Tamanho não é critério: a caracterização independe de tamanho (p. 55).",
+    "E": "Forma jurídica não é critério: a caracterização independe dela (p. 55)."
+   },
+   "traps": {
+    "A": "exagero",
+    "B": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 51 e 55"
+  },
+  {
+   "tag": "Comodato",
+   "cmd": "Segundo a apostila, o que é comodato, citado no tratamento dos produtores sem área?",
+   "alts": [
+    "Contrato de arrendamento com pagamento em produto.",
+    "Situação em que o produtor usa a terra emprestada, sem pagar.",
+    "Forma de parceria em que o lucro é dividido.",
+    "Ocupação de terra pública sem autorização.",
+    "Cessão definitiva da propriedade ao produtor."
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "O comodato não é arrendamento com pagamento. A apostila define o comodato como uso de terra emprestada, sem pagar (p. 57).",
+    "B": "Correto: no comodato, o produtor usa a terra emprestada, sem pagar (p. 57, nota de rodapé).",
+    "C": "Parceria é outra forma de uso da terra citada pela apostila. A divisão de lucro não é a definição de comodato (p. 57).",
+    "D": "Ocupação sem autorização não é a definição de comodato, que pressupõe o empréstimo (p. 57).",
+    "E": "Cessão definitiva é o contrário de uso emprestado. No comodato, a terra apenas é emprestada (p. 57)."
+   },
+   "traps": {
+    "A": "conteudo",
+    "C": "conteudo",
+    "D": "conteudo",
+    "E": "oposto"
+   },
+   "src": "apostila p. 57"
+  },
+  {
+   "tag": "Produção de subsistência",
+   "cmd": "Em que situação a produção de alimentos é classificada como subsistência, mesmo com parte dela vendida ou trocada, segundo a apostila?",
+   "alts": [
+    "Quando a família não consome nada do que produz, e tudo é vendido.",
+    "Quando a quantidade, a qualidade ou a diversidade dos alimentos da família depende, total ou em sua maior parte, da atividade agropecuária.",
+    "Quando a produção é feita em área urbana, como passatempo.",
+    "Quando a venda é feita para o mercado externo, em grande volume.",
+    "Quando o produtor não tem nenhuma relação com a alimentação da família."
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "A apostila diz que a subsistência atende às necessidades vitais da família. Tudo vendido é o oposto disso (p. 53).",
+    "B": "Correto: a dependência da alimentação da família em relação à atividade agropecuária caracteriza a subsistência, mesmo com parte vendida ou trocada (p. 53).",
+    "C": "Produção como passatempo é caso de lazer, que não é recenseado (p. 52 e 53).",
+    "D": "Venda para mercado externo não é a definição de subsistência, que atende às necessidades da família (p. 53).",
+    "E": "Subsistência liga a produção à alimentação da família, o contrário da afirmação (p. 53)."
+   },
+   "traps": {
+    "A": "oposto",
+    "C": "conteudo",
+    "D": "conteudo",
+    "E": "oposto"
+   },
+   "src": "apostila p. 52 e 53"
+  },
+  {
+   "tag": "Visita e classificação",
+   "cmd": "Um recenseador visita um sítio. O morador diz que ali só há quintal e horta de lazer, mas, da cerca, o recenseador vê uma plantação grande de milho. Segundo a apostila, o que deve ser feito?",
+   "alts": [
+    "Encerrar a visita sem perguntar, pois a cerca mostra que a propriedade não é recenseável.",
+    "Registrar a propriedade como estabelecimento agropecuário pela plantação vista da cerca.",
+    "Aplicar o questionário de abordagem inicial, pois a classificação é feita por ele, e não por decisão direta do recenseador.",
+    "Decidir a classificação pelo tamanho da plantação, já que a área grande define o estabelecimento.",
+    "Pedir ao Posto Censitário que classifique a propriedade pelo mapa do setor."
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "Não é possível identificar só olhando pela cerca. Encerrar sem perguntar pula a classificação (p. 53).",
+    "B": "A plantação vista da cerca não basta para classificar, porque só olhando não se identifica a atividade (p. 53).",
+    "C": "Correto: a classificação cabe ao questionário de abordagem inicial, e não a uma decisão direta do recenseador (p. 53).",
+    "D": "Tamanho não é critério de caracterização, segundo a apostila (p. 55).",
+    "E": "O mapa do setor ajuda a localizar, mas não define se a unidade é recenseável (p. 53)."
+   },
+   "traps": {
+    "A": "conteudo",
+    "B": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 53"
+  },
+  {
+   "tag": "Afirmação correta",
+   "cmd": "Qual das afirmações sobre as atividades agropecuárias, florestais e aquícolas está correta, segundo a apostila?",
+   "alts": [
+    "Lojas e escolas são recenseadas quando estão em área rural.",
+    "O produtor sem área precisa de área própria delimitada para ser registrado.",
+    "A aquicultura inclui a criação de peixes, camarões, moluscos, jacarés e rãs.",
+    "O pesque-pague é estabelecimento mesmo sem criação de peixes, bastando receber visitantes.",
+    "A exploração florestal inclui a horticultura de legumes e verduras."
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "Lojas e escolas não são recenseadas, mesmo em área rural (p. 51).",
+    "B": "A apostila diz que o produtor sem área não precisa de área própria nem de espaço físico delimitado (p. 57).",
+    "C": "Correto: a aquicultura é a criação de peixes, camarões, moluscos, jacarés e rãs (p. 56).",
+    "D": "Sem criação e engorda de peixes, o pesque-pague não é estabelecimento. Receber visitantes não basta (p. 56).",
+    "E": "Horticultura é outra atividade, de legumes e verduras, separada da exploração florestal (p. 56)."
+   },
+   "traps": {
+    "A": "oposto",
+    "B": "oposto",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 56 e 57"
+  }
+ ],
+ "cartoes": [
+  {
+   "q": "O que é lavoura temporária? Dê um exemplo.",
+   "a": "Plantação que nasce, cresce e é colhida no mesmo ano, e depois precisa ser replantada; por exemplo, milho, feijão, arroz ou soja (p. 55)."
+  },
+  {
+   "q": "Quais são as fases de uma lavoura, segundo a apostila?",
+   "a": "Plantio, crescimento, colheita e pós-colheita (p. 56)."
+  },
+  {
+   "q": "O que é aquicultura?",
+   "a": "Criação de peixes, camarões, moluscos, jacarés e rãs (p. 56)."
+  },
+  {
+   "q": "O que a horticultura abrange?",
+   "a": "Legumes, verduras, plantas medicinais, condimentares e cogumelos (p. 56)."
+  },
+  {
+   "q": "Quais são exemplos de criação de animais?",
+   "a": "Criação, recriação ou engorda de animais de grande, médio e pequeno porte, como bois, porcos, galinhas e abelhas (p. 56)."
+  },
+  {
+   "q": "Dê dois exemplos de exploração de matas e florestas.",
+   "a": "Plantio de árvores para venda de celulose e coleta de frutos de matas nativas, como babaçu, açaí e buriti (p. 56)."
+  }
+ ],
+ "vf": [
+  {
+   "s": "A criação de animais destinados a experiências de laboratório ou à produção de vacinas não é atividade agropecuária, segundo a apostila.",
+   "v": true,
+   "why": "Esses animais não são considerados atividades agropecuárias, florestais e aquícolas (p. 54)."
+  },
+  {
+   "s": "Os camarões e as rãs são exemplos de criação de animais, e não de aquicultura.",
+   "v": false,
+   "why": "Criação de peixes, camarões, moluscos, jacarés e rãs é aquicultura (p. 56)."
+  },
+  {
+   "s": "O produtor sem área precisa ter área própria delimitada para que sua atividade seja registrada.",
+   "v": false,
+   "why": "A apostila diz que ele não precisa de área própria nem de espaço físico delimitado (p. 57)."
+  },
+  {
+   "s": "O plantio de árvores para venda de celulose é uma exploração de florestas incluída nas atividades recenseáveis.",
+   "v": true,
+   "why": "A apostila dá esse plantio como exemplo de exploração de matas e florestas (p. 56)."
+  },
+  {
+   "s": "Um estabelecimento agropecuário pode ser recenseado mesmo que seja de pequeno tamanho.",
+   "v": true,
+   "why": "A caracterização como estabelecimento independe de tamanho (p. 55)."
+  },
+  {
+   "s": "Produtor sem área é o que atua somente em áreas urbanas.",
+   "v": false,
+   "why": "Ele usa recursos naturais ou áreas disponíveis temporariamente, como beira de estradas e vazantes (p. 57)."
+  }
+ ]
+}

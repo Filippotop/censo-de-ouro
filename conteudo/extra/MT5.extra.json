@@ -1,0 +1,374 @@
+{
+ "qs": [
+  {
+   "tag": "soma de quadro",
+   "cmd": "Um quadro mostra o número de estabelecimentos de um setor: lavoura, 45; pecuária, 30; mista, 25. Qual é o total de estabelecimentos do setor?",
+   "alts": [
+    "70",
+    "100",
+    "1.000",
+    "55",
+    "200"
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "70 é 45 + 25, o que deixa de fora a pecuária (30) do total.",
+    "B": "Correto: 45 + 30 + 25 = 100 estabelecimentos.",
+    "C": "1.000 é o total multiplicado por 10, uma mudança de ordem de grandeza sem base no quadro.",
+    "D": "55 soma só pecuária e mista (30 + 25), deixando a lavoura de fora.",
+    "E": "200 soma o total duas vezes, em vez de somar uma vez cada tipo."
+   },
+   "traps": {
+    "A": "formula",
+    "C": "unidade",
+    "D": "detalhe",
+    "E": "formula"
+   },
+   "src": ""
+  },
+  {
+   "tag": "total e valor faltante",
+   "cmd": "Uma tabela de domicílios traz: Setor A, 700; Setor B, 380; Total, 1.240. Quantos domicílios tem o Setor C, que não aparece na lista, sabendo que o total inclui os três setores?",
+   "alts": [
+    "160",
+    "1.080",
+    "540",
+    "320",
+    "1.620"
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: 1.240 − 700 − 380 = 160 domicílios no Setor C.",
+    "B": "1.080 soma os dois setores conhecidos (700 + 380), quando a conta exige subtrair essa soma do total.",
+    "C": "540 é o total menos apenas o Setor A (1.240 − 700), deixando de subtrair o Setor B.",
+    "D": "320 é a diferença entre os setores A e B (700 − 380), que a pergunta não pede.",
+    "E": "1.620 soma o total e o Setor B, como se o total não incluísse os setores."
+   },
+   "traps": {
+    "B": "formula",
+    "C": "formula",
+    "D": "detalhe",
+    "E": "formula"
+   },
+   "src": ""
+  },
+  {
+   "tag": "quilômetro em metro",
+   "cmd": "Um trecho de um percurso de recenseamento tem 2,5 km. Quantos metros tem esse trecho?",
+   "alts": [
+    "25 m",
+    "250 m",
+    "2.500 m",
+    "25.000 m",
+    "2,5 m"
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "25 m resulta de multiplicar por 10, e não por 1.000.",
+    "B": "250 m multiplica por 100, fator errado para quilômetros.",
+    "C": "Correto: 1 km = 1.000 m; 2,5 × 1.000 = 2.500 m.",
+    "D": "25.000 m multiplica por 10.000, que é o fator do hectare em metros quadrados, e não o de quilômetros.",
+    "E": "2,5 m mantém o número e só troca o nome da unidade, sem converter."
+   },
+   "traps": {
+    "A": "unidade",
+    "B": "unidade",
+    "D": "unidade",
+    "E": "unidade"
+   },
+   "src": ""
+  },
+  {
+   "tag": "diferença entre extremos",
+   "cmd": "Em um quadro de estabelecimentos por município: Alfa, 80; Beta, 120; Gama, 50. Qual é a diferença entre o município com mais estabelecimentos e o com menos?",
+   "alts": [
+    "30",
+    "70",
+    "170",
+    "50",
+    "80"
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "30 é a diferença entre Alfa e Gama (80 − 50), que não são o maior e o menor do quadro.",
+    "B": "Correto: o maior valor é 120 (Beta) e o menor é 50 (Gama); 120 − 50 = 70.",
+    "C": "170 soma o maior e o menor valor (120 + 50), quando a pergunta pede a diferença.",
+    "D": "50 é o menor valor do quadro, e não a diferença entre eles.",
+    "E": "80 é o valor de Alfa, que não é nem o maior nem o menor."
+   },
+   "traps": {
+    "A": "detalhe",
+    "C": "formula",
+    "D": "detalhe",
+    "E": "conteudo"
+   },
+   "src": ""
+  },
+  {
+   "tag": "contagem em quadro cruzado",
+   "cmd": "Um quadro de criação tem 36 coelhos: 20 são fêmeas e 16 são machos. Entre as fêmeas, 12 são brancas. Quantas fêmeas não são brancas?",
+   "alts": [
+    "8",
+    "16",
+    "24",
+    "4",
+    "28"
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: 20 fêmeas − 12 brancas = 8 fêmeas que não são brancas.",
+    "B": "16 é o número de machos, que não entra na pergunta, que trata só de fêmeas.",
+    "C": "24 subtrai as brancas do total de coelhos (36 − 12), misturando machos e fêmeas.",
+    "D": "4 vem de subtrair os machos das fêmeas (20 − 16), uma comparação entre sexos que não responde à cor.",
+    "E": "28 soma os machos e as fêmeas brancas (16 + 12), misturando critérios de sexo e cor."
+   },
+   "traps": {
+    "B": "detalhe",
+    "C": "formula",
+    "D": "formula",
+    "E": "formula"
+   },
+   "src": ""
+  },
+  {
+   "tag": "maior variação entre anos",
+   "cmd": "Número de estabelecimentos de um município: 2021, 150; 2022, 210; 2023, 180; 2024, 240. Qual foi a maior variação absoluta entre dois anos consecutivos?",
+   "alts": [
+    "30",
+    "60",
+    "90",
+    "150",
+    "240"
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "30 é a queda de 2022 para 2023 (210 − 180), uma variação real, mas menor que as outras.",
+    "B": "Correto: de 2021 a 2022 são +60; de 2023 a 2024 são também +60; as demais variações são menores.",
+    "C": "90 é a diferença entre 2021 e 2024 (240 − 150), que não são anos consecutivos.",
+    "D": "150 é o número de estabelecimentos de 2021, e não uma variação.",
+    "E": "240 é o valor de 2024, e não a variação até ele."
+   },
+   "traps": {
+    "A": "detalhe",
+    "C": "formula",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": ""
+  },
+  {
+   "tag": "croqui com ida e volta",
+   "cmd": "Um recenseador sai da sede e percorre 3 km para o norte, depois 4 km para o leste e, por fim, volta 3 km para o sul. Qual é a distância total percorrida?",
+   "alts": [
+    "4 km",
+    "7 km",
+    "10 km",
+    "6 km",
+    "1 km"
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "4 km é a distância em linha reta entre a sede e o ponto final, e não o percurso total.",
+    "B": "7 km soma só os dois primeiros trechos (3 + 4), deixando de fora a volta de 3 km.",
+    "C": "Correto: 3 + 4 + 3 = 10 km; a distância percorrida soma todos os trechos.",
+    "D": "6 km soma só os dois trechos do norte e do sul (3 + 3), deixando de fora o leste.",
+    "E": "1 km subtrai 3 de 4 e ignora o trecho de volta."
+   },
+   "traps": {
+    "A": "conteudo",
+    "B": "detalhe",
+    "D": "formula",
+    "E": "formula"
+   },
+   "src": ""
+  },
+  {
+   "tag": "média com valor faltante",
+   "cmd": "Três municípios têm média de 150 estabelecimentos por município. Dois deles têm 120 e 180. Quantos estabelecimentos tem o terceiro?",
+   "alts": [
+    "150",
+    "120",
+    "300",
+    "450",
+    "180"
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: total = 3 × 150 = 450; 450 − 120 − 180 = 150.",
+    "B": "120 é o valor de um dos municípios já conhecidos, e não o do terceiro.",
+    "C": "300 é a soma dos dois conhecidos (120 + 180), esquecendo que a média exige o total de três.",
+    "D": "450 é o total dos três municípios, e não o valor de um deles.",
+    "E": "180 é o valor de um município já conhecido, repetido como resposta."
+   },
+   "traps": {
+    "B": "detalhe",
+    "C": "formula",
+    "D": "formula",
+    "E": "detalhe"
+   },
+   "src": ""
+  },
+  {
+   "tag": "percentual de vazios",
+   "cmd": "Em um setor há 800 domicílios: 480 estão ocupados e os demais estão vazios. Que percentual dos domicílios está vazio?",
+   "alts": [
+    "60%",
+    "40%",
+    "32%",
+    "20%",
+    "4%"
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "60% é o percentual de ocupados (480 ÷ 800), que é o complemento do pedido.",
+    "B": "Correto: 800 − 480 = 320 vazios; 320 ÷ 800 = 0,40, ou seja, 40%.",
+    "C": "32% divide 320 por 1.000, base que não é o total de domicílios.",
+    "D": "20% divide 160 (480 − 320) por 800, misturando ocupados e vazios na conta.",
+    "E": "4% desloca a vírgula de 0,40 e apresenta o resultado dez vezes menor."
+   },
+   "traps": {
+    "A": "conteudo",
+    "C": "formula",
+    "D": "formula",
+    "E": "unidade"
+   },
+   "src": ""
+  },
+  {
+   "tag": "escala de mapa inversa",
+   "cmd": "Em um mapa na escala 1:50.000, 1 cm do mapa corresponde a 50.000 cm no terreno. Duas sedes estão a 4 cm uma da outra no mapa. Qual é a distância real entre elas, em quilômetros?",
+   "alts": [
+    "2 km",
+    "20 km",
+    "200 km",
+    "0,2 km",
+    "4 km"
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: 4 × 50.000 = 200.000 cm; como 1 km = 100.000 cm, são 2 km.",
+    "B": "20 km erra o número de zeros: 200.000 cm são 2 km, e não 20.",
+    "C": "200 km trata 200.000 cm como 200.000 m, o que multiplica a distância por 100.",
+    "D": "0,2 km usa 1 km = 1.000.000 cm, conversão que não corresponde a 1 km.",
+    "E": "4 km lê 1 cm do mapa como 1 km, ignorando a escala 1:50.000."
+   },
+   "traps": {
+    "B": "unidade",
+    "C": "unidade",
+    "D": "unidade",
+    "E": "formula"
+   },
+   "src": ""
+  },
+  {
+   "tag": "média de três anos",
+   "cmd": "Produção de sacas de um município: 2022, 400 sacas; 2023, 480 sacas; 2024, 440 sacas. Qual foi a média anual de sacas no período?",
+   "alts": [
+    "420",
+    "480",
+    "1.320",
+    "880",
+    "440"
+   ],
+   "ans": "E",
+   "ex": {
+    "A": "420 é a média só de 2022 e 2024 (400 + 440 = 840; 840 ÷ 2), deixando de fora 2023.",
+    "B": "480 é o maior valor do período (2023), e não a média.",
+    "C": "1.320 é a soma dos três anos, que ainda precisa ser dividida por 3.",
+    "D": "880 é a soma de 2022 e 2023 (400 + 480), sem incluir 2024 e sem dividir por 3.",
+    "E": "Correto: 400 + 480 + 440 = 1.320; 1.320 ÷ 3 = 440 sacas por ano."
+   },
+   "traps": {
+    "A": "detalhe",
+    "B": "conteudo",
+    "C": "formula",
+    "D": "formula"
+   },
+   "src": ""
+  },
+  {
+   "tag": "produtividade ponderada",
+   "cmd": "Dois municípios informaram: X tem 30 hectares e colheu 900 sacas; Y tem 20 hectares e colheu 500 sacas. Qual é a produtividade do conjunto, em sacas por hectare, dividindo o total de sacas pelo total de hectares?",
+   "alts": [
+    "28 sacas/ha",
+    "27,5 sacas/ha",
+    "30 sacas/ha",
+    "25 sacas/ha",
+    "50 sacas/ha"
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: 1.400 sacas ÷ 50 hectares = 28 sacas por hectare.",
+    "B": "27,5 é a média simples das produtividades de X (30) e Y (25), que não pondera pela área.",
+    "C": "30 é a produtividade de X sozinho, deixando Y de fora.",
+    "D": "25 é a produtividade de Y sozinho, e não a do conjunto.",
+    "E": "50 é o total de hectares, usado no lugar do quociente de sacas por área."
+   },
+   "traps": {
+    "B": "formula",
+    "C": "detalhe",
+    "D": "detalhe",
+    "E": "formula"
+   },
+   "src": ""
+  }
+ ],
+ "cartoes": [
+  {
+   "q": "Como se calcula a diferença entre dois valores de uma tabela?",
+   "a": "Subtrai-se o menor valor do maior; o resultado diz quanto um supera o outro."
+  },
+  {
+   "q": "Como se calcula a produtividade de um conjunto de áreas?",
+   "a": "Divide-se o total de sacas pelo total de hectares, e não se tira a média das produtividades."
+  },
+  {
+   "q": "Quantos metros tem 1 km?",
+   "a": "1.000 metros."
+  },
+  {
+   "q": "Em um mapa na escala 1:50.000, quantos centímetros do terreno correspondem a 1 cm do mapa?",
+   "a": "50.000 cm."
+  },
+  {
+   "q": "Em um croqui, o que é a distância em linha reta?",
+   "a": "A menor distância entre dois pontos, e não a distância percorrida no trajeto."
+  },
+  {
+   "q": "Em um quadro cruzado, como se acha quantos não têm uma característica?",
+   "a": "Subtraem-se do total da categoria os que têm a característica."
+  }
+ ],
+ "vf": [
+  {
+   "s": "Em um gráfico de linhas, a inclinação entre dois pontos mostra se a grandeza subiu ou caiu.",
+   "v": true,
+   "why": "Inclinação para cima indica aumento entre os dois anos; para baixo, queda."
+  },
+  {
+   "s": "Para converter 2,5 km em metros, multiplica-se por 100.",
+   "v": false,
+   "why": "Multiplica-se por 1.000: 2,5 km = 2.500 m. Por 100 daria 250 m."
+  },
+  {
+   "s": "Em um croqui, a distância percorrida é a soma dos trechos, mesmo quando o trajeto volta ao ponto de partida.",
+   "v": true,
+   "why": "Cada trecho percorrido conta, inclusive a volta; a linha reta é outra medida."
+  },
+  {
+   "s": "Na escala 1:50.000, 1 cm no mapa corresponde a 50.000 cm no terreno.",
+   "v": true,
+   "why": "É a própria definição da escala."
+  },
+  {
+   "s": "A produtividade média de dois municípios é a média simples das produtividades de cada um.",
+   "v": false,
+   "why": "Deve-se dividir o total de sacas pelo total de hectares; a média simples ignora áreas diferentes."
+  },
+  {
+   "s": "Em um quadro que lista todas as categorias, a linha de total deve bater com a soma das linhas.",
+   "v": true,
+   "why": "Se todas as categorias estão listadas, o total é a soma delas; se faltar categoria, o total pode ser maior."
+  }
+ ]
+}

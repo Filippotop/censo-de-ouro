@@ -643,6 +643,7 @@ select{font:inherit;padding:8px 12px;border-radius:10px;border:1px solid var(--r
 <script src="data/base.js"></script>
 <!-- estacoes:inicio -->
 <script src="data/peso.js"></script>
+<script src="data/plano.js"></script>
 <script src="data/estacoes/CT1.js"></script>
 <script src="data/estacoes/CT2.js"></script>
 <script src="data/estacoes/CT3.js"></script>
@@ -650,15 +651,18 @@ select{font:inherit;padding:8px 12px;border-radius:10px;border:1px solid var(--r
 <script src="data/estacoes/CT5.js"></script>
 <script src="data/estacoes/CT6.js"></script>
 <script src="data/estacoes/CT7.js"></script>
+<script src="data/estacoes/CT8.js"></script>
 <script src="data/estacoes/PT1.js"></script>
 <script src="data/estacoes/PT2.js"></script>
 <script src="data/estacoes/PT3.js"></script>
 <script src="data/estacoes/PT4.js"></script>
+<script src="data/estacoes/PT5.js"></script>
 <script src="data/estacoes/MT1.js"></script>
 <script src="data/estacoes/MT2.js"></script>
 <script src="data/estacoes/MT3.js"></script>
 <script src="data/estacoes/MT4.js"></script>
 <script src="data/estacoes/MT5.js"></script>
+<script src="data/estacoes/MT6.js"></script>
 <!-- estacoes:fim -->
 <script src="data/biblioteca.js"></script>
 <script src="js/calc.js"></script>
@@ -1468,7 +1472,7 @@ function vBib(){
   param=param||{};
   const s=(param&&param.s)||'formulas';
   app.innerHTML=`<div class="sec-title"><h2>Biblioteca</h2><span class="eyebrow">materiais para consulta e revisão</span></div>
-    ${subtabs([['formulas','Formulário'],['contas','Contas passo a passo'],['anc','Números-âncora'],['simb','Simbologia'],['glos','Glossário'],['metodo','Método']],s,k=>{param={s:k}; vBib();})}<div id="host"></div>`;
+    ${subtabs([['formulas','Formulário'],['anc','Números-âncora'],['glos','Glossário'],['metodo','Método']],s,k=>{param={s:k}; vBib();})}<div id="host"></div>`;
   ({contas:()=>CONTAS.montar(host(),{r:param&&param.r,mod:param&&param.mod}),formulas:bForm,anc:bAnc,simb:()=>bForm('M1'),glos:bGlos,metodo:vMetodo}[s]||bForm)();
   twScroll(host().querySelectorAll('.tw'));
 }
@@ -1509,7 +1513,7 @@ function bAnc(){
 function isoToday(){ const d=new Date(); return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`; }
 function planToday(){ return DATA.plan.find(p=>p.d===isoToday()); }
 function taskDone(p,i){ const t=p.tasks[i]; if(t.k==='mod'&&M[t.a]){ const s=modStats(t.a); if(s.done===s.n) return true; } if(t.k==='prova'&&EX[(t.a||'').split(':')[0]]){ const [ex,ar]=t.a.split(':'); const ds=allRuns(ex).filter(runReal).map(r=>r.areas).join(''); if(ar.split('').every(a=>ds.includes(a))) return true; } return !!S.plan[p.d+'|'+i]; }
-function planFase(d){ return d<'2026-11-16'?'início do plano':d<'2026-11-25'?'fase 1 · primeira passada':d<'2026-11-28'?'fase 2 · simulado e pontos fracos':d<'2026-12-05'?'fase 3 · provas e segunda passada':'fase 4 · véspera'; }
+function planFase(d){ const p=DATA.plan.find(x=>x.d===d); return p&&p.fase?p.fase:'plano'; }
 /* Painel "Pronto para a prova?": quatro critérios visíveis, sem nota escondida. Nenhum número garante aprovação. */
 function prontoCriterios(){
   const bl=['EL','MT','PT'].map(v=>({v,n:BLOCKS[v].name,...volStats(v)}));
@@ -1550,7 +1554,7 @@ function taskGo(t){
   if(t.k==='mod') return ()=>go('mod',{id:t.a,tab:S.read[t.a]?'q':'teoria'});
   if(t.k==='rev') return ()=>go('mod',{id:t.a,tab:'q'});
   if(t.k==='game') return ()=>go('game',{g:t.a});
-  if(t.k==='sim') return ()=>{ SIM=null; go('treino',{s:'sim',foco:t.a,n:/30/.test(t.t)?30:20}); };
+  if(t.k==='sim') return ()=>{ SIM=null; go('treino',{s:'sim',foco:t.a,n:/60 questões/.test(t.t)?60:/30/.test(t.t)?30:20}); };
   if(t.k==='recal') return ()=>go('treino',{s:'recal'});
   if(t.k==='erros') return ()=>go('treino',{s:'erros'});
   if(t.k==='bib') return ()=>go('biblioteca',{s:t.a});

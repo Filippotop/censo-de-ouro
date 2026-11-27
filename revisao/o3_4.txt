@@ -1,0 +1,31 @@
+Revisei os três extras: todas as contas foram refeitas e os assuntos comparados com os arquivos principais. Resultado (somente leitura):
+
+**(a) Problemas**
+
+- MT1 | questão 1, alt. E | ERRO | A explicação diz que 240 é "a parte que sobrou", mas o que sobra é 3/5 de 300 = 180. Novo texto: "240 é 4/5 de 300: troca o numerador 2 por 4. A parte que sobrou seria 3/5 de 300 = 180."
+- MT1 | questão 8, alt. D | ERRO | A explicação diz "6 − 4", mas 6 − 4 dá 2, não −2. Novo texto: "−2 faz 4 − 6 (ou −4 + 2): subtrai em vez de multiplicar a perda diária pelos 6 dias."
+- MT1 | questão 2, alt. D | AJUSTE | A explicação não diz qual erro leva a 15. Novo texto: "15 conta de 7 × 1 até 7 × 15, incluindo o 7 (um algarismo) e o 105 (três algarismos)."
+- MT1 | questão 6, alt. E | AJUSTE | A explicação não diz qual erro leva a 1. Novo texto: "1 subtrai numeradores e denominadores separadamente: (2 − 1)/(4 − 3) = 1/1 = 1."
+- MT1 | questão 10, alt. A | AJUSTE | Não está explicado de onde vem o 1/4. Novo texto: "5/12 é 2/3 − 1/4: subtrai de 2/3 a parte não vazia (1/4), quando fração de fração pede multiplicação."
+- MT1 | cartão 5 | AJUSTE | "Um decimal que se repete sem fim" está impreciso. Nova resposta: "Um decimal infinito em que um grupo de algarismos (o período) se repete sem fim, como 0,333...; é um número racional."
+- MT2 | questão 12, alt. B | ERRO | A explicação está errada: 240 m² sai de 6 × 40, ou seja, de converter 6 000 cm em 6 m, e não em 600 m. Novo texto: "240 m² erra a conversão de um lado: 6 000 cm são 60 m, e não 6 m (6 × 40 = 240)."
+- MT2 | questão 12, enunciado | AJUSTE | A largura (12 cm) é maior que o comprimento (8 cm). Novo texto: "...com 12 cm de comprimento e 8 cm de largura."
+- MT2 | questão 12, alt. C | AJUSTE | O erro que dá 20 m não está explicado. Novo texto: "1 200 m² converte 4 000 cm em 20 m, em vez de 40 m (60 × 20)."
+- MT2 | questão 10, alt. D | AJUSTE | 360 = 240 × 6 ÷ 4 não corresponde a nenhuma "inversão". Proposta: trocar a alternativa por "384", com a explicação: "384 inverte a relação com os recenseadores (240 × 6/5 × 4/3); com menos recenseadores, a coleta deve diminuir."
+- MT2 | questão 8, alt. E | AJUSTE | A explicação é vaga. Novo texto: "6 h são 360 min: multiplica 4,5 km por 80 min (o dobro de 40) e lê o resultado como horas." Alternativa mais simples: trocar a opção por "1 h 30 min" (90 min = 40 × 4,5 ÷ 2), com a explicação "erra o cálculo da regra de três".
+- MT2 | questão 3 | AJUSTE (repetição) | Repete o modelo da questão "20% de 650" do MT2 principal. Sugestão: pedir o total a partir da parte ("150 questionários correspondem a 5% do total; qual é o total?" → 3 000).
+- MT2 | vf 2 | AJUSTE (repetição) | O fato "o produto é constante" já está no cartão e no vf do principal. Trocar por: "Se 4 recenseadores levam 15 dias, 6 recenseadores levam 10 dias, no mesmo ritmo." (V; 4 × 15 = 6 × 10 = 60).
+- MT3 | questão 3, alt. B | AJUSTE | A explicação não diz o erro. Novo texto: "720 trata a hora como se tivesse 100 minutos: 7 × 100 + 20 = 720."
+- MT3 | questão 4, alt. D | AJUSTE | A explicação "confunde km² com hectare" está imprecisa. Novo texto: "20.000 ha usa 1 km² = 10.000 ha, confundindo com 1 ha = 10.000 m²."
+- MT3 | questão 10 | AJUSTE (repetição) | É o mesmo modelo da questão das 90 sacas do MT3 principal ("o dobro"), só trocando por "o triplo". Sugestão: "A parte maior tem 60 sacas a mais que a menor; juntas têm 480. Quantas há na menor?" Resposta: 210, porque 2x + 60 = 480. Os distratores precisam ser refeitos.
+- MT3 | questão 12, tag | AJUSTE | A questão não tem equação. Nova tag: "conversão de massa e divisão com resto".
+- MT3 | cartões 3 e 4 × vf 1 e 4 | AJUSTE (repetição interna) | "100 ha em 1 km²" e "14 dias em 2 semanas" aparecem como cartão e também como vf. Trocar os dois cartões por: "Quantos m² tem 1 km²?" → "1.000.000 m²" e "Quantos kg tem 1 tonelada?" → "1.000 kg".
+- MT3 | cartões 1, 4 e 6 | AJUSTE | Os três são triviais e fogem do foco do conteúdo (equações e medidas agrárias). Trocar o cartão 1 por: "Como resolver 3(x − 2) = 2x + 1?" → "Distribui: 3x − 6 = 2x + 1; logo x = 7."
+
+**(b)**
+
+ESTAÇÕES COM ERRO: MT1 (questões 1 e 8: o gabarito está certo, mas a explicação diz algo falso), MT2 (questão 12, alt. B: explicação falsa).
+
+Nos três extras, a alternativa indicada em "ans" é a única correta em todas as questões, conferido conta a conta.
+
+NÃO CONFERI: o campo "html", o "resumo" e as fontes, porque os extras só têm qs, cartões e vf. Não revisei os arquivos principais (MT1, MT2 e MT3.json); só os li para checar repetição de assunto.

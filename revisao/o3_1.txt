@@ -1,0 +1,25 @@
+Terminei de ler e comparar. Segue a revisão (somente leitura, nenhum arquivo foi alterado).
+
+**(a) Problemas**
+
+- **CT1 | questão 10 | AJUSTE** | A alternativa A não é claramente falsa. Brasília é capital, então "todas nas capitais" é discutível. E, na estrutura real, as agências são subordinadas às SES; a apostila só deixa de dizer isso. Trocar A por: "Há 566 Superintendências Estaduais, uma em cada agência municipal." Explicação A: "A apostila informa 27 SES (26 nas capitais e 1 no Distrito Federal) e 566 agências; os números estão trocados (p. 5)."
+- **CT1 | questão 10 | AJUSTE (repetição)** | Repete o assunto da CT1 base q12 ("Quantas SES… e onde estão?") e da CT2 base q3. Sugestão: refazer como pergunta sobre as 566 agências ou sobre o vínculo das unidades com a Presidência.
+- **CT1 | questão 5 | AJUSTE** | A explicação E diz que setor censitário é "instrumento de coleta", e isso é falso (é a unidade territorial de coleta). Nova explicação E: "A palavra apenas torna a frase incorreta. O setor censitário é a unidade territorial de coleta e o MME é um instrumento de trabalho; nenhum dos dois aparece na lista de recortes (p. 10 e 20)."
+- **CT1 | questão 12 | AJUSTE (repetição)** | Sobrepõe-se à CT1 base q7 (objetivo = levantar informações sobre todos os estabelecimentos) e ao vf 2 do próprio extra. Basta manter um dos dois.
+- **CT2 | questão 10 | AJUSTE** | A explicação A ("não do ACR") contradiz a p. 15, onde o ACR "é responsável também pela realização da coleta especial, da coleta descentralizada e da coleta propriamente dita, quando determinado". Por isso a alternativa A é defensável. Trocar A por: "Gerir o posto censitário e garantir que as instruções operacionais, técnicas e administrativas sejam observadas." Explicação A: "Essa é a atribuição do AOR, a quem o ACR é subordinado (p. 15 e 16)."
+- **CT2 | questão 2 | AJUSTE** | A explicação A diz que o ACR "não é o responsável pela gestão do posto". Só que a p. 16 diz que o ACR "coordena todas as atividades censitárias no âmbito do seu posto". Nova explicação A: "O ACR coordena as atividades censitárias do posto, mas é subordinado ao AOR; quem gere o posto e garante a observância das instruções é o AOR (p. 15 e 16)."
+- **CT2 | vf 4 | AJUSTE** | "O ACR é o responsável por gerir o posto censitário" é ambíguo, pelo mesmo motivo da p. 16. Nova afirmação: "O AOR é subordinado ao ACR." (v: false). Why: "É o contrário: o ACR é subordinado ao AOR, que gere o posto (p. 15 e 16)."
+- **CT2 | questão 9 | AJUSTE (repetição)** | É o espelho da CT2 base q8 (endereço que não existe mais → excluir). Para não repetir, refazer como "endereço novo, fora da lista → incluir".
+- **CT3 | questão 5 | AJUSTE** | A explicação D não explica de onde vem o número. Nova explicação D: "Erro de escala: 6 km sai de usar 1:100.000 (6 × 100.000 = 600.000 cm = 6 km), e não 1:50.000."
+- **CT3 | questão 1 | AJUSTE** | A explicação B não cita página e fala de "quadras", conceito urbano que não aparece no texto. Nova explicação B: "A apostila não fala em barbante nem em quadras; a estimativa rápida é feita com os dedos sobre a escala gráfica (p. 25)."
+- **CT3 | questões 5, 10 e 11 | AJUSTE (repetição)** | São mais três contas de escala 1:50.000, que se somam às quatro da base (q8, q10, q11, q12). Sugestão: manter só a q11 (conta inversa) e trocar as outras duas por itens sobre setores a serem excluídos ou estruturas não setorizadas, que só aparecem uma vez na base.
+- **CT3 | questão 8 | AJUSTE (repetição)** | Sobrepõe-se à CT3 base q18 (restrição de acesso fluvial).
+- **CT4 | questão 10 | AJUSTE** | A frase "para ser considerada acampamento" mistura o conceito com o critério do tipo de setor: uma instalação de 42 pessoas continua sendo um acampamento, só não forma o setor. Novo enunciado da A: "Só a de 50 atinge o mínimo para formar um setor do tipo Alojamento/Acampamento." Também repete a CT4 base q15 (mínimo de 50 do acampamento) e o vf 2 do extra. Trocar a questão por uma de Convento/Hospital/ILPI/IACA (mais de 50 habitantes permanentes).
+- **CT4 | questão 3 | AJUSTE (repetição)** | Sobrepõe-se à CT4 base q18 (acompanhamento por guia em terras indígenas). Sugestão: trocar por uma questão sobre a Convenção nº 169 da OIT (consulta obrigatória por meio das instituições representativas, p. 42).
+
+Conferi uma a uma as 48 questões, os 24 cartões e os 24 vf. Em todas, a alternativa indicada por "ans" é a única correta. Também conferi as contas: 6 cm → 3 km; 5 cm → 2,5 km; 2,5 km → 5 cm; os valores das alternativas erradas batem com o erro descrito.
+
+**(b)**
+ESTAÇÕES COM ERRO: nenhuma. Não achei gabarito errado nem questão com duas alternativas corretas. Achei só AJUSTES: em CT1, CT2, CT3 e CT4 há explicações imprecisas e repetição de assunto com a estação-base; em CT2 q10 a alternativa A é defensável pela p. 15.
+
+NÃO CONFERI: o "html" e o "resumo" das estações-base, porque o escopo eram só os extras. Também não conferi a figura da p. 33 (número de unidades em 2025) nem a tabela do geocódigo da p. 34, que não estão no texto das fontes; nenhuma questão dos extras depende delas. Não rodei o `npm test`.

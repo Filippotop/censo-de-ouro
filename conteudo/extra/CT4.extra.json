@@ -1,0 +1,374 @@
+{
+ "qs": [
+  {
+   "tag": "Sigla IACA",
+   "cmd": "Segundo a apostila, qual sigla substitui o termo orfanato?",
+   "alts": [
+    "ILPI.",
+    "IACA.",
+    "SESAI.",
+    "FUNAI.",
+    "OIT."
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "ILPI substitui o termo asilo, e não orfanato (p. 38).",
+    "B": "Correta: IACA é a Instituição de Acolhimento de Crianças e Adolescentes, que substitui o termo orfanato (p. 38).",
+    "C": "SESAI é a Secretaria Especial de Saúde Indígena, que apoia a indicação de guias. Não substitui termo algum (p. 42).",
+    "D": "FUNAI é a Fundação Nacional dos Povos Indígenas. Não é sigla de instituição de acolhimento (p. 42).",
+    "E": "OIT é a Organização Internacional do Trabalho, citada na Convenção nº 169. Não substitui o termo orfanato (p. 42)."
+   },
+   "traps": {
+    "A": "conteudo",
+    "C": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 38"
+  },
+  {
+   "tag": "Geocódigo - onde aparece",
+   "cmd": "Além dos títulos e rodapés dos mapas, em que outro lugar aparece o número do geocódigo, segundo a apostila?",
+   "alts": [
+    "No canto superior direito do Descritivo do Setor.",
+    "No canto inferior esquerdo da imagem de satélite.",
+    "Na lista de endereços do recenseador.",
+    "No número de estabelecimentos do setor.",
+    "Na legenda do mapa, ao lado dos símbolos."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correta: a numeração do geocódigo também aparece no canto superior direito do Descritivo do Setor (p. 34).",
+    "B": "A apostila não indica o geocódigo na imagem de satélite. Esse lugar não é citado (p. 34).",
+    "C": "A lista de endereços não é onde o geocódigo aparece. A apostila cita apenas os mapas e o descritivo (p. 34).",
+    "D": "O número de estabelecimentos influencia a carga de trabalho, mas não é o geocódigo (p. 33).",
+    "E": "A legenda explica símbolos e cores. O geocódigo não aparece nela (p. 23 e p. 34)."
+   },
+   "traps": {
+    "B": "conteudo",
+    "C": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 34"
+  },
+  {
+   "tag": "Guia em terras indígenas",
+   "cmd": "Além da FUNAI, qual órgão apoia a indicação do guia institucional ou guia-intérprete em terras indígenas?",
+   "alts": [
+    "Secretaria Especial de Saúde Indígena (SESAI).",
+    "Organização Internacional do Trabalho (OIT).",
+    "Instituto Brasileiro de Geografia e Estatística (IBGE).",
+    "Instituição de Longa Permanência para Idosos (ILPI).",
+    "Instituição de Acolhimento de Crianças e Adolescentes (IACA)."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correta: a indicação do guia é feita com apoio da FUNAI e da SESAI (p. 42).",
+    "B": "A OIT aparece na Convenção nº 169, que garante a consulta aos povos. Ela não participa da indicação do guia (p. 42).",
+    "C": "O IBGE faz o censo, mas a apostila diz que a indicação do guia tem apoio da FUNAI e da SESAI (p. 42).",
+    "D": "ILPI é instituição de acolhimento de idosos, citada em outro contexto (p. 38).",
+    "E": "IACA é instituição de acolhimento de crianças e adolescentes, também sem relação com a indicação do guia (p. 38)."
+   },
+   "traps": {
+    "B": "conteudo",
+    "C": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 42"
+  },
+  {
+   "tag": "Baixo patamar domiciliar",
+   "cmd": "Qual tipo de setor censitário abrange baixa quantidade de domicílios, ou um setor onde não foi identificada a presença de domicílios?",
+   "alts": [
+    "Agrovila.",
+    "Alojamento.",
+    "Setor com baixo patamar domiciliar.",
+    "Quartel e base militar.",
+    "Agrupamento quilombola."
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "Agrovila tem mais de 50 domicílios associados a Projetos de Assentamento. É o oposto de baixa quantidade (p. 38).",
+    "B": "Alojamento é um domicílio coletivo, geralmente vinculado a instituição, para moradia temporária (p. 37).",
+    "C": "Correta: é a definição de setor com baixo patamar domiciliar (p. 37).",
+    "D": "Quartel e base militar é uma instalação administrada por comando das Forças Armadas, com critério de habitantes permanentes (p. 37).",
+    "E": "Agrupamento quilombola é definido por 15 ou mais indivíduos autodeclarados, e não pelo número de domicílios (p. 38)."
+   },
+   "traps": {
+    "A": "oposto",
+    "B": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 37"
+  },
+  {
+   "tag": "Quartel e base militar",
+   "cmd": "Uma instalação administrada por comando das Forças Armadas é considerada setor censitário próprio quando tem quantos habitantes permanentes residindo há mais de um ano no local?",
+   "alts": [
+    "15 ou mais.",
+    "30 ou mais.",
+    "50 ou mais.",
+    "100 ou mais.",
+    "Mais de 500."
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "15 é o critério do agrupamento indígena e do agrupamento quilombola, e não do quartel (p. 37 e 38).",
+    "B": "30 não aparece como critério na apostila (p. 37).",
+    "C": "Correta: a instalação é considerada setor próprio com pelo menos 50 habitantes permanentes residindo há mais de um ano (p. 37).",
+    "D": "Exagero: 100 não é o critério. O número mínimo é 50 (p. 37).",
+    "E": "Exagero: mais de 500 não aparece na apostila. O critério é de pelo menos 50 (p. 37)."
+   },
+   "traps": {
+    "A": "conteudo",
+    "B": "conteudo",
+    "D": "exagero",
+    "E": "exagero"
+   },
+   "src": "apostila p. 37"
+  },
+  {
+   "tag": "Agrupamento quilombola",
+   "cmd": "Qual é o critério do agrupamento quilombola, segundo a apostila?",
+   "alts": [
+    "15 ou mais indivíduos autodeclarados quilombolas, em uma ou mais moradias contíguas, com vínculos familiares ou comunitários.",
+    "50 ou mais indivíduos quilombolas, em uma única moradia.",
+    "15 ou mais indivíduos, sem exigir a autodeclaração.",
+    "Qualquer número de quilombolas, desde que a área tenha título de propriedade.",
+    "Pelo menos um indivíduo quilombola registrado em cartório."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correta: o agrupamento quilombola tem 15 ou mais indivíduos autodeclarados, em moradias contíguas, com vínculos familiares ou comunitários (p. 38).",
+    "B": "O número 50 é o critério de outros tipos, como convento e hospital. Para o agrupamento quilombola o mínimo é 15 (p. 37 e 38).",
+    "C": "A autodeclaração faz parte do critério. Retirá-la torna a definição errada (p. 38).",
+    "D": "Título de propriedade não é critério citado pela apostila. O número mínimo é 15 (p. 38).",
+    "E": "Registro em cartório não aparece na apostila. O critério é de 15 ou mais indivíduos (p. 38)."
+   },
+   "traps": {
+    "B": "formula",
+    "C": "oposto",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 38"
+  },
+  {
+   "tag": "Categorias de PCT",
+   "cmd": "Qual categoria de áreas de Povos e Comunidades Tradicionais (PCTs) inclui os Agrupamentos Indígenas e os Agrupamentos Quilombolas?",
+   "alts": [
+    "Territórios oficialmente reconhecidos pelo Estado brasileiro.",
+    "Agrupamentos identificados pelo IBGE.",
+    "Áreas delimitadas para fins da operação censitária.",
+    "Unidades de Conservação e parte dos Projetos de Assentamento.",
+    "Massas d'água interiores e costeiras."
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "Essa categoria inclui Terras Indígenas e Territórios Quilombolas oficialmente delimitados, mas não os agrupamentos (p. 40).",
+    "B": "Correta: a categoria 'agrupamentos identificados pelo IBGE' inclui os Agrupamentos Indígenas e os Agrupamentos Quilombolas (p. 40).",
+    "C": "Essa categoria traz as Áreas de Interesse Operacional (AIO) de PCTs, que são recortes independentes dos setores (p. 40 e 41).",
+    "D": "Unidades de Conservação e parte dos Projetos de Assentamento estão na primeira categoria, e não nesta (p. 40).",
+    "E": "Massas d'água são classificação de setor, e não categoria de PCT (p. 36)."
+   },
+   "traps": {
+    "A": "detalhe",
+    "C": "detalhe",
+    "D": "detalhe",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 40"
+  },
+  {
+   "tag": "AIO - efeito no mapa",
+   "cmd": "Segundo a apostila, o que acontece quando um setor pertence total ou parcialmente a uma Área de Interesse Operacional (AIO) de povo tradicional?",
+   "alts": [
+    "O setor sai da coleta e passa para outro Recenseador.",
+    "A área é carregada automaticamente no mapa digital do setor, e as entrevistas trazem perguntas específicas no DMC.",
+    "O recenseador deve ampliar o perímetro do setor para incluir a AIO.",
+    "Nada muda, pois a AIO não aparece no mapa digital.",
+    "A entrevista só pode começar depois da autorização da FUNAI."
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "A apostila não manda retirar o setor da coleta. Ela prevê carregar a área e apresentar perguntas específicas (p. 41).",
+    "B": "Correta: a área é carregada automaticamente no mapa digital e as perguntas específicas aparecem no DMC (p. 41).",
+    "C": "O perímetro do setor não pode ser alterado em hipótese alguma (p. 30).",
+    "D": "Oposto: a AIO aparece no mapa do setor digital, justamente por ser carregada automaticamente (p. 41).",
+    "E": "A apostila não condiciona a entrevista a essa autorização. Ela fala em negociar as condições de acesso com lideranças e órgãos parceiros (p. 41)."
+   },
+   "traps": {
+    "A": "conteudo",
+    "C": "oposto",
+    "D": "oposto",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 41"
+  },
+  {
+   "tag": "Núcleo urbano",
+   "cmd": "Qual é a característica de um núcleo urbano, segundo a apostila?",
+   "alts": [
+    "Aglomeração urbana separada das cidades e vilas por menos de 1 km, ou que, a mais de 1 km, tem características urbanas.",
+    "Área rural de casas dispersas, com presença usual de estabelecimentos agropecuários.",
+    "Grande porção de água interior ou costeira, que não é área de coleta.",
+    "Setor com baixo patamar domiciliar, sem domicílios identificados.",
+    "Instalação improvisada com barracas e tendas, com 50 habitantes residindo há mais de um ano."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correta: a apostila define o núcleo urbano como aglomeração separada das cidades e vilas por menos de 1 km ou que, mesmo mais distante, tem características urbanas, como loteamentos e condomínios (p. 36).",
+    "B": "Essa é a descrição da área rural de ocupação dispersa, classificação diferente do núcleo urbano (p. 35 e 36).",
+    "C": "Essa é a definição de massa d'água, que não é área de coleta, mas pode interferir na operação (p. 36).",
+    "D": "Essa é a definição de setor com baixo patamar domiciliar (p. 37).",
+    "E": "Essa é a definição de acampamento, e não de núcleo urbano (p. 37)."
+   },
+   "traps": {
+    "B": "conteudo",
+    "C": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 36 e p. 37"
+  },
+  {
+   "tag": "Acampamento x alojamento",
+   "cmd": "Duas instalações de barracas: uma tem 50 habitantes residindo há mais de um ano, e a outra tem 42 nas mesmas condições. Segundo a apostila, qual afirmação é correta?",
+   "alts": [
+    "Só a de 50 atinge o mínimo para formar um setor do tipo Alojamento/Acampamento.",
+    "As duas são acampamentos, pois são feitas de barracas.",
+    "Nenhuma é acampamento, pois o mínimo é de 100 habitantes.",
+    "As duas são alojamentos, pois são instalações improvisadas.",
+    "Nenhuma delas se classifica como setor, pois só instituições e presídios entram nessa lista."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correta: o setor desse tipo exige no mínimo 50 habitantes residindo há mais de um ano; a de 42 não atinge o mínimo (p. 37).",
+    "B": "Barracas são típicas do acampamento, mas o critério de 50 habitantes há mais de um ano também vale. A de 42 não atinge o mínimo (p. 37).",
+    "C": "Cem não é o mínimo. O critério da apostila é de 50 habitantes permanentes (p. 37).",
+    "D": "Alojamento é domicílio coletivo vinculado a instituição, para moradia temporária. Instalação improvisada com barracas não é alojamento (p. 37).",
+    "E": "A lista de tipos inclui acampamento, quartel, agrovila e outros, e não só instituições e presídios (p. 37 e 38)."
+   },
+   "traps": {
+    "B": "conteudo",
+    "C": "formula",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 37"
+  },
+  {
+   "tag": "Unidade prisional",
+   "cmd": "Segundo a apostila, quando uma unidade prisional forma um setor censitário destacado?",
+   "alts": [
+    "Quando abriga mais de 50 presos permanentes.",
+    "Quando abriga 15 ou mais presos, mesmo que temporários.",
+    "Quando abriga 50 presos ou menos.",
+    "Quando tem qualquer número de presos e guarda armada.",
+    "Quando é administrada pela FUNAI."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correta: a apostila define o setor de unidade prisional pelo número de presos permanentes, com mais de 50 (p. 37 e 38).",
+    "B": "O critério de 15 ou mais é dos agrupamentos indígena e quilombola. Para unidade prisional, o que vale é mais de 50 presos permanentes (p. 37).",
+    "C": "Oposto: o critério é mais de 50 presos permanentes, e não 50 ou menos (p. 37).",
+    "D": "A apostila não cita guarda armada como critério. O que vale é a quantidade de presos permanentes (p. 37).",
+    "E": "A FUNAI atua em terras indígenas. A apostila não liga a unidade prisional a ela (p. 42)."
+   },
+   "traps": {
+    "B": "conteudo",
+    "C": "oposto",
+    "D": "exagero",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 37 e p. 38"
+  },
+  {
+   "tag": "Alojamento",
+   "cmd": "Qual afirmação sobre o alojamento está correta, segundo a apostila?",
+   "alts": [
+    "É um domicílio coletivo, geralmente vinculado a instituições como universidades ou empresas, destinado à moradia temporária.",
+    "É uma instalação improvisada de barracas e tendas, com mínimo de 50 habitantes.",
+    "É sempre um setor de uso permanente, com moradia de longo prazo.",
+    "É um setor com mais de 50 domicílios associados a Projetos de Assentamento.",
+    "É um tipo de agrupamento indígena com 15 ou mais moradias contíguas."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correta: a apostila define o alojamento como domicílio coletivo, geralmente vinculado a instituição, para moradia temporária (p. 37).",
+    "B": "Essa é a descrição do acampamento, que é outro tipo de setor (p. 37).",
+    "C": "Oposto: o alojamento tem moradia temporária, e não permanente (p. 37).",
+    "D": "Essa é a definição de agrovila, e não de alojamento (p. 38).",
+    "E": "Agrupamento indígena tem 15 ou mais indivíduos indígenas, e não se define por número de moradias (p. 37)."
+   },
+   "traps": {
+    "B": "conteudo",
+    "C": "oposto",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 37 e p. 38"
+  }
+ ],
+ "cartoes": [
+  {
+   "q": "O que é o IACA?",
+   "a": "Instituição de Acolhimento de Crianças e Adolescentes, que substitui o termo orfanato (p. 38)."
+  },
+  {
+   "q": "Onde aparece o geocódigo, além dos mapas?",
+   "a": "No canto superior direito do Descritivo do Setor (p. 34)."
+  },
+  {
+   "q": "Quantos habitantes permanentes o quartel e base militar precisa ter para ser setor próprio?",
+   "a": "Pelo menos 50, residindo há mais de um ano no local (p. 37)."
+  },
+  {
+   "q": "Qual é o critério do agrupamento quilombola?",
+   "a": "15 ou mais indivíduos autodeclarados quilombolas, em uma ou mais moradias contíguas, com vínculos familiares ou comunitários (p. 38)."
+  },
+  {
+   "q": "Quais são as três categorias de áreas de PCTs?",
+   "a": "Territórios oficialmente reconhecidos pelo Estado; agrupamentos identificados pelo IBGE; áreas delimitadas para fins da operação censitária (p. 40)."
+  },
+  {
+   "q": "O que é o setor com baixo patamar domiciliar?",
+   "a": "Setor que abrange baixa quantidade de domicílios, ou onde não foi identificada a presença de domicílios (p. 37)."
+  }
+ ],
+ "vf": [
+  {
+   "s": "Um alojamento é um domicílio coletivo, geralmente vinculado a instituições, destinado à moradia temporária.",
+   "v": true,
+   "why": "A apostila define alojamento como domicílio coletivo, geralmente vinculado a instituição, para moradia temporária (p. 37)."
+  },
+  {
+   "s": "Um acampamento precisa ter pelo menos 15 habitantes residindo há mais de um ano no local.",
+   "v": false,
+   "why": "O mínimo para acampamento é de 50 habitantes residindo há mais de um ano (p. 37)."
+  },
+  {
+   "s": "Um setor de unidade prisional é formado quando abriga mais de 50 presos permanentes.",
+   "v": true,
+   "why": "É o critério dado pela apostila para unidades prisionais (p. 37)."
+  },
+  {
+   "s": "A indicação do guia institucional em terras indígenas é feita sem apoio da SESAI.",
+   "v": false,
+   "why": "A apostila diz que a indicação é feita com apoio da FUNAI e da SESAI (p. 42)."
+  },
+  {
+   "s": "Um setor de agrovila tem menos de 50 domicílios associados a Projetos de Assentamento.",
+   "v": false,
+   "why": "A agrovila é o setor com mais de 50 domicílios associados a Projetos de Assentamento (p. 38)."
+  },
+  {
+   "s": "Quando um setor pertence a uma AIO, a área é carregada automaticamente no mapa digital e o DMC apresenta perguntas específicas.",
+   "v": true,
+   "why": "É o que a apostila diz sobre setores que pertencem a AIOs (p. 41)."
+  }
+ ]
+}

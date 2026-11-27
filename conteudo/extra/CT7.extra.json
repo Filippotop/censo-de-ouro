@@ -1,0 +1,374 @@
+{
+ "qs": [
+  {
+   "tag": "Herdeiros e ocupação",
+   "cmd": "Em um estabelecimento em partilha, cada herdeiro ocupa uma parte do terreno. Como o estabelecimento deve ser recenseado?",
+   "alts": [
+    "Cada parte ocupada por um herdeiro é considerada um estabelecimento diferente.",
+    "Como um único estabelecimento, com um questionário preenchido pelo inventariante.",
+    "Não é recenseado, pois a partilha suspende a coleta até a divisão legal.",
+    "Somente a parte do herdeiro mais velho é recenseada, pois ele responde pelo terreno.",
+    "Como dois estabelecimentos no total, independentemente do número de herdeiros."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correta: quando cada herdeiro ocupa uma parte, cada parte é um estabelecimento diferente (p. 65).",
+    "B": "Essa é a regra do consenso entre herdeiros, outra situação, em que o estabelecimento é único (p. 65).",
+    "C": "A partilha não suspende a coleta. O estabelecimento em partilha é recenseado (p. 65).",
+    "D": "A idade do herdeiro não é critério. A apostila não manda recensear só uma parte (p. 65).",
+    "E": "Dois é uma contagem errada: cada parte ocupada gera um estabelecimento, e o número de partes pode ser maior (p. 65)."
+   },
+   "traps": {
+    "B": "conteudo",
+    "C": "exagero",
+    "D": "conteudo",
+    "E": "formula"
+   },
+   "src": "apostila p. 65"
+  },
+  {
+   "tag": "Produção individual",
+   "cmd": "Em uma área de exploração comunitária, cada família decide sozinha o que plantar e qual será o destino da sua produção. Quantos questionários devem ser preenchidos?",
+   "alts": [
+    "Apenas um, para a área comunitária inteira.",
+    "Um para cada família.",
+    "Nenhum, porque a área é de uso coletivo.",
+    "Um para cada hectare da área comunitária.",
+    "Dois, um para o grupo e outro para as famílias."
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "Esse é o caso da produção coletiva, em que as famílias trabalham juntas e dividem a produção, com um só questionário (p. 66).",
+    "B": "Correta: na produção individual, cada família decide o que produzir e preenche um questionário (p. 66).",
+    "C": "A área comunitária também é recenseada. O uso coletivo não dispensa a coleta (p. 66).",
+    "D": "O número de questionários não depende do tamanho da área, e sim da forma de produção (p. 66).",
+    "E": "A apostila não prevê questionário extra para grupo. Na produção individual, o número é por família (p. 66)."
+   },
+   "traps": {
+    "A": "conteudo",
+    "C": "exagero",
+    "D": "formula",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 66"
+  },
+  {
+   "tag": "Sede",
+   "cmd": "Segundo a apostila, o que é a sede de um estabelecimento agropecuário?",
+   "alts": [
+    "Local destinado à administração dos trabalhos do estabelecimento, desde que esteja na área dele.",
+    "Residência do produtor, em todos os casos.",
+    "Unidade de medida da área do estabelecimento, em hectares.",
+    "Local fora da área do estabelecimento onde o produtor vende a produção.",
+    "Qualquer edificação do estabelecimento, mesmo sem função administrativa."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correta: a sede é o local de administração dos trabalhos, na área do estabelecimento (p. 61).",
+    "B": "Em muitos casos a sede é a residência do produtor, mas não em todos (p. 61).",
+    "C": "Hectare é unidade de área. A sede é um local de administração dos trabalhos (p. 61).",
+    "D": "A sede precisa estar na área do estabelecimento. Local de venda não é sede (p. 61).",
+    "E": "Edificação não é sede por si só. O conceito exige a função administrativa (p. 61)."
+   },
+   "traps": {
+    "B": "exagero",
+    "C": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 61"
+  },
+  {
+   "tag": "Áreas não contínuas",
+   "cmd": "Qual destas situações NÃO atende às quatro condições para que áreas não contínuas formem um único estabelecimento?",
+   "alts": [
+    "Áreas no mesmo município, com as mesmas máquinas e o mesmo pessoal, mas com dois administradores independentes.",
+    "Áreas no mesmo município, com os mesmos animais de trabalho, o mesmo pessoal e uma só administração do produtor.",
+    "Áreas no mesmo município, separadas por uma estrada, com mesmos recursos técnicos, mesmo pessoal e um só administrador.",
+    "Áreas que, juntas, somam 75 ha, no mesmo município, com mesmos recursos técnicos e humanos e uma só administração.",
+    "Áreas no mesmo município, com os mesmos instrumentos agrários e o mesmo pessoal, sob a administração única de um administrador."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correta: falta a administração única, uma das quatro condições. Sem ela, a área é outro estabelecimento (p. 61 e 62).",
+    "B": "Atende às quatro condições: mesmo município, mesmos recursos técnicos, mesmo pessoal e administração única (p. 61).",
+    "C": "A estrada não quebra a continuidade. As áreas atendem às quatro condições (p. 62).",
+    "D": "Tamanho não é condição. O que importa são as quatro condições, e aqui todas são atendidas (p. 61 e 62).",
+    "E": "Instrumentos agrários são recursos técnicos. Com administração única, a situação atende às quatro condições (p. 61)."
+   },
+   "traps": {
+    "B": "detalhe",
+    "C": "detalhe",
+    "D": "conteudo",
+    "E": "detalhe"
+   },
+   "src": "apostila p. 61 e 62"
+  },
+  {
+   "tag": "Área total por município",
+   "cmd": "Um produtor tem três áreas não contínuas que atendem às quatro condições, todas no município X: 30 ha, 12 ha e 20 ha. Ele também tem uma área de 8 ha no município Y. Qual é a área total a informar para o estabelecimento formado pelas áreas do município X?",
+   "alts": [
+    "62 ha",
+    "70 ha",
+    "50 ha",
+    "42 ha",
+    "8 ha"
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correta: 30 + 12 + 20 = 62 ha. As áreas do mesmo município entram no único estabelecimento (p. 63).",
+    "B": "Somar a área de 8 ha de outro município dá 70 ha, mas essa área é outro estabelecimento (p. 63).",
+    "C": "Esquecer a área de 12 ha dá 50 ha. As três áreas do município entram na soma (p. 63).",
+    "D": "Somar só 30 e 12 dá 42 ha. A área de 20 ha também compõe o total (p. 63).",
+    "E": "A área de outro município não é o total deste estabelecimento. Ela é recenseada como estabelecimento diferente (p. 63)."
+   },
+   "traps": {
+    "B": "formula",
+    "C": "formula",
+    "D": "formula",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 63 e 64"
+  },
+  {
+   "tag": "Estabelecimento novo ou sem produção",
+   "cmd": "Segundo a apostila, qual afirmação sobre estabelecimentos novos ou sem produção está correta?",
+   "alts": [
+    "Devem ser recenseados os estabelecimentos existentes na data de referência, mesmo sem produção no período, e os que têm pés novos em idade não produtiva.",
+    "Só entram no censo os estabelecimentos que tiveram produção no período de referência.",
+    "Estabelecimentos com pés em idade não produtiva são excluídos, porque ainda não produzem.",
+    "Entram apenas os que já tinham lavouras permanentes em produção na data de referência.",
+    "O motivo da ausência de produção não precisa ser registrado, pois o questionário já o indica."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correta: existir na data de referência basta, mesmo sem produção no período, e os pés novos também entram (p. 65).",
+    "B": "Essa é a regra contrária: estabelecimentos existentes na data de referência entram mesmo sem produção (p. 65).",
+    "C": "Pés em idade não produtiva são exatamente um caso de recenseamento (p. 65).",
+    "D": "Entram também os que ainda não tinham lavouras permanentes ou silvicultura em produção (p. 65).",
+    "E": "O motivo deve ser registrado no campo Observações do DMC (p. 66)."
+   },
+   "traps": {
+    "B": "oposto",
+    "C": "oposto",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 65 e 66"
+  },
+  {
+   "tag": "Sem sede",
+   "cmd": "Um estabelecimento não tem sede. Suas terras estão em três setores censitários: 18 ha no setor 1, 12 ha no setor 2 e 5 ha no setor 3. Em qual setor ele deve ser recenseado?",
+   "alts": [
+    "No setor 1, onde está a maior parte das terras.",
+    "No setor 2, por ser o segundo maior em área.",
+    "No setor 3, por ser o de menor área e mais fácil de visitar.",
+    "Nos três setores, com um questionário para cada um.",
+    "Em um setor escolhido pelo produtor no dia da coleta."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correta: sem sede, o estabelecimento é recenseado no setor com a maior parte das terras, que é o setor 1, com 18 ha (p. 61).",
+    "B": "Segundo maior não é critério. A regra é a maior parte das terras (p. 61).",
+    "C": "Menor área não é critério. A regra indica o setor onde estão mais terras (p. 61).",
+    "D": "Quando não há sede, o estabelecimento é recenseado em um só setor (p. 61).",
+    "E": "A escolha não é do produtor. A regra é objetiva: a maior parte das terras (p. 61)."
+   },
+   "traps": {
+    "B": "conteudo",
+    "C": "oposto",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 61"
+  },
+  {
+   "tag": "Áreas contínuas e não contínuas",
+   "cmd": "Um produtor explora uma área contínua com 12,5 ha de terras próprias e 7,5 ha de terras arrendadas, no município X. Tem também outra área de 25 ha no mesmo município, que atende às quatro condições em conjunto com a primeira. Ainda possui uma área de 10 ha no município Y. Qual é a área total a informar para o estabelecimento do município X?",
+   "alts": [
+    "45 ha",
+    "55 ha",
+    "37,5 ha",
+    "25 ha",
+    "35 ha"
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correta: 12,5 + 7,5 = 20 ha, e 20 + 25 = 45 ha. A área do município Y fica de fora (p. 62, 63 e 64).",
+    "B": "Somar a área de 10 ha de outro município dá 55 ha, mas ela é outro estabelecimento (p. 63).",
+    "C": "Esquecer as terras arrendadas dá 37,5 ha. Terras com posse diferente são somadas na área contínua (p. 63).",
+    "D": "Considerar só a área não contínua deixa de fora as terras contínuas, que também compõem o estabelecimento (p. 63).",
+    "E": "Somar 25 ha com 10 ha de outro município está errado. Essa área não entra neste estabelecimento (p. 63)."
+   },
+   "traps": {
+    "B": "formula",
+    "C": "formula",
+    "D": "conteudo",
+    "E": "formula"
+   },
+   "src": "apostila p. 62, 63 e 64"
+  },
+  {
+   "tag": "Boitel e animais de terceiros",
+   "cmd": "Um boitel não possui animais próprios nem desenvolve outra atividade agropecuária, mas guarda 300 cabeças de gado de três fazendeiros diferentes. Segundo a apostila, onde esses animais devem ser contados?",
+   "alts": [
+    "Nos estabelecimentos dos respectivos proprietários.",
+    "No boitel, que é o estabelecimento onde os animais estão.",
+    "No boitel, em um único registro com as 300 cabeças.",
+    "Em nenhum lugar, pois o censo não conta gado de terceiros.",
+    "No município onde o boitel está localizado, por ser o local de registro."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correta: animais pertencentes a terceiros são contados nos estabelecimentos dos proprietários (p. 59).",
+    "B": "O boitel não é estabelecimento nesse caso. Só seria se tivesse animais próprios ou outra atividade agropecuária (p. 59).",
+    "C": "A apostila não manda somar as cabeças em um registro. Cada animal é contado no estabelecimento do dono (p. 59).",
+    "D": "Não há exclusão total: os animais são contados nos estabelecimentos dos proprietários (p. 59).",
+    "E": "Localização não é critério para contar os animais (p. 59)."
+   },
+   "traps": {
+    "B": "oposto",
+    "C": "formula",
+    "D": "exagero",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 59"
+  },
+  {
+   "tag": "Sede e município",
+   "cmd": "Um estabelecimento tem sede no setor 3 do município Y. Sua área contínua de 70 ha se estende também pelo setor 1 do município X. Segundo a apostila, como esse estabelecimento deve ser recenseado?",
+   "alts": [
+    "No setor 3 do município Y, onde está a sede, com toda a produção computada em Y.",
+    "No setor 1 de X, onde está a maior parte das terras, com a produção dividida entre X e Y.",
+    "No setor 3 de Y, com a produção dividida igualmente entre X e Y.",
+    "Nos dois setores, com um questionário para cada um e produção computada em cada município.",
+    "No setor 1 de X, com toda a produção computada em X, por ser o município com mais terras."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correta: com sede, o estabelecimento é recenseado no setor da sede, e toda a produção vai ao município da sede (p. 61).",
+    "B": "Com sede, o critério da maior parte das terras não se aplica. Vale a localização da sede (p. 61).",
+    "C": "Não há divisão igual da produção. Ela é computada no município onde está a sede (p. 61).",
+    "D": "O estabelecimento não é dividido em dois para o recenseamento. Ele é recenseado no setor da sede (p. 61).",
+    "E": "Município com mais terras não é critério. O que vale é a localização da sede (p. 61)."
+   },
+   "traps": {
+    "B": "formula",
+    "C": "formula",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 61"
+  },
+  {
+   "tag": "Litígio e ausência de produção",
+   "cmd": "Um estabelecimento está em disputa judicial e não teve produção no período de referência, mas já existia na data de referência. Qual é o tratamento correto?",
+   "alts": [
+    "Deve ser recenseado, considerando como produtor quem era responsável economicamente pela exploração na data de referência, e o motivo da ausência de produção anotado no campo Observações do DMC.",
+    "Não é recenseado, porque o litígio suspende a coleta até a sentença judicial.",
+    "Deve ser recenseado, com o juiz indicado como produtor, sem registro de motivo.",
+    "Deve ser recenseado, com o inventariante como produtor, independentemente de quem explorava a área.",
+    "Não é recenseado, pois sem produção no período não há informação a coletar."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correta: no litígio, o produtor é quem era responsável economicamente pela exploração na data de referência, e a ausência de produção é registrada no DMC (p. 65 e 66).",
+    "B": "Litígio não suspende a coleta. Estabelecimentos existentes na data de referência são recenseados (p. 65).",
+    "C": "O juiz não é o produtor. O critério é a responsabilidade econômica pela exploração (p. 65).",
+    "D": "O inventariante informa no caso de consenso entre herdeiros. Em litígio, o critério é a exploração econômica (p. 65).",
+    "E": "Sem produção no período não impede o censo. A apostila manda recensear os existentes na data de referência (p. 65)."
+   },
+   "traps": {
+    "B": "exagero",
+    "C": "conteudo",
+    "D": "conteudo",
+    "E": "oposto"
+   },
+   "src": "apostila p. 65 e 66"
+  },
+  {
+   "tag": "Três áreas e a soma",
+   "cmd": "Um produtor é proprietário de três áreas não contínuas no mesmo município: A com 40 ha, B com 35 ha e C com 25 ha. A e B atendem às quatro condições em conjunto, com uma única administração. A área C tem administração independente. Qual é a área total a informar para o estabelecimento formado por A e B?",
+   "alts": [
+    "65 ha",
+    "100 ha",
+    "75 ha",
+    "60 ha",
+    "40 ha"
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "Soma A e C (40 + 25 = 65 ha), mas C tem administração própria e forma outro estabelecimento (p. 62 e 63).",
+    "B": "Soma as três áreas (40 + 35 + 25 = 100 ha). C não entra no estabelecimento formado por A e B (p. 62).",
+    "C": "Correta: 40 + 35 = 75 ha, porque A e B atendem às quatro condições juntas (p. 61, 62 e 64).",
+    "D": "Soma B e C (35 + 25 = 60 ha). C tem administração independente e não faz parte deste estabelecimento (p. 62).",
+    "E": "Considera só a maior área, 40 ha. O total do estabelecimento é a soma das áreas que o compõem (p. 64)."
+   },
+   "traps": {
+    "A": "formula",
+    "B": "formula",
+    "D": "formula",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 61, 62 e 64"
+  }
+ ],
+ "cartoes": [
+  {
+   "q": "Quantos questionários se preenchem na produção individual de uma exploração comunitária?",
+   "a": "Um para cada família, porque cada família decide o que produzir (p. 66)."
+  },
+  {
+   "q": "Quais estabelecimentos novos ou sem produção devem ser recenseados?",
+   "a": "Os existentes na data de referência, inclusive os com pés novos em idade não produtiva e os com perda de produção por razões climáticas (p. 65)."
+  },
+  {
+   "q": "Em sucessão com consenso entre herdeiros, quem presta as informações?",
+   "a": "O inventariante, o representante legal dele ou o condômino responsável (p. 65)."
+  },
+  {
+   "q": "Em disputa judicial, quem é considerado produtor?",
+   "a": "Quem, na data de referência, era responsável economicamente pela exploração (p. 65)."
+  },
+  {
+   "q": "Onde são contados os animais de terceiros mantidos em um boitel?",
+   "a": "Nos estabelecimentos dos respectivos proprietários (p. 59)."
+  },
+  {
+   "q": "O que é exploração comunitária?",
+   "a": "Área usada coletivamente por diferentes produtores, que realizam atividades produtivas em conjunto (p. 66)."
+  }
+ ],
+ "vf": [
+  {
+   "s": "Em áreas não contínuas, deve haver uma única administração, do produtor ou de um administrador.",
+   "v": true,
+   "why": "É uma das quatro condições para formar um único estabelecimento (p. 61 e 62)."
+  },
+  {
+   "s": "Para áreas não contínuas formarem um único estabelecimento, basta que estejam no mesmo município.",
+   "v": false,
+   "why": "É preciso atender simultaneamente às quatro condições, e não apenas a de município (p. 61)."
+  },
+  {
+   "s": "Quando não existe sede, o estabelecimento é recenseado no setor onde está a maior parte de suas terras.",
+   "v": true,
+   "why": "A apostila dá essa regra para a inexistência de sede (p. 61)."
+  },
+  {
+   "s": "Quando não existe sede, o recenseador escolhe o setor em que o produtor preferir.",
+   "v": false,
+   "why": "A regra é objetiva: o setor com a maior parte das terras (p. 61)."
+  },
+  {
+   "s": "Em disputa judicial, é produtor quem está registrado como proprietário no cartório.",
+   "v": false,
+   "why": "O critério é a responsabilidade econômica pela exploração na data de referência, e não o registro (p. 65)."
+  },
+  {
+   "s": "Em uma exploração comunitária com produção individual, cada família que decide o que produzir preenche um questionário.",
+   "v": true,
+   "why": "Na produção individual, preenche-se um questionário para cada família (p. 66)."
+  }
+ ]
+}

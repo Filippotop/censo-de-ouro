@@ -1,15 +1,16 @@
 {
-  "snapshot_id": "sha256:e6ee8f5aeb643db393d56c70624bbc0c106fb0a1f69ba8448bd11ced38548bb0",
+  "snapshot_id": "sha256:fb45a3a022054495f67466f4079290960d5eb6fda9ffd5f3253c0abcfd2f72e6",
   "format_version": 1,
   "enola_version": "0.4.21",
   "extractor_version": "v270",
-  "generated_at": "2026-11-27T09:16:18Z",
-  "duration": "23.8677333s",
+  "generated_at": "2026-11-27T10:02:48Z",
+  "duration": "758.743ms",
   "repo_path": "C:\\Users\\User\\censo-de-ouro",
   "git": {
-    "ref": "master",
-    "commit": "38cad71748fe6a78a0819fc2e02a272df2786b53",
-    "dirty": true
+    "ref": "main",
+    "commit": "92e55d8e6e3d4b4fc6f09b4869cd3c54babc24fd",
+    "dirty": true,
+    "remote": "github.com/filippotop/censo-de-ouro"
   },
   "extractors": [
     "manifests",
@@ -47,51 +48,52 @@
   "config_hash": "sha256:73d78ea79f51e19979d4c7d00bd9463ae684ebcb909116abad86675323c32c05",
   "ignore_glob_hash": "sha256:7523cc6397a498e151125a682d28fbf6df20c6f51f6dfaf18fd8f5239a20d2d8",
   "output_hashes": {
-    "facts.jsonl": "sha256:a4621914f52da67cc6221ca2d67c002f12a402ca3cef41780bd547c3727a08e1",
-    "insights.json": "sha256:6e881a1f65f5425703aae8ef4d6cd7172be9f67a256d930dc6cd5772999849da",
-    "llm_context.md": "sha256:82db0c99dfae4b3851686f3aac65038614a8c7a4dd9a0b2a5d648cda125249d0"
+    "facts.jsonl": "sha256:46510effe11e7e7e744380917421365b1c3d5a5702ab000bcf2d48557f3a899f",
+    "insights.json": "sha256:e761b0d74cb36db5c31a0efbef18ff599a6f9432df1d3839954d104589f16764",
+    "llm_context.md": "sha256:64f1e7ab94923d45a198a809fafe5c6028851df8976f051912db28c5e7534b1c"
   },
-  "fact_count": 244,
-  "insight_count": 11,
+  "fact_count": 372,
+  "insight_count": 19,
   "quality": {
-    "files_seen": 112,
-    "files_parsed": 39,
+    "files_seen": 183,
+    "files_parsed": 66,
     "files_skipped": 0,
-    "dirs_skipped": 3,
+    "dirs_skipped": 4,
     "skipped_sample": [
       ".git/ (glob: **/.git/**)",
       "node_modules/ (glob: **/node_modules/**)",
+      "revisao/__pycache__/ (glob: **/__pycache__/**)",
       "vendor/ (glob: **/vendor/**)"
     ],
     "parse_errors": 0,
-    "heuristic_insights": 11,
+    "heuristic_insights": 19,
     "coverage": {
       "services_total": 0,
       "coverage_gaps": 0,
       "unresolved_edges": 0,
       "extractors_reporting": 1,
-      "extraction_unresolved": 1
+      "extraction_unresolved": 3
     },
     "census": {
-      "files_walked": 112,
-      "parsed": 39,
+      "files_walked": 183,
+      "parsed": 66,
       "excluded_by_ignore": 0,
-      "excluded_by_kind": 52,
+      "excluded_by_kind": 93,
       "excluded_kinds": {
         ".css": 4,
         ".gitignore": 1,
-        ".json": 18,
+        ".json": 37,
         ".pdf": 4,
         ".png": 4,
         ".svg": 1,
-        ".txt": 19,
+        ".txt": 41,
         ".webmanifest": 1
       },
-      "skipped_with_cause": 21,
+      "skipped_with_cause": 24,
       "top_skip_causes": [
         {
           "cause": "claimed by typescript, no facts emitted",
-          "count": 20
+          "count": 23
         },
         {
           "cause": "claimed by manifests, no facts emitted",

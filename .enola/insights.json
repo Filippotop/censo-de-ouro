@@ -40,9 +40,193 @@
     ]
   },
   {
-    "title": "Additional dead-code candidates: 83 more (see find_orphans)",
+    "title": "Dead code candidate: function revisao/ed.alt",
     "source": "dead-code",
-    "description": "0 further high/medium-confidence orphan(s) were omitted from individual insights and 83 low-confidence orphan(s) (methods/types/consts/vars — usage not edge-tracked) were not surfaced individually. Use the find_orphans tool (output_mode=full) for the complete list.",
+    "description": "function \"revisao/ed.alt\" is unreferenced — nothing in the snapshot graph references it (high confidence). References are matched by short name and biased conservative, so verify against dynamic/reflective dispatch and consumers outside the snapshot before removing.",
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "file": "revisao/ed.py",
+        "symbol": "revisao/ed.alt",
+        "detail": "function · unreferenced · revisao/ed.py:14",
+        "line": 14,
+        "fact_id": "ea91227df4d5553311e7794d05862830"
+      },
+      {
+        "symbol": "revisao/ed.alt",
+        "detail": "exported — may be used outside this snapshot; verify before removal",
+        "fact_id": "ea91227df4d5553311e7794d05862830"
+      }
+    ],
+    "suggested_actions": [
+      "Confirm no dynamic/reflective or out-of-snapshot callers, then remove the symbol"
+    ]
+  },
+  {
+    "title": "Dead code candidate: function revisao/ed.ans",
+    "source": "dead-code",
+    "description": "function \"revisao/ed.ans\" is unreferenced — nothing in the snapshot graph references it (high confidence). References are matched by short name and biased conservative, so verify against dynamic/reflective dispatch and consumers outside the snapshot before removing.",
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "file": "revisao/ed.py",
+        "symbol": "revisao/ed.ans",
+        "detail": "function · unreferenced · revisao/ed.py:16",
+        "line": 16,
+        "fact_id": "bcc4c0e267d81331b19fe0c41b6fed76"
+      },
+      {
+        "symbol": "revisao/ed.ans",
+        "detail": "exported — may be used outside this snapshot; verify before removal",
+        "fact_id": "bcc4c0e267d81331b19fe0c41b6fed76"
+      }
+    ],
+    "suggested_actions": [
+      "Confirm no dynamic/reflective or out-of-snapshot callers, then remove the symbol"
+    ]
+  },
+  {
+    "title": "Dead code candidate: function revisao/ed.card",
+    "source": "dead-code",
+    "description": "function \"revisao/ed.card\" is unreferenced — nothing in the snapshot graph references it (high confidence). References are matched by short name and biased conservative, so verify against dynamic/reflective dispatch and consumers outside the snapshot before removing.",
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "file": "revisao/ed.py",
+        "symbol": "revisao/ed.card",
+        "detail": "function · unreferenced · revisao/ed.py:21",
+        "line": 21,
+        "fact_id": "b87476fe47bb5ca941f62160e5ade3ec"
+      },
+      {
+        "symbol": "revisao/ed.card",
+        "detail": "exported — may be used outside this snapshot; verify before removal",
+        "fact_id": "b87476fe47bb5ca941f62160e5ade3ec"
+      }
+    ],
+    "suggested_actions": [
+      "Confirm no dynamic/reflective or out-of-snapshot callers, then remove the symbol"
+    ]
+  },
+  {
+    "title": "Dead code candidate: function revisao/ed.cmd",
+    "source": "dead-code",
+    "description": "function \"revisao/ed.cmd\" is unreferenced — nothing in the snapshot graph references it (high confidence). References are matched by short name and biased conservative, so verify against dynamic/reflective dispatch and consumers outside the snapshot before removing.",
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "file": "revisao/ed.py",
+        "symbol": "revisao/ed.cmd",
+        "detail": "function · unreferenced · revisao/ed.py:15",
+        "line": 15,
+        "fact_id": "86aa0467ef60c9422b01a94a41ae5f3c"
+      },
+      {
+        "symbol": "revisao/ed.cmd",
+        "detail": "exported — may be used outside this snapshot; verify before removal",
+        "fact_id": "86aa0467ef60c9422b01a94a41ae5f3c"
+      }
+    ],
+    "suggested_actions": [
+      "Confirm no dynamic/reflective or out-of-snapshot callers, then remove the symbol"
+    ]
+  },
+  {
+    "title": "Dead code candidate: function revisao/ed.ex",
+    "source": "dead-code",
+    "description": "function \"revisao/ed.ex\" is unreferenced — nothing in the snapshot graph references it (high confidence). References are matched by short name and biased conservative, so verify against dynamic/reflective dispatch and consumers outside the snapshot before removing.",
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "file": "revisao/ed.py",
+        "symbol": "revisao/ed.ex",
+        "detail": "function · unreferenced · revisao/ed.py:13",
+        "line": 13,
+        "fact_id": "7e24c85461bf5f17b9203bfd45af743e"
+      },
+      {
+        "symbol": "revisao/ed.ex",
+        "detail": "exported — may be used outside this snapshot; verify before removal",
+        "fact_id": "7e24c85461bf5f17b9203bfd45af743e"
+      }
+    ],
+    "suggested_actions": [
+      "Confirm no dynamic/reflective or out-of-snapshot callers, then remove the symbol"
+    ]
+  },
+  {
+    "title": "Dead code candidate: function revisao/ed.save",
+    "source": "dead-code",
+    "description": "function \"revisao/ed.save\" is unreferenced — nothing in the snapshot graph references it (high confidence). References are matched by short name and biased conservative, so verify against dynamic/reflective dispatch and consumers outside the snapshot before removing.",
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "file": "revisao/ed.py",
+        "symbol": "revisao/ed.save",
+        "detail": "function · unreferenced · revisao/ed.py:47",
+        "line": 47,
+        "fact_id": "bdb9fb28ade6df06dccb629c256b3f62"
+      },
+      {
+        "symbol": "revisao/ed.save",
+        "detail": "exported — may be used outside this snapshot; verify before removal",
+        "fact_id": "bdb9fb28ade6df06dccb629c256b3f62"
+      }
+    ],
+    "suggested_actions": [
+      "Confirm no dynamic/reflective or out-of-snapshot callers, then remove the symbol"
+    ]
+  },
+  {
+    "title": "Dead code candidate: function revisao/ed.trap",
+    "source": "dead-code",
+    "description": "function \"revisao/ed.trap\" is unreferenced — nothing in the snapshot graph references it (high confidence). References are matched by short name and biased conservative, so verify against dynamic/reflective dispatch and consumers outside the snapshot before removing.",
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "file": "revisao/ed.py",
+        "symbol": "revisao/ed.trap",
+        "detail": "function · unreferenced · revisao/ed.py:17",
+        "line": 17,
+        "fact_id": "e1c28e25fef4153017cae41b0a4929a5"
+      },
+      {
+        "symbol": "revisao/ed.trap",
+        "detail": "exported — may be used outside this snapshot; verify before removal",
+        "fact_id": "e1c28e25fef4153017cae41b0a4929a5"
+      }
+    ],
+    "suggested_actions": [
+      "Confirm no dynamic/reflective or out-of-snapshot callers, then remove the symbol"
+    ]
+  },
+  {
+    "title": "Dead code candidate: function revisao/ed.vfset",
+    "source": "dead-code",
+    "description": "function \"revisao/ed.vfset\" is unreferenced — nothing in the snapshot graph references it (high confidence). References are matched by short name and biased conservative, so verify against dynamic/reflective dispatch and consumers outside the snapshot before removing.",
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "file": "revisao/ed.py",
+        "symbol": "revisao/ed.vfset",
+        "detail": "function · unreferenced · revisao/ed.py:5",
+        "line": 5,
+        "fact_id": "62dcb5ce5ad07f7cfbdfcf3627adaedf"
+      },
+      {
+        "symbol": "revisao/ed.vfset",
+        "detail": "exported — may be used outside this snapshot; verify before removal",
+        "fact_id": "62dcb5ce5ad07f7cfbdfcf3627adaedf"
+      }
+    ],
+    "suggested_actions": [
+      "Confirm no dynamic/reflective or out-of-snapshot callers, then remove the symbol"
+    ]
+  },
+  {
+    "title": "Additional dead-code candidates: 105 more (see find_orphans)",
+    "source": "dead-code",
+    "description": "0 further high/medium-confidence orphan(s) were omitted from individual insights and 105 low-confidence orphan(s) (methods/types/consts/vars — usage not edge-tracked) were not surfaced individually. Use the find_orphans tool (output_mode=full) for the complete list.",
     "confidence": 0.4,
     "evidence": null,
     "suggested_actions": [

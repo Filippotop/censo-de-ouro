@@ -1,0 +1,374 @@
+{
+ "qs": [
+  {
+   "tag": "perímetro de triângulo",
+   "cmd": "Um triângulo tem lados de 12 m, 9 m e 15 m. Qual é o seu perímetro?",
+   "alts": [
+    "27 m",
+    "18 m",
+    "36 m",
+    "1.620 m",
+    "45 m"
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "27 m soma apenas dois lados (12 + 15). O perímetro precisa dos três lados.",
+    "B": "18 m soma o lado de 9 m duas vezes, como se o triângulo tivesse dois lados iguais a 9 m.",
+    "C": "Correta: perímetro = 12 + 9 + 15 = 36 m.",
+    "D": "1.620 m multiplica os três lados (12 × 9 × 15). Perímetro é soma, e o produto não se aplica aqui.",
+    "E": "45 m trata o triângulo como se os três lados fossem iguais a 15 m (3 × 15), o que não é o caso."
+   },
+   "traps": {
+    "A": "detalhe",
+    "B": "formula",
+    "D": "formula",
+    "E": "conteudo"
+   },
+   "src": "Anexo III do edital, Matemática VI (áreas, perímetros e volumes)"
+  },
+  {
+   "tag": "área de quadrado",
+   "cmd": "Um quadrado tem 7 m de lado. Qual é a sua área, em m²?",
+   "alts": [
+    "28 m²",
+    "14 m²",
+    "56 m²",
+    "49 m²",
+    "64 m²"
+   ],
+   "ans": "D",
+   "ex": {
+    "A": "28 m² é o perímetro (4 × 7), que mede o contorno em metros, e não a área.",
+    "B": "14 m² é 2 × 7, uma conta que não corresponde à área.",
+    "C": "56 m² é 8 × 7: usa um lado de 8 m em vez de 7 m.",
+    "D": "Correta: área do quadrado = lado × lado = 7 × 7 = 49 m².",
+    "E": "64 m² é 8 × 8, a área de um quadrado de 8 m de lado, que não é o do enunciado."
+   },
+   "traps": {
+    "A": "conteudo",
+    "B": "formula",
+    "C": "formula",
+    "E": "formula"
+   },
+   "src": "Anexo III do edital, Matemática VI (áreas, perímetros e volumes)"
+  },
+  {
+   "tag": "perímetro de cômodo",
+   "cmd": "Uma sala retangular tem 6 m de comprimento e 4 m de largura. Quantos metros de rodapé são necessários para contornar as quatro paredes, sem descontar portas?",
+   "alts": [
+    "10 m",
+    "24 m",
+    "12 m",
+    "20 m",
+    "40 m"
+   ],
+   "ans": "D",
+   "ex": {
+    "A": "10 m soma só um comprimento e uma largura (6 + 4). Falta contar o outro par de lados.",
+    "B": "24 m é a área da sala (6 × 4), em metros quadrados, e não um comprimento de rodapé.",
+    "C": "12 m conta duas vezes apenas o comprimento (2 × 6) e deixa a largura de fora.",
+    "D": "Correta: perímetro = 2 × (6 + 4) = 20 m.",
+    "E": "40 m dobra o perímetro, 2 × 20, o que conta cada parede duas vezes."
+   },
+   "traps": {
+    "A": "detalhe",
+    "B": "conteudo",
+    "C": "formula",
+    "E": "formula"
+   },
+   "src": "Anexo III do edital, Matemática VI (áreas, perímetros e volumes)"
+  },
+  {
+   "tag": "conversão de área de terreno",
+   "cmd": "Um terreno quadrado tem 100 m de lado. Quantos hectares ele tem?",
+   "alts": [
+    "10 hectares",
+    "1 hectare",
+    "100 hectares",
+    "0,1 hectare",
+    "1.000 hectares"
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "10 hectares é o resultado de dividir 10.000 m² por 1.000, e não por 10.000.",
+    "B": "Correta: área = 100 × 100 = 10.000 m², e 1 hectare = 10.000 m². Logo, 1 hectare.",
+    "C": "100 hectares divide 10.000 m² por 100, e não por 10.000.",
+    "D": "0,1 hectare calcula um retângulo de 100 m por 10 m, e não o quadrado do enunciado.",
+    "E": "1.000 hectares divide 10.000 m² por 10, e não por 10.000; 1.000 ha seriam 10 milhões de m²."
+   },
+   "traps": {
+    "A": "unidade",
+    "C": "unidade",
+    "D": "formula",
+    "E": "unidade"
+   },
+   "src": "Anexo III do edital, Matemática VI (áreas, perímetros e volumes)"
+  },
+  {
+   "tag": "área de trapézio",
+   "cmd": "Um terreno tem a forma de trapézio, com bases de 10 m e 6 m e altura de 4 m. Qual é a sua área, em m²?",
+   "alts": [
+    "16 m²",
+    "40 m²",
+    "64 m²",
+    "20 m²",
+    "32 m²"
+   ],
+   "ans": "E",
+   "ex": {
+    "A": "16 m² é a soma das bases (10 + 6), sem multiplicar pela altura nem dividir por 2.",
+    "B": "40 m² multiplica a base maior pela altura (10 × 4), ignorando a base menor.",
+    "C": "64 m² soma as bases e multiplica pela altura, mas esquece de dividir por 2.",
+    "D": "20 m² usa metade da altura com a base maior (10 × 2), uma fórmula que não existe.",
+    "E": "Correta: (10 + 6) × 4 ÷ 2 = 16 × 4 ÷ 2 = 32 m²."
+   },
+   "traps": {
+    "A": "formula",
+    "B": "formula",
+    "C": "formula",
+    "D": "formula"
+   },
+   "src": "Anexo III do edital, Matemática VI (áreas, perímetros e volumes)"
+  },
+  {
+   "tag": "figura composta com perímetro",
+   "cmd": "Uma horta tem forma de L: é um retângulo de 12 m por 8 m do qual foi retirado um canto quadrado de 4 m de lado. Qual é o perímetro da horta?",
+   "alts": [
+    "36 m",
+    "40 m",
+    "48 m",
+    "52 m",
+    "80 m"
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "36 m subtrai 4 m do perímetro. O canto retirado não diminui o contorno; ele só cria lados internos que compensam.",
+    "B": "Correta: o contorno do L soma 12 + 8 + 8 + 4 + 4 + 4 = 40 m. O recorte troca lados externos por internos de mesmo total.",
+    "C": "48 m conta um lado extra de 8 m, que não existe no contorno.",
+    "D": "52 m soma 12 m a mais, como se o recorte acrescentasse um lado ao contorno.",
+    "E": "80 é a área da horta em m² (96 − 16 = 80), e não o contorno."
+   },
+   "traps": {
+    "A": "formula",
+    "C": "formula",
+    "D": "formula",
+    "E": "conteudo"
+   },
+   "src": "Anexo III do edital, Matemática VI (áreas, perímetros e volumes)"
+  },
+  {
+   "tag": "volume de cilindro",
+   "cmd": "Um reservatório cilíndrico tem base de 12 m² de área e altura de 2,5 m. Qual é o seu volume, em m³?",
+   "alts": [
+    "14,5 m³",
+    "4,8 m³",
+    "15 m³",
+    "30.000 m³",
+    "30 m³"
+   ],
+   "ans": "E",
+   "ex": {
+    "A": "14,5 m³ soma a área da base com a altura (12 + 2,5). Volume é produto, não soma.",
+    "B": "4,8 m³ divide a área da base pela altura (12 ÷ 2,5).",
+    "C": "15 m³ divide ao meio o produto da base pela altura, como se fosse um triângulo.",
+    "D": "30.000 m³ mistura unidades, multiplicando por 1.000 sem motivo. Um metro cúbico não vira mil.",
+    "E": "Correta: volume = área da base × altura = 12 × 2,5 = 30 m³."
+   },
+   "traps": {
+    "A": "formula",
+    "B": "formula",
+    "C": "formula",
+    "D": "unidade"
+   },
+   "src": "Anexo III do edital, Matemática VI (áreas, perímetros e volumes)"
+  },
+  {
+   "tag": "área de círculo pelo diâmetro",
+   "cmd": "Uma boca de poço circular tem 8 m de diâmetro. Considere π = 3. Qual é a área dessa boca, em m²?",
+   "alts": [
+    "24 m²",
+    "96 m²",
+    "48 m²",
+    "12 m²",
+    "192 m²"
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "24 m² é π vezes o diâmetro (3 × 8). A área usa o raio, que é metade do diâmetro.",
+    "B": "96 m² dobra o π na fórmula (6 × 4² = 96). A fórmula usa π uma única vez.",
+    "C": "Correta: raio = 8 ÷ 2 = 4 m; área = π × raio² = 3 × 16 = 48 m².",
+    "D": "12 m² é π vezes o raio (3 × 4), sem elevar o raio ao quadrado.",
+    "E": "192 m² eleva o diâmetro ao quadrado: 3 × 8² = 3 × 64 = 192. A fórmula usa o raio."
+   },
+   "traps": {
+    "A": "formula",
+    "B": "formula",
+    "D": "formula",
+    "E": "formula"
+   },
+   "src": "Anexo III do edital, Matemática VI (áreas, perímetros e volumes)"
+  },
+  {
+   "tag": "comprimento da circunferência",
+   "cmd": "Uma pista circular tem 20 m de diâmetro. Considere π = 3. Qual é o comprimento da circunferência dessa pista, em metros?",
+   "alts": [
+    "30 m",
+    "120 m",
+    "60 m",
+    "1.200 m",
+    "300 m"
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "30 m usa só π vezes o raio (3 × 10), que é metade do comprimento da circunferência.",
+    "B": "120 m usa 2 × π × diâmetro (2 × 3 × 20), dobrando o resultado.",
+    "C": "Correta: comprimento = π × diâmetro = 3 × 20 = 60 m. Confere: 2 × π × raio = 2 × 3 × 10 = 60 m.",
+    "D": "1.200 m usa o diâmetro ao quadrado: 3 × 20² = 1.200. A circunferência não eleva ao quadrado.",
+    "E": "300 m é a área de um círculo de raio 10 m (3 × 10²). Área e comprimento são grandezas diferentes."
+   },
+   "traps": {
+    "A": "formula",
+    "B": "formula",
+    "D": "formula",
+    "E": "conteudo"
+   },
+   "src": "Anexo III do edital, Matemática VI (áreas, perímetros e volumes)"
+  },
+  {
+   "tag": "volume de cilindro em litros",
+   "cmd": "Um tanque cilíndrico tem raio de 2 m e altura de 5 m. Considere π = 3. Quantos litros ele comporta?",
+   "alts": [
+    "6.000 litros",
+    "120.000 litros",
+    "60.000 litros",
+    "240.000 litros",
+    "60 litros"
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "6.000 litros converte 60 m³ com fator 100 em vez de 1.000. Erro de unidade.",
+    "B": "120.000 litros dobra o volume: usa 2 × π × raio² × altura, fórmula que não é a do cilindro.",
+    "C": "Correta: V = π × raio² × altura = 3 × 2² × 5 = 60 m³. Como 1 m³ = 1.000 litros, são 60.000 litros.",
+    "D": "240.000 litros usa o diâmetro (4 m) no lugar do raio: 3 × 4² × 5 = 240 m³.",
+    "E": "60 litros esquece a conversão: o volume em m³ é 60, mas a resposta pedida é em litros."
+   },
+   "traps": {
+    "A": "unidade",
+    "B": "formula",
+    "D": "formula",
+    "E": "unidade"
+   },
+   "src": "Anexo III do edital, Matemática VI (áreas, perímetros e volumes)"
+  },
+  {
+   "tag": "área livre de quintal",
+   "cmd": "Um quintal retangular mede 20 m por 15 m. Nele há um canteiro quadrado de 5 m de lado. Qual é a área do quintal que fica livre, fora do canteiro, em m²?",
+   "alts": [
+    "325 m²",
+    "300 m²",
+    "275 m²",
+    "250 m²",
+    "25 m²"
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "325 m² soma a área do canteiro (25) à do quintal (300). O canteiro está dentro do quintal, e não fora dele.",
+    "B": "300 m² é a área total do quintal. A pergunta pede a parte livre, sem o canteiro.",
+    "C": "Correta: quintal = 20 × 15 = 300 m²; canteiro = 5 × 5 = 25 m²; livre = 300 − 25 = 275 m².",
+    "D": "250 m² subtrai 50 m², que seria 5 × 10, e não a área do canteiro.",
+    "E": "25 m² é a área do canteiro, e não a área livre pedida."
+   },
+   "traps": {
+    "A": "formula",
+    "B": "detalhe",
+    "D": "formula",
+    "E": "detalhe"
+   },
+   "src": "Anexo III do edital, Matemática VI (áreas, perímetros e volumes)"
+  },
+  {
+   "tag": "perímetro e área em hectares",
+   "cmd": "Um campo retangular tem perímetro de 1.000 m e largura de 200 m. Qual é a sua área, em hectares?",
+   "alts": [
+    "60 ha",
+    "6 ha",
+    "0,6 ha",
+    "3 ha",
+    "600 ha"
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "60 ha divide 60.000 m² por 1.000, e não por 10.000. A conversão de m² para hectare é por 10.000.",
+    "B": "Correta: 2 × (comprimento + 200) = 1.000, então comprimento = 300 m. Área = 300 × 200 = 60.000 m² = 6 ha.",
+    "C": "0,6 ha divide 60.000 m² por 100.000, fator que não corresponde a 1 hectare.",
+    "D": "3 ha usa 300 × 100 = 30.000 m²: a largura de 100 m não é a do enunciado.",
+    "E": "600 ha multiplica 60.000 m² por 0,01, em vez de dividir por 10.000."
+   },
+   "traps": {
+    "A": "unidade",
+    "C": "unidade",
+    "D": "formula",
+    "E": "unidade"
+   },
+   "src": "Anexo III do edital, Matemática VI (áreas, perímetros e volumes)"
+  }
+ ],
+ "cartoes": [
+  {
+   "q": "Qual é a fórmula do perímetro de um triângulo?",
+   "a": "Soma dos três lados."
+  },
+  {
+   "q": "Qual é a fórmula da área do trapézio?",
+   "a": "(base maior + base menor) × altura ÷ 2."
+  },
+  {
+   "q": "Qual é a fórmula do comprimento da circunferência, com π?",
+   "a": "π × diâmetro, ou 2 × π × raio."
+  },
+  {
+   "q": "Qual é a fórmula do volume de um cilindro?",
+   "a": "Área da base × altura (π × raio² × altura)."
+  },
+  {
+   "q": "Quantos hectares tem 10.000 m²?",
+   "a": "1 hectare."
+  },
+  {
+   "q": "Quantos m² tem um terreno de 250 m por 40 m?",
+   "a": "10.000 m², ou 1 hectare."
+  }
+ ],
+ "vf": [
+  {
+   "s": "O perímetro de um triângulo é a soma dos seus três lados.",
+   "v": true,
+   "why": "Perímetro é o contorno: a soma de todos os lados."
+  },
+  {
+   "s": "Em um retângulo com 8 m de base e 5 m de altura, a área é 13 m².",
+   "v": false,
+   "why": "A área é base × altura = 8 × 5 = 40 m². 13 é a soma."
+  },
+  {
+   "s": "Retirar um canto quadrado de um retângulo sempre diminui o seu perímetro.",
+   "v": false,
+   "why": "O recorte troca lados externos por internos de mesmo total; no exemplo da horta em L, o contorno continua 40 m."
+  },
+  {
+   "s": "Um cilindro de base 12 m² e altura 2 m tem volume de 14 m³.",
+   "v": false,
+   "why": "Volume = área da base × altura = 12 × 2 = 24 m³."
+  },
+  {
+   "s": "Um quadrado de 10 m de lado tem perímetro de 40 m.",
+   "v": true,
+   "why": "Perímetro = 4 × 10 = 40 m."
+  },
+  {
+   "s": "Um círculo de diâmetro 2 m tem área de 3 m², com π = 3.",
+   "v": true,
+   "why": "Raio = 1 m; área = 3 × 1² = 3 m²."
+  }
+ ]
+}

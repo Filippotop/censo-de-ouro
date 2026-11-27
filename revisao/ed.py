@@ -1,9 +1,13 @@
 import json,sys
 D='C:/Users/User/censo-de-ouro/conteudo/'
 falhas=[]
+def path(i): return D+('extra/'+i[:-1]+'.extra.json' if i.endswith('x') else i+'.json')
+def vfset(i,k,s,v,why):
+    load(i)['vf'][k-1]={'s':s,'v':v,'why':why}
+
 cache={}
 def load(i):
-    if i not in cache: cache[i]=json.load(open(D+i+'.json',encoding='utf8'))
+    if i not in cache: cache[i]=json.load(open(path(i),encoding='utf8'))
     return cache[i]
 def Q(i,n): return load(i)['qs'][n-1]
 def ex(i,n,L,t): Q(i,n)['ex'][L]=t
@@ -41,4 +45,4 @@ def sub(i,key,old,new):
                 if old in v[k]: v[k]=v[k].replace(old,new); n+=1
         if n!=1: falhas.append(f'{i}.cartoes "{old[:40]}" {n}x')
 def save():
-    for i,c in cache.items(): open(D+i+'.json','w',encoding='utf8').write(json.dumps(c,ensure_ascii=False,indent=1)+'\n')
+    for i,c in cache.items(): open(path(i),'w',encoding='utf8').write(json.dumps(c,ensure_ascii=False,indent=1)+'\n')

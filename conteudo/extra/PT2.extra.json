@@ -1,0 +1,374 @@
+{
+ "qs": [
+  {
+   "tag": "concordância verbal",
+   "cmd": "Complete a frase com a forma verbal adequada: Dois recenseadores ____ ao treinamento da semana passada.",
+   "alts": [
+    "faltaram",
+    "faltou",
+    "falta",
+    "faltará",
+    "faltava"
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: o sujeito, dois recenseadores, é plural, e o verbo concorda com ele. Faltar a algo significa não comparecer.",
+    "B": "Faltou é singular; o sujeito da frase é plural, e o verbo deve ir ao plural.",
+    "C": "Falta é presente do singular; o sujeito plural pede a terceira pessoa do plural.",
+    "D": "Faltará é futuro, e a frase fala de algo que já aconteceu na semana passada.",
+    "E": "Faltava é pretérito imperfeito do singular; não concorda com o sujeito plural."
+   },
+   "traps": {
+    "B": "formula",
+    "C": "formula",
+    "D": "formula",
+    "E": "formula"
+   },
+   "src": ""
+  },
+  {
+   "tag": "concordância nominal",
+   "cmd": "Complete a frase: Ainda são ____ duas visitas para concluir a área, segundo o supervisor.",
+   "alts": [
+    "necessárias",
+    "necessário",
+    "necessária",
+    "necessariamente",
+    "necessitadas"
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: o adjetivo concorda com o sujeito, duas visitas, que é plural feminino.",
+    "B": "O adjetivo está no singular masculino; o sujeito duas visitas é plural, e o adjetivo deve ir ao plural.",
+    "C": "Necessária está no singular feminino; o sujeito duas visitas é plural, e o adjetivo também deve ir ao plural.",
+    "D": "Necessariamente é advérbio, que indica modo; não qualifica o substantivo visitas.",
+    "E": "Necessitadas significa carentes, que passam necessidade; não tem o sentido de precisas."
+   },
+   "traps": {
+    "B": "formula",
+    "C": "formula",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": ""
+  },
+  {
+   "tag": "crase",
+   "cmd": "Assinale a frase em que o uso da crase está correto.",
+   "alts": [
+    "Ele chegou à tarde, como tinha combinado com o morador.",
+    "Ele chegou a tarde, como tinha combinado com o morador.",
+    "Ele respondeu à perguntas com calma e atenção.",
+    "Ele foi à Recife para o treinamento da equipe.",
+    "Ele visitou àquela casa logo cedo."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: à tarde é locução adverbial feminina de tempo e leva acento grave.",
+    "B": "Falta a crase: a preposição a se junta ao artigo a de tarde, e a forma sem acento grave está errada.",
+    "C": "Perguntas é plural sem artigo: o a é só preposição, sem crase; a forma correta é a perguntas.",
+    "D": "Antes de nome de cidade sem artigo, como Recife, não ocorre crase; a forma correta é a Recife.",
+    "E": "Visitar pede complemento sem preposição, por isso o a não existe e não há crase em àquela."
+   },
+   "traps": {
+    "B": "formula",
+    "C": "formula",
+    "D": "formula",
+    "E": "conteudo"
+   },
+   "src": ""
+  },
+  {
+   "tag": "futuro do subjuntivo",
+   "cmd": "Complete a frase: Quando o morador ____ à porta, o recenseador se apresentará e explicará a pesquisa.",
+   "alts": [
+    "vier",
+    "vem",
+    "veio",
+    "vir",
+    "venha"
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: com quando para ação futura e incerta, usa-se o futuro do subjuntivo, vier.",
+    "B": "Vem é presente do indicativo; a frase trata de ação ainda por acontecer, e o tempo não combina.",
+    "C": "Veio é pretérito perfeito, que indica ação já concluída, e não futura.",
+    "D": "Vir é infinitivo de vir; depois de “quando”, com ação futura, usa-se o futuro do subjuntivo, vier.",
+    "E": "Venha é presente do subjuntivo; para ação futura depois de quando, a forma correta é o futuro do subjuntivo."
+   },
+   "traps": {
+    "B": "formula",
+    "C": "formula",
+    "D": "conteudo",
+    "E": "formula"
+   },
+   "src": ""
+  },
+  {
+   "tag": "regência",
+   "cmd": "Complete a frase: O recenseador sempre obedece ____ normas do IBGE durante a coleta.",
+   "alts": [
+    "às",
+    "as",
+    "à",
+    "a",
+    "aos"
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: obedecer pede a preposição a; com as normas, plural feminino, a junção dá às.",
+    "B": "Falta a preposição: obedecer pede a, e a forma as sozinha não traz essa preposição.",
+    "C": "À é singular, e o complemento normas é plural; a forma não concorda com ele.",
+    "D": "Sem o artigo as, a preposição fica sozinha diante de normas, e a regência exige a junção.",
+    "E": "Aos é artigo masculino plural; normas é feminino, e aos não se aplica."
+   },
+   "traps": {
+    "B": "formula",
+    "C": "formula",
+    "D": "formula",
+    "E": "conteudo"
+   },
+   "src": ""
+  },
+  {
+   "tag": "que com preposição",
+   "cmd": "Complete a frase: O domicílio ____ o recenseador se referia ficava na esquina da praça.",
+   "alts": [
+    "a que",
+    "que",
+    "o que",
+    "do que",
+    "onde"
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: o verbo referir-se pede a preposição a, que vem antes do pronome relativo que.",
+    "B": "Falta a preposição que o verbo pede: referir-se exige a, e a forma sem preposição não serve.",
+    "C": "O que sem preposição não completa referir-se; o pronome não traz a preposição a.",
+    "D": "Do que junta de e que, mas referir-se pede a, e não de; a preposição está errada.",
+    "E": "Onde indica lugar; a frase pede o termo ao qual o recenseador se refere, não um lugar."
+   },
+   "traps": {
+    "B": "formula",
+    "C": "formula",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": ""
+  },
+  {
+   "tag": "concordância com sujeito composto",
+   "cmd": "Complete a frase: Os dados e o mapa ____ no cadastro da área.",
+   "alts": [
+    "estão",
+    "está",
+    "esta",
+    "estar",
+    "estava"
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: o sujeito composto, dados e mapa, é plural, e o verbo fica no plural.",
+    "B": "Está é singular; com sujeito de dois termos, o verbo vai ao plural.",
+    "C": "Esta é pronome demonstrativo, e não forma de verbo; a frase precisa do verbo estar.",
+    "D": "Estar é o infinitivo, que não se flexiona para concordar com o sujeito.",
+    "E": "Estava é pretérito imperfeito do singular; não concorda com o sujeito plural."
+   },
+   "traps": {
+    "B": "formula",
+    "C": "conteudo",
+    "D": "formula",
+    "E": "formula"
+   },
+   "src": ""
+  },
+  {
+   "tag": "voz passiva",
+   "cmd": "Assinale a frase em que o verbo está na voz passiva.",
+   "alts": [
+    "O questionário foi preenchido pelo morador.",
+    "O morador preencheu o questionário sozinho.",
+    "O recenseador entrevistou a família inteira.",
+    "A família se apresentou ao recenseador na porta.",
+    "O morador está preenchendo o formulário."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: o sujeito, o questionário, recebe a ação, com o verbo ser e o particípio preenchido.",
+    "B": "Está na voz ativa: o sujeito, o morador, pratica a ação; é o contrário da passiva.",
+    "C": "Voz ativa: o sujeito, o recenseador, pratica a ação de entrevistar.",
+    "D": "Se apresentou é verbo pronominal, com sujeito que pratica a ação; não é passiva com o verbo ser.",
+    "E": "Está preenchendo é locução verbal de voz ativa; a passiva exigiria o verbo ser com o particípio."
+   },
+   "traps": {
+    "B": "oposto",
+    "C": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": ""
+  },
+  {
+   "tag": "classes de palavras",
+   "cmd": "Assinale a alternativa em que a palavra em MAIÚSCULAS é advérbio.",
+   "alts": [
+    "A visita foi feita ONTEM, pela manhã.",
+    "O recenseador trouxe o MAPA da área.",
+    "A família é ATENCIOSA com a equipe.",
+    "O morador ABRIU a porta para o recenseador.",
+    "Ele conferiu os dados MAS esqueceu o endereço."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: ontem modifica o verbo foi feita, indicando tempo; é advérbio.",
+    "B": "Mapa é substantivo: nomeia o objeto que o recenseador trouxe.",
+    "C": "Atenciosa qualifica o substantivo família, portanto é adjetivo.",
+    "D": "Abriu é verbo, no pretérito perfeito, e indica ação do morador.",
+    "E": "Mas liga duas ideias de sentidos contrários; é conjunção, não advérbio."
+   },
+   "traps": {
+    "B": "conteudo",
+    "C": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": ""
+  },
+  {
+   "tag": "pronome oblíquo",
+   "cmd": "Assinale a alternativa em que o pronome substitui corretamente ‘ao morador’ na frase: Entregou o questionário ao morador.",
+   "alts": [
+    "Entregou-lhe o questionário.",
+    "Entregou-o o questionário.",
+    "Entregou-lhes o questionário.",
+    "Entregou-a o questionário.",
+    "Entregou-se o questionário."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: ao morador é objeto indireto, e o pronome que o substitui é lhe, com o sentido de a ele.",
+    "B": "O pronome o é de objeto direto; ao morador é indireto, por isso o pronome muda.",
+    "C": "Lhes é plural; o morador é um só, e o pronome deve concordar com ele.",
+    "D": "A é pronome de objeto direto feminino; o termo substituído é indireto e masculino.",
+    "E": "Se é reflexivo e não substitui o objeto indireto da frase."
+   },
+   "traps": {
+    "B": "formula",
+    "C": "conteudo",
+    "D": "formula",
+    "E": "conteudo"
+   },
+   "src": ""
+  },
+  {
+   "tag": "hífen",
+   "cmd": "Assinale a alternativa com a grafia oficial correta quanto ao hífen e aos acentos.",
+   "alts": [
+    "pré-escolar e pós-graduação.",
+    "préescolar e pós-graduação.",
+    "pre-escolar e pos-graduação.",
+    "pré-escolar e pósgraduação.",
+    "pre-escolar e pós-graduação."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: pré e pós são prefixos acentuados que levam hífen antes de escolar e de graduação.",
+    "B": "Sem hífen, a forma préescolar sai da grafia oficial; a palavra leva hífen.",
+    "C": "Falta o acento: os prefixos tônicos pré e pós são acentuados.",
+    "D": "Pós-graduação leva hífen; a forma pósgraduação, sem ele, não é a oficial.",
+    "E": "Pre sem acento não é a grafia oficial; o prefixo pré leva acento e hífen."
+   },
+   "traps": {
+    "B": "conteudo",
+    "C": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": ""
+  },
+  {
+   "tag": "verbos impessoais",
+   "cmd": "Assinale a frase em que a concordância está correta.",
+   "alts": [
+    "Faz dez anos que o cadastro não é atualizado naquela área.",
+    "Fazem dez anos que o cadastro não é atualizado naquela área.",
+    "Houveram dois recenseadores doentes na equipe.",
+    "Existe muitos domicílios sem número na rua.",
+    "Deve haver algum erros no cadastro da área."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: fazer com sentido de tempo decorrido é impessoal e fica no singular.",
+    "B": "Fazer com tempo decorrido é impessoal; por isso fica no singular: faz, e não fazem.",
+    "C": "Haver com sentido de existir é impessoal e não tem plural: houve, e não houveram.",
+    "D": "Existir concorda com o sujeito, que é plural, muitos domicílios; por isso a forma é existem.",
+    "E": "Algum concorda com o substantivo no singular: deve haver algum erro, e não algum erros."
+   },
+   "traps": {
+    "B": "formula",
+    "C": "formula",
+    "D": "conteudo",
+    "E": "formula"
+   },
+   "src": ""
+  }
+ ],
+ "cartoes": [
+  {
+   "q": "Quando a crase acontece antes de palavra feminina?",
+   "a": "Quando a preposição a se junta ao artigo a: à casa, à tarde (a + a)."
+  },
+  {
+   "q": "O que é verbo impessoal?",
+   "a": "Verbo sem sujeito, que fica no singular: haver com sentido de existir (havia) e fazer com tempo decorrido (faz dez anos)."
+  },
+  {
+   "q": "O que é voz passiva?",
+   "a": "Forma em que o sujeito recebe a ação do verbo, com ser + particípio: o questionário foi preenchido."
+  },
+  {
+   "q": "Quando se usa o futuro do subjuntivo?",
+   "a": "Depois de conjunções como quando e se, para ação futura e incerta: quando o morador vier."
+  },
+  {
+   "q": "Os prefixos tônicos pré- e pós- levam hífen?",
+   "a": "Sim: pré-escolar, pós-graduação. Os átonos se juntam: prever, pospor."
+  },
+  {
+   "q": "Qual a função do pronome lhe?",
+   "a": "Substituir um termo com a preposição a (objeto indireto): entregou-lhe o questionário, ou seja, ao morador."
+  }
+ ],
+ "vf": [
+  {
+   "s": "Em “Dois recenseadores faltaram ao treinamento”, o verbo concorda com o sujeito plural.",
+   "v": true,
+   "why": "Faltar a algo tem como sujeito dois recenseadores; o verbo vai ao plural para concordar."
+  },
+  {
+   "s": "Haviam dois recenseadores na sala, pois o verbo haver fica no plural com sujeito plural.",
+   "v": false,
+   "why": "Haver com sentido de existir é impessoal: fica no singular, como em havia dois recenseadores."
+  },
+  {
+   "s": "Na voz passiva, o sujeito recebe a ação expressa pelo verbo.",
+   "v": true,
+   "why": "Em o questionário foi preenchido, o questionário é o sujeito, que sofre a ação."
+  },
+  {
+   "s": "A grafia oficial é posgraduação, sem hífen.",
+   "v": false,
+   "why": "A grafia oficial é pós-graduação, com hífen, porque o prefixo pós leva hífen."
+  },
+  {
+   "s": "Com quando, para evento futuro, usa-se o futuro do subjuntivo, como em quando o morador vier.",
+   "v": true,
+   "why": "Quando com futuro do subjuntivo marca ação futura e incerta, como em quando o morador vier."
+  },
+  {
+   "s": "Em “Faz dez anos que o cadastro não é atualizado”, o verbo fazer é impessoal e fica no singular.",
+   "v": true,
+   "why": "Fazer com sentido de tempo decorrido é impessoal e não vai ao plural."
+  }
+ ]
+}

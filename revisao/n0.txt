@@ -1,0 +1,1 @@
+NOTA: desta vez revise os ARQUIVOS EXTRA conteudo/extra/<ID>.extra.json (só campos qs, cartoes, vf; mesmo formato) e as estações novas indicadas. Leia também conteudo/<ID>.json da mesma estação só para detectar repetição de assunto. ESTAÇÕES/ARQUIVOS A REVISAR:
