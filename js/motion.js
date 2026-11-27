@@ -35,7 +35,7 @@
        como contraste reprovado, e conteúdo invisível por falha de script seria pior que conteúdo sem animação. */
     const now=all.filter(e=>e.getBoundingClientRect().top<vh).slice(0,12);
     if(first){
-      if(now.length) gsap.from(now,{opacity:.001,y:8,duration:.32,ease:'power3.out',stagger:{amount:Math.min(.24,now.length*.03)},clearProps:'opacity,transform'});
+      if(now.length) gsap.from(now,{opacity:.001,y:12,filter:document.documentElement.dataset.fx==='full'?'blur(4px)':'blur(0px)',duration:.42,ease:'power3.out',stagger:{amount:Math.min(.42,now.length*.06)},clearProps:'opacity,transform,filter'});
       if(io) all.filter(e=>e.matches('.line')&&!now.includes(e)).forEach(e=>io.observe(e)); // linha fora da tela liga quando aparecer
       now.filter(e=>e.matches('.line')).forEach((l,i)=>energize(l,.15+i*.08));
     }
