@@ -1,0 +1,81 @@
+/* Tom profissional: menos brinquedo, mais precisão. Cinza-azulado neutro, contorno fino em vez de ladrilho "solto", cantos mais fechados,
+   rótulos em monoespaçada pequena, ouro só como detalhe, sem molas. As 7 cores das linhas continuam (são funcionais).
+   Só visual: nenhum texto, dado ou comportamento muda. Carrega depois de fx.css. */
+:root{
+  --bg:#F0F1F3; --surface:#FFFFFF; --sunk:#F5F6F8; --ink:#0E1217; --muted:#566070; --rule:#DFE2E7; --rule-strong:#C9CED6;
+  --card-radius:18px; --r:12px; --r-sm:10px; --r-lg:18px;
+  --ease-out:cubic-bezier(.23,1,.32,1); --ease-spring:cubic-bezier(.23,1,.32,1);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0B0D10;--surface:#13161A;--sunk:#191D22;--ink:#EDF0F3;--muted:#98A1AE;--rule:#232830;--rule-strong:#323945}}
+:root[data-theme="dark"]{--bg:#0B0D10;--surface:#13161A;--sunk:#191D22;--ink:#EDF0F3;--muted:#98A1AE;--rule:#232830;--rule-strong:#323945}
+
+/* Superfícies: contorno de 1px, sem sombra */
+.panel,.stat,.line,.excard,.game,.fc,.q,.aula,.err{border:1px solid var(--rule);border-radius:var(--card-radius)}
+.task{border:1px solid var(--rule);background:var(--surface);border-radius:14px}
+.mission{border:1px solid var(--rule);border-radius:20px}
+.mission .next{border-radius:14px;background:color-mix(in srgb,var(--lc,var(--gold)) 7%,var(--surface));border:1px solid color-mix(in srgb,var(--lc,var(--gold)) 28%,var(--rule))}
+@media (hover:hover){.task:not(.done):hover{background:var(--surface);border-color:var(--rule-strong)}.task.done:hover{border-color:var(--rule-strong)}.panel:hover,.stat:hover,.line:hover{border-color:var(--rule-strong)}}
+
+/* Tipografia: pesos mais baixos, rótulos técnicos */
+h1,h2,h3,.mission h2,.pagehead h1{font-weight:560}
+.mission h2{letter-spacing:-.035em}
+.stat .n,.countdown .big{font-weight:560;letter-spacing:-.04em}
+.countdown .big{color:var(--ink)}
+.eyebrow{font-family:var(--mono);font-size:11px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.mission .next .eyebrow{color:var(--muted)}
+.stat .l,.legend{font-size:12.5px}
+b,strong{font-weight:600}
+
+/* Controles: cantos de 10px, preto sólido, sem pílula exagerada (chips continuam pílula) */
+.btn,.chipbtn,.tool{border-radius:10px;border:1px solid var(--rule);box-shadow:none;background:var(--surface);font-weight:560}
+.btn.primary,.btn.gold,.mission .next .cta{background:var(--ink);color:var(--bg);border-color:var(--ink);border-radius:10px}
+.mission .next .cta{padding:10px 16px 10px 18px;font-weight:560}
+@media (hover:hover){.btn:hover,.chipbtn:hover,.tool:hover{box-shadow:none;border-color:var(--rule-strong)}}
+.tool.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.count{border-radius:8px;background:var(--sunk)}
+#sq{border:1px solid var(--rule);border-radius:10px}
+.alt{border-radius:12px}
+
+/* Desabilitado vence o preto sólido (mesma especificidade, vem depois) */
+.btn.primary:disabled,.btn.gold:disabled{background:var(--sunk);color:var(--muted);border-color:var(--rule);cursor:not-allowed}
+
+/* Navegação: pílula vira bloco de cantos suaves */
+@media (min-width:1100px){
+  nav.tabs button{border-radius:10px;font-weight:500}
+  nav.tabs.has-pill .tabpill{border-radius:10px}
+}
+@media (max-width:759px){nav.tabs button{border-radius:12px}}
+header.top::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--rule);opacity:0;pointer-events:none}
+
+/* Estações: sem mola */
+@media (prefers-reduced-motion:no-preference){
+  html[data-fx]:not([data-fx="off"]) .st .c{transition:scale .25s cubic-bezier(.23,1,.32,1),box-shadow .25s}
+}
+
+/* Títulos palavra por palavra (js/choreo.js): máscara com folga para descendentes */
+.sw{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.12em;margin-bottom:-.12em}
+.swi{display:inline-block}
+
+/* Linha de contorno aparece no cabeçalho ao rolar (CSS puro) */
+@supports (animation-timeline:scroll()){
+  @media (prefers-reduced-motion:no-preference){
+    html[data-fx]:not([data-fx="off"]) header.top::after{animation:pro-hair linear both;animation-timeline:scroll(root);animation-range:0 140px}
+    @keyframes pro-hair{to{opacity:1}}
+  }
+}
+
+/* Transições entre telas: deslize direcional nas abas, abertura em círculo ao abrir estação/tarefa */
+@media (prefers-reduced-motion:no-preference){
+  html[data-vt="fwd"]::view-transition-old(root){animation:pro-out-l .26s cubic-bezier(.23,1,.32,1) both}
+  html[data-vt="fwd"]::view-transition-new(root){animation:pro-in-r .38s cubic-bezier(.23,1,.32,1) both}
+  html[data-vt="back"]::view-transition-old(root){animation:pro-out-r .26s cubic-bezier(.23,1,.32,1) both}
+  html[data-vt="back"]::view-transition-new(root){animation:pro-in-l .38s cubic-bezier(.23,1,.32,1) both}
+  @keyframes pro-out-l{to{opacity:0;translate:-28px 0}} @keyframes pro-out-r{to{opacity:0;translate:28px 0}}
+  @keyframes pro-in-r{from{opacity:0;translate:28px 0}} @keyframes pro-in-l{from{opacity:0;translate:-28px 0}}
+  html[data-vt="reveal"]::view-transition-old(root){animation:none;mix-blend-mode:normal}
+  html[data-vt="reveal"]::view-transition-new(root){animation:pro-circle .62s cubic-bezier(.23,1,.32,1) both;mix-blend-mode:normal}
+  @keyframes pro-circle{from{clip-path:circle(0 at var(--vx,50%) var(--vy,50%))}to{clip-path:circle(150vmax at var(--vx,50%) var(--vy,50%))}}
+}
+
+/* respiro entre o rótulo e o título da missão */
+.mission>.eyebrow{display:block;margin-bottom:12px}
