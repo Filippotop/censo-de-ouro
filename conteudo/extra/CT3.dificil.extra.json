@@ -1,0 +1,278 @@
+{
+ "qs": [
+  {
+   "tag": "Escala - dois trechos",
+   "dif": "difícil",
+   "ordem": true,
+   "cmd": "Um recenseador percorre, em linha reta, um trecho de 2 cm no mapa de escala 1:50.000 e, em seguida, mais 1,5 cm. Qual é a distância total aproximada no terreno?",
+   "alts": [
+    "1,25 km.",
+    "1,50 km.",
+    "1,75 km.",
+    "2,00 km.",
+    "3,50 km."
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "Errado porque 1,25 km sai de tomar 1 cm como primeiro trecho (1 + 1,5 = 2,5 cm). O primeiro trecho mede 2 cm, e não 1 cm.",
+    "B": "Errado porque 1,50 km sai de tomar 1,5 cm como os dois trechos (1,5 + 1,5 = 3 cm). O primeiro trecho mede 2 cm (p. 25).",
+    "C": "Correta: 2 + 1,5 = 3,5 cm; 3,5 × 50.000 = 175.000 cm, ou 1.750 m, ou 1,75 km (p. 24 e p. 25).",
+    "D": "Errado porque 2,00 km sai de tomar 2 cm como segundo trecho (2 + 2 = 4 cm). O segundo trecho mede 1,5 cm.",
+    "E": "Errado porque 3,50 km sai de usar a escala 1:100.000 (3,5 × 100.000 cm = 3,5 km). Na escala 1:50.000, o valor é 1,75 km."
+   },
+   "traps": {
+    "A": "formula",
+    "B": "formula",
+    "D": "formula",
+    "E": "formula"
+   },
+   "src": "apostila p. 24 e p. 25"
+  },
+  {
+   "tag": "Escala - afirmativas",
+   "dif": "difícil",
+   "ordem": true,
+   "cmd": "Analise as afirmativas sobre o mapa do setor, na escala 1:50.000. I. Dois centímetros no mapa correspondem a 1.000 m no terreno. II. Um centímetro no mapa corresponde a 5.000 m no terreno. III. A legenda pode ser dispensada quando o símbolo parecer óbvio. Está correto o que se afirma em:",
+   "alts": [
+    "somente I.",
+    "somente II.",
+    "I e II.",
+    "II e III.",
+    "I, II e III."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correta: só a afirmativa I está certa, pois 2 × 50.000 = 100.000 cm, ou 1.000 m (p. 24 e p. 25).",
+    "B": "Errado porque a afirmativa I também está certa: 2 cm na escala 1:50.000 correspondem a 1.000 m.",
+    "C": "Errado porque a afirmativa II está errada: 1 cm corresponde a 500 m, e não a 5.000 m (p. 24).",
+    "D": "Errado porque as afirmativas II e III estão erradas: 1 cm vale 500 m, e a legenda deve ser consultada antes de interpretar símbolos (p. 24).",
+    "E": "Errado porque as afirmativas II e III estão erradas, e só a I se sustenta na escala 1:50.000 (p. 24 e p. 25)."
+   },
+   "traps": {
+    "B": "oposto",
+    "C": "formula",
+    "D": "detalhe",
+    "E": "exagero"
+   },
+   "src": "apostila p. 24 e p. 25"
+  },
+  {
+   "tag": "Situação de campo - setor excluído e ponto inicial",
+   "dif": "difícil",
+   "cmd": "Você recebe o descritivo de um setor rural. O ponto inicial indicado é de difícil acesso, e o perímetro contém um setor urbano listado como excluído. Qual conjunto de condutas está de acordo com a apostila?",
+   "alts": [
+    "Iniciar em outro ponto de fácil acesso, comunicar o Supervisor e não realizar coleta no setor urbano excluído.",
+    "Iniciar no ponto indicado mesmo com dificuldade e coletar também o setor urbano, para não deixar lacunas no setor.",
+    "Ampliar o perímetro para incluir o ponto de acesso difícil e coletar o setor urbano, comunicando somente ao final do trabalho.",
+    "Iniciar em outro ponto de fácil acesso sem avisar ninguém e coletar o setor urbano, porque ele fica dentro do perímetro.",
+    "Encerrar a coleta na semana seguinte, depois de comunicar o Supervisor, e deixar o setor urbano sem coleta por enquanto."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correta: a apostila permite outro ponto de fácil acesso, pede que o Supervisor seja comunicado e manda não coletar em setor excluído (p. 28 e p. 30).",
+    "B": "Errado porque a apostila manda adotar outro ponto de fácil acesso, e coletar no setor excluído é proibido, pois outro Recenseador é o responsável (p. 28 e p. 30).",
+    "C": "Errado porque o perímetro não pode ser alterado em hipótese alguma, e o setor excluído não é coletado por você (p. 30).",
+    "D": "Errado porque comunicar o Supervisor é obrigatório, e o setor excluído não entra na coleta, mesmo estando dentro do perímetro (p. 28 e p. 30).",
+    "E": "Errado porque a apostila não prevê adiar a coleta; ela manda comunicar sempre o Supervisor ao mudar o ponto inicial, e o setor excluído não é coletado por você (p. 28 e 30)."
+   },
+   "traps": {
+    "B": "oposto",
+    "C": "oposto",
+    "D": "oposto",
+    "E": "exagero"
+   },
+   "src": "apostila p. 28 e p. 30"
+  },
+  {
+   "tag": "Delimitadores - rodovia e linha seca",
+   "dif": "difícil",
+   "cmd": "Um trecho do limite do seu setor segue uma estrada de terra municipal, e outro trecho é uma linha seca situada 10 km ao norte de um rio. Segundo a apostila, qual afirmação está correta?",
+   "alts": [
+    "A estrada de terra só serve de delimitador se for asfaltada, e a linha seca deve ser marcada por cerca ou muro.",
+    "A estrada municipal serve de delimitador independentemente do pavimento, e a linha seca deve ser conferida no mapa e no descritivo.",
+    "Caminhos sem pavimento não podem servir de delimitador, e a linha seca só vale quando a supervisão a autoriza por escrito.",
+    "A estrada municipal só é delimitador se for estadual ou federal, e a linha seca é um caminho de terra usado para acessar a propriedade.",
+    "A estrada de terra e a linha seca são delimitadores apenas quando o Supervisor autoriza, e nenhuma das duas precisa de conferência."
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "Errado porque a apostila diz que o pavimento não importa para delimitar setor, e linha seca não está materializada por cerca ou muro (p. 29).",
+    "B": "Correta: rodovias e estradas servem de limite independentemente do pavimento, e linhas secas devem ser confirmadas no mapa e no descritivo (p. 29).",
+    "C": "Errado porque caminhos sem pavimento são delimitadores frequentes, e a apostila não condiciona linhas secas a autorização escrita (p. 29).",
+    "D": "Errado porque a esfera da estrada não limita o uso como delimitador, e linha seca é reta sem materialização, não um caminho de terra (p. 29).",
+    "E": "Errado porque a apostila não fala em autorização do Supervisor para delimitar, e manda sempre conferir os limites no mapa e no descritivo (p. 29)."
+   },
+   "traps": {
+    "A": "oposto",
+    "C": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 29"
+  },
+  {
+   "tag": "Imagem de satélite - forma e cor",
+   "dif": "média",
+   "cmd": "Em uma imagem de satélite de área rural, você vê um elemento com formato de círculo e outro com tons de verde. Segundo a apostila, quais elementos são esses, respectivamente?",
+   "alts": [
+    "Uma rotatória, pelo formato circular, e uma pastagem, pelos tons de verde na imagem.",
+    "Um galpão, pelo tamanho, e um telhado, pela cor verde, que a apostila associa às construções rurais.",
+    "Um rio, pelo formato circular, e uma estrada, pela cor verde, que a apostila associa a essas vias de acesso.",
+    "Uma rotatória, pela cor vermelha, e uma pastagem, pelo formato circular, conforme a apostila descreve.",
+    "Uma pastagem, pelo tamanho, e um galpão, pela cor verde, que a apostila indica como cor de galpões."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correta: rotatórias aparecem como círculos, e a pastagem é identificada pelos tons de verde (p. 26 e p. 27).",
+    "B": "Errado porque a apostila associa a cor verde à pastagem, e os telhados aparecem em vermelho, laranja, cinza ou branco (p. 27).",
+    "C": "Errado porque rios não são reconhecidos pela forma circular, e a apostila não associa estradas à cor verde (p. 26 e p. 27).",
+    "D": "Errado porque a apostila não associa rotatória à cor vermelha, nem pastagem à forma circular; essas características são outras (p. 26 e p. 27).",
+    "E": "Errado porque pastagem é reconhecida pela cor, não pelo tamanho, e galpão é reconhecido pelo tamanho, não pela cor verde (p. 26 e p. 27)."
+   },
+   "traps": {
+    "B": "conteudo",
+    "C": "conteudo",
+    "D": "oposto",
+    "E": "detalhe"
+   },
+   "src": "apostila p. 26 e p. 27"
+  },
+  {
+   "tag": "Escala - diferença entre trechos",
+   "dif": "difícil",
+   "ordem": true,
+   "cmd": "No mapa de escala 1:50.000, um trecho do setor mede 2,4 cm e outro, paralelo a ele, mede 1,2 cm. Qual é a diferença real, aproximada, entre os dois trechos no terreno?",
+   "alts": [
+    "300 m.",
+    "600 m.",
+    "1,2 km.",
+    "1,8 km.",
+    "3,6 km."
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "Errado porque 300 m sai de dividir a diferença por dois. A diferença de 1,2 cm já equivale a 600 m, e a escala não pede divisão por dois (p. 24 e p. 25).",
+    "B": "Correta: 2,4 − 1,2 = 1,2 cm; 1,2 × 50.000 = 60.000 cm, ou 600 m (p. 24 e p. 25).",
+    "C": "Errado porque 1,2 km é o valor do trecho maior, de 2,4 cm, e não a diferença entre os dois trechos (p. 25).",
+    "D": "Errado porque 1,8 km é a soma dos dois trechos, de 3,6 cm, e a pergunta pede a diferença (p. 25).",
+    "E": "Errado porque 3,6 km soma os trechos (3,6 cm) em vez de subtrair e ainda usa 1 cm = 1 km. Na escala 1:50.000, 1 cm vale 500 m (p. 24)."
+   },
+   "traps": {
+    "A": "formula",
+    "C": "detalhe",
+    "D": "formula",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 24 e p. 25"
+  },
+  {
+   "tag": "Acessibilidade - acesso fluvial e ponto inicial",
+   "dif": "difícil",
+   "cmd": "O descritivo de um setor traz a restrição ACESSO FLUVIAL A PARTIR DO POLO BASE, e o ponto inicial indicado é de difícil acesso. Qual conduta combina com a apostila?",
+   "alts": [
+    "Adotar um ponto de fácil acesso, comunicar o Supervisor e planejar com antecedência o deslocamento por rio, que pode exigir embarcação.",
+    "Iniciar pelo ponto de difícil acesso, pois o acesso fluvial dispensa planejamento e a embarcação substitui o descritivo do setor.",
+    "Pedir ao Supervisor que amplie o perímetro para incluir o rio, pois o acesso fluvial faz parte da área de coleta do setor.",
+    "Usar o acesso fluvial sem avisar ninguém, já que a embarcação é uma decisão individual de cada Recenseador no campo.",
+    "Deixar o ponto difícil para o fim do trabalho e registrar o acesso fluvial apenas no mapa de satélite, sem comunicar a supervisão."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correta: a apostila manda adotar outro ponto de fácil acesso e comunicar o Supervisor, e diz que acesso fluvial exige planejamento prévio (p. 28 e p. 31).",
+    "B": "Errado porque a apostila pede planejamento logístico prévio para acesso fluvial e manda adotar outro ponto de fácil acesso (p. 28 e p. 31).",
+    "C": "Errado porque o recenseador não pode alterar o perímetro do setor em hipótese alguma (p. 30).",
+    "D": "Errado porque a apostila pede planejamento junto à supervisão, e não uma decisão individual sobre o acesso (p. 31).",
+    "E": "Errado porque a apostila manda comunicar a supervisão, e não fala em registrar o acesso só no mapa de satélite (p. 28 e p. 31)."
+   },
+   "traps": {
+    "B": "oposto",
+    "C": "oposto",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 28, p. 30 e p. 31"
+  },
+  {
+   "tag": "Consulta ao mapa antes de sair",
+   "dif": "média",
+   "cmd": "Antes de sair a pé para um setor rural, você encontra no mapa um símbolo que não reconhece. Qual sequência de ações a apostila recomenda?",
+   "alts": [
+    "Consultar a legenda para entender o símbolo e observar a escala do mapa para planejar a distância do deslocamento a pé.",
+    "Interpretar o símbolo pela forma e medir a distância pela imagem de satélite, que mostra a escala exata do terreno.",
+    "Somar 100 m a cada símbolo do mapa e estimar o deslocamento a partir da quantidade de símbolos encontrados no trajeto.",
+    "Sair primeiro e observar a escala só na volta, para comparar o trajeto percorrido com a distância marcada no mapa.",
+    "Deixar a escala de lado em áreas rurais e interpretar o símbolo pela cor, porque o trajeto a pé costuma ser curto."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correta: a apostila manda nunca interpretar símbolo sem consultar a legenda e observar a escala antes de sair, principalmente a pé (p. 24 e p. 26).",
+    "B": "Errado porque a apostila manda consultar a legenda, e não adivinhar o símbolo pela forma; a escala vem do próprio mapa (p. 24 e p. 26).",
+    "C": "Errado porque a apostila não prevê somar uma distância fixa por símbolo; a distância sai da escala, convertendo cm em m (p. 25).",
+    "D": "Errado porque a escala deve ser observada antes de sair, para planejar o deslocamento, e não só depois da volta (p. 26).",
+    "E": "Errado porque a apostila manda observar a escala principalmente a pé em setores rurais, e não dispensá-la (p. 26)."
+   },
+   "traps": {
+    "B": "conteudo",
+    "C": "conteudo",
+    "D": "oposto",
+    "E": "oposto"
+   },
+   "src": "apostila p. 24 e p. 26"
+  },
+  {
+   "tag": "Delimitadores - afirmativas",
+   "dif": "difícil",
+   "ordem": true,
+   "cmd": "Analise as afirmativas sobre limites e elementos do setor. I. Rodovias só servem de delimitador de setor quando são federais e asfaltadas. II. Estradas podem acompanhar rios ou ligar propriedades, o que ajuda a reconhecer elementos na imagem de satélite. III. Um caminho secundário pode exigir veículo tracionado ou motocicleta para ser percorrido. Está correto o que se afirma em:",
+   "alts": [
+    "somente I.",
+    "somente II.",
+    "I e II.",
+    "II e III.",
+    "I, II e III."
+   ],
+   "ans": "D",
+   "ex": {
+    "A": "Errado porque a afirmativa I é falsa: rodovias servem de delimitador independentemente da esfera e do pavimento (p. 29).",
+    "B": "Errado porque a afirmativa III também está certa: caminhos secundários podem exigir veículos tracionados ou motocicletas (p. 29).",
+    "C": "Errado porque a afirmativa I é falsa, pois a apostila diz que rodovias servem de delimitador sem depender da esfera ou do pavimento (p. 29).",
+    "D": "Correta: as afirmativas II e III estão certas, e a I é falsa, porque rodovias não se restringem às federais asfaltadas (p. 27 e p. 29).",
+    "E": "Errado porque a afirmativa I é falsa; ela restringe o uso às federais asfaltadas, o que a apostila nega (p. 29)."
+   },
+   "traps": {
+    "A": "oposto",
+    "B": "detalhe",
+    "C": "oposto",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 27 e p. 29"
+  },
+  {
+   "tag": "Setor excluído e aglomerado sem setor próprio",
+   "dif": "difícil",
+   "cmd": "Dentro do seu setor rural há um setor urbano listado como excluído, e, em outra parte do seu setor, um aglomerado rural pequeno que não forma setor próprio. Como proceder?",
+   "alts": [
+    "Não coletar no setor urbano excluído e recensear o aglomerado rural no seu setor, com atenção especial ao acesso e à abordagem.",
+    "Recensear o setor urbano para não deixar lacunas e tratar o aglomerado rural como setor separado, criado pelo próprio recenseador.",
+    "Não coletar nos dois locais, pois aglomerados pequenos só são recenseados quando formam um setor próprio, com número mínimo de domicílios.",
+    "Recensear o setor urbano e o aglomerado com a mesma rotina, sem considerar o acesso, para não invadir o trabalho de outro setor.",
+    "Pedir à supervisão que amplie o seu perímetro até incluir o setor urbano e o aglomerado rural, para facilitar a coleta do conjunto."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correta: o setor excluído não é coletado por você, pois outro Recenseador é o responsável, e o aglomerado pequeno é recenseado no setor com atenção ao acesso (p. 30 e p. 31).",
+    "B": "Errado porque coletar no setor excluído invade a área de outro Recenseador, e o recenseador não cria setores (p. 30 e p. 31).",
+    "C": "Errado porque aglomerados sem setor próprio também são recenseados no setor, com atenção especial, e não ficam de fora (p. 31).",
+    "D": "Errado porque o setor excluído não é coletado por você, e o aglomerado exige atenção especial ao acesso, não a rotina igual (p. 30 e p. 31).",
+    "E": "Errado porque o perímetro não pode ser alterado em hipótese alguma, nem mesmo por pedido à supervisão (p. 30)."
+   },
+   "traps": {
+    "B": "oposto",
+    "C": "conteudo",
+    "D": "exagero",
+    "E": "oposto"
+   },
+   "src": "apostila p. 30 e p. 31"
+  }
+ ]
+}

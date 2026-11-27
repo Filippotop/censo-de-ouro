@@ -1,0 +1,283 @@
+{
+ "qs": [
+  {
+   "tag": "participação após crescimento",
+   "cmd": "Em 2023, um município tinha 400 estabelecimentos agropecuários. Entre 2023 e 2024, o número de estabelecimentos cresceu 25%. Em 2024, 125 desses estabelecimentos eram de agricultura familiar. Qual foi a participação da agricultura familiar no total de estabelecimentos de 2024?",
+   "alts": [
+    "20%",
+    "25%",
+    "31,25%",
+    "23,8%",
+    "125%"
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "20% é o aumento de 100 estabelecimentos dividido pelo total de 2024 (100 ÷ 500). Esse número mede o crescimento, e não a participação da agricultura familiar.",
+    "B": "Correto: 400 × 1,25 = 500 estabelecimentos em 2024; 125 ÷ 500 = 0,25, ou seja, 25%.",
+    "C": "31,25% divide 125 pelo total de 2023 (400), e não pelo de 2024. O denominador deve ser o total do ano pedido.",
+    "D": "23,8% divide 125 por 525 (400 + 125): soma a agricultura familiar ao total de 2023 em vez de aplicar o crescimento de 25%.",
+    "E": "125% divide a agricultura familiar pelo aumento de 100 estabelecimentos. A participação usa o total, não a variação."
+   },
+   "traps": {
+    "A": "formula",
+    "C": "formula",
+    "D": "conteudo",
+    "E": "formula"
+   },
+   "src": "Anexo III do edital, Matemática VII e VIII",
+   "dif": "difícil",
+   "ordem": true
+  },
+  {
+   "tag": "queda percentual em três anos",
+   "cmd": "A produção de um município caiu de 1.000 sacas em 2021 para 500 sacas em 2023 e para 450 sacas em 2024. Qual foi a queda percentual da produção entre 2021 e 2024?",
+   "alts": [
+    "45%",
+    "50%",
+    "55%",
+    "110%",
+    "122,2%"
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "45% é a parte que restou em 2024 (450 ÷ 1.000), e não a queda.",
+    "B": "50% mede só a queda de 2021 a 2023 (500 ÷ 1.000), deixando de fora a queda de 2023 para 2024.",
+    "C": "Correto: 1.000 − 450 = 550 sacas de queda; 550 ÷ 1.000 = 0,55, ou seja, 55%.",
+    "D": "110% divide a queda de 550 pelo valor de 2023 (500). A base da variação é o valor inicial, que é o de 2021.",
+    "E": "122,2% divide a queda pelo valor final (450). O denominador é sempre o valor inicial."
+   },
+   "traps": {
+    "A": "formula",
+    "B": "detalhe",
+    "D": "formula",
+    "E": "formula"
+   },
+   "src": "Anexo III do edital, Matemática VII e VIII",
+   "dif": "difícil",
+   "ordem": true
+  },
+  {
+   "tag": "área real em hectares",
+   "cmd": "Em um mapa na escala 1:25.000, um terreno retangular aparece com 2 cm de frente e 3 cm de fundo. Qual é a área real do terreno, em hectares, sabendo que 1 hectare equivale a 10.000 m²?",
+   "alts": [
+    "0,375 ha",
+    "3,75 ha",
+    "37,5 ha",
+    "75 ha",
+    "375 ha"
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "0,375 ha divide 375.000 m² por 1.000.000, que é a relação de quilômetro quadrado, e não a de hectare.",
+    "B": "3,75 ha divide 375.000 m² por 100.000; 1 hectare são 10.000 m².",
+    "C": "Correto: 2 cm × 25.000 = 500 m e 3 cm × 25.000 = 750 m; 500 × 750 = 375.000 m² = 37,5 ha.",
+    "D": "75 ha aplica a escala 1:50.000 a apenas um dos lados. As duas medidas do mapa devem usar a mesma escala.",
+    "E": "375 ha usa 1 hectare = 1.000 m², relação que não corresponde ao hectare."
+   },
+   "traps": {
+    "A": "unidade",
+    "B": "unidade",
+    "D": "formula",
+    "E": "unidade"
+   },
+   "src": "Anexo III do edital, Matemática VII e VIII",
+   "dif": "difícil",
+   "ordem": true
+  },
+  {
+   "tag": "diferença entre percentuais",
+   "cmd": "Um município tem 800 estabelecimentos agropecuários. A lavoura corresponde a 60% do total, e a pecuária, a 30%. Quantos estabelecimentos a mais há de lavoura do que de pecuária?",
+   "alts": [
+    "30",
+    "120",
+    "240",
+    "480",
+    "720"
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "30 é a diferença em pontos percentuais (60 − 30). Falta aplicar 30% sobre 800.",
+    "B": "120 é a metade da diferença correta (240 ÷ 2), como se a diferença fosse dividida ao meio sem motivo.",
+    "C": "Correto: lavoura = 60% de 800 = 480; pecuária = 30% de 800 = 240; 480 − 240 = 240.",
+    "D": "480 é só a lavoura. A pergunta pede a diferença entre lavoura e pecuária, e não o número da lavoura.",
+    "E": "720 soma lavoura e pecuária (480 + 240) em vez de subtrair."
+   },
+   "traps": {
+    "A": "formula",
+    "B": "formula",
+    "D": "detalhe",
+    "E": "formula"
+   },
+   "src": "Anexo III do edital, Matemática VII e VIII",
+   "dif": "difícil",
+   "ordem": true
+  },
+  {
+   "tag": "produtividade com conversão de unidade",
+   "cmd": "Uma lavoura de soja de 2 hectares produziu 9 toneladas. Sabendo que 1 tonelada tem 1.000 kg e que uma saca tem 60 kg, quantas sacas foram colhidas por hectare?",
+   "alts": [
+    "15 sacas/ha",
+    "37,5 sacas/ha",
+    "60 sacas/ha",
+    "75 sacas/ha",
+    "150 sacas/ha"
+   ],
+   "ans": "D",
+   "ex": {
+    "A": "15 sacas/ha divide 9.000 kg por 600, usando uma saca de 600 kg, que não é a do enunciado.",
+    "B": "37,5 sacas/ha divide 150 sacas por 4 hectares, quando a lavoura tem apenas 2.",
+    "C": "60 sacas/ha confunde o peso de uma saca (60 kg) com o rendimento por hectare.",
+    "D": "Correto: 9 t = 9.000 kg; 9.000 ÷ 60 = 150 sacas; 150 ÷ 2 ha = 75 sacas por hectare.",
+    "E": "150 sacas/ha é o total de sacas da lavoura, sem dividir pelos 2 hectares."
+   },
+   "traps": {
+    "A": "unidade",
+    "B": "formula",
+    "C": "conteudo",
+    "E": "detalhe"
+   },
+   "src": "Anexo III do edital, Matemática VII e VIII",
+   "dif": "difícil",
+   "ordem": true
+  },
+  {
+   "tag": "variação percentual com média conhecida",
+   "cmd": "A média de sacas produzidas por um município em 2022, 2023 e 2024 foi de 420 sacas por ano. Em 2022 foram 380 sacas e, em 2023, 400. Qual foi a variação percentual da produção de 2023 para 2024?",
+   "alts": [
+    "5%",
+    "16,7%",
+    "20%",
+    "25%",
+    "80%"
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "5% usa 20 sacas, a diferença entre 2022 e 2023 (400 − 380), que não é a variação pedida.",
+    "B": "16,7% divide o aumento de 80 pelo valor de 2024 (480). A variação usa o valor inicial, que é o de 2023.",
+    "C": "Correto: a soma dos três anos é 3 × 420 = 1.260; 2024 = 1.260 − 380 − 400 = 480; (480 − 400) ÷ 400 = 20%.",
+    "D": "25% divide 100 sacas, a diferença entre 2022 e 2024 (480 − 380), por 400. Esses anos não são consecutivos.",
+    "E": "80% usa o aumento de 80 sacas como se fosse percentual, sem dividir pelo valor de 2023."
+   },
+   "traps": {
+    "A": "formula",
+    "B": "formula",
+    "D": "formula",
+    "E": "unidade"
+   },
+   "src": "Anexo III do edital, Matemática VII e VIII",
+   "dif": "difícil",
+   "ordem": true
+  },
+  {
+   "tag": "participação com aumento prévio",
+   "cmd": "Em 2023, um município tinha 90 estabelecimentos de agricultura mista. Em 2024, esse número cresceu 20%, e o total de estabelecimentos do município chegou a 720. Qual é a participação da agricultura mista no total de 2024?",
+   "alts": [
+    "1,5%",
+    "9%",
+    "12,5%",
+    "13,5%",
+    "15%"
+   ],
+   "ans": "E",
+   "ex": {
+    "A": "1,5% desloca a vírgula de 0,15: o percentual correto é 15%, dez vezes maior.",
+    "B": "9% divide 90 por 1.000, base que não aparece no enunciado.",
+    "C": "12,5% divide 90 (a mista de 2023, sem o aumento) por 720. Falta aplicar o crescimento de 20%.",
+    "D": "13,5% divide 108 por 800, base que não é o total de 2024, que é 720.",
+    "E": "Correto: 90 × 1,2 = 108 estabelecimentos mistos em 2024; 108 ÷ 720 = 0,15, ou seja, 15%."
+   },
+   "traps": {
+    "A": "unidade",
+    "B": "formula",
+    "C": "detalhe",
+    "D": "formula"
+   },
+   "src": "Anexo III do edital, Matemática VII e VIII",
+   "dif": "difícil",
+   "ordem": true
+  },
+  {
+   "tag": "afirmativas sobre tabela de produção",
+   "cmd": "Uma tabela traz a produção de dois municípios, em sacas:<br>Município A: 300 em 2022 e 360 em 2023<br>Município B: 200 em 2022 e 180 em 2023<br>Considere as afirmativas:<br>I. A produção de A cresceu 20% de 2022 para 2023.<br>II. A produção de B caiu 10% de 2022 para 2023.<br>III. A produção total dos dois municípios em 2023 foi de 530 sacas.<br>Quais afirmativas estão corretas?",
+   "alts": [
+    "somente I",
+    "I e II",
+    "I e III",
+    "II e III",
+    "I, II e III"
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "Somente I deixa de fora a queda de B, que é verdadeira: 180 é 10% menos que 200.",
+    "B": "Correto: A cresceu 60 sacas sobre 300 (20%); B caiu 20 sacas sobre 200 (10%); a afirmativa III é falsa, pois 360 + 180 = 540, e não 530.",
+    "C": "I e III aceita a soma de 530, que está errada: a produção de 2023 é 540 sacas.",
+    "D": "II e III aceita a soma de 530 como correta e deixa de fora o crescimento de A, que é verdadeiro.",
+    "E": "I, II e III aceita a soma de 530 como correta. Com 360 e 180, o total é 540."
+   },
+   "traps": {
+    "A": "detalhe",
+    "C": "formula",
+    "D": "formula",
+    "E": "oposto"
+   },
+   "src": "Anexo III do edital, Matemática VII e VIII",
+   "dif": "difícil",
+   "ordem": true
+  },
+  {
+   "tag": "trajeto em mapa com escala",
+   "cmd": "Em um mapa na escala 1:100.000, um recenseador percorre o trecho de A a B, que mede 4 cm, e depois o trecho de B a C, que mede 2,5 cm. Qual é a distância percorrida, em quilômetros, de A até C?",
+   "alts": [
+    "0,65 km",
+    "1,5 km",
+    "4 km",
+    "6,5 km",
+    "65 km"
+   ],
+   "ans": "D",
+   "ex": {
+    "A": "0,65 km divide 650.000 cm por 1.000.000, fator errado: 1 km tem 100.000 cm.",
+    "B": "1,5 km subtrai 2,5 cm de 4 cm; trechos percorridos somam-se, e não se subtraem.",
+    "C": "4 km é só o primeiro trecho (4 cm × 100.000 = 400.000 cm = 4 km), deixando de fora o segundo.",
+    "D": "Correto: 4 + 2,5 = 6,5 cm; 6,5 × 100.000 = 650.000 cm = 6.500 m = 6,5 km.",
+    "E": "65 km multiplica por 10 sem motivo. 650.000 cm são 6.500 m, ou seja, 6,5 km."
+   },
+   "traps": {
+    "A": "unidade",
+    "B": "formula",
+    "C": "detalhe",
+    "E": "unidade"
+   },
+   "src": "Anexo III do edital, Matemática VII e VIII",
+   "dif": "difícil",
+   "ordem": true
+  },
+  {
+   "tag": "contagem com limite percentual",
+   "cmd": "Uma tabela traz o número de estabelecimentos de quatro municípios em 2023 e em 2024:<br>Alfa: 200 e 230<br>Beta: 150 e 160<br>Gama: 400 e 450<br>Delta: 80 e 90<br>Quantos desses municípios tiveram crescimento superior a 10% de 2023 para 2024?",
+   "alts": [
+    "Um município",
+    "Dois municípios",
+    "Três municípios",
+    "Quatro municípios",
+    "Nenhum município"
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "Um município conta só Alfa, deixando de fora Gama e Delta, que também passaram de 10%.",
+    "B": "Dois municípios compara o aumento absoluto com 10 estabelecimentos, com Alfa (+30) e Gama (+50). A pergunta pede o crescimento percentual.",
+    "C": "Correto: Alfa cresceu 15%, Gama 12,5% e Delta 12,5%, todos acima de 10%; Beta cresceu 6,7%, abaixo do limite.",
+    "D": "Quatro municípios ignora o limite de 10%: Beta cresceu apenas cerca de 6,7%.",
+    "E": "Nenhum município contradiz os dados: Alfa, Gama e Delta cresceram mais de 10%."
+   },
+   "traps": {
+    "A": "detalhe",
+    "B": "formula",
+    "D": "exagero",
+    "E": "oposto"
+   },
+   "src": "Anexo III do edital, Matemática VII e VIII",
+   "dif": "média"
+  }
+ ]
+}

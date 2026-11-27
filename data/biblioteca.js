@@ -424,8 +424,8 @@ window.DATA = window.DATA || {};
   var s = function (id, t, mods) { return { id: id, t: t, mods: mods }; };
   var edital = [
     { n: 'Port', titulo: 'Língua Portuguesa', sub: [
-      s('Port I', 'Compreensão de texto', ['PT1']),
-      s('Port II', 'Significação das palavras: sinônimos, antônimos e homônimos', ['PT1']),
+      s('Port I', 'Compreensão de texto', ['PT1', 'PT5']),
+      s('Port II', 'Significação das palavras: sinônimos, antônimos e homônimos', ['PT1', 'PT5']),
       s('Port III', 'Pontuação. Estrutura e sequência lógica de frases e parágrafos', ['PT1', 'PT2']),
       s('Port IV', 'Ortografia oficial. Acentuação gráfica', ['PT2']),
       s('Port V', 'Classes das palavras', ['PT3']),
@@ -435,17 +435,17 @@ window.DATA = window.DATA || {};
       s('Port IX', 'Emprego dos pronomes', ['PT4'])
     ] },
     { n: 'Mat', titulo: 'Matemática', sub: [
-      s('Mat I', 'Números naturais: operações e propriedades. Múltiplos e divisores', ['MT1']),
-      s('Mat II', 'Números inteiros e racionais: operações e propriedades', ['MT1']),
+      s('Mat I', 'Números naturais: operações e propriedades. Múltiplos e divisores', ['MT1', 'MT6']),
+      s('Mat II', 'Números inteiros e racionais: operações e propriedades', ['MT1', 'MT6']),
       s('Mat III', 'Números e grandezas proporcionais. Razão e proporção. Divisão proporcional. Regra de três simples. Porcentagem', ['MT2']),
       s('Mat IV', 'Equações do 1º grau', ['MT3']),
-      s('Mat V', 'Medidas de comprimento, superfície, volume, massa e tempo. Conversão de medidas. Sistema métrico decimal', ['MT3']),
+      s('Mat V', 'Medidas de comprimento, superfície, volume, massa e tempo. Conversão de medidas. Sistema métrico decimal', ['MT3', 'MT6']),
       s('Mat VI', 'Cálculo de áreas, perímetros e volumes', ['MT4']),
       s('Mat VII', 'Leitura e interpretação de tabelas, gráficos e quadros informativos', ['MT5']),
       s('Mat VIII', 'Leitura e interpretação de mapas, croquis, esquemas e representações gráficas', ['MT5'])
     ] },
     { n: 'CT', titulo: 'Conhecimentos Técnicos (apostila do 12º Censo)', sub: [
-      s('CT1', 'IBGE e 12º Censo Agropecuário (apostila p. 3 a 10)', ['CT1']),
+      s('CT1', 'IBGE e 12º Censo Agropecuário (apostila p. 3 a 10)', ['CT1', 'CT8']),
       s('CT2', 'Estrutura censitária e instrumentos de trabalho (apostila p. 11 a 22)', ['CT2']),
       s('CT3', 'Navegação em campo (apostila p. 23 a 31)', ['CT3']),
       s('CT4', 'Divisão territorial e estruturas territoriais (apostila p. 32 a 42)', ['CT4']),

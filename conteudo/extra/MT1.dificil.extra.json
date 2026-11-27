@@ -1,0 +1,284 @@
+{
+ "qs": [
+  {
+   "tag": "Medida mista e divisão",
+   "cmd": "Uma viga de 6 m e 30 cm foi cortada em 3 partes de mesmo comprimento. Cada parte foi, em seguida, dividida ao meio. Qual é o comprimento, em centímetros, de cada pedaço?",
+   "alts": [
+    "52,5 cm",
+    "105 cm",
+    "210 cm",
+    "315 cm",
+    "630 cm"
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "52,5 cm divide 630 por 12, como se houvesse 12 pedaços. Os cortes dão 3 partes e, depois, 2 pedaços em cada uma: são 6 pedaços no total.",
+    "B": "Correto: 6 m e 30 cm são 630 cm. Em 3 partes, 630 ÷ 3 = 210 cm; ao meio, 210 ÷ 2 = 105 cm por pedaço.",
+    "C": "210 cm é o comprimento de cada parte antes da segunda divisão. A pergunta pede o pedaço, que é a metade disso.",
+    "D": "315 cm divide 630 apenas ao meio, sem fazer a divisão em 3 partes iguais.",
+    "E": "630 cm é a viga inteira, sem nenhuma divisão feita."
+   },
+   "traps": {
+    "A": "formula",
+    "C": "detalhe",
+    "D": "formula",
+    "E": "detalhe"
+   },
+   "src": "Anexo III do edital, Matemática II",
+   "dif": "difícil",
+   "ordem": true
+  },
+  {
+   "tag": "Inteiros em sequência de operações",
+   "cmd": "Uma cooperativa tinha saldo de -180 reais. Em um mês, recebeu 3/5 do valor de uma venda de 500 reais e pagou uma conta de 240 reais. Qual é o saldo final, em reais?",
+   "alts": [
+    "-420",
+    "-120",
+    "60",
+    "120",
+    "540"
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "-420 soma os dois valores que saíram do caixa e ignora a entrada da venda.",
+    "B": "Correto: 3/5 de 500 = 300. Então -180 + 300 = 120 e 120 − 240 = -120. O saldo termina negativo.",
+    "C": "60 ignora o saldo inicial: faz só 300 − 240 = 60, como se o caixa começasse em zero.",
+    "D": "120 é o saldo antes do pagamento. Falta a última operação.",
+    "E": "540 soma a venda e o pagamento, ignorando o saldo inicial e os sinais."
+   },
+   "traps": {
+    "A": "formula",
+    "C": "formula",
+    "D": "detalhe",
+    "E": "conteudo"
+   },
+   "src": "Anexo III do edital, Matemática II",
+   "dif": "difícil",
+   "ordem": true
+  },
+  {
+   "tag": "Decimais, frações e unidades",
+   "cmd": "Um trecho de estrada tem 2,4 km. Um recenseador já percorreu 3/5 desse trecho. Quantos metros ainda faltam percorrer?",
+   "alts": [
+    "96 m",
+    "144 m",
+    "960 m",
+    "1 440 m",
+    "2 400 m"
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "96 m erra a conversão: 0,96 km são 960 m, e não 96 m.",
+    "B": "144 m escreve 1,44 km como 144 m, perdendo um fator de 10 na conversão.",
+    "C": "Correto: 3/5 de 2,4 km = 1,44 km já percorridos. Faltam 2,4 − 1,44 = 0,96 km, ou seja, 960 m.",
+    "D": "1 440 m é o trecho já percorrido, e não o que falta.",
+    "E": "2 400 m é o trecho inteiro, sem tirar a parte que já foi percorrida."
+   },
+   "traps": {
+    "A": "unidade",
+    "B": "unidade",
+    "D": "detalhe",
+    "E": "formula"
+   },
+   "src": "Anexo III do edital, Matemática II",
+   "dif": "difícil",
+   "ordem": true
+  },
+  {
+   "tag": "Divisão decimal e fração de quantidade",
+   "cmd": "Uma caixa com 2,5 kg de sementes será dividida em pacotes de 0,125 kg cada. Depois de montados todos os pacotes, 3/4 deles são entregues. Quantos pacotes ficam na caixa?",
+   "alts": [
+    "5",
+    "8",
+    "10",
+    "15",
+    "20"
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: 2,5 ÷ 0,125 = 20 pacotes. Entregues 3/4 de 20 = 15, sobram 5.",
+    "B": "8 é 2/5 de 20, fração que não aparece no enunciado.",
+    "C": "10 é a metade de 20: a conta usa 1/2 no lugar da parte que restou.",
+    "D": "15 é a quantidade entregue, e não a que ficou na caixa.",
+    "E": "20 é o total de pacotes montados; a conta ignora a entrega."
+   },
+   "traps": {
+    "B": "formula",
+    "C": "formula",
+    "D": "detalhe",
+    "E": "formula"
+   },
+   "src": "Anexo III do edital, Matemática II",
+   "dif": "difícil",
+   "ordem": true
+  },
+  {
+   "tag": "Conversão de hectare e subtração",
+   "cmd": "Em uma propriedade, 1/2 hectare é plantado com milho e 2/5 de hectare, com feijão. Qual é a diferença de área, em metros quadrados, entre o milho e o feijão? (1 hectare = 10 000 m²)",
+   "alts": [
+    "100 m²",
+    "400 m²",
+    "1 000 m²",
+    "5 000 m²",
+    "9 000 m²"
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "100 m² trata 0,1 hectare como 100 m², quando 0,1 hectare são 1 000 m².",
+    "B": "400 m² é a área do feijão com um zero a menos: 2/5 de hectare são 4 000 m².",
+    "C": "Correto: milho = 5 000 m² e feijão = 4 000 m². A diferença é 1 000 m².",
+    "D": "5 000 m² é a área do milho, sem subtrair a do feijão.",
+    "E": "9 000 m² soma as duas áreas, quando a pergunta pede a diferença."
+   },
+   "traps": {
+    "A": "unidade",
+    "B": "unidade",
+    "D": "detalhe",
+    "E": "formula"
+   },
+   "src": "Anexo III do edital, Matemática II",
+   "dif": "difícil",
+   "ordem": true
+  },
+  {
+   "tag": "Inteiros com variação",
+   "cmd": "Às 6 horas, um ambiente marcava 6 °C. Durante 4 horas, a temperatura caiu 1,5 °C a cada hora. Depois, subiu 3 °C. Qual era a temperatura, em graus Celsius, no fim desse período?",
+   "alts": [
+    "-3",
+    "3",
+    "6",
+    "9",
+    "12"
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "-3 inverte o último movimento: a temperatura subiu 3 °C, e não desceu.",
+    "B": "Correto: 4 × 1,5 = 6 °C de queda, então 6 − 6 = 0 °C. Depois, 0 + 3 = 3 °C.",
+    "C": "6 °C é a temperatura inicial, sem a queda nem a subida.",
+    "D": "9 °C soma a subida de 3 °C à temperatura inicial, ignorando a queda.",
+    "E": "12 °C soma a queda à temperatura inicial (6 + 6) e esquece a subida final de 3 °C."
+   },
+   "traps": {
+    "A": "oposto",
+    "C": "detalhe",
+    "D": "formula",
+    "E": "formula"
+   },
+   "src": "Anexo III do edital, Matemática II",
+   "dif": "média",
+   "ordem": true
+  },
+  {
+   "tag": "Divisão de frações em contexto",
+   "cmd": "Uma área de 5/6 de hectare foi dividida em lotes de 1/12 de hectare, sem sobra. Metade dos lotes foi reservada para estrada. Quantos lotes ficaram disponíveis?",
+   "alts": [
+    "5",
+    "6",
+    "10",
+    "12",
+    "20"
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: 5/6 ÷ 1/12 = 10 lotes; metade reservada, sobram 5.",
+    "B": "6 usa 1 hectare inteiro (12 lotes) em vez de 5/6 e depois tira a metade.",
+    "C": "10 é o total de lotes; falta tirar a metade reservada.",
+    "D": "12 é 1 ÷ 1/12: ignora que a área é 5/6 de hectare.",
+    "E": "20 dobra os 10 lotes em vez de tomar a metade."
+   },
+   "traps": {
+    "B": "formula",
+    "C": "detalhe",
+    "D": "formula",
+    "E": "formula"
+   },
+   "src": "Anexo III do edital, Matemática II",
+   "dif": "difícil",
+   "ordem": true
+  },
+  {
+   "tag": "Frações e decimais em três etapas",
+   "cmd": "Um trecho de 2 km foi percorrido em três dias. Na segunda-feira, foi percorrido 1/4 do trecho; na terça-feira, 0,3 do trecho. O restante foi feito na quarta-feira. Quantos metros foram percorridos na quarta-feira?",
+   "alts": [
+    "450 m",
+    "550 m",
+    "900 m",
+    "1 100 m",
+    "1 800 m"
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "450 m é 0,45 km: a fração restante foi tomada como se já fosse a distância, sem multiplicar pelos 2 km.",
+    "B": "550 m é 0,55 km, a soma das frações de segunda e terça, sem multiplicar pelos 2 km.",
+    "C": "Correto: 1/4 + 0,3 = 0,25 + 0,30 = 0,55 do trecho. Restam 0,45 de 2 km = 0,9 km, ou seja, 900 m.",
+    "D": "1 100 m é o trecho percorrido nos dois primeiros dias (0,55 × 2 km), e não o da quarta-feira.",
+    "E": "1 800 m multiplica pelos 2 km duas vezes: 0,45 × 2 = 0,9 e 0,9 × 2 = 1,8 km."
+   },
+   "traps": {
+    "A": "formula",
+    "B": "formula",
+    "D": "detalhe",
+    "E": "formula"
+   },
+   "src": "Anexo III do edital, Matemática II",
+   "dif": "difícil",
+   "ordem": true
+  },
+  {
+   "tag": "MMC e múltiplos de três algarismos",
+   "cmd": "Qual é o menor número de três algarismos que é múltiplo de 15?",
+   "alts": [
+    "100",
+    "102",
+    "103",
+    "105",
+    "150"
+   ],
+   "ans": "D",
+   "ex": {
+    "A": "100 é o menor número de três algarismos, mas não é múltiplo de 15: não é divisível por 3, pois 1 + 0 + 0 = 1.",
+    "B": "102 é múltiplo de 3, mas não de 5, pois não termina em 0 nem em 5.",
+    "C": "103 não é múltiplo de 3 nem de 5, e por isso não é múltiplo de 15.",
+    "D": "Correto: 15 × 7 = 105. O múltiplo anterior, 15 × 6 = 90, tem apenas dois algarismos.",
+    "E": "150 é múltiplo de 15, mas não é o menor: 105 vem antes."
+   },
+   "traps": {
+    "A": "conteudo",
+    "B": "detalhe",
+    "C": "conteudo",
+    "E": "detalhe"
+   },
+   "src": "Anexo III do edital, Matemática I",
+   "dif": "média",
+   "ordem": true
+  },
+  {
+   "tag": "Fração e decimal em sequência",
+   "cmd": "Uma equipe deve recensear 1 200 domicílios. No primeiro dia, recenseou 1/3 deles. No segundo dia, recenseou 0,25 do total. Quantos domicílios já foram recenseados ao fim do segundo dia?",
+   "alts": [
+    "300",
+    "400",
+    "500",
+    "600",
+    "700"
+   ],
+   "ans": "E",
+   "ex": {
+    "A": "300 é só o que foi feito no segundo dia (0,25 de 1 200).",
+    "B": "400 é só o que foi feito no primeiro dia (1/3 de 1 200).",
+    "C": "500 é o que faltou ao fim do segundo dia, e não o que já foi feito.",
+    "D": "600 é a metade do total: usa 1/2 no lugar de 1/3 e deixa o segundo dia de fora.",
+    "E": "Correto: 1/3 de 1 200 = 400 no primeiro dia; 0,25 de 1 200 = 300 no segundo. Total: 400 + 300 = 700."
+   },
+   "traps": {
+    "A": "detalhe",
+    "B": "detalhe",
+    "C": "oposto",
+    "D": "formula"
+   },
+   "src": "Anexo III do edital, Matemática II",
+   "dif": "difícil",
+   "ordem": true
+  }
+ ]
+}

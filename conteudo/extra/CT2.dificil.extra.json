@@ -1,0 +1,274 @@
+{
+ "qs": [
+  {
+   "tag": "Apoio ao AOR no posto",
+   "dif": "difícil",
+   "cmd": "Um posto censitário precisa de apoio em tecnologia da informação e em tarefas administrativas do AOR. Segundo a apostila, quais cargos prestam esses apoios, respectivamente?",
+   "alts": [
+    "ACR, para tecnologia da informação, e ACS, para as tarefas administrativas do AOR, conforme a estrutura de cada posto censitário.",
+    "ACI, para tecnologia da informação, e ACA, para as atividades administrativas executadas pelo AOR, no âmbito do posto censitário.",
+    "ACA, para tecnologia da informação, e ACI, para as atividades administrativas executadas pelo AOR, no âmbito do posto censitário.",
+    "Analista Censitário Estadual, para tecnologia da informação, e Recenseador, para as atividades administrativas executadas pelo AOR, no posto.",
+    "ACI, para tecnologia da informação, e ACA, para as atividades administrativas, ambos sob a orientação direta do Presidente do IBGE, sem o AOR."
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "O ACR supervisiona os recenseadores e não presta apoio de informática ao AOR. O ACS supervisiona os recenseadores (p. 15 e 16).",
+    "B": "Correto: o ACI presta apoio de tecnologia da informação ao AOR, e o ACA apoia as atividades administrativas executadas pelo AOR (p. 15).",
+    "C": "Os cargos estão trocados. O ACA apoia a parte administrativa, e o ACI, a tecnologia da informação (p. 15).",
+    "D": "O Analista Censitário Estadual supervisiona a qualidade dos dados, e o Recenseador faz a coleta presencial. Nenhum dos dois apoia o AOR nesses temas (p. 14 e 15).",
+    "E": "A apostila não diz que esses agentes respondem ao Presidente do IBGE sem o AOR. Eles apoiam o AOR no posto (p. 15)."
+   },
+   "traps": {
+    "A": "conteudo",
+    "C": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 15"
+  },
+  {
+   "tag": "Solicitação do CEQ no posto",
+   "dif": "difícil",
+   "cmd": "O Centro Estadual de Qualidade (CEQ) de uma SES envia uma solicitação ao posto censitário. Segundo a apostila, quem gerencia as solicitações do CEQ no posto?",
+   "alts": [
+    "O ACR, por ser o responsável pela cobertura territorial da operação no posto e pelo cumprimento dos prazos da equipe.",
+    "O Analista Censitário Estadual, que é o responsável por coordenar as solicitações do CEQ e as atividades dos recenseadores no posto.",
+    "O ACS, que gerencia as solicitações do CEQ e controla o cronograma da coleta, sendo o elo entre quem coleta e quem gerencia o posto.",
+    "O Recenseador, que deve atender a todas as solicitações do CEQ dentro de sua rota diária de coleta, sem depender de supervisão.",
+    "O Analista Censitário Nacional, lotado no CNQ, que responde diretamente às solicitações de qualquer CEQ do País, sem passar pelo posto."
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "O ACR cuida da cobertura, mas a apostila atribui ao ACS a gestão das solicitações do CEQ (p. 16 e 17).",
+    "B": "O analista estadual supervisiona a qualidade dos dados da UF e coordena os ACQ, não as solicitações do posto (p. 15).",
+    "C": "Correto: o ACS gerencia as solicitações do CEQ e monitora a cobertura e o cronograma da coleta (p. 17).",
+    "D": "O recenseador faz a coleta regular em rotas diárias sob supervisão do ACS, e não gerencia solicitações do CEQ (p. 17).",
+    "E": "O analista nacional coordena os ACQ do CNQ. Ele não responde às solicitações de cada CEQ no posto, segundo a apostila (p. 12 e 14)."
+   },
+   "traps": {
+    "A": "detalhe",
+    "B": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 12 e 17"
+  },
+  {
+   "tag": "Treinamento antes da coleta",
+   "dif": "difícil",
+   "cmd": "Um recenseador com experiência em censo anterior quer começar a coleta sem fazer o treinamento do 12º Censo. Segundo a apostila, o que deve ocorrer?",
+   "alts": [
+    "Ele pode iniciar a coleta, pois a experiência em censo anterior dispensa o treinamento para os recenseadores do 12º Censo.",
+    "Ele deve iniciar a coleta e fazer o treinamento depois, em paralelo às entrevistas, para não atrasar o cronograma do posto.",
+    "Ele deve realizar todas as atividades propostas no treinamento, revendo os conteúdos, antes de iniciar a coleta de dados.",
+    "Ele deve fazer apenas o treinamento de informática, pois a coleta é feita pelo tablet e não exige conteúdos técnicos do censo.",
+    "Ele deve pedir ao ACA que o dispense do treinamento, já que o ACA cuida das atividades administrativas do posto censitário."
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "A apostila não dispensa o treinamento por experiência anterior. Antes da coleta, o recenseador deve se dedicar ao treinamento (p. 18).",
+    "B": "A apostila exige o treinamento antes de iniciar a coleta de dados, e não depois dela (p. 18).",
+    "C": "Correto: antes de iniciar a coleta, o recenseador deve realizar todas as atividades do treinamento e rever os conteúdos e procedimentos (p. 18).",
+    "D": "A apostila não fala em treinamento só de informática. O treinamento abrange os conteúdos e procedimentos da coleta (p. 18).",
+    "E": "O ACA apoia atividades administrativas do AOR. Ele não dispensa o recenseador do treinamento (p. 15 e 18)."
+   },
+   "traps": {
+    "A": "oposto",
+    "B": "oposto",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 18"
+  },
+  {
+   "tag": "Onde consultar conceitos e procedimentos",
+   "dif": "difícil",
+   "cmd": "Um recenseador quer saber onde consultar conceitos e procedimentos tanto durante o treinamento quanto no trabalho em campo. Qual material a apostila indica para isso?",
+   "alts": [
+    "O Descritivo do setor, que orienta o reconhecimento dos limites da área de coleta e serve de consulta para conceitos e procedimentos.",
+    "O Mapa Municipal Estatístico, fixado no posto, que reúne os conceitos e procedimentos de coleta usados no treinamento do recenseador.",
+    "O Manual do Recenseador, que reúne orientações para conceitos, procedimentos e sistemas, e serve ao treinamento e como fonte de consulta em campo.",
+    "A Lista de Endereços, que reúne as orientações técnicas de coleta e os sistemas que o recenseador usa durante o trabalho em campo.",
+    "O DMC, que armazena o Manual do Recenseador e substitui a consulta impressa durante o treinamento e a coleta de dados."
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "O descritivo trata dos limites do setor. Ele não reúne os conceitos e procedimentos de treinamento (p. 20).",
+    "B": "O MME mostra os setores do município e fica no posto. Não é o material de conceitos e procedimentos (p. 20).",
+    "C": "Correto: o Manual reúne as orientações para conceitos, aplicação de procedimentos e uso dos sistemas, e é usado no treinamento e em campo (p. 22).",
+    "D": "A lista reúne endereços de estabelecimentos. Ela é atualizada em campo, mas não é o manual de orientações (p. 21).",
+    "E": "A apostila descreve o DMC como tablet para registro das informações coletadas, e não como depósito do manual (p. 21)."
+   },
+   "traps": {
+    "A": "conteudo",
+    "B": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 22"
+  },
+  {
+   "tag": "Analista Censitário Estadual",
+   "dif": "difícil",
+   "cmd": "Um Analista Censitário Estadual supervisiona a qualidade dos dados de uma Unidade da Federação. Segundo a apostila, de quem ele recebe orientações e demandas?",
+   "alts": [
+    "Dos Agentes Censitários Supervisores, que coordenam os recenseadores de cada Unidade da Federação e repassam a demanda ao analista estadual.",
+    "Dos Analistas Censitários Nacionais lotados no CNQ, com quem ele atua em conformidade com as orientações e demandas recebidas.",
+    "Do Presidente do IBGE, diretamente, por meio da Sede, sem qualquer intermediação de analistas ou do CNQ no processo de supervisão.",
+    "Dos Agentes Censitários de Qualidade Nacionais, que supervisionam a qualidade dos dados em âmbito nacional e repassam as demandas ao analista estadual.",
+    "Do Assistente Operacional Regional, que gerencia o posto censitário e repassa ao analista estadual as orientações sobre a qualidade dos dados."
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "Os ACS supervisionam recenseadores no posto. Eles não orientam o analista estadual, que atua conforme os analistas nacionais do CNQ (p. 15 e 17).",
+    "B": "Correto: o analista estadual atua conforme as orientações e demandas dos analistas censitários nacionais lotados no CNQ (p. 15).",
+    "C": "A apostila não fala em ligação direta com a presidência para essa supervisão. A orientação vem dos analistas nacionais do CNQ (p. 12 e 15).",
+    "D": "O ACQ Nacional supervisiona a qualidade em âmbito nacional, mas a apostila diz que o analista estadual atua conforme os analistas censitários nacionais do CNQ (p. 14 e 15).",
+    "E": "O AOR gerencia o posto, e não supervisiona a qualidade dos dados da Unidade da Federação. Essa função é do analista estadual (p. 15)."
+   },
+   "traps": {
+    "A": "conteudo",
+    "C": "conteudo",
+    "D": "exagero",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 12 e 15"
+  },
+  {
+   "tag": "ACR e pendências da qualidade",
+   "dif": "difícil",
+   "cmd": "Uma pendência da Supervisão de Qualidade foi registrada para um posto censitário. Segundo a apostila, qual agente deve solucioná-la e a quem ele se subordina?",
+   "alts": [
+    "O ACS, que supervisiona o trabalho dos recenseadores e gerencia as solicitações do CEQ, sendo o elo entre a coleta e a gerência do posto.",
+    "O recenseador, que se subordina ao ACS e apenas realiza a coleta presencial nas rotas diárias, sem atribuições de gestão do posto.",
+    "O ACR, que se subordina ao AOR e gerencia o trabalho dos ACS, e cuja lista de atribuições inclui solucionar pendências da Supervisão de Qualidade.",
+    "O ACI, que se subordina ao AOR e presta apoio de tecnologia da informação aos agentes do posto, além de solucionar pendências de qualidade.",
+    "O AOR, que se subordina ao ACR e responde pela solução de todas as pendências do posto censitário, inclusive as de qualidade."
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "A solução de pendências da Supervisão de Qualidade está na lista de atribuições do ACR, que gerencia o trabalho dos ACS (p. 16 e 17).",
+    "B": "O recenseador se reporta ao ACS e faz a coleta, mas a apostila não lhe atribui a solução de pendências da supervisão (p. 18).",
+    "C": "Correto: o ACR é subordinado ao AOR, gerencia os ACS e tem entre suas atribuições solucionar pendências da Supervisão de Qualidade (p. 16).",
+    "D": "O ACI presta apoio ao AOR em tecnologia da informação. A apostila não diz que ele se subordina ao AOR nem resolve pendências de qualidade (p. 15).",
+    "E": "A subordinação está invertida. O ACR é subordinado ao AOR, e não o contrário (p. 16)."
+   },
+   "traps": {
+    "A": "conteudo",
+    "B": "conteudo",
+    "D": "conteudo",
+    "E": "oposto"
+   },
+   "src": "apostila p. 15 e 16"
+  },
+  {
+   "tag": "Endereços novos e inexistentes",
+   "dif": "difícil",
+   "cmd": "Em campo, um recenseador encontra um estabelecimento que não está na lista prévia e verifica que um endereço da lista não existe mais. Segundo a apostila, o que deve fazer com cada um?",
+   "alts": [
+    "Manter ambos na lista, pois a lista prévia é definitiva e não pode ser alterada pelo trabalho de campo do recenseador.",
+    "Incluir o estabelecimento novo na lista e excluir o endereço que não foi encontrado em campo, após a verificação do trabalho de campo.",
+    "Deixar de visitar o estabelecimento novo e manter o endereço inexistente, para preservar o registro original da lista prévia.",
+    "Excluir o estabelecimento novo, por não constar da lista, e incluir o endereço inexistente como confirmado, sem verificação em campo.",
+    "Visitar apenas os estabelecimentos da lista prévia, e transferir o estabelecimento novo para o Manual do Recenseador, para registro."
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "A lista deve ser atualizada com o trabalho de campo. Mantê-la sem alteração contraria o texto (p. 21).",
+    "B": "Correto: o recenseador deve incluir novos endereços encontrados e excluir os que não forem encontrados em campo (p. 21).",
+    "C": "O recenseador deve visitar os estabelecimentos do setor, mesmo os que não estão na lista. Deixar de visitar o novo é o erro (p. 21).",
+    "D": "Confirmar um endereço exige verificação em campo, e o estabelecimento novo deve ser incluído, não excluído (p. 21).",
+    "E": "O Manual do Recenseador não recebe endereços da lista. A apostila manda incluir o novo e excluir o inexistente na relação do DMC (p. 21 e 22)."
+   },
+   "traps": {
+    "A": "oposto",
+    "C": "oposto",
+    "D": "oposto",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 21"
+  },
+  {
+   "tag": "Estrutura permanente do IBGE",
+   "dif": "média",
+   "cmd": "Segundo a apostila, qual das unidades abaixo integra a estrutura permanente do IBGE, e não a estrutura temporária do censo?",
+   "alts": [
+    "O Centro Nacional de Qualidade (CNQ), vinculado à Sede, que faz o monitoramento da qualidade dos dados em nível nacional.",
+    "O Centro Estadual de Qualidade (CEQ), vinculado às SES, que monitora a qualidade dos dados coletados em nível estadual.",
+    "O posto censitário, local de trabalho criado temporariamente pelo IBGE para dar suporte à operação censitária em determinada área.",
+    "A Superintendência Estadual (SES), que, junto com a Sede, é ligada diretamente à presidência do IBGE.",
+    "O Analista Censitário Nacional, servidor temporário que coordena os agentes de qualidade do CNQ e supervisiona a qualidade nacional."
+   ],
+   "ans": "D",
+   "ex": {
+    "A": "O CNQ é vinculado à Sede, mas faz parte da estrutura temporária, criada para o censo (p. 12).",
+    "B": "O CEQ é vinculado às SES e integra a estrutura temporária, não a permanente (p. 13).",
+    "C": "O posto é local de trabalho criado temporariamente pelo IBGE, portanto integra a estrutura temporária do censo (p. 19).",
+    "D": "Correto: a estrutura permanente fica na Sede e nas SES, ambas ligadas diretamente à presidência do IBGE (p. 12).",
+    "E": "O Analista Censitário Nacional é servidor temporário do CNQ, e não integra a estrutura permanente (p. 12 e 14)."
+   },
+   "traps": {
+    "A": "conteudo",
+    "B": "conteudo",
+    "C": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 12 e 13"
+  },
+  {
+   "tag": "Ampliação da estrutura para o censo",
+   "dif": "média",
+   "cmd": "Para executar o censo, o que acontece com a estrutura organizacional permanente do IBGE, segundo a apostila?",
+   "alts": [
+    "Ela é substituída por uma empresa terceirizada, que assume sozinha todas as funções de planejamento, coleta e divulgação dos resultados.",
+    "Ela é mantida sem alteração, pois o censo utiliza somente a equipe permanente do Instituto, sem departamentos ou funções adicionais.",
+    "Ela é ampliada com departamentos e funções adicionais de caráter temporário, para atender às demandas específicas da operação censitária.",
+    "Ela é reduzida a uma única coordenação-geral, que concentra o planejamento e a divulgação dos resultados do censo para o País.",
+    "Ela é ampliada apenas com cargos permanentes, contratados por concurso, para dar continuidade à operação depois do fim do censo."
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "A apostila não fala em terceirização. A estrutura permanente é ampliada, e não substituída (p. 11).",
+    "B": "A apostila diz que a estrutura é ampliada para o censo. Manter sem alteração contraria esse texto (p. 11).",
+    "C": "Correto: a estrutura permanente é ampliada com departamentos e funções temporárias para atender às demandas da operação censitária (p. 11).",
+    "D": "A apostila não fala em redução da estrutura, e sim em ampliação com funções temporárias (p. 11).",
+    "E": "Os cargos ampliados são temporários, e não permanentes. A apostila não trata de continuidade após o censo (p. 11)."
+   },
+   "traps": {
+    "A": "conteudo",
+    "B": "oposto",
+    "D": "oposto",
+    "E": "exagero"
+   },
+   "src": "apostila p. 11"
+  },
+  {
+   "tag": "Descritivo do setor e MME",
+   "dif": "difícil",
+   "cmd": "Um recenseador precisa confirmar o perímetro do seu setor e também planejar como chegar até ele. Segundo a apostila, quais instrumentos usar para cada tarefa, respectivamente?",
+   "alts": [
+    "O descritivo do setor para confirmar o perímetro, e o Mapa Municipal Estatístico, para planejar a chegada ao setor.",
+    "O Mapa Municipal Estatístico para confirmar o perímetro, e o descritivo do setor para planejar a chegada ao setor.",
+    "O Dispositivo Móvel de Coleta para as duas tarefas, pois só o tablet exibe os limites do setor e as vias de acesso ao município.",
+    "A Lista de Endereços para as duas tarefas, pois traz os limites do setor, as vias de acesso e os estabelecimentos do município.",
+    "O Manual do Recenseador para as duas tarefas, pois descreve todos os setores censitários do município e o perímetro de cada um."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: o descritivo define o contorno do setor e deve ser consultado para confirmar o perímetro, e o MME serve para planejar o acesso (p. 20).",
+    "B": "Os instrumentos estão trocados. O MME dá a visão geral do município, e o descritivo define o contorno do setor (p. 20).",
+    "C": "O DMC mostra o mapa digital do setor, mas a apostila não diz que ele substitui o descritivo nem o MME (p. 21).",
+    "D": "A lista de endereços reúne os estabelecimentos do setor, e não define os limites nem as vias de acesso ao município (p. 21).",
+    "E": "O Manual reúne orientações de procedimento, e não descreve o perímetro de cada setor do município (p. 22)."
+   },
+   "traps": {
+    "B": "conteudo",
+    "C": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 20"
+  }
+ ]
+}

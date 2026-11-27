@@ -1,0 +1,33 @@
+Revisei os três arquivos inteiros e refiz todas as contas, inclusive as dos distratores. Há um gabarito errado (MT5 q3) e um enunciado impossível de cumprir (MT4 q4). O resto são ajustes de explicação ou de distrator.
+
+**(a) Problemas**
+
+- **MT4 | questão 4 | ERRO (enunciado)** | "sem recortes" é impossível: 5 m ÷ 0,4 m = 12,5 placas, então meia fileira precisa ser cortada. Os 125 só fecham se as duas metades das placas cortadas forem aproveitadas. Texto novo: "Uma sala retangular de 4 m por 5 m será coberta com placas quadradas de 40 cm de lado. Sem considerar perdas, quantas placas são necessárias?"
+- **MT4 | questão 4, explicação E | ERRO (conta falsa)** | 20.000 ÷ 1.600 = 12,5, e não 1.250. Texto novo: "1.250 placas usa 2.000.000 cm² como área da sala: multiplicou 20 m² por 100.000 em vez de 10.000. O certo é 200.000 cm²."
+- **MT4 | questão 4, explicação C | AJUSTE** | Texto novo: "100 placas usa 0,2 m² por placa (0,4 × 0,5), como se a placa tivesse 40 cm por 50 cm."
+- **MT4 | questão 5, explicação D | AJUSTE** | "soma o anel duas vezes em vez de subtrair" não descreve nenhuma conta. Texto novo: "42 m² é o dobro da área correta (2 × 21): a faixa foi contada duas vezes."
+- **MT5 | questão 3 | ERRO (gabarito)** | Com `ordem: true`, a letra B é "3,75 ha", mas o certo é 37,5 ha, que é a letra C. As explicações também estão deslocadas: a de "E" fala de "750 ha", que não está entre as alternativas. Correção:
+  - `ans`: "C".
+  - Explicação de B: "3,75 ha divide 375.000 m² por 100.000; 1 hectare são 10.000 m²."
+  - Explicação de C: o texto atual de B (o da correta).
+  - Explicação de D: o texto atual de C (75 ha, escala 1:50.000 em um só lado; 1.000 m × 750 m = 750.000 m² = 75 ha, confere).
+  - Explicação de E: o texto atual de D (375 ha com 1 ha = 1.000 m²).
+  - `traps`: {"A": "unidade", "B": "unidade", "D": "formula", "E": "unidade"}.
+- **MT5 | questão 1, alternativa D | AJUSTE (distrator fraco)** | A própria explicação admite que 200 "não aparece no enunciado". Troque por "23,8%", com a explicação: "23,8% divide 125 por 525 (400 + 125): soma a agricultura familiar ao total de 2023 em vez de aplicar o crescimento de 25%."
+- **MT5 | questão 4, alternativas B e C | AJUSTE** | A explicação de B inventa uma categoria "mista" que o enunciado não tem, e C (200) não vem de nenhum erro real.
+  - B: troque por "30", com a explicação: "30 é a diferença em pontos percentuais (60 − 30). Falta aplicar 30% sobre 800."
+  - C: troque por "720", com a explicação: "720 soma lavoura e pecuária (480 + 240) em vez de subtrair."
+  - Ajuste a ordem para crescente (30, 120, 240, 480, 720) e mude `ans` para "C", ou mantenha a ordem e confira a letra.
+- **MT6 | questão 4, explicação C | AJUSTE** | A explicação confunde número de kits com caixas por kit. Texto novo: "6 caixas por kit corresponde a 6 kits (com 8 pacotes cada). 6 é um divisor comum, mas não o maior; o MDC é 12."
+- **MT6 | questão 5, explicação E | AJUSTE** | "erro na conversão dos 720 minutos" não leva a 14 h. Texto novo: "21h30 soma 14 horas (840 min), que não é múltiplo comum de 80 e 90; o MMC é 720 min = 12 h." Ou troque o distrator por "14h50" (7h30 + 7h20, lendo 720 min como 7h20), com essa explicação.
+- **MT6 | questão 8, explicação C | AJUSTE** | Texto novo: "R$ 11,20 usa R$ 3,80 para os dois sucos (15,00 + 3,80 = 18,80) em vez de R$ 4,80."
+- **MT6 | questão 1, alternativa A | AJUSTE (distrator fraco)** | "Subtrair 750 litros" é um número que não sai de lugar nenhum. Troque por "1h30min", com a explicação: "1h30min são 90 minutos: dividiu os 1.500 litros por 15 e leu 100 minutos como 1h30, como se 1 hora tivesse 100 minutos."
+
+**Conferido e sem problema:**
+- MT4: questões 1, 2, 3 e 6 a 10.
+- MT5: questões 2 e 5 a 10. Na q10 (sem `ordem`), a alternativa indicada por `ans` antes da permutação ("Três municípios") é a única correta.
+- MT6: questões 2, 3, 6, 7, 9 e 10. Nas questões sem `ordem` (1, 3, 5, 6 e 8), a alternativa indicada por `ans` antes da permutação é a única correta.
+
+**(b)**
+**ESTAÇÕES COM ERRO:** MT5 (q3, gabarito); MT4 (q4, enunciado e explicação E).
+**NÃO CONFERI:** não li `docs/PADRAO-PROVA.md`; julguei dificuldade e plausibilidade dos distratores pelo critério geral. Também não revisei o html, o resumo, os cartões nem os vf dessas estações, porque a nota limitava a revisão aos `qs` dos arquivos extra.

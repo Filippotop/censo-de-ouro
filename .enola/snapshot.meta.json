@@ -1,8 +1,8 @@
 {
   "repo_path": "C:\\Users\\User\\censo-de-ouro",
   "repo_label": "censo-de-ouro",
-  "generated_at": "2026-11-27T10:02:48Z",
-  "duration": "758.743ms",
+  "generated_at": "2026-11-27T10:26:27Z",
+  "duration": "991.7235ms",
   "extractors": [
     "manifests",
     "mdintent",
@@ -38,159 +38,29 @@
   ],
   "file_hashes": [
     {
-      "path": "conteudo/MT5.json",
-      "hash": "243c608b8387fc9f3a85dfefcad66cb1bca50376fdf3ba274c106ee76d0bd8ce",
-      "mod_time": "2026-11-27T09:30:39Z"
-    },
-    {
-      "path": "data/estacoes/PT2.js",
-      "hash": "578456313943f2922cc29effe6186a0add71d1721b32447d3da8fd286f6faeef",
-      "mod_time": "2026-11-27T10:01:35Z"
-    },
-    {
-      "path": "docs/briefings/B05-CT7.md",
-      "hash": "e382ae9de4a93dca95507eced65fe27641196e54fb118e9efe3763ca8f1054aa",
-      "mod_time": "2026-11-27T08:58:44Z"
-    },
-    {
-      "path": "docs/briefings/B09-MT3-MT4.md",
-      "hash": "ae0e38fa04796789c479276ea2d863ce152d8a6deacf51051f96efffe7c41e72",
-      "mod_time": "2026-11-27T08:58:44Z"
-    },
-    {
-      "path": "docs/briefings/B18-EXTRA-MT1-MT2.md",
-      "hash": "20f488691a25062c4510a75053f984ba675822242cdf3cfb343f1a2ac67e4623",
-      "mod_time": "2026-11-27T09:47:21Z"
-    },
-    {
-      "path": "fontes/ct7.txt",
-      "hash": "4ff1f83d1082caab0335198e19ffd5dcb8f1714cd261b03785b56cb9b8dd02c7",
-      "mod_time": "2026-11-27T08:51:47Z"
-    },
-    {
-      "path": "fontes/provas/2017-fgv-recenseador-tipo1-branca.pdf",
-      "hash": "62875bf87b654b16e7d32a777ffd08fed558dd11b5af29e4727746be6ad24405",
-      "mod_time": "2026-11-27T09:07:45Z"
-    },
-    {
-      "path": "package.json",
-      "hash": "9395a02418ad0e230421e748ce98a14e16a458246bd74315f7129c2ee8b41581",
-      "mod_time": "2026-11-27T09:59:53Z"
-    },
-    {
-      "path": "icons/icon.svg",
-      "hash": "e11bd0ce5acbb96b9c71f8a4a6cd277a827cdbef3524eaad01065b1476943726",
-      "mod_time": "2026-11-27T09:38:00Z"
-    },
-    {
-      "path": "revisao/show2.py",
-      "hash": "ed1e7fa2c8d4a37aab4cebc2bace3ff0dc1e9e23e71966dae6a111f23d8de009",
-      "mod_time": "2026-11-27T09:19:56Z"
-    },
-    {
-      "path": ".novo-app.json",
-      "hash": "f0a5ff01079b75b335b8304e1f1cf9868e1083b31e3e6382e1319dd4b86513f7",
-      "mod_time": "2026-11-27T08:50:12Z"
-    },
-    {
       "path": "data/estacoes/CT3.js",
-      "hash": "923682a036f2ce4ff94ff02a00dcee08822985719d277bcf0c726e0afd9e6b5e",
-      "mod_time": "2026-11-27T10:01:35Z"
+      "hash": "d93d1433510ce2f31a9c9b894bdcb115afea97ca68bfb162744f860de97e3f48",
+      "mod_time": "2026-11-27T10:22:49Z"
     },
     {
-      "path": "conteudo/extra/MT3.extra.json",
-      "hash": "0d84814b8ead9cc3eb39ed37d20f8a1b3e8e32699188db922cf41d476abb0117",
-      "mod_time": "2026-11-27T10:01:35Z"
+      "path": "data/plano.js",
+      "hash": "188884cb50664be41b75c7d08437c441b5382c14c53b52732ebb350ffea36459",
+      "mod_time": "2026-11-27T09:54:53Z"
     },
     {
-      "path": "data/base.js",
-      "hash": "5a89bede011c4858416e31d6be9272aa94726310db43927f2e4c167f5603ae0e",
-      "mod_time": "2026-11-27T08:50:12Z"
+      "path": "docs/PADRAO-PROVA.md",
+      "hash": "2d47a539e48f773c1ba06ff196839a4a7399e1dd3e5284909c92c820cbc90b01",
+      "mod_time": "2026-11-27T10:17:02Z"
     },
     {
-      "path": "docs/briefings/B01-CT2.md",
-      "hash": "62a4d7b615b472c8bc5f7ad7625722ce8426aa05fa84b7861217f39efe2d718b",
-      "mod_time": "2026-11-27T08:58:44Z"
+      "path": "revisao/doneh.txt",
+      "hash": "8b9d2f426bdf0c3bcb17da6053344242e96ab20363f478724247ff46bb5a8291",
+      "mod_time": "2026-11-27T10:25:38Z"
     },
     {
-      "path": "docs/briefings/B10-MT5.md",
-      "hash": "99d175fcbb768a37de15ec29ad2b96c176fa4b444e403b2aff3983385967d69c",
-      "mod_time": "2026-11-27T08:58:44Z"
-    },
-    {
-      "path": "revisao/ed.py",
-      "hash": "ce556f88f9a973d0e20eef5e2dec31efd2edefd64b2d3715a25dcb75a8e6c96e",
-      "mod_time": "2026-11-27T10:01:01Z"
-    },
-    {
-      "path": "revisao/o2_2.txt",
-      "hash": "5c8c3ee8ad0c7d01460415ea64484c18194c5ff945b8e3ef63b6a48852bb17fb",
-      "mod_time": "2026-11-27T09:29:00Z"
-    },
-    {
-      "path": "revisao/o2_5.txt",
-      "hash": "2afe693aae33fd73a083b009c93df6255f3b10990b500e419e214335896d11a0",
-      "mod_time": "2026-11-27T09:28:47Z"
-    },
-    {
-      "path": "revisao/o3_3.txt",
-      "hash": "1721f68bbc835d74fcca9aaed1bfd7b621ea14a3d0a37a56247dec2d979930d3",
-      "mod_time": "2026-11-27T09:59:10Z"
-    },
-    {
-      "path": "conteudo/extra/PT4.extra.json",
-      "hash": "8ef9a8f94a89ba0ec2b7a8bcfede4e2d5e707e32a1d5d82e776e32aa21bbf2bb",
-      "mod_time": "2026-11-27T10:01:35Z"
-    },
-    {
-      "path": "revisao/n5.txt",
-      "hash": "b60014485c3292dc911d1082eee4c2ea0d2b8e316a91f1a9ff524fcd8be1ad27",
-      "mod_time": "2026-11-27T09:55:06Z"
-    },
-    {
-      "path": "revisao/prompt-base.txt",
-      "hash": "cb430102cbfebc8c5ea89a4160b322e6de9612a5c16245cbcf8576b394c0d668",
-      "mod_time": "2026-11-27T09:09:01Z"
-    },
-    {
-      "path": "tools/build-conteudo.mjs",
-      "hash": "a533f38e8d87ae224cbfbc1a3c0ee63dc85d6b9bef96b68b58c94d71550e6eb0",
-      "mod_time": "2026-11-27T09:46:44Z"
-    },
-    {
-      "path": "conteudo/CT1.json",
-      "hash": "4c11e500dbce683df80863d09136928cedcf522148b450873a5d9a25f11fa519",
-      "mod_time": "2026-11-27T09:21:08Z"
-    },
-    {
-      "path": "conteudo/extra/CT2.extra.json",
-      "hash": "c883759d1048f0d98c25a3c131700437c83ba4ad7c84af5184fb4ff75b0473a6",
-      "mod_time": "2026-11-27T10:01:35Z"
-    },
-    {
-      "path": "data/estacoes/CT2.js",
-      "hash": "5850fe8e6c59bb22b2b41a0b6de31bf9fa3b01e7a86c581bd3f2f3dc1d2c14eb",
-      "mod_time": "2026-11-27T10:01:35Z"
-    },
-    {
-      "path": "docs/briefings/B21-BIBLIOTECA.md",
-      "hash": "c088262b76899f5c6acebb27f8ef6d0f921a0f1344ba055b2a53b1530f72ed30",
-      "mod_time": "2026-11-27T09:49:17Z"
-    },
-    {
-      "path": "revisao/out5.txt",
-      "hash": "ee82f849589702148819e6ce51c5ecdfc0b970707f16aad1e3a998131c566fde",
-      "mod_time": "2026-11-27T09:17:55Z"
-    },
-    {
-      "path": "revisao/patch6.py",
-      "hash": "e171a9e902b15169e106bd6516335f2d3502d02640fbfdb4bfb9e8ee6afd953a",
-      "mod_time": "2026-11-27T09:30:44Z"
-    },
-    {
-      "path": "revisao/r7.md",
-      "hash": "3bd725028bd8cc0a5ee74f88f406b129ce3c9a87d827c0bebcc3cf5f75cd7332",
-      "mod_time": "2026-11-27T09:13:06Z"
+      "path": "revisao/oh_3.txt",
+      "hash": "1893d3610f256fefc4b4ea70ba99e3954d261765b74c1450280985c4bf89d63c",
+      "mod_time": "2026-11-27T10:25:30Z"
     },
     {
       "path": "conteudo/extra/CT6.extra.json",
@@ -198,129 +68,14 @@
       "mod_time": "2026-11-27T10:01:35Z"
     },
     {
-      "path": "data/estacoes/MT1.js",
-      "hash": "25d88883df7e1de0f7231594c8fad1e59dd35b85bf3887e2fc61f5c6ff99d17b",
-      "mod_time": "2026-11-27T10:01:35Z"
-    },
-    {
-      "path": "fontes/ct1.txt",
-      "hash": "21afc34524dd93ed99afe3313a836f36e1607a91fe67bea46d4c556ac4783cb8",
-      "mod_time": "2026-11-27T08:51:47Z"
-    },
-    {
-      "path": "manifest.webmanifest",
-      "hash": "ecf165075aa3e86460db8187abf125e8daab2c9c0ed83aab7efb8dd9df7359ad",
+      "path": "css/motion.css",
+      "hash": "d93fcad14cbdc1c14810f3b14098080d3942f69a0a257df3497723331dd68d56",
       "mod_time": "2026-11-27T08:50:12Z"
     },
     {
-      "path": "revisao/o2_3.txt",
-      "hash": "5f52c1e0b92b57435a7d2cda47d7f3d91a5a53e196738bba395a999cfe707402",
-      "mod_time": "2026-11-27T09:29:28Z"
-    },
-    {
-      "path": "revisao/p5.txt",
-      "hash": "be03e8a8f5eff1290b8b9ff576aa5b3272657a7c61ea2d4d29ea339200dadb15",
-      "mod_time": "2026-11-27T09:09:01Z"
-    },
-    {
-      "path": "conteudo/CT6.json",
-      "hash": "74c4d2881cd2d6c9312027a377ae98296e89a0accad9838357a66fa2189c0012",
-      "mod_time": "2026-11-27T09:30:27Z"
-    },
-    {
-      "path": "docs/briefings/B03-CT4.md",
-      "hash": "6059ccf81eb7b2151f2a5a271512e435893094bc75df06ef3ce153b993aefb6b",
-      "mod_time": "2026-11-27T08:58:44Z"
-    },
-    {
-      "path": "docs/briefings/B13-EXTRA-CT5-CT6.md",
-      "hash": "ab06801240d3adcab019fd8c565ebd5943f87f3c01b14aa93b59221be96a430a",
-      "mod_time": "2026-11-27T09:47:21Z"
-    },
-    {
-      "path": "icons/apple-touch-icon.png",
-      "hash": "71263e4c3b75c0d000732550e5a1810fa876c2bb6d98ab49d1608a4b769c1097",
-      "mod_time": "2026-11-27T08:50:12Z"
-    },
-    {
-      "path": "icons/icon-maskable-512.png",
-      "hash": "d82a79ec8735b1bf224a2702abbe7122bb42c116a0fca92d16bbc987ccad86a1",
-      "mod_time": "2026-11-27T08:50:12Z"
-    },
-    {
-      "path": "revisao/p4.txt",
-      "hash": "d0d36c5ef90ce9755c3ac9762dba9e49d31376ce8095820ced01c760972c71d8",
-      "mod_time": "2026-11-27T09:09:01Z"
-    },
-    {
-      "path": "revisao/r9.md",
-      "hash": "da81ba7bed0b95fc232bd7ef37f0b5d3a236a57646206bcf97d735353155fde4",
-      "mod_time": "2026-11-27T09:13:13Z"
-    },
-    {
-      "path": "docs/briefings/B20-EXTRA-MT5-NOVA-MT6.md",
-      "hash": "a82ee3ab28e9eb7e5256c5fafa95004c7e3fc15bbebefb6db058299e350c01f8",
-      "mod_time": "2026-11-27T09:47:21Z"
-    },
-    {
-      "path": "fontes/provas/2010-cesgranrio-gabarito-prova-branca.pdf",
-      "hash": "c9d4e12a92692402fdcee3e059b6d4bc46e9a30e445f48614ca95d47a57fe5b4",
-      "mod_time": "2026-11-27T09:07:45Z"
-    },
-    {
-      "path": "revisao/done3.txt",
-      "hash": "8c68e7cd295b0be1527557cbe37dc903af04d5404895931197d3889306d2a5c5",
-      "mod_time": "2026-11-27T10:00:08Z"
-    },
-    {
-      "path": "revisao/r6.md",
-      "hash": "80fcde611d80177b6e98715e1bfe7a37c3602ba136a25ad3282cda8b8308caca",
-      "mod_time": "2026-11-27T09:12:27Z"
-    },
-    {
-      "path": "docs/briefings/B02-CT3.md",
-      "hash": "069b2e023c36b50eb1e8fc84529240abdf128bc11679d521fb1289fe180a7ed9",
-      "mod_time": "2026-11-27T08:58:44Z"
-    },
-    {
-      "path": "gist-sync.js",
-      "hash": "059760e79204807704cd3a4788a6eab4a3568112db8fea3df9af479eb59ad72a",
-      "mod_time": "2026-11-27T08:50:12Z"
-    },
-    {
-      "path": "pwa.js",
-      "hash": "e112591f22f0f37fa669c0084492936c2c95d361edab8e5729c1cc1ac54d0716",
-      "mod_time": "2026-11-27T08:50:12Z"
-    },
-    {
-      "path": "tools/registra-estacoes.mjs",
-      "hash": "de4428be3f23d2e73ab8c74eb72e1ecbd15c24ecc1bb2d42e0db4c45f7ac53c1",
-      "mod_time": "2026-11-27T09:50:15Z"
-    },
-    {
-      "path": "conteudo/CT3.json",
-      "hash": "19ed9a6a7ffcaf9737225984c5c449bd4667c4274b604ef29c44c9fc68fa124c",
-      "mod_time": "2026-11-27T09:30:27Z"
-    },
-    {
-      "path": "conteudo/CT5.json",
-      "hash": "3bec6aa9679c2bb887390ad80c7fe49d9895e50aef96700a21d86f1ac3bdcfc4",
-      "mod_time": "2026-11-27T09:30:27Z"
-    },
-    {
-      "path": "conteudo/extra/MT2.extra.json",
-      "hash": "8a6b768d5b037fd3c0d0bbae55600c2b27def32db0e94211491f2ea16e6acdf0",
-      "mod_time": "2026-11-27T10:01:35Z"
-    },
-    {
-      "path": "data/estacoes/PT4.js",
-      "hash": "5303eff358da4f767fdafef577e7476f87f728635a842eb52601054f3a0679df",
-      "mod_time": "2026-11-27T10:01:35Z"
-    },
-    {
-      "path": "docs/briefings/B07-PT3-PT4.md",
-      "hash": "7749cb6419e09a8ffe8155aae471fd8a45f068861b5d13787f8f514c3323a9b0",
-      "mod_time": "2026-11-27T08:58:44Z"
+      "path": "data/estacoes/MT4.js",
+      "hash": "03f0e4752473c11330403c47aa34630b5745c3eb2a7e24b07958e9a50d692456",
+      "mod_time": "2026-11-27T10:22:18Z"
     },
     {
       "path": "docs/briefings/B12-EXTRA-CT3-CT4.md",
@@ -328,409 +83,29 @@
       "mod_time": "2026-11-27T09:47:21Z"
     },
     {
-      "path": "revisao/patch5.py",
-      "hash": "fd6374da9da3397e5495efaab7d40d2507d125add504579bc65f86e18fb0d713",
-      "mod_time": "2026-11-27T09:30:32Z"
-    },
-    {
-      "path": "revisao/r2.md",
-      "hash": "c27120c8cdd53c912923e562c7870db467ad910fe9fa722c515ff6dc939b25cb",
-      "mod_time": "2026-11-27T09:12:57Z"
-    },
-    {
-      "path": "AGENTS.md",
-      "hash": "1acc0ef454dfe6002d68da1908e9dbabbb60905214f361bece462f13eb566890",
+      "path": "icons/icon-maskable-512.png",
+      "hash": "d82a79ec8735b1bf224a2702abbe7122bb42c116a0fca92d16bbc987ccad86a1",
       "mod_time": "2026-11-27T08:50:12Z"
     },
     {
-      "path": "conteudo/extra/PT1.extra.json",
-      "hash": "137999d02926363292dd910fc2cb57f9c251acd79fa81a4e1726ec95b9a0c65f",
-      "mod_time": "2026-11-27T10:01:35Z"
+      "path": "tools/gera-plano.mjs",
+      "hash": "a64c0e498c156531cc443a8102fffab5796790a5231ffee5700250f30e6a8581",
+      "mod_time": "2026-11-27T09:51:01Z"
     },
     {
-      "path": "docs/briefings/B15-EXTRA-PT1-PT2.md",
-      "hash": "dd5cc678d0cad74ea8a8e57ddb9f123f40de94e27e08f88e5a3149938025cd12",
-      "mod_time": "2026-11-27T09:47:21Z"
+      "path": "conteudo/extra/MT3.dificil.extra.json",
+      "hash": "cb999edcc8ca377668a4e1310e73c9ffbf8cae5f2ff49df837d737e1f89fd3fe",
+      "mod_time": "2026-11-27T10:21:40Z"
     },
     {
-      "path": "fontes/provas/2017-fgv-gabaritos-definitivos.pdf",
-      "hash": "5331180cbead373d9455a0077bdce2de789832189ea4afb5cd61c30fa115508a",
-      "mod_time": "2026-11-27T09:07:45Z"
+      "path": "data/estacoes/CT5.js",
+      "hash": "01df8ebe7f73afa554086ac84d244e3d9ac641b284aa853443872e91ba9e287d",
+      "mod_time": "2026-11-27T10:22:16Z"
     },
     {
-      "path": "revisao/patch3.py",
-      "hash": "9ae1c973f85de6da61d69c0b17df2ca68d7bd0e18f43cb392d28a8726f429446",
-      "mod_time": "2026-11-27T09:25:53Z"
-    },
-    {
-      "path": "tests/biblioteca.test.mjs",
-      "hash": "857f499d4ceb48bb9b6b958d20597e4df4521ed1f31e22319e35e35c39f305b0",
-      "mod_time": "2026-11-27T09:59:01Z"
-    },
-    {
-      "path": "tests/smoke.mjs",
-      "hash": "1e9ffa122bef9642c39e6dbe0def0c923605588472c88f4b8900c818caaf6ba2",
-      "mod_time": "2026-11-27T08:57:33Z"
-    },
-    {
-      "path": "revisao/bib.txt",
-      "hash": "a572abd784a1e069a06aeb47bc761d7476372dddf39c46c707270c297cdf3be5",
-      "mod_time": "2026-11-27T09:59:59Z"
-    },
-    {
-      "path": "conteudo/CT8.json",
-      "hash": "83c3dc565b1b0c49ec2f0b8c9b99077d9ea2007ce557950381f1adc73f31f3c6",
-      "mod_time": "2026-11-27T10:01:35Z"
-    },
-    {
-      "path": "data/estacoes/CT7.js",
-      "hash": "9db42879c06cf18207bd9f28938073329f7fca67e5503844f38933278e16d66d",
-      "mod_time": "2026-11-27T10:01:35Z"
-    },
-    {
-      "path": "icons/icon-512.png",
-      "hash": "1783810924438814d87ed28514716e7747b01ad11bf94a5ca2fb0000803dced4",
-      "mod_time": "2026-11-27T08:50:12Z"
-    },
-    {
-      "path": "merge.js",
-      "hash": "6dd313c5bce5836a85edd43c8ba990cdb0f6bc292ddff56a3148504e86312311",
-      "mod_time": "2026-11-27T08:50:12Z"
-    },
-    {
-      "path": "revisao/n1.txt",
-      "hash": "ed692314a6d2949bf4a878b4ea22b4ac3be188ed7edafff385efc72196614b5f",
-      "mod_time": "2026-11-27T09:55:06Z"
-    },
-    {
-      "path": "revisao/n4.txt",
-      "hash": "b32d7ce0944140fa8018ac3981a4e3ed0f64f458fb9cbe9aa5fb48df3713c6b5",
-      "mod_time": "2026-11-27T09:55:06Z"
-    },
-    {
-      "path": "revisao/show.py",
-      "hash": "0ce4f2d62fd0e622598eb99f868b02294f44464ab6502603aaf3920c7fa9d265",
-      "mod_time": "2026-11-27T09:14:55Z"
-    },
-    {
-      "path": "conteudo/MT3.json",
-      "hash": "bf72dc1c9167764999ce104adad3f803bba15a5ba65202719921a41dc2cdc623",
-      "mod_time": "2026-11-27T09:30:39Z"
-    },
-    {
-      "path": "conteudo/PT3.json",
-      "hash": "eacc29b989896599bf9b4684f6434725abeb6a1d9d80c1b03f17d06d4f0b6ed3",
-      "mod_time": "2026-11-27T09:30:27Z"
-    },
-    {
-      "path": "conteudo/extra/CT1.extra.json",
-      "hash": "a8daa09daaee7f8ac896d952eb98161d9c96849e7e2fde816d544a19d4f77f8e",
-      "mod_time": "2026-11-27T10:01:35Z"
-    },
-    {
-      "path": "docs/FORMATO-CONTEUDO.md",
-      "hash": "5093103e746d5605849aad388241d082e81798a2fbaf1f069c2f714591c207de",
-      "mod_time": "2026-11-27T08:52:38Z"
-    },
-    {
-      "path": "fontes/provas/2010-cesgranrio-recenseador-prova-branca.pdf",
-      "hash": "3fa3b229b4387d7a09d268ef12defd4f8877a883decd36d6160f9ef2fcb3af86",
-      "mod_time": "2026-11-27T09:07:45Z"
-    },
-    {
-      "path": "package-lock.json",
-      "hash": "30132e05e95f62d8e477f716186c9934beef6abbc867efe67749ac44d18f3185",
-      "mod_time": "2026-11-27T08:55:25Z"
-    },
-    {
-      "path": "revisao/o3_1.txt",
-      "hash": "8fda956eab880766b13e8a3247eb73fd4417107b96535c5d67fce515cac04838",
-      "mod_time": "2026-11-27T09:58:39Z"
-    },
-    {
-      "path": "revisao/o3_5.txt",
-      "hash": "e2eed21b349a658cadfe6a71802389c6370d7c7484858a02dea84363b5d0f379",
-      "mod_time": "2026-11-27T09:58:39Z"
-    },
-    {
-      "path": "conteudo/CT2.json",
-      "hash": "e3a9b146fe72b25ceb4b307d5189f2278c29f0d4498665208515d52e3b4c5a5c",
-      "mod_time": "2026-11-27T09:30:27Z"
-    },
-    {
-      "path": "conteudo/extra/CT3.extra.json",
-      "hash": "49277e2969adb2abd16d2936d8d9e657a9494ac051d30228ff4cb81af962c357",
-      "mod_time": "2026-11-27T10:01:35Z"
-    },
-    {
-      "path": "conteudo/extra/CT4.extra.json",
-      "hash": "9ea756b3ca692e4d0275bfb6e503ba666f8215cff3b70db8c0e524afa7796358",
-      "mod_time": "2026-11-27T10:01:35Z"
-    },
-    {
-      "path": "docs/briefings/B17-PT5.md",
-      "hash": "5614efe950cea4c2f9d124269d67e8b64bb3dd09ea84a15b1960947173b57bf2",
-      "mod_time": "2026-11-27T09:47:21Z"
-    },
-    {
-      "path": "revisao/mkbrief.py",
-      "hash": "24c5c8aa3af485e2a98da20272b785b07e2d562497f336ead394e535723ba0bd",
-      "mod_time": "2026-11-27T09:47:21Z"
-    },
-    {
-      "path": "revisao/out3.txt",
-      "hash": "7398f243071cd055d793243fa1fd71227a050c437a772a6bcb69b46288506296",
-      "mod_time": "2026-11-27T09:18:50Z"
-    },
-    {
-      "path": "revisao/p1.txt",
-      "hash": "e42289b844fb5b28635e68423d4aa48f9916464dc5fb26d86a3b88b6e8ede580",
-      "mod_time": "2026-11-27T09:09:01Z"
-    },
-    {
-      "path": "revisao/patch1.py",
-      "hash": "77d6d6bc3e7390b82806914ace4b1a8e310e339969177a8c7a999063b24a6238",
-      "mod_time": "2026-11-27T09:21:04Z"
-    },
-    {
-      "path": ".gitignore",
-      "hash": "4d56952b0fb13bf8f9b6c13a6d4c34a075bac3af447636a1df4335d7576e2f97",
-      "mod_time": "2026-11-27T08:55:25Z"
-    },
-    {
-      "path": "README.md",
-      "hash": "e2c2affa199ba2a7552078c0fbdd3e4bfcb8f620007c3bc407ccdd2dc2b61c58",
-      "mod_time": "2026-11-27T08:50:12Z"
-    },
-    {
-      "path": "revisao/p2.txt",
-      "hash": "1713ba0a47f55f3fda84efaa73d06ef118cbe7f540ab5568d8f46e4aa1cf4e5c",
-      "mod_time": "2026-11-27T09:09:01Z"
-    },
-    {
-      "path": "revisao/patch7.py",
-      "hash": "52aa67b57214724efac96a55c00c214237f61ef394ecbb14c08ffd35b7b414bc",
-      "mod_time": "2026-11-27T10:01:27Z"
-    },
-    {
-      "path": "conteudo/extra/MT4.extra.json",
-      "hash": "970513e901eb3807847a81de36e848b8b0246a1161ea84b2ec96a599f9599cb6",
-      "mod_time": "2026-11-27T10:01:35Z"
-    },
-    {
-      "path": "data/estacoes/MT3.js",
-      "hash": "103c00a4373749f222d20ae39c3b519e9c455551ff44637f3997256e7c6b83dc",
-      "mod_time": "2026-11-27T10:01:35Z"
-    },
-    {
-      "path": "data/estacoes/MT5.js",
-      "hash": "cff36cf0cb03154a206e932bd3fcc447f8ed7c6ab03a356aa512cfa31a1d6b1e",
-      "mod_time": "2026-11-27T10:01:35Z"
-    },
-    {
-      "path": "docs/briefings/B04-CT5-CT6.md",
-      "hash": "544c7d26c381690ca0c92a4d98274aa02cf2f3a62c6f6eaae82802ee872dff23",
-      "mod_time": "2026-11-27T08:58:44Z"
-    },
-    {
-      "path": "fontes/ct2.txt",
-      "hash": "7f2de491d08324edfe1704408fe89c52fe394902790d313d6b83a3063581c903",
-      "mod_time": "2026-11-27T08:51:47Z"
-    },
-    {
-      "path": "fontes/ct5.txt",
-      "hash": "09e63ef5b5c78173c1056186d35bea1081b3c48ff79f0a4687122a409d3131f2",
-      "mod_time": "2026-11-27T08:51:47Z"
-    },
-    {
-      "path": "fontes/provas/gabaritos.json",
-      "hash": "f99c45716b78807e0733845f9d8d8edaf8e54f007a788746c8d6c53cd578625e",
-      "mod_time": "2026-11-27T09:07:45Z"
-    },
-    {
-      "path": "revisao/r3.md",
-      "hash": "76889cf225c10f7eebc903773768852e36c1b0375208c603f8f3516f66b2aecc",
-      "mod_time": "2026-11-27T09:13:00Z"
-    },
-    {
-      "path": "conteudo/extra/PT3.extra.json",
-      "hash": "2b0d301ccedacb56ec13cae07850ccf7737deae570f82fb7413908aa3f87412b",
-      "mod_time": "2026-11-27T10:01:35Z"
-    },
-    {
-      "path": "revisao/done2.txt",
-      "hash": "99bd0ff08df5339b7b98cdc00335b42ee4bfcd75451688e07e31713b26a30b0b",
-      "mod_time": "2026-11-27T09:29:31Z"
-    },
-    {
-      "path": "revisao/o3_4.txt",
-      "hash": "bd5257e080a322a5e48a1c69d0575bd5c601a424eab1f733ffa3bc9d44a3c4ce",
-      "mod_time": "2026-11-27T09:57:54Z"
-    },
-    {
-      "path": "revisao/r4.md",
-      "hash": "30c4f23a40710f9b2b99b5d3fa9cd2b81357c7f92e45f2c3077b0f9f7cd9b7fc",
-      "mod_time": "2026-11-27T09:12:50Z"
-    },
-    {
-      "path": "revisao/r8.md",
-      "hash": "2fdc208cdd64963c8b6253831643ee4e2d2e6f7349d46cd3d4385186ea8f4925",
-      "mod_time": "2026-11-27T09:12:32Z"
-    },
-    {
-      "path": "tools/ajusta-motor.mjs",
-      "hash": "24db4db5ce6bd953c88aa30264c7b0c9182a26664d6e1b48547b705d047a86d9",
-      "mod_time": "2026-11-27T08:56:56Z"
-    },
-    {
-      "path": "css/motion.css",
-      "hash": "d93fcad14cbdc1c14810f3b14098080d3942f69a0a257df3497723331dd68d56",
-      "mod_time": "2026-11-27T08:50:12Z"
-    },
-    {
-      "path": "data/estacoes/MT2.js",
-      "hash": "edb6df1bde97242e5b6bfbaef6b37753bb577abc800d22166cc78d597f581b11",
-      "mod_time": "2026-11-27T10:01:35Z"
-    },
-    {
-      "path": "index.html",
-      "hash": "88603a4e02f2c4c116ed09f044585da280cece55566e4e8172fbd79b710fa848",
-      "mod_time": "2026-11-27T09:54:53Z"
-    },
-    {
-      "path": "revisao/n2.txt",
-      "hash": "a9e2cd30ec4c18ddb40966c945bc8abccbaa6340401e02da5480e9b6d2555920",
-      "mod_time": "2026-11-27T09:55:06Z"
-    },
-    {
-      "path": "revisao/p3.txt",
-      "hash": "fc39a9ac83ee6e7b87e63b568a9962bcf501fd7c097ec8dc672cf608efbf02bb",
-      "mod_time": "2026-11-27T09:09:01Z"
-    },
-    {
-      "path": "revisao/patch2.py",
-      "hash": "7b7c2f008ae30c59d5f680d4cafb858845386b066a6601518b001c631f57f275",
-      "mod_time": "2026-11-27T09:25:32Z"
-    },
-    {
-      "path": "conteudo/MT4.json",
-      "hash": "a8a11059d5860f2e1c97860cc0c348e4241bd786ed4b385a26bc922517b7a138",
-      "mod_time": "2026-11-27T09:30:27Z"
-    },
-    {
-      "path": "conteudo/PT4.json",
-      "hash": "eb3e2b509b1a41659bc32681efaf9e4c7b189aeba11a62d64dfbf53ef37a5828",
-      "mod_time": "2026-11-27T09:25:37Z"
-    },
-    {
-      "path": "conteudo/extra/MT1.extra.json",
-      "hash": "3854ff0871749fc1a0c58f7b2e3abfd4fa50b49b2fedf214aeda0427411c9f41",
-      "mod_time": "2026-11-27T10:01:35Z"
-    },
-    {
-      "path": "data/estacoes/CT8.js",
-      "hash": "a0ff9f90b19410def2c71909947cf983c98dd2274c1bb357c49bcfa2c076c01d",
-      "mod_time": "2026-11-27T10:01:35Z"
-    },
-    {
-      "path": "revisao/o3_2.txt",
-      "hash": "ca89231524084f20ef760f324178ef9323ec2431de32e2534fae4a4b1626941c",
-      "mod_time": "2026-11-27T10:00:04Z"
-    },
-    {
-      "path": "conteudo/CT4.json",
-      "hash": "f5ddf848d916c5ae87e3505b2bb1add64fc2dcc5d7993e6cd2acc7353d03feae",
-      "mod_time": "2026-11-27T09:30:27Z"
-    },
-    {
-      "path": "conteudo/PT2.json",
-      "hash": "aad85ad6c8ae4d1262d1b651fe5c519626f5dfda68d5eaced7ef6cff6f392a61",
-      "mod_time": "2026-11-27T09:30:49Z"
-    },
-    {
-      "path": "docs/briefings/B14-EXTRA-CT7-NOVA-CT8.md",
-      "hash": "4761c186e36296a1194a3fd1375c9b954fe9facb2aa5ff38b56fe861adf93477",
-      "mod_time": "2026-11-27T09:47:21Z"
-    },
-    {
-      "path": "revisao/patch4.py",
-      "hash": "8169bf8584a75316ff95a19d5406508bab0b5a7e5543a1cc06051daebc9e0437",
-      "mod_time": "2026-11-27T09:30:19Z"
-    },
-    {
-      "path": "docs/briefings/B06-PT2.md",
-      "hash": "9d29e90ba0c3d59b307acd3db26a9954ede5f628e9cf33400e59a969b2427426",
-      "mod_time": "2026-11-27T08:58:44Z"
-    },
-    {
-      "path": "docs/briefings/B08-MT1-MT2.md",
-      "hash": "a26e8818af9e80e3c8a8e316f831cd60370deaf88962e664982b3723fe0f2764",
-      "mod_time": "2026-11-27T08:58:44Z"
-    },
-    {
-      "path": "fontes/apostila-12-censo-completa.txt",
-      "hash": "ca482a38ae1efc483dfb943faf06c25518f214c31b1ac553e6ad5128db9a3e7c",
-      "mod_time": "2026-11-27T08:51:47Z"
-    },
-    {
-      "path": "js/motion.js",
-      "hash": "714bf755a7d87c62a695add5ed725a77811f7cbc9ba5ed305c4c99435078d61b",
-      "mod_time": "2026-11-27T08:50:12Z"
-    },
-    {
-      "path": "revisao/out4.txt",
-      "hash": "869dfe9085528d4e9d8a86864ebef29785ce185bd0757682c14f1f2f9a608ae0",
-      "mod_time": "2026-11-27T09:18:58Z"
-    },
-    {
-      "path": "conteudo/extra/PT2.extra.json",
-      "hash": "e2644d63bcd6047179f39b6f0f79974df41e16cc841daf2e54713cf99cb2b8ef",
-      "mod_time": "2026-11-27T10:01:35Z"
-    },
-    {
-      "path": "css/tema.css",
-      "hash": "8be7f89e3994ab86a8a682d59706b765439bf979c5a6145bd45f639efd3f8b9b",
-      "mod_time": "2026-11-27T08:50:12Z"
-    },
-    {
-      "path": "data/biblioteca.js",
-      "hash": "a6221393c953715ac8fbd1ba16e5f0c91270861e889ef572f764924d78a44c71",
-      "mod_time": "2026-11-27T09:58:13Z"
-    },
-    {
-      "path": "fontes/ct3.txt",
-      "hash": "6d0360881c19936ec67cc5ae38428d71ce16f5402a0d9fe56c3be395a54100e8",
-      "mod_time": "2026-11-27T08:51:47Z"
-    },
-    {
-      "path": "fontes/ct6.txt",
-      "hash": "7c125f05846036710cd6ab56851fd9994a5dde1a734053be141676c5a19d5ccb",
-      "mod_time": "2026-11-27T08:51:47Z"
-    },
-    {
-      "path": "icons/icon-192.png",
-      "hash": "e3122e5f5daeb1b3b0b2be5aeb530c6c3e35d3d8b3b6801372c083827558cc91",
-      "mod_time": "2026-11-27T08:50:12Z"
-    },
-    {
-      "path": "revisao/done.txt",
-      "hash": "839ee153afbab8a7806113a0dec3bb7098fa28c6482ce8858bd9c7c0e58baf8a",
-      "mod_time": "2026-11-27T09:19:00Z"
-    },
-    {
-      "path": "revisao/o2_1.txt",
-      "hash": "1abecc6e706976141bab23fd8021448f5b8ada3a8b62e66a8be02e4abbcc4291",
-      "mod_time": "2026-11-27T09:29:20Z"
-    },
-    {
-      "path": "css/polish.css",
-      "hash": "0b5a431bd2267acc3ec4bc6a15d3a6b36892992102de3ff8e376b3bea91a5fd0",
-      "mod_time": "2026-11-27T08:50:12Z"
-    },
-    {
-      "path": "revisao/patch-site1.py",
-      "hash": "77c8bde26d82d72155b235f42cd977eb4b29b32d4a0a27952c63e23a4e41327c",
-      "mod_time": "2026-11-27T09:51:42Z"
+      "path": "data/estacoes/PT4.js",
+      "hash": "bbce7b1f255b07e1b789fc23e995fb2d979e1a982000b884d7366961ece6be41",
+      "mod_time": "2026-11-27T10:22:46Z"
     },
     {
       "path": "revisao/round2.txt",
@@ -743,179 +118,64 @@
       "mod_time": "2026-11-27T10:00:30Z"
     },
     {
-      "path": "sw.js",
-      "hash": "0c5b43ce431577b3ede5288a576fa34579a67435c3aa2566aec5ff5232eb4727",
-      "mod_time": "2026-11-27T09:54:53Z"
+      "path": "tests/biblioteca.test.mjs",
+      "hash": "a0723490f2e13cf546c35ca292113f33472fcb721deaabd7f4e5ab4215180a0c",
+      "mod_time": "2026-11-27T10:14:09Z"
     },
     {
-      "path": "conteudo/extra/CT5.extra.json",
-      "hash": "fd56f3f51dcc7a089b0ceb8fe0263a40e264c8c387ea9c1fd6b30bffbbad4650",
-      "mod_time": "2026-11-27T10:01:35Z"
+      "path": "data/estacoes/MT3.js",
+      "hash": "f9a876a2752c3d5c8e03f1d922a38f4baf7665d0f778b1174e7249d06cb4a6b3",
+      "mod_time": "2026-11-27T10:22:19Z"
     },
     {
-      "path": "js/calc.js",
-      "hash": "b2164f4ec3d820cccbf336f1e237a931a802a3fe819dbbdfacf12689a673512a",
-      "mod_time": "2026-11-27T08:50:12Z"
-    },
-    {
-      "path": "revisao/n0.txt",
-      "hash": "006999f9f2b03c6213f1c1c54359aa624dad7db84c36a2c78299a9322def710f",
-      "mod_time": "2026-11-27T09:55:06Z"
-    },
-    {
-      "path": "revisao/o2_4.txt",
-      "hash": "5d5dd2b342b52cd7d455c80c5558c71600a5c413c4c5bf382e2018748002c81b",
-      "mod_time": "2026-11-27T09:29:01Z"
-    },
-    {
-      "path": "revisao/out2.txt",
-      "hash": "8bf3a6d7390dc038aca79b8c5e9ebcbe2ef4442a7f208839676938fa79f8df20",
-      "mod_time": "2026-11-27T09:18:34Z"
-    },
-    {
-      "path": "conteudo/CT7.json",
-      "hash": "a964f3c11fc3f57a0986b1a1e1a1405d7506b0d5a8b6c074c93d48eefca0bd25",
-      "mod_time": "2026-11-27T09:30:27Z"
-    },
-    {
-      "path": "data/estacoes/CT5.js",
-      "hash": "e2646a64bfd978e1561f5280997001902eedc23f97ca4ca614d609124977a546",
-      "mod_time": "2026-11-27T10:01:35Z"
-    },
-    {
-      "path": "revisao/n3.txt",
-      "hash": "e762c2e02f194fa4dbfc9c394ffd69219c13ce51d2c6d3884d2e594631d898ff",
-      "mod_time": "2026-11-27T09:55:06Z"
-    },
-    {
-      "path": "conteudo/extra/CT7.extra.json",
-      "hash": "4ecb2d1dbe183def8ddb6365312f9f835d83f53f2e5ecef6d88e02509ab5fd82",
-      "mod_time": "2026-11-27T10:01:35Z"
-    },
-    {
-      "path": "data/estacoes/MT4.js",
-      "hash": "503315a4737fb35d0d0883297533f97a40c21a0cd0ade3685684906f2ee5d25c",
-      "mod_time": "2026-11-27T10:01:35Z"
-    },
-    {
-      "path": "data/estacoes/MT6.js",
-      "hash": "96c09deef8ade88c7853e2108efbcec7b1d86c099df9bd7b8725f61c85ad2979",
-      "mod_time": "2026-11-27T10:01:35Z"
-    },
-    {
-      "path": "data/estacoes/PT1.js",
-      "hash": "b538cc3bf5f5f31504ad34dc1381522af0fad198ea81068fdbe4f2eabd92e982",
-      "mod_time": "2026-11-27T10:01:35Z"
-    },
-    {
-      "path": "docs/briefings/B11-EXTRA-CT1-CT2.md",
-      "hash": "a6d2fd2d11fae48076e218c67de329f9717e9f89c5b5c76cf35eb74423118627",
+      "path": "docs/briefings/B20-EXTRA-MT5-NOVA-MT6.md",
+      "hash": "a82ee3ab28e9eb7e5256c5fafa95004c7e3fc15bbebefb6db058299e350c01f8",
       "mod_time": "2026-11-27T09:47:21Z"
     },
     {
-      "path": "fontes/LEIA.md",
-      "hash": "4021c50ea5d4b72178bf2d751fa016e36396904a6d793af5b83318e25a511812",
-      "mod_time": "2026-11-27T08:51:47Z"
+      "path": "revisao/ed.py",
+      "hash": "ce556f88f9a973d0e20eef5e2dec31efd2edefd64b2d3715a25dcb75a8e6c96e",
+      "mod_time": "2026-11-27T10:01:01Z"
     },
     {
-      "path": "fontes/ct4.txt",
-      "hash": "9c826b32df0adc734a74a1925864a34c44882f24cd9d92727a160f28f9554ed8",
-      "mod_time": "2026-11-27T08:51:47Z"
+      "path": "revisao/o2_3.txt",
+      "hash": "5f52c1e0b92b57435a7d2cda47d7f3d91a5a53e196738bba395a999cfe707402",
+      "mod_time": "2026-11-27T09:29:28Z"
     },
     {
-      "path": "revisao/consist.py",
-      "hash": "cd76e7e2abb76e0bfc20fc510c2b78be89d24111fdd1200ea751c6a8d3a2a2b2",
-      "mod_time": "2026-11-27T09:19:27Z"
+      "path": "conteudo/extra/PT4.dificil.extra.json",
+      "hash": "054737abc1495e2ddc8784ca05c40b0537a18beb44fad75f34b186f3174c6814",
+      "mod_time": "2026-11-27T10:22:41Z"
     },
     {
-      "path": "conteudo/MT2.json",
-      "hash": "6cedd7d8cb0f725af61b8e4dbdddad35ed06dd1f228d0f004ad01fe981c29b86",
-      "mod_time": "2026-11-27T09:30:27Z"
+      "path": "revisao/h5.txt",
+      "hash": "63b343b4850e1ba2e57766024ee08dda565a82c5a826a3abb2ce5040d46f325a",
+      "mod_time": "2026-11-27T10:23:45Z"
     },
     {
-      "path": "conteudo/MT6.json",
-      "hash": "9ef018408b85be7480a21af43266dcb16dbedbf5548a7d40cd78baf45b9d58c4",
-      "mod_time": "2026-11-27T10:01:35Z"
+      "path": "conteudo/extra/CT6.dificil.extra.json",
+      "hash": "b29a5b31abdd8a889fd4a5dcf840693910842aacf0afe1abb891fbb1af35e381",
+      "mod_time": "2026-11-27T10:22:11Z"
     },
     {
-      "path": "conteudo/PT1.json",
-      "hash": "9edd817aab27e7ff9d99e2075bb95e945c8f2c3b0a75778bbc48bcae9692d39a",
-      "mod_time": "2026-11-27T09:30:27Z"
+      "path": "docs/briefings/B06-PT2.md",
+      "hash": "9d29e90ba0c3d59b307acd3db26a9954ede5f628e9cf33400e59a969b2427426",
+      "mod_time": "2026-11-27T08:58:44Z"
     },
     {
-      "path": "css/estacao.css",
-      "hash": "8f27930b8481113ca3d38f6b4df0051a31e21d823dc30bd6921a9be9dd3a4af9",
-      "mod_time": "2026-11-27T08:50:12Z"
+      "path": "docs/briefings/B29-DIFICIL-MT1-MT2.md",
+      "hash": "164a51c7b0e954d8a193f2f3c325dd45e0652a4732983a32e9376ffb101c6491",
+      "mod_time": "2026-11-27T10:17:02Z"
     },
     {
-      "path": "data/estacoes/CT1.js",
-      "hash": "7e484eefea075ed9a582dfc70dc635f0e37aef2e9bd9ecce40b7931c4e1ad440",
-      "mod_time": "2026-11-27T10:01:35Z"
+      "path": "conteudo/extra/MT4.dificil.extra.json",
+      "hash": "8f6f6bbf1368ef15ccc871c8344e1311b6db024d7d610da06cc3b681221eef08",
+      "mod_time": "2026-11-27T10:22:16Z"
     },
     {
-      "path": "data/estacoes/CT4.js",
-      "hash": "7ad35c0b669931c4ab2493969adc09ca98740e599c173a3aac146399032b669a",
-      "mod_time": "2026-11-27T10:01:35Z"
-    },
-    {
-      "path": "revisao/o3_bib.txt",
-      "hash": "56b4d56f6f7b27b8ef680d32c81cb3a6783b702cca33cf6956aa5bd571ec19d1",
-      "mod_time": "2026-11-27T10:02:42Z"
-    },
-    {
-      "path": "revisao/r5.md",
-      "hash": "b78923dcfdc3e78227ae66a15a8590a3af05e06a8edf80fc590fca9178dab251",
-      "mod_time": "2026-11-27T09:12:50Z"
-    },
-    {
-      "path": "conteudo/MT1.json",
-      "hash": "54d9a69dca253d5febb186e066faf0a419e05ee58f5a9568f8ce0517ebc8cfff",
-      "mod_time": "2026-11-27T09:30:27Z"
-    },
-    {
-      "path": "conteudo/PT5.json",
-      "hash": "fee9c290ca67b6a15d7c00155790de869e856c75a7c082ad24756aa6c63fa58a",
-      "mod_time": "2026-11-27T10:01:35Z"
-    },
-    {
-      "path": "docs/CALIBRACAO-PROVAS.md",
-      "hash": "b56268297fb727305e0abad57a5f6d642abb7b1e3653f3feebbe427e1b676950",
-      "mod_time": "2026-11-27T09:08:17Z"
-    },
-    {
-      "path": "revisao/out1.txt",
-      "hash": "7ba6296887aa7ce4bc20293e424dbbc33fceee4375189421a3a68135a5c691d4",
-      "mod_time": "2026-11-27T09:18:55Z"
-    },
-    {
-      "path": "revisao/r1.md",
-      "hash": "ae4099322398c3a1a95783cb9f9f3d692c4c3703df6c59053ac281dde887f93a",
-      "mod_time": "2026-11-27T09:14:32Z"
-    },
-    {
-      "path": "data/estacoes/CT6.js",
-      "hash": "f3176ee7d37568df1ebb84d423a3113370d90ee8a1e65638e69444dec8231e13",
-      "mod_time": "2026-11-27T10:01:35Z"
-    },
-    {
-      "path": "data/estacoes/PT3.js",
-      "hash": "1b9b276c03238ef7cc0d1b850a3a8fbd7d6e8110bcd9bdef42b193b7bc8f40d1",
-      "mod_time": "2026-11-27T10:01:35Z"
-    },
-    {
-      "path": "data/peso.js",
-      "hash": "15756102b6622c022796f9c49bb88a0dd6d951eea47bb128ea85233c4cc85113",
-      "mod_time": "2026-11-27T09:54:53Z"
-    },
-    {
-      "path": "data/plano.js",
-      "hash": "188884cb50664be41b75c7d08437c441b5382c14c53b52732ebb350ffea36459",
-      "mod_time": "2026-11-27T09:54:53Z"
-    },
-    {
-      "path": "docs/briefings/B16-EXTRA-PT3-PT4.md",
-      "hash": "5340a1dd3bf58384415aa0d1ddcc74be4350ac575d2eb18d8ab70400b63ac1d7",
-      "mod_time": "2026-11-27T09:47:21Z"
+      "path": "data/estacoes/CT8.js",
+      "hash": "fa251969ee62f5b34098b620fd4fc2b4ec0864fb4c1f33165a66e80f88799a5a",
+      "mod_time": "2026-11-27T10:22:50Z"
     },
     {
       "path": "docs/briefings/B19-EXTRA-MT3-MT4.md",
@@ -923,24 +183,219 @@
       "mod_time": "2026-11-27T09:47:21Z"
     },
     {
+      "path": "conteudo/CT4.json",
+      "hash": "f5ddf848d916c5ae87e3505b2bb1add64fc2dcc5d7993e6cd2acc7353d03feae",
+      "mod_time": "2026-11-27T09:30:27Z"
+    },
+    {
+      "path": "conteudo/extra/PT4.extra.json",
+      "hash": "8ef9a8f94a89ba0ec2b7a8bcfede4e2d5e707e32a1d5d82e776e32aa21bbf2bb",
+      "mod_time": "2026-11-27T10:01:35Z"
+    },
+    {
+      "path": "data/estacoes/MT6.js",
+      "hash": "a62d50d68d3a70c7c91128a3213210a79ad1dd33f5a3858843ea515a4f92e248",
+      "mod_time": "2026-11-27T10:21:47Z"
+    },
+    {
+      "path": "fontes/provas/2017-fgv-recenseador-tipo1-branca.pdf",
+      "hash": "62875bf87b654b16e7d32a777ffd08fed558dd11b5af29e4727746be6ad24405",
+      "mod_time": "2026-11-27T09:07:45Z"
+    },
+    {
+      "path": "revisao/o2_4.txt",
+      "hash": "5d5dd2b342b52cd7d455c80c5558c71600a5c413c4c5bf382e2018748002c81b",
+      "mod_time": "2026-11-27T09:29:01Z"
+    },
+    {
+      "path": "conteudo/extra/MT2.dificil.extra.json",
+      "hash": "8878c6d6de1d89dc7f7dfb43172b21d9ba906755d358e05aecd07155637bc51c",
+      "mod_time": "2026-11-27T10:21:34Z"
+    },
+    {
+      "path": "fontes/provas/2010-cesgranrio-gabarito-prova-branca.pdf",
+      "hash": "c9d4e12a92692402fdcee3e059b6d4bc46e9a30e445f48614ca95d47a57fe5b4",
+      "mod_time": "2026-11-27T09:07:45Z"
+    },
+    {
+      "path": "revisao/h0.txt",
+      "hash": "5a9b4998bd680e0f62df586b028c981f0623ebfdf22ac2e0e1e6dafa1719b878",
+      "mod_time": "2026-11-27T10:23:45Z"
+    },
+    {
+      "path": "conteudo/extra/CT4.extra.json",
+      "hash": "9ea756b3ca692e4d0275bfb6e503ba666f8215cff3b70db8c0e524afa7796358",
+      "mod_time": "2026-11-27T10:01:35Z"
+    },
+    {
+      "path": "tests/smoke.mjs",
+      "hash": "1e9ffa122bef9642c39e6dbe0def0c923605588472c88f4b8900c818caaf6ba2",
+      "mod_time": "2026-11-27T08:57:33Z"
+    },
+    {
+      "path": "conteudo/MT1.json",
+      "hash": "54d9a69dca253d5febb186e066faf0a419e05ee58f5a9568f8ce0517ebc8cfff",
+      "mod_time": "2026-11-27T09:30:27Z"
+    },
+    {
+      "path": "conteudo/extra/MT3.extra.json",
+      "hash": "0d84814b8ead9cc3eb39ed37d20f8a1b3e8e32699188db922cf41d476abb0117",
+      "mod_time": "2026-11-27T10:01:35Z"
+    },
+    {
+      "path": "conteudo/extra/PT3.extra.json",
+      "hash": "2b0d301ccedacb56ec13cae07850ccf7737deae570f82fb7413908aa3f87412b",
+      "mod_time": "2026-11-27T10:01:35Z"
+    },
+    {
+      "path": "docs/briefings/B09-MT3-MT4.md",
+      "hash": "ae0e38fa04796789c479276ea2d863ce152d8a6deacf51051f96efffe7c41e72",
+      "mod_time": "2026-11-27T08:58:44Z"
+    },
+    {
+      "path": "revisao/done2.txt",
+      "hash": "99bd0ff08df5339b7b98cdc00335b42ee4bfcd75451688e07e31713b26a30b0b",
+      "mod_time": "2026-11-27T09:29:31Z"
+    },
+    {
+      "path": "package-lock.json",
+      "hash": "30132e05e95f62d8e477f716186c9934beef6abbc867efe67749ac44d18f3185",
+      "mod_time": "2026-11-27T08:55:25Z"
+    },
+    {
+      "path": "revisao/r7.md",
+      "hash": "3bd725028bd8cc0a5ee74f88f406b129ce3c9a87d827c0bebcc3cf5f75cd7332",
+      "mod_time": "2026-11-27T09:13:06Z"
+    },
+    {
+      "path": "revisao/r8.md",
+      "hash": "2fdc208cdd64963c8b6253831643ee4e2d2e6f7349d46cd3d4385186ea8f4925",
+      "mod_time": "2026-11-27T09:12:32Z"
+    },
+    {
+      "path": "fontes/LEIA.md",
+      "hash": "4021c50ea5d4b72178bf2d751fa016e36396904a6d793af5b83318e25a511812",
+      "mod_time": "2026-11-27T08:51:47Z"
+    },
+    {
+      "path": "revisao/patch3.py",
+      "hash": "9ae1c973f85de6da61d69c0b17df2ca68d7bd0e18f43cb392d28a8726f429446",
+      "mod_time": "2026-11-27T09:25:53Z"
+    },
+    {
+      "path": "conteudo/extra/CT1.dificil.extra.json",
+      "hash": "2828917358bc6886416a52b55f03ea313fe492bfacb0e611fa999c78a9596288",
+      "mod_time": "2026-11-27T10:23:18Z"
+    },
+    {
+      "path": "gist-sync.js",
+      "hash": "059760e79204807704cd3a4788a6eab4a3568112db8fea3df9af479eb59ad72a",
+      "mod_time": "2026-11-27T08:50:12Z"
+    },
+    {
+      "path": "revisao/r2.md",
+      "hash": "c27120c8cdd53c912923e562c7870db467ad910fe9fa722c515ff6dc939b25cb",
+      "mod_time": "2026-11-27T09:12:57Z"
+    },
+    {
+      "path": "revisao/r9.md",
+      "hash": "da81ba7bed0b95fc232bd7ef37f0b5d3a236a57646206bcf97d735353155fde4",
+      "mod_time": "2026-11-27T09:13:13Z"
+    },
+    {
+      "path": "conteudo/extra/MT2.extra.json",
+      "hash": "8a6b768d5b037fd3c0d0bbae55600c2b27def32db0e94211491f2ea16e6acdf0",
+      "mod_time": "2026-11-27T10:01:35Z"
+    },
+    {
+      "path": "revisao/patch1.py",
+      "hash": "77d6d6bc3e7390b82806914ace4b1a8e310e339969177a8c7a999063b24a6238",
+      "mod_time": "2026-11-27T09:21:04Z"
+    },
+    {
+      "path": "conteudo/extra/CT2.dificil.extra.json",
+      "hash": "4f073cdd691fb2a678f84ab97c407c50e852b82526bb4390482de08220f11241",
+      "mod_time": "2026-11-27T10:23:03Z"
+    },
+    {
+      "path": "docs/briefings/B26-DIFICIL-PT1-PT2.md",
+      "hash": "af490ed885af2b959f6d63f3cffb03a0a2aac8d842db6d4f5d7491ce8b690edc",
+      "mod_time": "2026-11-27T10:17:02Z"
+    },
+    {
+      "path": "revisao/n5.txt",
+      "hash": "b60014485c3292dc911d1082eee4c2ea0d2b8e316a91f1a9ff524fcd8be1ad27",
+      "mod_time": "2026-11-27T09:55:06Z"
+    },
+    {
+      "path": "revisao/p2.txt",
+      "hash": "1713ba0a47f55f3fda84efaa73d06ef118cbe7f540ab5568d8f46e4aa1cf4e5c",
+      "mod_time": "2026-11-27T09:09:01Z"
+    },
+    {
       "path": "tools/estacao.mjs",
       "hash": "f2e8eadcc58aa1a9e115793631db13155463d3e3f2a8c9ab12a937c7e7ffc657",
       "mod_time": "2026-11-27T08:50:12Z"
     },
     {
-      "path": "PRODUCT.md",
-      "hash": "da8581ef1dcce3df72275cf6f04fbc5f985058a15a3587921eaea1406d2d43d5",
+      "path": "conteudo/CT5.json",
+      "hash": "3bec6aa9679c2bb887390ad80c7fe49d9895e50aef96700a21d86f1ac3bdcfc4",
+      "mod_time": "2026-11-27T09:30:27Z"
+    },
+    {
+      "path": "data/estacoes/MT1.js",
+      "hash": "fc7514623a4664b527ed431430491b9e79c286271cbac89da38008a69b2354f8",
+      "mod_time": "2026-11-27T10:21:42Z"
+    },
+    {
+      "path": "revisao/patch6.py",
+      "hash": "e171a9e902b15169e106bd6516335f2d3502d02640fbfdb4bfb9e8ee6afd953a",
+      "mod_time": "2026-11-27T09:30:44Z"
+    },
+    {
+      "path": "conteudo/PT2.json",
+      "hash": "aad85ad6c8ae4d1262d1b651fe5c519626f5dfda68d5eaced7ef6cff6f392a61",
+      "mod_time": "2026-11-27T09:30:49Z"
+    },
+    {
+      "path": "css/polish.css",
+      "hash": "0b5a431bd2267acc3ec4bc6a15d3a6b36892992102de3ff8e376b3bea91a5fd0",
       "mod_time": "2026-11-27T08:50:12Z"
     },
     {
-      "path": "conteudo/extra/MT5.extra.json",
-      "hash": "7f9f0c08cb169283c06d1becee986ed2a4e7e5436bafc9a35cbcc31745bca8a1",
+      "path": "css/tema.css",
+      "hash": "8be7f89e3994ab86a8a682d59706b765439bf979c5a6145bd45f639efd3f8b9b",
+      "mod_time": "2026-11-27T08:50:12Z"
+    },
+    {
+      "path": "data/estacoes/PT2.js",
+      "hash": "232a2869760f3170ee5080a3833ad2d28b3b7599f2bcfec97c85243056daa722",
+      "mod_time": "2026-11-27T10:22:57Z"
+    },
+    {
+      "path": "revisao/o2_1.txt",
+      "hash": "1abecc6e706976141bab23fd8021448f5b8ada3a8b62e66a8be02e4abbcc4291",
+      "mod_time": "2026-11-27T09:29:20Z"
+    },
+    {
+      "path": "revisao/patch10.py",
+      "hash": "83554aa4cd152212c3a6173ae5288f85e98636e1c0f9b4776270912742c5c14c",
+      "mod_time": "2026-11-27T10:16:16Z"
+    },
+    {
+      "path": "README.md",
+      "hash": "e2c2affa199ba2a7552078c0fbdd3e4bfcb8f620007c3bc407ccdd2dc2b61c58",
+      "mod_time": "2026-11-27T08:50:12Z"
+    },
+    {
+      "path": "conteudo/extra/CT5.extra.json",
+      "hash": "fd56f3f51dcc7a089b0ceb8fe0263a40e264c8c387ea9c1fd6b30bffbbad4650",
       "mod_time": "2026-11-27T10:01:35Z"
     },
     {
-      "path": "data/estacoes/PT5.js",
-      "hash": "bdfe7bacfa639a2644e8482243ba87a7c354e6b5f600968476760ae3be767cb3",
-      "mod_time": "2026-11-27T10:01:35Z"
+      "path": "docs/briefings/B15-EXTRA-PT1-PT2.md",
+      "hash": "dd5cc678d0cad74ea8a8e57ddb9f123f40de94e27e08f88e5a3149938025cd12",
+      "mod_time": "2026-11-27T09:47:21Z"
     },
     {
       "path": "tests/merge.test.mjs",
@@ -948,26 +403,801 @@
       "mod_time": "2026-11-27T08:50:12Z"
     },
     {
-      "path": "tools/gera-plano.mjs",
-      "hash": "a64c0e498c156531cc443a8102fffab5796790a5231ffee5700250f30e6a8581",
-      "mod_time": "2026-11-27T09:51:01Z"
+      "path": "docs/briefings/B04-CT5-CT6.md",
+      "hash": "544c7d26c381690ca0c92a4d98274aa02cf2f3a62c6f6eaae82802ee872dff23",
+      "mod_time": "2026-11-27T08:58:44Z"
+    },
+    {
+      "path": "docs/briefings/B17-PT5.md",
+      "hash": "5614efe950cea4c2f9d124269d67e8b64bb3dd09ea84a15b1960947173b57bf2",
+      "mod_time": "2026-11-27T09:47:21Z"
+    },
+    {
+      "path": "docs/briefings/B30-DIFICIL-MT3-MT4.md",
+      "hash": "bcd32719fc66c09d4dfb1dedfbba60dce8263c091d8b454cc0fb170831a538c3",
+      "mod_time": "2026-11-27T10:17:02Z"
+    },
+    {
+      "path": "conteudo/extra/CT1.extra.json",
+      "hash": "a8daa09daaee7f8ac896d952eb98161d9c96849e7e2fde816d544a19d4f77f8e",
+      "mod_time": "2026-11-27T10:01:35Z"
+    },
+    {
+      "path": "data/estacoes/MT2.js",
+      "hash": "8caf8c2553fd67f44ff88d403867d804fe26840b9f317a0cc2dc81b194483cac",
+      "mod_time": "2026-11-27T10:21:42Z"
+    },
+    {
+      "path": "revisao/h3.txt",
+      "hash": "ee5ff1992226f9abdd2ab9cc4153c8f68378b0c8695373f8dc9ee98227887d6d",
+      "mod_time": "2026-11-27T10:23:45Z"
+    },
+    {
+      "path": "docs/CALIBRACAO-PROVAS.md",
+      "hash": "b56268297fb727305e0abad57a5f6d642abb7b1e3653f3feebbe427e1b676950",
+      "mod_time": "2026-11-27T09:08:17Z"
+    },
+    {
+      "path": "docs/FORMATO-CONTEUDO.md",
+      "hash": "5093103e746d5605849aad388241d082e81798a2fbaf1f069c2f714591c207de",
+      "mod_time": "2026-11-27T08:52:38Z"
+    },
+    {
+      "path": "revisao/o3_2.txt",
+      "hash": "ca89231524084f20ef760f324178ef9323ec2431de32e2534fae4a4b1626941c",
+      "mod_time": "2026-11-27T10:00:04Z"
+    },
+    {
+      "path": "conteudo/CT2.json",
+      "hash": "e3a9b146fe72b25ceb4b307d5189f2278c29f0d4498665208515d52e3b4c5a5c",
+      "mod_time": "2026-11-27T09:30:27Z"
+    },
+    {
+      "path": "docs/briefings/B05-CT7.md",
+      "hash": "e382ae9de4a93dca95507eced65fe27641196e54fb118e9efe3763ca8f1054aa",
+      "mod_time": "2026-11-27T08:58:44Z"
+    },
+    {
+      "path": "revisao/r4.md",
+      "hash": "30c4f23a40710f9b2b99b5d3fa9cd2b81357c7f92e45f2c3077b0f9f7cd9b7fc",
+      "mod_time": "2026-11-27T09:12:50Z"
+    },
+    {
+      "path": "tools/build-conteudo.mjs",
+      "hash": "9b699b8db2a75b2654908bc5f442affead5c0ca5d6d20287ff27304760849d70",
+      "mod_time": "2026-11-27T10:17:02Z"
+    },
+    {
+      "path": "conteudo/extra/MT1.extra.json",
+      "hash": "3854ff0871749fc1a0c58f7b2e3abfd4fa50b49b2fedf214aeda0427411c9f41",
+      "mod_time": "2026-11-27T10:01:35Z"
+    },
+    {
+      "path": "data/base.js",
+      "hash": "5a89bede011c4858416e31d6be9272aa94726310db43927f2e4c167f5603ae0e",
+      "mod_time": "2026-11-27T08:50:12Z"
+    },
+    {
+      "path": "revisao/n2.txt",
+      "hash": "a9e2cd30ec4c18ddb40966c945bc8abccbaa6340401e02da5480e9b6d2555920",
+      "mod_time": "2026-11-27T09:55:06Z"
+    },
+    {
+      "path": "revisao/p4.txt",
+      "hash": "d0d36c5ef90ce9755c3ac9762dba9e49d31376ce8095820ced01c760972c71d8",
+      "mod_time": "2026-11-27T09:09:01Z"
+    },
+    {
+      "path": "revisao/patch9.py",
+      "hash": "693723b256c39fc11686b6f2136f2c1aae4ccf2aa310ec45beaf852219f3411b",
+      "mod_time": "2026-11-27T10:13:15Z"
+    },
+    {
+      "path": "conteudo/MT3.json",
+      "hash": "bf72dc1c9167764999ce104adad3f803bba15a5ba65202719921a41dc2cdc623",
+      "mod_time": "2026-11-27T09:30:39Z"
+    },
+    {
+      "path": "fontes/provas/gabaritos.json",
+      "hash": "f99c45716b78807e0733845f9d8d8edaf8e54f007a788746c8d6c53cd578625e",
+      "mod_time": "2026-11-27T09:07:45Z"
+    },
+    {
+      "path": "revisao/patch4.py",
+      "hash": "8169bf8584a75316ff95a19d5406508bab0b5a7e5543a1cc06051daebc9e0437",
+      "mod_time": "2026-11-27T09:30:19Z"
+    },
+    {
+      "path": "revisao/prompt-base.txt",
+      "hash": "cb430102cbfebc8c5ea89a4160b322e6de9612a5c16245cbcf8576b394c0d668",
+      "mod_time": "2026-11-27T09:09:01Z"
+    },
+    {
+      "path": "PRODUCT.md",
+      "hash": "da8581ef1dcce3df72275cf6f04fbc5f985058a15a3587921eaea1406d2d43d5",
+      "mod_time": "2026-11-27T08:50:12Z"
+    },
+    {
+      "path": "conteudo/extra/PT2.extra.json",
+      "hash": "e2644d63bcd6047179f39b6f0f79974df41e16cc841daf2e54713cf99cb2b8ef",
+      "mod_time": "2026-11-27T10:01:35Z"
+    },
+    {
+      "path": "fontes/apostila-12-censo-completa.txt",
+      "hash": "ca482a38ae1efc483dfb943faf06c25518f214c31b1ac553e6ad5128db9a3e7c",
+      "mod_time": "2026-11-27T08:51:47Z"
+    },
+    {
+      "path": "icons/apple-touch-icon.png",
+      "hash": "71263e4c3b75c0d000732550e5a1810fa876c2bb6d98ab49d1608a4b769c1097",
+      "mod_time": "2026-11-27T08:50:12Z"
+    },
+    {
+      "path": "conteudo/extra/MT1.dificil.extra.json",
+      "hash": "f12901d77ae8fb0a4069224a415155818b98c425e9283d98d2bb07ce78fee6cc",
+      "mod_time": "2026-11-27T10:21:17Z"
+    },
+    {
+      "path": "revisao/o3_1.txt",
+      "hash": "8fda956eab880766b13e8a3247eb73fd4417107b96535c5d67fce515cac04838",
+      "mod_time": "2026-11-27T09:58:39Z"
+    },
+    {
+      "path": "conteudo/PT5.json",
+      "hash": "fee9c290ca67b6a15d7c00155790de869e856c75a7c082ad24756aa6c63fa58a",
+      "mod_time": "2026-11-27T10:01:35Z"
+    },
+    {
+      "path": "data/estacoes/CT2.js",
+      "hash": "eb5fa4fc8ed28834cc5f539a77d3a2b7aa34624597fc17c1b92a668147a81b03",
+      "mod_time": "2026-11-27T10:23:19Z"
+    },
+    {
+      "path": "revisao/r1.md",
+      "hash": "ae4099322398c3a1a95783cb9f9f3d692c4c3703df6c59053ac281dde887f93a",
+      "mod_time": "2026-11-27T09:14:32Z"
+    },
+    {
+      "path": "docs/briefings/B02-CT3.md",
+      "hash": "069b2e023c36b50eb1e8fc84529240abdf128bc11679d521fb1289fe180a7ed9",
+      "mod_time": "2026-11-27T08:58:44Z"
+    },
+    {
+      "path": "docs/briefings/B03-CT4.md",
+      "hash": "6059ccf81eb7b2151f2a5a271512e435893094bc75df06ef3ce153b993aefb6b",
+      "mod_time": "2026-11-27T08:58:44Z"
+    },
+    {
+      "path": "js/motion.js",
+      "hash": "714bf755a7d87c62a695add5ed725a77811f7cbc9ba5ed305c4c99435078d61b",
+      "mod_time": "2026-11-27T08:50:12Z"
+    },
+    {
+      "path": "revisao/n3.txt",
+      "hash": "e762c2e02f194fa4dbfc9c394ffd69219c13ce51d2c6d3884d2e594631d898ff",
+      "mod_time": "2026-11-27T09:55:06Z"
+    },
+    {
+      "path": "conteudo/extra/PT1.extra.json",
+      "hash": "137999d02926363292dd910fc2cb57f9c251acd79fa81a4e1726ec95b9a0c65f",
+      "mod_time": "2026-11-27T10:01:35Z"
+    },
+    {
+      "path": "icons/icon-512.png",
+      "hash": "1783810924438814d87ed28514716e7747b01ad11bf94a5ca2fb0000803dced4",
+      "mod_time": "2026-11-27T08:50:12Z"
+    },
+    {
+      "path": "revisao/oh_2.txt",
+      "hash": "a43eba9a10f1cf34d65589883a3bbc4af5f2fd4e6e199ba7a7158ef51dad4975",
+      "mod_time": "2026-11-27T10:25:35Z"
+    },
+    {
+      "path": "revisao/out5.txt",
+      "hash": "ee82f849589702148819e6ce51c5ecdfc0b970707f16aad1e3a998131c566fde",
+      "mod_time": "2026-11-27T09:17:55Z"
+    },
+    {
+      "path": "revisao/p5.txt",
+      "hash": "be03e8a8f5eff1290b8b9ff576aa5b3272657a7c61ea2d4d29ea339200dadb15",
+      "mod_time": "2026-11-27T09:09:01Z"
+    },
+    {
+      "path": "revisao/patch2.py",
+      "hash": "7b7c2f008ae30c59d5f680d4cafb858845386b066a6601518b001c631f57f275",
+      "mod_time": "2026-11-27T09:25:32Z"
+    },
+    {
+      "path": "docs/briefings/B24-DIFICIL-CT5-CT6.md",
+      "hash": "8ffabdad935f6f71f271fcb0cbcb9a7ca96e699c188766ad3357130bc3c0b86f",
+      "mod_time": "2026-11-27T10:17:02Z"
+    },
+    {
+      "path": "fontes/ct1.txt",
+      "hash": "21afc34524dd93ed99afe3313a836f36e1607a91fe67bea46d4c556ac4783cb8",
+      "mod_time": "2026-11-27T08:51:47Z"
+    },
+    {
+      "path": "revisao/mkbrief2.py",
+      "hash": "4e0ef3f5c46ddceda9d4af84a6488e8987a6f332a783322285894afe321d6168",
+      "mod_time": "2026-11-27T10:16:57Z"
+    },
+    {
+      "path": "conteudo/PT1.json",
+      "hash": "9edd817aab27e7ff9d99e2075bb95e945c8f2c3b0a75778bbc48bcae9692d39a",
+      "mod_time": "2026-11-27T09:30:27Z"
+    },
+    {
+      "path": "conteudo/extra/CT3.extra.json",
+      "hash": "49277e2969adb2abd16d2936d8d9e657a9494ac051d30228ff4cb81af962c357",
+      "mod_time": "2026-11-27T10:01:35Z"
+    },
+    {
+      "path": "data/estacoes/PT1.js",
+      "hash": "ae53f129812ffb00e4416428432f25e9270fd0955f753ea4c042f3ee18b34f66",
+      "mod_time": "2026-11-27T10:22:57Z"
+    },
+    {
+      "path": "fontes/ct3.txt",
+      "hash": "6d0360881c19936ec67cc5ae38428d71ce16f5402a0d9fe56c3be395a54100e8",
+      "mod_time": "2026-11-27T08:51:47Z"
+    },
+    {
+      "path": "revisao/show.py",
+      "hash": "0ce4f2d62fd0e622598eb99f868b02294f44464ab6502603aaf3920c7fa9d265",
+      "mod_time": "2026-11-27T09:14:55Z"
+    },
+    {
+      "path": "tools/registra-estacoes.mjs",
+      "hash": "de4428be3f23d2e73ab8c74eb72e1ecbd15c24ecc1bb2d42e0db4c45f7ac53c1",
+      "mod_time": "2026-11-27T09:50:15Z"
+    },
+    {
+      "path": "conteudo/CT8.json",
+      "hash": "83c3dc565b1b0c49ec2f0b8c9b99077d9ea2007ce557950381f1adc73f31f3c6",
+      "mod_time": "2026-11-27T10:01:35Z"
+    },
+    {
+      "path": "conteudo/extra/CT8.dificil.extra.json",
+      "hash": "ce7154d9c1cd98aa05f98d4c3c063d949bba6ed5795c7acb022925e729224679",
+      "mod_time": "2026-11-27T10:22:44Z"
+    },
+    {
+      "path": "data/biblioteca.js",
+      "hash": "b5ad4fe7787395dfbf685fe036603e6dcac3ccc4ab8bacca491430925a47533b",
+      "mod_time": "2026-11-27T10:13:37Z"
+    },
+    {
+      "path": "docs/briefings/B01-CT2.md",
+      "hash": "62a4d7b615b472c8bc5f7ad7625722ce8426aa05fa84b7861217f39efe2d718b",
+      "mod_time": "2026-11-27T08:58:44Z"
+    },
+    {
+      "path": "docs/briefings/B27-DIFICIL-PT3-PT4.md",
+      "hash": "a507a60e46eae8ae7bbc27e3e139704d8b093aea920d74186bb1cbbf87a50cf5",
+      "mod_time": "2026-11-27T10:17:02Z"
+    },
+    {
+      "path": "icons/icon-192.png",
+      "hash": "e3122e5f5daeb1b3b0b2be5aeb530c6c3e35d3d8b3b6801372c083827558cc91",
+      "mod_time": "2026-11-27T08:50:12Z"
+    },
+    {
+      "path": "conteudo/extra/CT7.dificil.extra.json",
+      "hash": "93c32885e70067b412f6b4ac1f4f43e997f0cc9d23c57993645ac771c952da44",
+      "mod_time": "2026-11-27T10:22:20Z"
+    },
+    {
+      "path": "data/estacoes/CT1.js",
+      "hash": "2929a910e9f880b3ebeccbda910f782234bc0fc58cb15a6d733f171a34ce9f5f",
+      "mod_time": "2026-11-27T10:23:19Z"
+    },
+    {
+      "path": "conteudo/extra/CT3.dificil.extra.json",
+      "hash": "aff1197836d9e607d433e1dd5b12fdd6f474b4ac0259f9acfd20a48beef974b6",
+      "mod_time": "2026-11-27T10:22:14Z"
+    },
+    {
+      "path": "data/estacoes/CT6.js",
+      "hash": "a7335a115470d17e61335e14076e3ded0f1df286a3a64b36fdafa8c17d271125",
+      "mod_time": "2026-11-27T10:22:16Z"
+    },
+    {
+      "path": "data/peso.js",
+      "hash": "15756102b6622c022796f9c49bb88a0dd6d951eea47bb128ea85233c4cc85113",
+      "mod_time": "2026-11-27T10:03:27Z"
+    },
+    {
+      "path": "conteudo/CT1.json",
+      "hash": "4c11e500dbce683df80863d09136928cedcf522148b450873a5d9a25f11fa519",
+      "mod_time": "2026-11-27T09:21:08Z"
+    },
+    {
+      "path": "revisao/bib.txt",
+      "hash": "a572abd784a1e069a06aeb47bc761d7476372dddf39c46c707270c297cdf3be5",
+      "mod_time": "2026-11-27T09:59:59Z"
+    },
+    {
+      "path": "revisao/h1.txt",
+      "hash": "f1acaf127d747319bd5756ccace4fa11be33c2f40ffdc43aa8a2705722cd801a",
+      "mod_time": "2026-11-27T10:23:45Z"
+    },
+    {
+      "path": "revisao/oh_1.txt",
+      "hash": "a43eba9a10f1cf34d65589883a3bbc4af5f2fd4e6e199ba7a7158ef51dad4975",
+      "mod_time": "2026-11-27T10:25:34Z"
+    },
+    {
+      "path": "revisao/p1.txt",
+      "hash": "e42289b844fb5b28635e68423d4aa48f9916464dc5fb26d86a3b88b6e8ede580",
+      "mod_time": "2026-11-27T09:09:01Z"
+    },
+    {
+      "path": ".novo-app.json",
+      "hash": "f0a5ff01079b75b335b8304e1f1cf9868e1083b31e3e6382e1319dd4b86513f7",
+      "mod_time": "2026-11-27T08:50:12Z"
+    },
+    {
+      "path": "conteudo/CT6.json",
+      "hash": "74c4d2881cd2d6c9312027a377ae98296e89a0accad9838357a66fa2189c0012",
+      "mod_time": "2026-11-27T09:30:27Z"
+    },
+    {
+      "path": "docs/briefings/B21-BIBLIOTECA.md",
+      "hash": "c088262b76899f5c6acebb27f8ef6d0f921a0f1344ba055b2a53b1530f72ed30",
+      "mod_time": "2026-11-27T09:49:17Z"
+    },
+    {
+      "path": "data/estacoes/CT4.js",
+      "hash": "aa53907e568136230fa4641fb12a5c26bfc5a01d23ede0d543240070e009a948",
+      "mod_time": "2026-11-27T10:22:49Z"
+    },
+    {
+      "path": "data/estacoes/PT5.js",
+      "hash": "5dfec423eccae807894e0e42c18af43102837c4294b8570e1a7328d329d2fc60",
+      "mod_time": "2026-11-27T10:20:39Z"
+    },
+    {
+      "path": "docs/briefings/B13-EXTRA-CT5-CT6.md",
+      "hash": "ab06801240d3adcab019fd8c565ebd5943f87f3c01b14aa93b59221be96a430a",
+      "mod_time": "2026-11-27T09:47:21Z"
+    },
+    {
+      "path": "docs/briefings/B25-DIFICIL-CT7-CT8.md",
+      "hash": "6c01c9bbcb45eb0f0d9b2154849a5130b402bb37dc4ab266263eee2569a330bf",
+      "mod_time": "2026-11-27T10:17:02Z"
+    },
+    {
+      "path": "revisao/h4.txt",
+      "hash": "bfdda75ec316eb1e5f0f1c14b05cd31f1349c6e0c86e9491f2a5c7139cc08d2f",
+      "mod_time": "2026-11-27T10:23:45Z"
+    },
+    {
+      "path": "revisao/o3_3.txt",
+      "hash": "1721f68bbc835d74fcca9aaed1bfd7b621ea14a3d0a37a56247dec2d979930d3",
+      "mod_time": "2026-11-27T09:59:10Z"
+    },
+    {
+      "path": "revisao/patch7.py",
+      "hash": "52aa67b57214724efac96a55c00c214237f61ef394ecbb14c08ffd35b7b414bc",
+      "mod_time": "2026-11-27T10:01:27Z"
+    },
+    {
+      "path": "revisao/r3.md",
+      "hash": "76889cf225c10f7eebc903773768852e36c1b0375208c603f8f3516f66b2aecc",
+      "mod_time": "2026-11-27T09:13:00Z"
+    },
+    {
+      "path": "sw.js",
+      "hash": "059a0584a80f161836eff611f8ca3a16f25bf1a4d6c91443c0009324fbf6784b",
+      "mod_time": "2026-11-27T10:03:27Z"
+    },
+    {
+      "path": "conteudo/extra/PT3.dificil.extra.json",
+      "hash": "4b3b69ee1cdb7355791523f9950699defaea60751295c2c1e514f5f9cb6bc449",
+      "mod_time": "2026-11-27T10:21:12Z"
+    },
+    {
+      "path": "docs/briefings/B08-MT1-MT2.md",
+      "hash": "a26e8818af9e80e3c8a8e316f831cd60370deaf88962e664982b3723fe0f2764",
+      "mod_time": "2026-11-27T08:58:44Z"
+    },
+    {
+      "path": "revisao/n4.txt",
+      "hash": "b32d7ce0944140fa8018ac3981a4e3ed0f64f458fb9cbe9aa5fb48df3713c6b5",
+      "mod_time": "2026-11-27T09:55:06Z"
+    },
+    {
+      "path": "AGENTS.md",
+      "hash": "1acc0ef454dfe6002d68da1908e9dbabbb60905214f361bece462f13eb566890",
+      "mod_time": "2026-11-27T08:50:12Z"
+    },
+    {
+      "path": "data/estacoes/PT3.js",
+      "hash": "38aedebbf478eaac45a4f54e2e5a6cd09913085a808b02c70c8580da962febf2",
+      "mod_time": "2026-11-27T10:22:46Z"
+    },
+    {
+      "path": "docs/briefings/B22-DIFICIL-CT1-CT2.md",
+      "hash": "3d3addd71c71888de30418eca0ac52279e1292aab11f1a4b1402f1f7d5056d7b",
+      "mod_time": "2026-11-27T10:17:02Z"
+    },
+    {
+      "path": "revisao/out1.txt",
+      "hash": "7ba6296887aa7ce4bc20293e424dbbc33fceee4375189421a3a68135a5c691d4",
+      "mod_time": "2026-11-27T09:18:55Z"
+    },
+    {
+      "path": "conteudo/extra/CT7.extra.json",
+      "hash": "4ecb2d1dbe183def8ddb6365312f9f835d83f53f2e5ecef6d88e02509ab5fd82",
+      "mod_time": "2026-11-27T10:01:35Z"
+    },
+    {
+      "path": "docs/briefings/B23-DIFICIL-CT3-CT4.md",
+      "hash": "ee6ab9095d2566adae09254399da90fe96da0916c4b0bb4ebbf3d2052982148b",
+      "mod_time": "2026-11-27T10:17:02Z"
+    },
+    {
+      "path": "fontes/ct2.txt",
+      "hash": "7f2de491d08324edfe1704408fe89c52fe394902790d313d6b83a3063581c903",
+      "mod_time": "2026-11-27T08:51:47Z"
+    },
+    {
+      "path": "js/calc.js",
+      "hash": "b2164f4ec3d820cccbf336f1e237a931a802a3fe819dbbdfacf12689a673512a",
+      "mod_time": "2026-11-27T08:50:12Z"
+    },
+    {
+      "path": "conteudo/PT3.json",
+      "hash": "eacc29b989896599bf9b4684f6434725abeb6a1d9d80c1b03f17d06d4f0b6ed3",
+      "mod_time": "2026-11-27T09:30:27Z"
+    },
+    {
+      "path": "manifest.webmanifest",
+      "hash": "ecf165075aa3e86460db8187abf125e8daab2c9c0ed83aab7efb8dd9df7359ad",
+      "mod_time": "2026-11-27T08:50:12Z"
+    },
+    {
+      "path": "revisao/done3.txt",
+      "hash": "8c68e7cd295b0be1527557cbe37dc903af04d5404895931197d3889306d2a5c5",
+      "mod_time": "2026-11-27T10:00:08Z"
+    },
+    {
+      "path": "revisao/n0.txt",
+      "hash": "006999f9f2b03c6213f1c1c54359aa624dad7db84c36a2c78299a9322def710f",
+      "mod_time": "2026-11-27T09:55:06Z"
+    },
+    {
+      "path": "revisao/patch8.py",
+      "hash": "212ea1403ac986dea5e6bcb72b36775041e6ed9eef2cf44cc3c7bae57a59c222",
+      "mod_time": "2026-11-27T10:03:22Z"
+    },
+    {
+      "path": "conteudo/extra/MT6.dificil.extra.json",
+      "hash": "d2d6d7c24667e4463cd71fb86f600bd31a1879a20159357a0bb4ef83e3352254",
+      "mod_time": "2026-11-27T10:21:42Z"
+    },
+    {
+      "path": "index.html",
+      "hash": "60074fe8eec7611632f2c3e57c548518ea39b52f221a1f8de8f39e2c7db51b77",
+      "mod_time": "2026-11-27T10:13:23Z"
+    },
+    {
+      "path": "merge.js",
+      "hash": "6dd313c5bce5836a85edd43c8ba990cdb0f6bc292ddff56a3148504e86312311",
+      "mod_time": "2026-11-27T08:50:12Z"
+    },
+    {
+      "path": "revisao/consist.py",
+      "hash": "cd76e7e2abb76e0bfc20fc510c2b78be89d24111fdd1200ea751c6a8d3a2a2b2",
+      "mod_time": "2026-11-27T09:19:27Z"
+    },
+    {
+      "path": "revisao/o2_2.txt",
+      "hash": "5c8c3ee8ad0c7d01460415ea64484c18194c5ff945b8e3ef63b6a48852bb17fb",
+      "mod_time": "2026-11-27T09:29:00Z"
+    },
+    {
+      "path": "revisao/o2_5.txt",
+      "hash": "2afe693aae33fd73a083b009c93df6255f3b10990b500e419e214335896d11a0",
+      "mod_time": "2026-11-27T09:28:47Z"
+    },
+    {
+      "path": "revisao/patch-site1.py",
+      "hash": "77c8bde26d82d72155b235f42cd977eb4b29b32d4a0a27952c63e23a4e41327c",
+      "mod_time": "2026-11-27T09:51:42Z"
+    },
+    {
+      "path": "conteudo/MT2.json",
+      "hash": "6cedd7d8cb0f725af61b8e4dbdddad35ed06dd1f228d0f004ad01fe981c29b86",
+      "mod_time": "2026-11-27T09:30:27Z"
+    },
+    {
+      "path": "conteudo/extra/CT2.extra.json",
+      "hash": "c883759d1048f0d98c25a3c131700437c83ba4ad7c84af5184fb4ff75b0473a6",
+      "mod_time": "2026-11-27T10:01:35Z"
+    },
+    {
+      "path": ".gitignore",
+      "hash": "4d56952b0fb13bf8f9b6c13a6d4c34a075bac3af447636a1df4335d7576e2f97",
+      "mod_time": "2026-11-27T08:55:25Z"
+    },
+    {
+      "path": "docs/briefings/B31-DIFICIL-MT5-MT6.md",
+      "hash": "d7e4b80a1bc8c64d9e9abf20ab0bf64c09b0a7e20c3a1317c746788c4e3d9ccc",
+      "mod_time": "2026-11-27T10:17:02Z"
+    },
+    {
+      "path": "conteudo/PT4.json",
+      "hash": "eb3e2b509b1a41659bc32681efaf9e4c7b189aeba11a62d64dfbf53ef37a5828",
+      "mod_time": "2026-11-27T09:25:37Z"
+    },
+    {
+      "path": "conteudo/extra/MT4.extra.json",
+      "hash": "970513e901eb3807847a81de36e848b8b0246a1161ea84b2ec96a599f9599cb6",
+      "mod_time": "2026-11-27T10:01:35Z"
+    },
+    {
+      "path": "conteudo/extra/MT5.extra.json",
+      "hash": "7f9f0c08cb169283c06d1becee986ed2a4e7e5436bafc9a35cbcc31745bca8a1",
+      "mod_time": "2026-11-27T10:01:35Z"
+    },
+    {
+      "path": "revisao/p3.txt",
+      "hash": "fc39a9ac83ee6e7b87e63b568a9962bcf501fd7c097ec8dc672cf608efbf02bb",
+      "mod_time": "2026-11-27T09:09:01Z"
+    },
+    {
+      "path": "data/estacoes/MT5.js",
+      "hash": "35afd3c4feea83b875bbae50734ef6e236c9ce3606dfa61fa8cb90edd594e803",
+      "mod_time": "2026-11-27T10:21:47Z"
+    },
+    {
+      "path": "fontes/ct6.txt",
+      "hash": "7c125f05846036710cd6ab56851fd9994a5dde1a734053be141676c5a19d5ccb",
+      "mod_time": "2026-11-27T08:51:47Z"
+    },
+    {
+      "path": "revisao/done.txt",
+      "hash": "839ee153afbab8a7806113a0dec3bb7098fa28c6482ce8858bd9c7c0e58baf8a",
+      "mod_time": "2026-11-27T09:19:00Z"
+    },
+    {
+      "path": "revisao/h2.txt",
+      "hash": "71df0e2f274622178722bb7c456aae961c5bf735ae00b7ed8b1ed2b5b12fdd2f",
+      "mod_time": "2026-11-27T10:23:45Z"
+    },
+    {
+      "path": "revisao/o3_5.txt",
+      "hash": "e2eed21b349a658cadfe6a71802389c6370d7c7484858a02dea84363b5d0f379",
+      "mod_time": "2026-11-27T09:58:39Z"
+    },
+    {
+      "path": "revisao/out2.txt",
+      "hash": "8bf3a6d7390dc038aca79b8c5e9ebcbe2ef4442a7f208839676938fa79f8df20",
+      "mod_time": "2026-11-27T09:18:34Z"
+    },
+    {
+      "path": "revisao/r5.md",
+      "hash": "b78923dcfdc3e78227ae66a15a8590a3af05e06a8edf80fc590fca9178dab251",
+      "mod_time": "2026-11-27T09:12:50Z"
+    },
+    {
+      "path": "conteudo/MT6.json",
+      "hash": "9ef018408b85be7480a21af43266dcb16dbedbf5548a7d40cd78baf45b9d58c4",
+      "mod_time": "2026-11-27T10:01:35Z"
+    },
+    {
+      "path": "docs/briefings/B07-PT3-PT4.md",
+      "hash": "7749cb6419e09a8ffe8155aae471fd8a45f068861b5d13787f8f514c3323a9b0",
+      "mod_time": "2026-11-27T08:58:44Z"
+    },
+    {
+      "path": "revisao/r6.md",
+      "hash": "80fcde611d80177b6e98715e1bfe7a37c3602ba136a25ad3282cda8b8308caca",
+      "mod_time": "2026-11-27T09:12:27Z"
+    },
+    {
+      "path": "conteudo/CT7.json",
+      "hash": "a964f3c11fc3f57a0986b1a1e1a1405d7506b0d5a8b6c074c93d48eefca0bd25",
+      "mod_time": "2026-11-27T09:30:27Z"
+    },
+    {
+      "path": "conteudo/extra/PT5.dificil.extra.json",
+      "hash": "c391aec8b4bb0f582e0d24b27bce2babf6dbd63f63829c0b9373122bdef02efa",
+      "mod_time": "2026-11-27T10:20:35Z"
+    },
+    {
+      "path": "conteudo/extra/CT4.dificil.extra.json",
+      "hash": "760434dd9211660ce4b3b667b46dcaf8038d32a9c4da61ee7f7d9e6a36f9e430",
+      "mod_time": "2026-11-27T10:22:41Z"
+    },
+    {
+      "path": "conteudo/extra/CT5.dificil.extra.json",
+      "hash": "dd179b9b579859146b5fe2237bb21cf40c6f69fc1ac03c8f5b086b12db8653fc",
+      "mod_time": "2026-11-27T10:22:11Z"
+    },
+    {
+      "path": "docs/briefings/B28-DIFICIL-PT5.md",
+      "hash": "7df61495ce40aae8e8a53ddc72df91dfe1769a340a5f3b48cf6f45e034872a6b",
+      "mod_time": "2026-11-27T10:17:02Z"
+    },
+    {
+      "path": "revisao/show2.py",
+      "hash": "ed1e7fa2c8d4a37aab4cebc2bace3ff0dc1e9e23e71966dae6a111f23d8de009",
+      "mod_time": "2026-11-27T09:19:56Z"
+    },
+    {
+      "path": "docs/briefings/B16-EXTRA-PT3-PT4.md",
+      "hash": "5340a1dd3bf58384415aa0d1ddcc74be4350ac575d2eb18d8ab70400b63ac1d7",
+      "mod_time": "2026-11-27T09:47:21Z"
+    },
+    {
+      "path": "fontes/ct7.txt",
+      "hash": "4ff1f83d1082caab0335198e19ffd5dcb8f1714cd261b03785b56cb9b8dd02c7",
+      "mod_time": "2026-11-27T08:51:47Z"
+    },
+    {
+      "path": "fontes/provas/2017-fgv-gabaritos-definitivos.pdf",
+      "hash": "5331180cbead373d9455a0077bdce2de789832189ea4afb5cd61c30fa115508a",
+      "mod_time": "2026-11-27T09:07:45Z"
+    },
+    {
+      "path": "revisao/o3_bib.txt",
+      "hash": "56b4d56f6f7b27b8ef680d32c81cb3a6783b702cca33cf6956aa5bd571ec19d1",
+      "mod_time": "2026-11-27T10:02:42Z"
+    },
+    {
+      "path": "revisao/oh_4.txt",
+      "hash": "a43eba9a10f1cf34d65589883a3bbc4af5f2fd4e6e199ba7a7158ef51dad4975",
+      "mod_time": "2026-11-27T10:25:33Z"
+    },
+    {
+      "path": "conteudo/MT4.json",
+      "hash": "a8a11059d5860f2e1c97860cc0c348e4241bd786ed4b385a26bc922517b7a138",
+      "mod_time": "2026-11-27T09:30:27Z"
+    },
+    {
+      "path": "conteudo/MT5.json",
+      "hash": "243c608b8387fc9f3a85dfefcad66cb1bca50376fdf3ba274c106ee76d0bd8ce",
+      "mod_time": "2026-11-27T09:30:39Z"
+    },
+    {
+      "path": "conteudo/extra/MT5.dificil.extra.json",
+      "hash": "c230a325df206f1331355ceaae4c6273000813e4afb432547e3b43c2cf608113",
+      "mod_time": "2026-11-27T10:21:42Z"
+    },
+    {
+      "path": "docs/briefings/B10-MT5.md",
+      "hash": "99d175fcbb768a37de15ec29ad2b96c176fa4b444e403b2aff3983385967d69c",
+      "mod_time": "2026-11-27T08:58:44Z"
+    },
+    {
+      "path": "fontes/ct5.txt",
+      "hash": "09e63ef5b5c78173c1056186d35bea1081b3c48ff79f0a4687122a409d3131f2",
+      "mod_time": "2026-11-27T08:51:47Z"
+    },
+    {
+      "path": "conteudo/CT3.json",
+      "hash": "19ed9a6a7ffcaf9737225984c5c449bd4667c4274b604ef29c44c9fc68fa124c",
+      "mod_time": "2026-11-27T09:30:27Z"
+    },
+    {
+      "path": "revisao/oh_5.txt",
+      "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mod_time": "2026-11-27T10:23:45Z"
+    },
+    {
+      "path": "revisao/patch5.py",
+      "hash": "fd6374da9da3397e5495efaab7d40d2507d125add504579bc65f86e18fb0d713",
+      "mod_time": "2026-11-27T09:30:32Z"
+    },
+    {
+      "path": "conteudo/extra/PT2.dificil.extra.json",
+      "hash": "3ee478081eb641b242586b483f84de70a9befc0ba2b99cb91bd37389a46c20c6",
+      "mod_time": "2026-11-27T10:22:53Z"
+    },
+    {
+      "path": "data/estacoes/CT7.js",
+      "hash": "d67d09c3f1e4d715b8eb46eadd7fe34ef1c4a88f8d9a7e4c9370ada3b7785df3",
+      "mod_time": "2026-11-27T10:22:50Z"
+    },
+    {
+      "path": "fontes/provas/2010-cesgranrio-recenseador-prova-branca.pdf",
+      "hash": "3fa3b229b4387d7a09d268ef12defd4f8877a883decd36d6160f9ef2fcb3af86",
+      "mod_time": "2026-11-27T09:07:45Z"
+    },
+    {
+      "path": "icons/icon.svg",
+      "hash": "e11bd0ce5acbb96b9c71f8a4a6cd277a827cdbef3524eaad01065b1476943726",
+      "mod_time": "2026-11-27T09:38:00Z"
+    },
+    {
+      "path": "package.json",
+      "hash": "9395a02418ad0e230421e748ce98a14e16a458246bd74315f7129c2ee8b41581",
+      "mod_time": "2026-11-27T09:59:53Z"
+    },
+    {
+      "path": "revisao/mkbrief.py",
+      "hash": "24c5c8aa3af485e2a98da20272b785b07e2d562497f336ead394e535723ba0bd",
+      "mod_time": "2026-11-27T09:47:21Z"
+    },
+    {
+      "path": "conteudo/extra/PT1.dificil.extra.json",
+      "hash": "954abd0bd610bfe0ad49071491d5de470837412bcfb857e20d1d06108a0b4d74",
+      "mod_time": "2026-11-27T10:22:53Z"
+    },
+    {
+      "path": "css/estacao.css",
+      "hash": "8f27930b8481113ca3d38f6b4df0051a31e21d823dc30bd6921a9be9dd3a4af9",
+      "mod_time": "2026-11-27T08:50:12Z"
+    },
+    {
+      "path": "revisao/o3_4.txt",
+      "hash": "bd5257e080a322a5e48a1c69d0575bd5c601a424eab1f733ffa3bc9d44a3c4ce",
+      "mod_time": "2026-11-27T09:57:54Z"
+    },
+    {
+      "path": "revisao/out3.txt",
+      "hash": "7398f243071cd055d793243fa1fd71227a050c437a772a6bcb69b46288506296",
+      "mod_time": "2026-11-27T09:18:50Z"
+    },
+    {
+      "path": "revisao/out4.txt",
+      "hash": "869dfe9085528d4e9d8a86864ebef29785ce185bd0757682c14f1f2f9a608ae0",
+      "mod_time": "2026-11-27T09:18:58Z"
+    },
+    {
+      "path": "docs/briefings/B14-EXTRA-CT7-NOVA-CT8.md",
+      "hash": "4761c186e36296a1194a3fd1375c9b954fe9facb2aa5ff38b56fe861adf93477",
+      "mod_time": "2026-11-27T09:47:21Z"
+    },
+    {
+      "path": "docs/briefings/B18-EXTRA-MT1-MT2.md",
+      "hash": "20f488691a25062c4510a75053f984ba675822242cdf3cfb343f1a2ac67e4623",
+      "mod_time": "2026-11-27T09:47:21Z"
+    },
+    {
+      "path": "fontes/ct4.txt",
+      "hash": "9c826b32df0adc734a74a1925864a34c44882f24cd9d92727a160f28f9554ed8",
+      "mod_time": "2026-11-27T08:51:47Z"
+    },
+    {
+      "path": "revisao/n1.txt",
+      "hash": "ed692314a6d2949bf4a878b4ea22b4ac3be188ed7edafff385efc72196614b5f",
+      "mod_time": "2026-11-27T09:55:06Z"
+    },
+    {
+      "path": "docs/briefings/B11-EXTRA-CT1-CT2.md",
+      "hash": "a6d2fd2d11fae48076e218c67de329f9717e9f89c5b5c76cf35eb74423118627",
+      "mod_time": "2026-11-27T09:47:21Z"
+    },
+    {
+      "path": "pwa.js",
+      "hash": "e112591f22f0f37fa669c0084492936c2c95d361edab8e5729c1cc1ac54d0716",
+      "mod_time": "2026-11-27T08:50:12Z"
+    },
+    {
+      "path": "tools/ajusta-motor.mjs",
+      "hash": "24db4db5ce6bd953c88aa30264c7b0c9182a26664d6e1b48547b705d047a86d9",
+      "mod_time": "2026-11-27T08:56:56Z"
     }
   ],
-  "fact_count": 372,
+  "fact_count": 404,
   "insight_count": 19,
   "enola_version": "0.4.21",
-  "snapshot_id": "sha256:fb45a3a022054495f67466f4079290960d5eb6fda9ffd5f3253c0abcfd2f72e6",
+  "snapshot_id": "sha256:8e6941a4fb9fcbb9ce369b8e647b9cc446f559ef3fc8989c0fbf5c6554aa6a1c",
   "git": {
     "ref": "main",
-    "commit": "92e55d8e6e3d4b4fc6f09b4869cd3c54babc24fd",
+    "commit": "6314583b57fbef5e11b58874cb36ead9b5b69727",
     "dirty": true,
     "remote": "github.com/filippotop/censo-de-ouro"
   },
   "config_hash": "sha256:73d78ea79f51e19979d4c7d00bd9463ae684ebcb909116abad86675323c32c05",
   "extractor_version": "v270",
-  "files_seen": 183,
-  "files_parsed": 66,
-  "source_bytes": 380392,
+  "files_seen": 229,
+  "files_parsed": 80,
+  "source_bytes": 428838,
   "dirs_skipped": 4,
   "skipped_sample": [
     ".git/ (glob: **/.git/**)",
@@ -985,21 +1215,21 @@
     "extraction_unresolved": 3
   },
   "census": {
-    "files_walked": 183,
-    "parsed": 66,
+    "files_walked": 229,
+    "parsed": 80,
     "excluded_by_ignore": 0,
-    "excluded_by_kind": 93,
+    "excluded_by_kind": 124,
     "excluded_kinds": {
       ".css": 4,
       ".gitignore": 1,
-      ".json": 37,
+      ".json": 56,
       ".pdf": 4,
       ".png": 4,
       ".svg": 1,
-      ".txt": 41,
+      ".txt": 53,
       ".webmanifest": 1
     },
-    "skipped_with_cause": 24,
+    "skipped_with_cause": 25,
     "top_skip_causes": [
       {
         "cause": "claimed by typescript, no facts emitted",
@@ -1008,19 +1238,23 @@
       {
         "cause": "claimed by manifests, no facts emitted",
         "count": 1
+      },
+      {
+        "cause": "claimed by python, no facts emitted",
+        "count": 1
       }
     ]
   },
   "output_hashes": {
-    "facts.jsonl": "sha256:46510effe11e7e7e744380917421365b1c3d5a5702ab000bcf2d48557f3a899f",
-    "insights.json": "sha256:e761b0d74cb36db5c31a0efbef18ff599a6f9432df1d3839954d104589f16764",
-    "llm_context.md": "sha256:64f1e7ab94923d45a198a809fafe5c6028851df8976f051912db28c5e7534b1c"
+    "facts.jsonl": "sha256:88a55647f3c8261561645ca4069b19b0c52ceb1938a3c39a6b9ba42f76d479f3",
+    "insights.json": "sha256:5ed3627ac0629380cb591a645652c97e4d397044fdb86630799c874bfdf3865f",
+    "llm_context.md": "sha256:e865e3522c68e59482a251676c2d96c956f39508c9b27d9f68ed58e146a5c172"
   },
   "unseen": {
     "files_excluded_by_ignore": 0,
     "dirs_excluded_by_ignore": 4,
     "outside_graph": {
-      "imports": 59
+      "imports": 61
     },
     "outside_graph_prefixes": {
       "node:assert": 1

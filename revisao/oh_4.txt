@@ -1,0 +1,42 @@
+**MT1**
+- MT1 | questão 2 | AJUSTE | Ex. C: "60 ignora o saldo inicial: faz só 300 − 240 = 60, como se o caixa começasse em zero." (Hoje diz "−180 + 240", que também deixa a venda de fora, mas a explicação só fala do sinal.)
+- MT1 | questão 4 | AJUSTE | Alt. B "8" ("2/5 de 20") não vem de nenhum erro realista. Trocar por "4" com ex.: "4 erra a divisão (2,5 ÷ 0,125 tratado como 16) e tira 3/4 de 16 = 12, sobrando 4."
+- MT1 | questão 6 | AJUSTE | Ex. E: "12 °C soma a queda à temperatura inicial (6 + 6) e esquece a subida final de 3 °C." (Pela explicação atual, a subida também entraria e daria 15.)
+- MT1 | questão 7 | ERRO (explicação falsa) | Ex. A diz "reserva de 1/5", mas reservar 1/5 deixaria 8 lotes, não 2. Ex. B diz "10 ÷ 3 = 3", e 10 ÷ 3 não é inteiro. As duas alternativas não vêm de erro nenhum. Trocar por: alts ["5","6","10","12","20"], ans "A", ex.:
+  - A: "Correto: 5/6 ÷ 1/12 = 10 lotes; metade reservada, sobram 5."
+  - B: "6 usa 1 hectare inteiro (12 lotes) em vez de 5/6 e depois tira a metade."
+  - C: "10 é o total de lotes; falta tirar a metade reservada."
+  - D: "12 é 1 ÷ 1/12: ignora que a área é 5/6 de hectare."
+  - E: "20 dobra os 10 lotes em vez de tomar a metade."
+- MT1 | questão 8 | AJUSTE | Ex. E: "1 800 m multiplica pelos 2 km duas vezes: 0,45 × 2 = 0,9 e 0,9 × 2 = 1,8 km."
+
+**MT2**
+- MT2 | questão 2 | ERRO | O gabarito "58,5 entrevistas" não serve para uma contagem: ninguém faz meia entrevista. Novo enunciado: "Um recenseador faz 36 entrevistas em 3 horas, sempre no mesmo ritmo. Quantas entrevistas fará em 6 horas e 30 minutos?" Alts ["72","78","84","90","96"], ans "B", ex.:
+  - A: "72 usa só 6 horas e deixa de fora os 30 minutos."
+  - B: "Correto: 36 ÷ 3 = 12 por hora; 12 × 6,5 = 78."
+  - C: "84 arredonda para 7 horas."
+  - D: "90 lê 6 h 30 min como 7,5 h."
+  - E: "96 usa 8 horas."
+- MT2 | questão 4 | AJUSTE | O erro clássico da proporção inversa (usar a direta: 12 × 10 ÷ 20 = 6) ficou de fora. Ex. B ("240 ÷ 15 = 16 dias") e ex. E ("12 + 18") não vêm de erro realista. Trocar por: alts ["6","12","18","24","30"], ans "D", ex.:
+  - A: "6 usa proporção direta: menos dias, menos pessoas."
+  - B: "12 mantém a equipe original."
+  - C: "18 aumenta a equipe em 50%, quando o prazo caiu à metade."
+  - E: "30 soma os prazos (20 + 10)."
+- MT2 | questão 6 | AJUSTE | "pagou, depois, um desconto de 10% sobre o próprio valor" não faz sentido: quem paga não recebe desconto. Trocar por: "A equipe que recebeu 3 partes teve, depois, 10% do próprio valor descontados."
+- MT2 | questão 10 | AJUSTE | Ex. A: "270 divide 900 por 10 e multiplica por 3: soma as partes errado (10 em vez de 5) e usa as 3 partes do feijão."
+
+**MT3**
+- MT3 | questão 3 | AJUSTE | Ex. C não fecha: ler 3.500 m² como 3,5 ha daria 2 + 3,5 + 1,4 = 6,9 ha, não 3,5. Trocar alt. C por "3,4 ha", ex.: "3,4 ha converte 14.000 m² em 1,4 ha, mas esquece os 3.500 m² do primeiro talhão (2 + 1,4)." Além disso, MT3 escreve milhares com ponto ("3.500") e MT1/MT2 com espaço ("1 440"). Padronizar.
+- MT3 | questão 4 | AJUSTE | As 4 erradas são todas "outro intervalo" e não vêm de erro de conta. Trocar por: alts ["220 min","260 min","320 min","330 min","400 min"], ans "B", ex.:
+  - A: "220 lê 1 h 10 min como 110 min."
+  - B: "Correta: 5 h 30 min = 330 min; 330 − 70 = 260."
+  - C: "320 subtrai horas e minutos separadamente (13 − 7 = 6 h; 50 − 20 = 30 min) e chega a 6 h 30 min."
+  - D: "330 não desconta o intervalo."
+  - E: "400 soma o intervalo em vez de descontar."
+- MT3 | questão 5 | AJUSTE | As alternativas B (22,5) e C (30) se explicam por erros inventados ("dividiu por 2 sem motivo", "arredondou para a metade"). Trocar C por "36 sacas", ex.: "36 sacas divide 180 por 5, como se 7.500 m² fossem 1/5 de 3 ha (o certo é 1/4)." Manter B só se ganhar uma origem real.
+- MT3 | questão 10 | AJUSTE | Alt. E (2 h 54 min, "soma 350 litros") não vem de erro realista. Trocar por "2 h 40 min", ex.: "2 h 40 min divide os 4.000 litros por 25 = 160 min e ignora os 1.150 litros que já estavam no tanque." A ordem crescente se mantém.
+
+Recalculei os 30 gabaritos (contas e conversões): todos estão certos, e em nenhuma questão há segunda alternativa correta. O único gabarito com problema de fato é o 58,5 da MT2 q2, que não serve para contagem. As letras A–E estão distribuídas e as alternativas estão em ordem crescente nos três arquivos.
+
+**ESTAÇÕES COM ERRO:** MT1 (q7, explicações falsas), MT2 (q2, gabarito não inteiro numa contagem).
+**NÃO CONFERI:** html, resumo, cartões e vf (esses arquivos só têm "qs"). Também não comparei as questões com as que já estão nas estações principais MT1–MT3 para ver se há duplicata. Não rodei `npm test`.

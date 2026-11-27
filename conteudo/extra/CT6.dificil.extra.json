@@ -1,0 +1,278 @@
+{
+ "qs": [
+  {
+   "tag": "Produtores sem área: exemplos",
+   "cmd": "Segundo a apostila, analise as afirmativas sobre produtores sem área:\nI - Um criador de animais em beira de estradas é considerado produtor sem área.\nII - Um produtor que trabalhava em vazantes de rios, mas não ocupava mais a área na data de referência, entra como produtor sem área.\nIII - O produtor sem área precisa de área própria delimitada para que sua atividade seja registrada.\nEstá correto o que se afirma em:",
+   "alts": [
+    "somente I",
+    "somente II",
+    "I e II",
+    "II e III",
+    "I, II e III"
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "A I é verdadeira, mas a II também é, e deixá-la de fora torna a resposta incompleta (p. 57).",
+    "B": "A II é verdadeira, mas a I também é, por se tratar de criador em beira de estrada (p. 57).",
+    "C": "Correto: I e II são verdadeiras; a III é falsa, pois o produtor sem área não precisa de área própria (p. 57).",
+    "D": "Inclui a III, que é falsa: o produtor sem área não precisa de área própria nem de espaço delimitado (p. 57).",
+    "E": "Inclui a III, que é falsa, e a própria definição de produtor sem área já exclui essa exigência (p. 57)."
+   },
+   "traps": {
+    "A": "detalhe",
+    "B": "detalhe",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 57",
+   "dif": "difícil",
+   "ordem": true
+  },
+  {
+   "tag": "Data e período de referência",
+   "cmd": "Segundo a apostila, analise as afirmativas sobre data e período de referência:\nI - Data de referência e período de referência são sinônimos e servem à mesma função no questionário.\nII - A data de referência indica o momento específico ao qual as informações devem se referir.\nIII - O período de referência corresponde ao intervalo de tempo considerado para o levantamento das informações.\nEstá correto o que se afirma em:",
+   "alts": [
+    "somente I",
+    "somente II",
+    "I e II",
+    "II e III",
+    "I, II e III"
+   ],
+   "ans": "D",
+   "ex": {
+    "A": "Só a I estaria certa, mas ela é falsa: a apostila trata os dois conceitos como distintos (p. 51).",
+    "B": "A II é verdadeira, mas a III também é, e deixá-la de fora torna a resposta incompleta (p. 51).",
+    "C": "Inclui a I, que é falsa, e a II, que é verdadeira, mas deixa de fora a III, que também é verdadeira (p. 51).",
+    "D": "Correto: II e III são verdadeiras; a I é falsa, pois data e período são conceitos distintos (p. 51).",
+    "E": "Inclui a I, que é falsa, pois os dois conceitos não são sinônimos e cumprem funções diferentes (p. 51)."
+   },
+   "traps": {
+    "A": "detalhe",
+    "B": "detalhe",
+    "C": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 51",
+   "dif": "média",
+   "ordem": true
+  },
+  {
+   "tag": "Produtor sem área localizado depois",
+   "cmd": "Um produtor plantou milho em vazante de rio durante o período de referência de 2025, mas não estava mais na vazante na data de referência, 31/12/2025. O recenseador o localiza depois. Segundo a apostila, ele deve:",
+   "alts": [
+    "Não coletar nada, pois a produção terminou antes da data de referência e o produtor já não está na área.",
+    "Coletar somente se a lavoura ainda estiver de pé na data de referência, sem assinalar item de produtor sem área.",
+    "Coletar as informações da produção do período e assinalar, no quadro específico, o item de produtor sem área.",
+    "Registrar a produção como lavoura permanente da vazante, pois o plantio fica sempre no mesmo lugar.",
+    "Coletar apenas a área da vazante, sem nenhuma informação sobre a produção, para não repetir dados."
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "A apostila manda coletar a produção do produtor sem área, mesmo que ele já não ocupe a área na data de referência (p. 57 e 58).",
+    "B": "A apostila não condiciona a coleta à lavoura estar de pé, e manda assinalar o item de produtor sem área (p. 58).",
+    "C": "Correto: o produtor localizado tem a produção coletada e o item de produtor sem área assinalado (p. 58).",
+    "D": "Lavoura permanente é plantação que dá frutos por anos sem replantio; milho é temporária, e a vazante não define a classificação (p. 55 e 56).",
+    "E": "Coletar só a área ignora a produção, que é o dado que a apostila manda coletar (p. 58)."
+   },
+   "traps": {
+    "A": "oposto",
+    "B": "oposto",
+    "D": "conteudo",
+    "E": "detalhe"
+   },
+   "src": "apostila p. 55 a 58",
+   "dif": "difícil"
+  },
+  {
+   "tag": "Cultivo sem solo em área urbana",
+   "cmd": "Uma empresa cultiva alface em galpão na zona urbana, sem solo, com as raízes em solução nutritiva, e vende toda a produção. Segundo a apostila, esse cultivo é:",
+   "alts": [
+    "Não recenseável, pois a hidroponia não é atividade agropecuária e a área é urbana, o que exclui a unidade.",
+    "Recenseável somente se a empresa tiver registro de produtor rural, pois a forma jurídica define o estabelecimento.",
+    "Recenseável, pois a localização urbana não impede a caracterização e o cultivo sem solo é atividade agropecuária.",
+    "Não recenseável, porque o estabelecimento precisa ter área maior que um hectare para ser recenseado.",
+    "Recenseável somente se a alface for registrada como lavoura permanente, pois é cultivada sem solo."
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "Hidroponia é cultivo em outros meios, atividade agropecuária; localização urbana não exclui a unidade (p. 55 e 56).",
+    "B": "A caracterização independe da forma jurídica (p. 55).",
+    "C": "Correto: o estabelecimento independe de localização, e o cultivo em outros meios é atividade agropecuária (p. 55 e 56).",
+    "D": "Tamanho não é critério: o estabelecimento independe de tamanho (p. 55).",
+    "E": "Alface é verdura da horticultura, e lavoura permanente é outra categoria, de plantas que dão frutos por anos (p. 56)."
+   },
+   "traps": {
+    "A": "conteudo",
+    "B": "oposto",
+    "D": "exagero",
+    "E": "formula"
+   },
+   "src": "apostila p. 51, 55 e 56",
+   "dif": "difícil"
+  },
+  {
+   "tag": "Loja com criação no mesmo local",
+   "cmd": "Uma loja agropecuária vende ração e insumos, mas nos fundos o dono cria galinhas para vender os ovos e mantém alguns cães de guarda. Segundo a apostila, quais atividades desse local são recenseadas?",
+   "alts": [
+    "Somente a loja, pois é um estabelecimento comercial ligado à produção agropecuária, e por isso entra na coleta do Censo.",
+    "A loja e os cães, pois ambos fazem parte de um estabelecimento agropecuário com produção para venda.",
+    "A loja e as galinhas, pois toda loja situada em área com criação de animais é estabelecimento agropecuário.",
+    "Somente as galinhas, pois a criação de animais de pequeno porte é atividade agropecuária, e a loja e os cães ficam de fora.",
+    "Nenhuma, pois a criação é de quintal e os ovos vendidos são apenas um complemento de renda do morador."
+   ],
+   "ans": "D",
+   "ex": {
+    "A": "Lojas não são recenseadas, mesmo em área rural; a coleta cuida apenas dos estabelecimentos agropecuários (p. 51).",
+    "B": "Cães de guarda não são atividade agropecuária, florestal ou aquícola, segundo a apostila (p. 54).",
+    "C": "A loja não se torna recenseável por haver criação no mesmo local; o que conta é a atividade (p. 51 e 55).",
+    "D": "Correto: criação de animais de pequeno porte é atividade agropecuária (p. 56), e cães e lojas ficam de fora (p. 51 e 54).",
+    "E": "Venda de ovos é produção para venda, que é objetivo do estabelecimento, e não lazer (p. 52 e 55)."
+   },
+   "traps": {
+    "A": "conteudo",
+    "B": "conteudo",
+    "C": "exagero",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 51, 54 e 56",
+   "dif": "difícil"
+  },
+  {
+   "tag": "Criação encerrada antes da data de referência",
+   "cmd": "Em 2025, um produtor criou porcos de março a outubro e vendeu todos antes de 31/12/2025, data de referência, quando já não tinha animais. O período de referência é de 01/01/2025 a 31/12/2025. Segundo a apostila, a criação deve ser:",
+   "alts": [
+    "Descartada, pois só entram na coleta os efetivos existentes na data de referência.",
+    "Coletada, pois as informações consideram a situação na data de referência e os acontecimentos de todo o período.",
+    "Descartada, pois a produção vendida antes da data de referência deixa de pertencer ao produtor.",
+    "Coletada, mas apenas o número de porcos vendidos em dezembro, que é o mês mais próximo da data de referência.",
+    "Descartada, pois o período de referência começa somente na data de referência e não antes dela."
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "A apostila considera também os acontecimentos ocorridos ao longo de todo o período, e não só a situação da data (p. 51).",
+    "B": "Correto: a coleta combina a situação na data de referência com os acontecimentos do período inteiro (p. 51).",
+    "C": "A venda antes da data não apaga a produção do período, que é o que deve ser considerado (p. 51 e 53).",
+    "D": "A coleta não se limita a dezembro: o período vai de 01/01 a 31/12 (p. 51).",
+    "E": "O período de referência cobre todo o intervalo, de 01/01/2025 a 31/12/2025, e não só o dia de referência (p. 51)."
+   },
+   "traps": {
+    "A": "oposto",
+    "C": "conteudo",
+    "D": "exagero",
+    "E": "formula"
+   },
+   "src": "apostila p. 51 e 53",
+   "dif": "difícil"
+  },
+  {
+   "tag": "Aquicultura e pesque-pague",
+   "cmd": "Segundo a apostila, analise as afirmativas:\nI - A criação de jacarés e rãs em tanques é atividade de aquicultura.\nII - A criação de cães em canil para venda é atividade de aquicultura, por se tratar de criação de animais.\nIII - Um pesque-pague é estabelecimento agropecuário mesmo sem criação e engorda de peixes, bastando receber visitantes.\nEstá correto o que se afirma em:",
+   "alts": [
+    "somente I",
+    "somente II",
+    "I e II",
+    "II e III",
+    "I, II e III"
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: só a I é verdadeira; aquicultura inclui a criação de peixes, camarões, moluscos, jacarés e rãs (p. 56).",
+    "B": "A II é falsa: cães não são atividade agropecuária, mesmo em canil (p. 54).",
+    "C": "Inclui a II, que é falsa, pois criação de cães não é atividade agropecuária nem aquícola (p. 54).",
+    "D": "Inclui a II e a III, ambas falsas; o pesque-pague só é estabelecimento com criação e engorda de peixes (p. 54 e 56).",
+    "E": "Inclui a I, que é verdadeira, mas também a II e a III, que são falsas (p. 54 e 56)."
+   },
+   "traps": {
+    "B": "conteudo",
+    "C": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 54 a 56",
+   "dif": "média",
+   "ordem": true
+  },
+  {
+   "tag": "Cogumelos e criação de pássaros",
+   "cmd": "Um sítio cultiva cogumelos em estufa e cria pássaros canoros em gaiolas para venda. Segundo a apostila, quais atividades devem ser recenseadas?",
+   "alts": [
+    "Nenhuma, pois ambas as atividades são feitas em estufa e gaiola, sem área de solo.",
+    "Cogumelos e pássaros, pois ambas as produções são vendidas e têm finalidade comercial.",
+    "Somente os pássaros, pois a criação de animais é sempre atividade agropecuária, florestal ou aquícola.",
+    "Somente os cogumelos, pois são horticultura; a criação de pássaros não é atividade agropecuária, florestal ou aquícola.",
+    "Cogumelos e pássaros, mas somente se o sítio tiver área de solo superior a um hectare."
+   ],
+   "ans": "D",
+   "ex": {
+    "A": "Cogumelos entram na horticultura, que é atividade recenseável (p. 56).",
+    "B": "A finalidade de venda não decide sozinha; o critério é a atividade, e pássaros não entram (p. 54 e 56).",
+    "C": "Nem toda criação é atividade agropecuária: pássaros, cães e gatos ficam de fora (p. 54).",
+    "D": "Correto: cogumelos são horticultura (p. 56), e a criação de pássaros não é atividade recenseável (p. 54).",
+    "E": "Tamanho e área não são critérios; a caracterização independe de tamanho (p. 55)."
+   },
+   "traps": {
+    "A": "conteudo",
+    "B": "detalhe",
+    "C": "exagero",
+    "E": "exagero"
+   },
+   "src": "apostila p. 54 a 56",
+   "dif": "difícil"
+  },
+  {
+   "tag": "Lavouras e cultivo em outros meios",
+   "cmd": "Segundo a apostila, analise as afirmativas:\nI - A lavoura temporária nasce, cresce e é colhida no mesmo ano, e precisa ser replantada depois.\nII - A lavoura permanente é colocada no solo uma vez e continua dando frutos por muitos anos.\nIII - O cultivo sem solo, como a hidroponia, é classificado como cultivo em outros meios.\nEstá correto o que se afirma em:",
+   "alts": [
+    "somente I",
+    "somente II",
+    "I e II",
+    "II e III",
+    "I, II e III"
+   ],
+   "ans": "E",
+   "ex": {
+    "A": "A I está certa, mas a II e a III também estão, então esta resposta fica incompleta (p. 55 e 56).",
+    "B": "A II está certa, mas a I e a III também estão, então esta resposta fica incompleta (p. 55 e 56).",
+    "C": "I e II estão certas, mas a III também está, então esta resposta fica incompleta (p. 55 e 56).",
+    "D": "II e III estão certas, mas a I também está, então esta resposta fica incompleta (p. 55 e 56).",
+    "E": "Correto: as três afirmativas são verdadeiras, conforme a apostila (p. 55 e 56)."
+   },
+   "traps": {
+    "A": "detalhe",
+    "B": "detalhe",
+    "C": "detalhe",
+    "D": "detalhe"
+   },
+   "src": "apostila p. 55 e 56",
+   "dif": "média",
+   "ordem": true
+  },
+  {
+   "tag": "Horta de subsistência com venda",
+   "cmd": "Uma família tem uma horta que abastece sua alimentação e vende parte das verduras excedentes na feira. A família depende da horta para a maior parte dos alimentos consumidos. Segundo a apostila, a horta é:",
+   "alts": [
+    "Não recenseável, pois a venda do excedente na feira descaracteriza a horta doméstica da família.",
+    "Recenseável, pois a produção é de subsistência: parte pode ser vendida e a família depende dela em sua maior parte.",
+    "Recenseável somente se a venda superar a metade da produção, pois só assim há atividade comercial.",
+    "Não recenseável, porque a horticultura exige área de mais de um hectare para ser caracterizada.",
+    "Recenseável, mas apenas se as verduras forem registradas como lavoura permanente, pois são plantadas no solo."
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "Vender parte da produção não descaracteriza a subsistência, que admite venda ou troca (p. 53).",
+    "B": "Correto: subsistência é a produção voltada às necessidades vitais da família, e parte pode ser vendida (p. 53).",
+    "C": "A apostila não fixa metade da produção como limite; o critério é a dependência da família (p. 53).",
+    "D": "A caracterização independe de tamanho, e não há exigência de área mínima (p. 55).",
+    "E": "Verduras são horticultura, e lavoura permanente é outra categoria, de plantas que dão frutos por anos (p. 55 e 56)."
+   },
+   "traps": {
+    "A": "conteudo",
+    "C": "formula",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 53 e 55",
+   "dif": "difícil"
+  }
+ ]
+}

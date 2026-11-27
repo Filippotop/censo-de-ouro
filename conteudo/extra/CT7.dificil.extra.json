@@ -1,0 +1,278 @@
+{
+ "qs": [
+  {
+   "tag": "Boitel com animais próprios e de terceiros",
+   "dif": "difícil",
+   "cmd": "Um boitel tem 40 cabeças de gado próprias e guarda outras 300 cabeças, pertencentes a três fazendeiros diferentes. Quantas cabeças devem ser contadas no estabelecimento agropecuário do boitel?",
+   "alts": [
+    "0 cabeças",
+    "40 cabeças",
+    "260 cabeças",
+    "300 cabeças",
+    "340 cabeças"
+   ],
+   "ordem": true,
+   "ans": "B",
+   "ex": {
+    "A": "Errado: o boitel tem animais próprios, portanto é estabelecimento, e os seus animais entram na conta (p. 59).",
+    "B": "Correta: as 40 cabeças próprias são contadas, pois o boitel é estabelecimento; as de terceiros vão aos proprietários (p. 59).",
+    "C": "Subtrair 40 de 300 não corresponde a nenhuma regra da apostila. O critério é a posse dos animais (p. 59).",
+    "D": "São justamente as cabeças de terceiros, que devem ser contadas nos estabelecimentos dos proprietários (p. 59).",
+    "E": "Somar todas as cabeças mistura as regras: animais de terceiros não entram no boitel (p. 59)."
+   },
+   "traps": {
+    "A": "oposto",
+    "C": "formula",
+    "D": "conteudo",
+    "E": "formula"
+   },
+   "src": "apostila p. 59"
+  },
+  {
+   "tag": "Indústria com confinamento de gado",
+   "dif": "difícil",
+   "cmd": "Uma indústria cuja atividade principal é industrial mantém uma unidade de confinamento de gado com 200 cabeças próprias. Segundo a apostila, o que o Censo Agropecuário investiga nessa unidade?",
+   "alts": [
+    "Os 200 animais próprios e a parte ligada à atividade agropecuária, mas não as vendas e os salários da indústria.",
+    "Toda a produção industrial, incluindo vendas e salários, porque a unidade de confinamento faz parte da indústria.",
+    "Nada, porque a unidade fica excluída do censo sempre que estiver ligada a uma indústria.",
+    "Somente os salários dos trabalhadores do confinamento, que são dados da atividade agropecuária investigada.",
+    "Os 200 animais próprios e também os animais de terceiros que o confinamento guarda, para completar o levantamento."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correta: a unidade é estabelecimento por ter animais próprios, e a investigação fica na parte agropecuária, sem os dados industriais (p. 59).",
+    "B": "Ideia contrária: dados industriais como vendas e salários são coletados por outras pesquisas do IBGE (p. 59).",
+    "C": "Não há exclusão total. A parte ligada à atividade agropecuária continua sendo investigada (p. 59).",
+    "D": "Errado pelo 'somente': o censo investiga toda a parte ligada à atividade agropecuária, incluindo os 200 animais; só os dados da atividade industrial ficam para outras pesquisas (p. 59).",
+    "E": "Animais de terceiros não entram nessa unidade: são contados nos estabelecimentos dos proprietários (p. 59)."
+   },
+   "traps": {
+    "B": "oposto",
+    "C": "exagero",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 59"
+  },
+  {
+   "tag": "Partilha com consenso e área total",
+   "dif": "difícil",
+   "cmd": "Um estabelecimento está em partilha e há consenso entre os herdeiros. Ele tem duas áreas contínuas no mesmo setor: uma de 15 ha e outra de 9 ha. Quem presta as informações e qual área total deve ser informada?",
+   "alts": [
+    "O inventariante, o representante legal ou o condômino responsável, informando 24 ha em um único estabelecimento.",
+    "Cada herdeiro, em questionário separado, informando 15 ha e 9 ha, sem somar as duas áreas do estabelecimento.",
+    "O inventariante, informando apenas 15 ha, porque a segunda área pertence a outra parte que não está no consenso.",
+    "O inventariante, informando 24 ha, mas com um questionário para cada herdeiro, por causa da partilha.",
+    "O supervisor do IBGE, informando 33 ha, pois a área de 9 ha foi somada duas vezes na conta."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correta: com consenso, o estabelecimento é único, as informações são prestadas por essas pessoas e as áreas contínuas somam 24 ha (p. 63 e 65).",
+    "B": "Consenso faz o estabelecimento ser único, e não um por herdeiro. As duas áreas também devem ser somadas (p. 63 e 65).",
+    "C": "A segunda área faz parte do mesmo estabelecimento, e áreas contínuas são somadas no total (p. 63).",
+    "D": "Com consenso, não há questionário por herdeiro: o estabelecimento é recenseado como único (p. 65).",
+    "E": "O supervisor não presta as informações do estabelecimento. A soma correta das áreas é 24 ha, e não 33 ha (p. 63 e 65)."
+   },
+   "traps": {
+    "B": "conteudo",
+    "C": "formula",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 63 e 65"
+  },
+  {
+   "tag": "Data de referência e ausência de produção",
+   "dif": "difícil",
+   "cmd": "Com data de referência em 31/12/2025 e período de referência de 01/01/2025 a 31/12/2025, dois estabelecimentos são encontrados: um iniciou a exploração em junho de 2025, sem produção até o fim do período; outro iniciou a exploração em março de 2026. Qual deve ser recenseado e onde fica registrado o motivo da ausência de produção?",
+   "alts": [
+    "Apenas o de junho de 2025, e o motivo da ausência de produção vai ao campo Observações do DMC.",
+    "Nenhum dos dois, porque só entram no censo os estabelecimentos que tiveram produção no período de referência.",
+    "Os dois, porque qualquer estabelecimento com pés novos entra no censo, mesmo que tenha começado depois da data de referência.",
+    "Os dois, mas o motivo da ausência de produção só é anotado quando o estabelecimento começou antes do período de referência.",
+    "Apenas o de junho, e o motivo vai ao supervisor por escrito, sem registro no DMC."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correta: existia na data de referência e começou no período, então entra; o motivo da falta de produção vai ao campo Observações do DMC (p. 65 e 66).",
+    "B": "Oposto: estabelecimentos existentes na data de referência são recenseados mesmo sem produção no período (p. 65).",
+    "C": "Estabelecimento que começou depois da data de referência não entra por essa regra. Os que entram são os existentes nessa data (p. 51 e 65).",
+    "D": "Não há condição de início para anotar o motivo. A anotação é feita sempre que houver ausência de produção (p. 66).",
+    "E": "O motivo não vai ao supervisor por escrito: é registrado no campo Observações do DMC, e a apostila não prevê outro meio (p. 66)."
+   },
+   "traps": {
+    "B": "oposto",
+    "C": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 51, 65 e 66"
+  },
+  {
+   "tag": "Áreas não contínuas em dois municípios",
+   "dif": "difícil",
+   "cmd": "Um produtor tem duas áreas não contínuas no município X, de 20 ha e 15 ha, que atendem juntas às quatro condições. Tem também uma área de 30 ha no município Y. Qual área total deve ser informada para o estabelecimento de X e o que acontece com a área de Y?",
+   "alts": [
+    "35 ha, e a área de Y é outro estabelecimento, com contato ao supervisor.",
+    "65 ha, porque a área de Y entra no total, já que é explorada pelo mesmo produtor.",
+    "35 ha, e a área de Y é somada ao mesmo registro, sem contato ao supervisor.",
+    "20 ha, pois a área de 15 ha, mesmo no mesmo município, precisa ser recenseada à parte.",
+    "45 ha, e a área de Y é descartada, por estar em outro município e não ser recenseada."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correta: 20 + 15 = 35 ha; a área de outro município é outro estabelecimento, e o recenseador deve contatar o supervisor (p. 62 e 63).",
+    "B": "Mesmo produtor não basta: áreas em outro município não compõem o mesmo estabelecimento (p. 62 e 63).",
+    "C": "Somar a área de Y no mesmo registro é o erro que a apostila manda evitar, e o supervisor deve ser contatado (p. 62).",
+    "D": "Ambas as áreas do mesmo município entram na soma, desde que atendam às condições; não só uma delas (p. 63).",
+    "E": "Soma 15 + 30 = 45 ha, misturando a área de Y com só uma das áreas de X. A área de Y não é descartada: é outro estabelecimento, com contato ao supervisor (p. 62 e 63)."
+   },
+   "traps": {
+    "B": "formula",
+    "C": "conteudo",
+    "D": "formula",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 62 e 63"
+  },
+  {
+   "tag": "Propriedades, lazer e produtores",
+   "dif": "difícil",
+   "cmd": "Quatro propriedades rurais foram visitadas. A propriedade 1 é um sítio de lazer. A propriedade 2 tem duas explorações, de produtores diferentes, cada uma com produção própria. As propriedades 3 e 4 têm donos diferentes, mas são exploradas por um mesmo produtor, no mesmo município, com mesmos recursos técnicos e humanos e uma só administração. Quantos estabelecimentos agropecuários existem nessas quatro propriedades?",
+   "alts": [
+    "1 estabelecimento",
+    "2 estabelecimentos",
+    "3 estabelecimentos",
+    "4 estabelecimentos",
+    "5 estabelecimentos"
+   ],
+   "ordem": true,
+   "ans": "C",
+   "ex": {
+    "A": "Conta só o estabelecimento formado pelas propriedades 3 e 4, e deixa de fora as duas explorações da propriedade 2 (p. 60 e 61).",
+    "B": "Conta só as explorações da propriedade 2, esquecendo o estabelecimento formado pelas propriedades 3 e 4 (p. 60 e 61).",
+    "C": "Correta: duas explorações na propriedade 2, mais um estabelecimento formado pelas propriedades 3 e 4; o sítio de lazer não conta (p. 60 e 61).",
+    "D": "Conta cada propriedade como estabelecimento, mas o sítio de lazer não é estabelecimento agropecuário (p. 60).",
+    "E": "Soma cada produtor e cada propriedade separadamente, o que duplica a contagem de uma mesma unidade (p. 60 e 61)."
+   },
+   "traps": {
+    "A": "formula",
+    "B": "formula",
+    "D": "conteudo",
+    "E": "formula"
+   },
+   "src": "apostila p. 60 e 61"
+  },
+  {
+   "tag": "Sede fora da área do estabelecimento",
+   "dif": "difícil",
+   "cmd": "Um estabelecimento tem seu escritório administrativo no setor 1, mas esse local fica fora da área do estabelecimento. Suas terras, sem sede dentro da área, somam 14 ha no setor 2 e 9 ha no setor 3. Em qual setor ele deve ser recenseado?",
+   "alts": [
+    "No setor 2, onde está a maior parte das terras, já que o escritório fora da área não é sede.",
+    "No setor 1, onde está o escritório administrativo, porque ele é a sede do estabelecimento.",
+    "No setor 3, por ser o de menor área e o mais fácil de visitar pelo recenseador.",
+    "Nos setores 2 e 3, com um questionário para cada um, já que o estabelecimento está dividido.",
+    "No setor 1, por ser o único com construção, mesmo que não tenha terras do estabelecimento."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correta: sede é local na área do estabelecimento; sem sede, vale o setor com a maior parte das terras, que é o setor 2 (p. 61).",
+    "B": "Oposto: a sede precisa estar localizada na área do estabelecimento, e um escritório fora dela não é sede (p. 61).",
+    "C": "Menor área não é critério. A regra é a maior parte das terras quando não há sede (p. 61).",
+    "D": "O estabelecimento não é dividido por setor para ser recenseado. Ele é recenseado em um só setor (p. 61).",
+    "E": "Construção não é critério. Sem sede na área, o que vale é a maior parte das terras (p. 61)."
+   },
+   "traps": {
+    "B": "oposto",
+    "C": "conteudo",
+    "D": "formula",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 61"
+  },
+  {
+   "tag": "Função da apostila",
+   "dif": "difícil",
+   "cmd": "Segundo o encerramento da apostila, quais das afirmações abaixo estão corretas? I. A apostila substitui o treinamento presencial do recenseador. II. Seu conteúdo será aprofundado no treinamento presencial. III. Ela tem como objetivo apoiar a preparação para os Processos Seletivos Simplificados.",
+   "alts": [
+    "somente I",
+    "somente II",
+    "I e II",
+    "II e III",
+    "I, II e III"
+   ],
+   "ordem": true,
+   "ans": "D",
+   "ex": {
+    "A": "Aceita a afirmação I, que é falsa: a apostila não substitui o treinamento, que aprofunda o conteúdo (p. 67).",
+    "B": "Deixa de fora a afirmação III, que também é verdadeira e descreve o objetivo da apostila (p. 68).",
+    "C": "Inclui a afirmação I, que é falsa, porque a apostila não substitui o treinamento presencial (p. 67).",
+    "D": "Correta: as afirmações II e III estão no encerramento; a afirmação I contraria o que a apostila diz sobre o treinamento (p. 67 e 68).",
+    "E": "Inclui a afirmação I, que é falsa; a apostila não substitui o treinamento presencial (p. 67)."
+   },
+   "traps": {
+    "A": "oposto",
+    "B": "detalhe",
+    "C": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 67 e 68"
+  },
+  {
+   "tag": "Produção coletiva e individual",
+   "dif": "difícil",
+   "cmd": "Em uma área de exploração comunitária, três famílias trabalham juntas e dividem a produção. Em outra área de exploração comunitária, cinco famílias decidem sozinhas o que plantar. Quantos questionários devem ser preenchidos no total?",
+   "alts": [
+    "2 questionários",
+    "3 questionários",
+    "4 questionários",
+    "5 questionários",
+    "6 questionários"
+   ],
+   "ordem": true,
+   "ans": "E",
+   "ex": {
+    "A": "Conta uma por área, sem considerar o número de famílias de cada forma de produção (p. 66).",
+    "B": "Conta um por família na área coletiva, como se fosse produção individual, e esquece a produção individual (p. 66).",
+    "C": "Conta 1 pela produção coletiva e só 3 pela individual, trocando o número de famílias de cada caso (p. 66).",
+    "D": "Conta só as cinco famílias da produção individual e esquece o questionário da produção coletiva (p. 66).",
+    "E": "Correta: a produção coletiva rende um questionário, e a individual rende um por família, ou seja, 1 + 5 = 6 (p. 66)."
+   },
+   "traps": {
+    "A": "formula",
+    "B": "conteudo",
+    "C": "formula",
+    "D": "formula"
+   },
+   "src": "apostila p. 66"
+  },
+  {
+   "tag": "Sede e soma de áreas em dois setores",
+   "dif": "difícil",
+   "cmd": "Um estabelecimento de área contínua tem 30 ha no setor 1, onde fica a sede, e 12 ha no setor 2, no mesmo município. Em qual setor deve ser recenseado e qual área total deve informar?",
+   "alts": [
+    "No setor 1, informando 42 ha, porque a sede define o setor e as áreas contínuas do mesmo estabelecimento são somadas.",
+    "No setor 1, informando 30 ha, porque a área do setor 2 é recenseada à parte, como outro estabelecimento.",
+    "No setor 2, informando 12 ha, porque o estabelecimento deve ser recenseado onde estiver a menor parte das terras.",
+    "Nos dois setores, com dois questionários, um de 30 ha e outro de 12 ha, sem somar as áreas.",
+    "No setor 1, informando 42 ha, mas com a produção dividida igualmente entre os dois setores."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correta: havendo sede, o estabelecimento é recenseado no setor dela, e a área contínua do mesmo estabelecimento é somada: 30 + 12 = 42 ha (p. 61 e 63).",
+    "B": "Área contínua no mesmo município faz parte do mesmo estabelecimento, e não de outro. Por isso a soma é 42 ha (p. 63).",
+    "C": "A menor parte não é critério. Havendo sede, o que vale é a localização dela, no setor 1 (p. 61).",
+    "D": "O estabelecimento é recenseado em um só setor, o da sede, e não em dois questionários (p. 61).",
+    "E": "Não há divisão da produção por setor: o estabelecimento inteiro é recenseado no setor da sede (p. 61)."
+   },
+   "traps": {
+    "B": "formula",
+    "C": "conteudo",
+    "D": "conteudo",
+    "E": "formula"
+   },
+   "src": "apostila p. 61 e 63"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+(a)
+
+CT5 | questão 4 | AJUSTE | A explicação de E diz algo falso: os pontos realmente estão a 44,652° de latitude um do outro. Texto novo de ex.E: "Latitude negativa indica sul, e não norte: P fica ao sul de Q. A diferença de 44,652° entre as latitudes existe, mas não faz de P um ponto ao norte (p. 48 e 49)."
+
+CT5 | questão 5 | AJUSTE | A alternativa E diz "primeira casa após a ponte", mas o enunciado só diz "depois da ponte". Novo trecho do cmd: "A casa é a primeira depois da ponte do Rio Pedra Linda."
+
+CT5 | questão 7 | AJUSTE | 90° N e 180° L é o Polo Norte, que não pode ser "um ponto da propriedade"; o aluno pode marcar "inválidos" com razão. Novo cmd: "Segundo a apostila, quais são os valores máximos que a latitude e a longitude podem ter?" A alternativa C passa a ser: "Latitude até 90°, Norte ou Sul; longitude até 180°, Leste ou Oeste." As outras são ajustadas para virar limites errados.
+
+CT5 | questão 10 | AJUSTE | A explicação de B afirma "o mapa não define a localidade", o que a apostila não diz. Texto novo: "A apostila define localidade como o nome pelo qual o local é conhecido e recomenda perguntá-lo à população local (p. 44)."
+
+CT5 | questão 6 | AJUSTE | A explicação de D cita "p. 47 e 48"; o exemplo da igreja está só na p. 47. Trocar para "(p. 47)".
+
+CT6 | questão 4 | AJUSTE | A alternativa B leva a "recenseável" neste caso, porque a empresa vende toda a produção; dá para defendê-la. Texto novo de B: "Recenseável somente se a empresa tiver registro de produtor rural, pois a forma jurídica define o estabelecimento." Texto novo de ex.B: "A caracterização independe da forma jurídica (p. 55)."
+
+CT6 | questão 5 | AJUSTE (gabarito depende de dado que não temos) | A p. 54 diz que "alguns locais devem ser automaticamente excluídos… independentemente do que cultivam". A lista desses locais está numa imagem que não aparece em fontes/ct6.txt; se lojas estiverem nela, o gabarito D cai. Trocar "loja agropecuária" por "um sítio com uma pequena loja de ração na frente" ou marcar a questão com `<span class="confira">` até alguém conferir a imagem.
+
+CT6 | questão 10 | AJUSTE | O enunciado diz "grande parte", mas a regra é "totalmente ou em sua maior parte" (p. 53). Novo trecho do cmd: "A família depende da horta para a maior parte dos alimentos consumidos."
+
+CT7 | questão 2 | AJUSTE | A explicação de D diz que salários são de outras pesquisas. Pela p. 59, isso vale só para os dados da atividade industrial. Texto novo: "Errado pelo 'somente': o censo investiga toda a parte ligada à atividade agropecuária, incluindo os 200 animais; só os dados da atividade industrial ficam para outras pesquisas (p. 59)."
+
+CT7 | questão 5 | AJUSTE | A explicação de E não diz de onde vem o 45. Texto novo: "Soma 15 + 30 = 45 ha, misturando a área de Y com só uma das áreas de X. A área de Y não é descartada: é outro estabelecimento, com contato ao supervisor (p. 62 e 63)."
+
+CT7 | questão 8 | AJUSTE | A afirmativa III vem da p. 68 (quarta capa), que fica fora do "Encerramento" (p. 67). Novo início do cmd: "Segundo as páginas finais da apostila (p. 67 e 68), quais…"
+
+CT7 | questão 10 | AJUSTE | A explicação de E usa a regra do "município da sede", que vale para municípios diferentes; aqui é o mesmo município. Texto novo: "Não há divisão da produção por setor: o estabelecimento inteiro é recenseado no setor da sede (p. 61)."
+
+CT8 | questão 1 | AJUSTE | "Distância total… em linha reta, considerando os dois trechos" se contradiz: se os trechos não forem colineares, a linha reta do posto ao estabelecimento é menor que 3,5 km. Novo cmd: "…Qual é a distância total no terreno, somando os dois trechos (cada um medido em linha reta)?"
+
+CT8 | questão 5 | AJUSTE | O enunciado não diz que a família depende da produção, então afirmar "subsistência, que é recenseável" vai além do caso, e a própria p. 53 manda deixar a classificação ao questionário. Texto novo de A: "Perguntar ao morador e deixar a classificação ao questionário de abordagem; a venda eventual, por si só, não impede que a produção seja de subsistência."
+
+CT8 | questão 6 | AJUSTE (gabarito discutível) | "Só para o consumo da casa" pode ser subsistência (p. 53), e a alternativa A diz "lazer". Novo trecho do cmd: "…cria galinhas e tem árvores frutíferas só por lazer e passatempo, sem depender dessa produção para se alimentar."
+
+CT8 | questão 8 | AJUSTE (ortografia) | As alternativas B, C, D e E escrevem "Recensea"; a forma correta de "recensear" é "recenseia", como passear → passeia. O erro ainda entrega o gabarito, porque só a alternativa A está certa ("recenseia"). Trocar "Recensea" por "Recenseia" nas quatro.
+
+(b)
+ESTAÇÕES COM ERRO: nenhuma com gabarito comprovadamente errado. As de maior risco são CT6 q5 (depende da lista em imagem da p. 54) e CT8 q6 (enunciado ambíguo); trate as duas como prioridade.
+
+NÃO CONFERI: a lista de "locais automaticamente excluídos" da p. 54 e a escala real do MME, porque estão em imagens que não aparecem no texto extraído. Nas outras questões, conferi as contas de CT7 e CT8: 24 ha, 35 ha, 3 estabelecimentos, 6 questionários, 42 ha, 3,5 km, 1.500 m e 2,5 km, e todos os distratores numéricos.

@@ -1,0 +1,288 @@
+{
+ "qs": [
+  {
+   "tag": "classes de palavras",
+   "dif": "difícil",
+   "base": [
+    "A recenseadora chegou à zona rural às oito horas. Havia, naquela manhã, três casas sem moradores, e ela precisou voltar à tarde. Mesmo assim, ao fim do dia, quase todos os questionários estavam preenchidos.",
+    "Ela sabia que a pesquisa só teria valor se cada informação fosse registrada com cuidado, pois os dados de uma casa podem alterar o total de uma região inteira. Por isso, conferiu duas vezes cada formulário antes de sair da fazenda."
+   ],
+   "cmd": "No trecho “ao fim do dia, quase todos os questionários estavam preenchidos”, a palavra “quase” é classificada como:",
+   "alts": [
+    "advérbio, que modifica o pronome indefinido “todos” e não varia em gênero ou número.",
+    "adjetivo, que qualifica o substantivo “questionários” e concorda com ele em gênero e número.",
+    "pronome indefinido, que acompanha o substantivo “questionários” e indica uma quantidade aproximada.",
+    "substantivo, que nomeia uma quantidade aproximada de questionários que foram preenchidos no dia.",
+    "conjunção, que liga a oração anterior à oração que descreve o resultado final do trabalho do dia."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Quase modifica o pronome todos e indica aproximação: é advérbio, classe que não varia.",
+    "B": "Questionários é o substantivo; quase não o qualifica, porque advérbio não concorda com substantivo.",
+    "C": "Acompanhar um substantivo não basta para ser pronome: quase modifica um pronome, e não acompanha nome algum.",
+    "D": "Substantivo nomeia seres, coisas ou quantidades como objetos; quase não nomeia nada e não tem plural.",
+    "E": "Conjunção liga orações; quase fica dentro de uma oração e não liga oração alguma."
+   },
+   "traps": {
+    "B": "conteudo",
+    "C": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   }
+  },
+  {
+   "tag": "classes de palavras",
+   "dif": "difícil",
+   "base": [
+    "A recenseadora chegou à zona rural às oito horas. Havia, naquela manhã, três casas sem moradores, e ela precisou voltar à tarde. Mesmo assim, ao fim do dia, quase todos os questionários estavam preenchidos.",
+    "Ela sabia que a pesquisa só teria valor se cada informação fosse registrada com cuidado, pois os dados de uma casa podem alterar o total de uma região inteira. Por isso, conferiu duas vezes cada formulário antes de sair da fazenda."
+   ],
+   "cmd": "No trecho “a pesquisa só teria valor se cada informação fosse registrada com cuidado”, a palavra “se” é:",
+   "alts": [
+    "conjunção subordinativa condicional, que introduz a condição necessária para a pesquisa ter valor.",
+    "pronome reflexivo, que indica que a própria informação pratica a ação sobre si mesma no registro.",
+    "partícula apassivadora, que faria o verbo registrar concordar com um sujeito plural na oração.",
+    "conjunção integrante, que introduz uma oração completiva ligada ao verbo ter na frase principal.",
+    "partícula de indeterminação do sujeito, que deixa o verbo ter no singular e sem sujeito expresso."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Se, com verbo no imperfeito do subjuntivo, indica condição: a pesquisa só tem valor se a informação for bem registrada.",
+    "B": "Reflexivo mostraria que a informação registra a si mesma; esse não é o sentido do trecho.",
+    "C": "Apassivadora vem antes de verbo transitivo direto, como em vendem-se casas; aqui o se é outra palavra.",
+    "D": "Integrante introduz oração que completa um verbo de dizer ou de saber; a oração aqui é condicional.",
+    "E": "Indeterminação aparece sem sujeito expresso; o trecho tem sujeito, a pesquisa, e por isso o se não é esse."
+   },
+   "traps": {
+    "B": "conteudo",
+    "C": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   }
+  },
+  {
+   "tag": "conjunções",
+   "dif": "difícil",
+   "base": [
+    "A recenseadora chegou à zona rural às oito horas. Havia, naquela manhã, três casas sem moradores, e ela precisou voltar à tarde. Mesmo assim, ao fim do dia, quase todos os questionários estavam preenchidos.",
+    "Ela sabia que a pesquisa só teria valor se cada informação fosse registrada com cuidado, pois os dados de uma casa podem alterar o total de uma região inteira. Por isso, conferiu duas vezes cada formulário antes de sair da fazenda."
+   ],
+   "cmd": "No trecho “pois os dados de uma casa podem alterar o total de uma região inteira”, a conjunção “pois” indica uma relação de:",
+   "alts": [
+    "causa, pois justifica o motivo pelo qual cada informação precisa ser registrada com cuidado.",
+    "concessão, pois admite um fato contrário ao que se afirma, sem impedir a exigência de cuidado.",
+    "finalidade, pois indica o objetivo da conferência feita pela recenseadora antes de sair da fazenda.",
+    "consequência, pois mostra o resultado de a recenseadora ter conferido os formulários duas vezes.",
+    "oposição, pois contrapõe a ideia de cuidado à ideia de pressa que o texto atribui ao trabalho do dia."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Pois explica o motivo: como os dados de uma casa podem alterar o total, o cuidado é necessário.",
+    "B": "Concessão admite algo contrário e depois segue com outra ideia; o trecho não faz isso.",
+    "C": "Finalidade indicaria para que a conferência foi feita; pois não introduz objetivo algum.",
+    "D": "Consequência viria depois do fato; no trecho, a oração justifica, e não mostra o resultado.",
+    "E": "Oposição contrasta duas ideias; no trecho nenhuma ideia se contrapõe à outra, e pressa não aparece."
+   },
+   "traps": {
+    "B": "conteudo",
+    "C": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   }
+  },
+  {
+   "tag": "conjunções",
+   "dif": "difícil",
+   "base": [
+    "Em muitas cidades pequenas, o posto de saúde funciona apenas nas manhãs de terça e de quinta. Quem mora longe precisa de transporte próprio, e nem sempre há ônibus disponível.",
+    "Os moradores mais velhos, porém, conhecem bem cada caminho e costumam indicar atalhos ao recenseador. Ouvir essas pessoas é parte do trabalho, pois elas sabem quais famílias estão de mudança e quais casas foram construídas recentemente."
+   ],
+   "cmd": "No trecho “Os moradores mais velhos, porém, conhecem bem cada caminho”, a palavra “porém” introduz uma relação de:",
+   "alts": [
+    "oposição, pois contrasta a falta de transporte com o conhecimento que os moradores têm dos caminhos.",
+    "causa, pois explica por que os moradores mais velhos conhecem cada caminho da região.",
+    "conclusão, pois resume a ideia de que o posto de saúde funciona apenas poucos dias na semana.",
+    "finalidade, pois indica o objetivo de os moradores indicarem atalhos ao recenseador durante a visita.",
+    "adição, pois acrescenta uma informação semelhante à que aparece nos parágrafos anteriores do texto."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Porém é adversativa: a ideia seguinte se opõe à anterior, que trata da dificuldade de transporte.",
+    "B": "Causa seria o motivo do conhecimento; o texto não diz que o motivo é esse, e porém não explica nada.",
+    "C": "Conclusão fecharia o raciocínio; porém não encerra a ideia, e sim a contrapõe à anterior.",
+    "D": "Finalidade pediria um verbo de propósito; o trecho descreve um conhecimento, não um objetivo.",
+    "E": "Adição soma ideias; porém contrapõe, e a relação entre os dois parágrafos é de oposição."
+   },
+   "traps": {
+    "B": "conteudo",
+    "C": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   }
+  },
+  {
+   "tag": "pronomes",
+   "dif": "difícil",
+   "base": [
+    "Em muitas cidades pequenas, o posto de saúde funciona apenas nas manhãs de terça e de quinta. Quem mora longe precisa de transporte próprio, e nem sempre há ônibus disponível.",
+    "Os moradores mais velhos, porém, conhecem bem cada caminho e costumam indicar atalhos ao recenseador. Ouvir essas pessoas é parte do trabalho, pois elas sabem quais famílias estão de mudança e quais casas foram construídas recentemente."
+   ],
+   "cmd": "No trecho “pois elas sabem quais famílias estão de mudança”, o pronome “elas” se refere a:",
+   "alts": [
+    "as pessoas ouvidas pelo recenseador, isto é, os moradores mais velhos da região que conhecem os caminhos.",
+    "o posto de saúde, que funciona apenas nas manhãs de terça e de quinta da semana.",
+    "os caminhos da região, que os moradores conhecem bem e costumam indicar ao recenseador.",
+    "as famílias que estão de mudança, sobre as quais o recenseador ainda não sabe nada.",
+    "as casas construídas recentemente, que o recenseador visita logo na primeira manhã de trabalho."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "O pronome elas retoma essas pessoas, ou seja, os moradores mais velhos ouvidos pelo recenseador.",
+    "B": "Posto é singular e masculino; elas é plural e feminino, e o posto não sabe nada sobre mudanças.",
+    "C": "Caminhos é masculino; elas, feminino plural, não pode retomar caminhos, e quem sabe é uma pessoa.",
+    "D": "Famílias são o que se sabe, não quem sabe; elas retoma quem sabe, e não o objeto do saber.",
+    "E": "Casas, mesmo femininas, não sabem nada; o sentido pede as pessoas que sabem, e não as construções."
+   },
+   "traps": {
+    "B": "formula",
+    "C": "formula",
+    "D": "conteudo",
+    "E": "conteudo"
+   }
+  },
+  {
+   "tag": "sujeito da oração",
+   "dif": "difícil",
+   "base": [
+    "Em muitas cidades pequenas, o posto de saúde funciona apenas nas manhãs de terça e de quinta. Quem mora longe precisa de transporte próprio, e nem sempre há ônibus disponível.",
+    "Os moradores mais velhos, porém, conhecem bem cada caminho e costumam indicar atalhos ao recenseador. Ouvir essas pessoas é parte do trabalho, pois elas sabem quais famílias estão de mudança e quais casas foram construídas recentemente."
+   ],
+   "cmd": "No trecho “Ouvir essas pessoas é parte do trabalho”, a oração “Ouvir essas pessoas” exerce a função de:",
+   "alts": [
+    "sujeito do verbo “é”, sendo uma oração subordinada substantiva subjetiva dentro do período.",
+    "objeto direto do verbo “é”, pois completa o sentido de um verbo que pede complemento direto.",
+    "predicativo do sujeito, pois qualifica o trabalho descrito na frase e concorda com ele.",
+    "complemento nominal da palavra “parte”, pois a palavra “parte” exige um complemento com preposição.",
+    "adjunto adverbial de modo, pois indica como o trabalho deve ser feito pelo recenseador em campo."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "A oração inteira, Ouvir essas pessoas, é o sujeito do verbo ser: é uma subordinada substantiva subjetiva.",
+    "B": "Ser é verbo de ligação, que não tem objeto direto; ouvir é o verbo da oração que é sujeito.",
+    "C": "Parte do trabalho é o predicativo do sujeito; a pergunta pede a oração que funciona como sujeito.",
+    "D": "Parte é o termo regente; a oração inteira não completa parte, porque ela é o sujeito de é.",
+    "E": "A oração não indica modo; ela diz o que é parte do trabalho, e não como o trabalho é feito."
+   },
+   "traps": {
+    "B": "conteudo",
+    "C": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   }
+  },
+  {
+   "tag": "regência com que",
+   "dif": "difícil",
+   "cmd": "Assinale a alternativa em que o verbo consistir está corretamente regido pela preposição que antecede o pronome relativo “que”.",
+   "alts": [
+    "A tarefa em que consiste o recenseamento exige atenção constante do recenseador em cada área.",
+    "A tarefa de que consiste o recenseamento exige atenção constante do recenseador em cada área.",
+    "A tarefa a que consiste o recenseamento exige atenção constante do recenseador em cada área.",
+    "A tarefa com que consiste o recenseamento exige atenção constante do recenseador em cada área.",
+    "A tarefa para que consiste o recenseamento exige atenção constante do recenseador em cada área."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Consistir pede em: consiste em alguma coisa, e a frase fica correta com em que.",
+    "B": "De não é a preposição de consistir: a expressão é consistir em, e não consistir de.",
+    "C": "A não serve, porque consistir não pede a; esse verbo exige em, no sentido de compor-se de algo.",
+    "D": "Com não é regido por consistir, que pede em, e não com, nesse sentido de compor-se de algo.",
+    "E": "Para não é a preposição de consistir: o verbo pede em, e não para, que indica finalidade."
+   },
+   "traps": {
+    "B": "conteudo",
+    "C": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   }
+  },
+  {
+   "tag": "classes de palavras",
+   "dif": "média",
+   "cmd": "Em qual frase a palavra entre aspas é pronome indefinido, e não advérbio?",
+   "alts": [
+    "Ela chegou “muito” antes do combinado ao sítio da família, bem cedo pela manhã.",
+    "A equipe fez “muitas” visitas em um único dia de trabalho na área rural.",
+    "A fazenda é “muito” grande para ser vencida em um único dia de trabalho.",
+    "Ele estava “muito” disposto depois do almoço, mesmo com o calor forte da tarde.",
+    "Os dados estão “muito” bem organizados no relatório da área rural do município."
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "Muito modifica antes, que é advérbio de tempo; a palavra não acompanha nenhum substantivo.",
+    "B": "Muitas acompanha o substantivo visitas e indica quantidade: é pronome indefinido, e não advérbio.",
+    "C": "Muito modifica o adjetivo grande, indicando intensidade; é advérbio, e não acompanha substantivo.",
+    "D": "Muito modifica o adjetivo disposto e fica invariável; é advérbio, mesmo com o adjetivo no masculino.",
+    "E": "Muito intensifica o advérbio bem; é advérbio, e a palavra não acompanha substantivo algum."
+   },
+   "traps": {
+    "A": "conteudo",
+    "C": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   }
+  },
+  {
+   "tag": "concordância nominal",
+   "dif": "média",
+   "cmd": "Assinale a alternativa em que a palavra “meio” está empregada de acordo com a norma.",
+   "alts": [
+    "Ela chegou meio cansada, mas terminou o trabalho da área rural no mesmo dia.",
+    "Ela chegou meia cansada, mas terminou o trabalho da área rural no mesmo dia.",
+    "Ela chegou meios cansada, mas terminou o trabalho da área rural no mesmo dia.",
+    "Ela chegou meio cansadas, mas terminou o trabalho da área rural no mesmo dia.",
+    "Ela chegou meias cansada, mas terminou o trabalho da área rural no mesmo dia."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Meio, como advérbio antes de adjetivo, fica invariável; cansada concorda com ela, no feminino singular.",
+    "B": "Meia concordaria com cansada, mas meio aqui é advérbio, e advérbio não varia de gênero.",
+    "C": "Meios é plural, e a frase fala de uma só pessoa; meio é advérbio, que não concorda com nada.",
+    "D": "Cansadas está no plural, mas a frase fala de uma só pessoa; o certo é cansada, no feminino singular.",
+    "E": "Meias sugere plural e não se liga a substantivo algum; meio é advérbio, que não concorda."
+   },
+   "traps": {
+    "B": "formula",
+    "C": "formula",
+    "D": "formula",
+    "E": "formula"
+   }
+  },
+  {
+   "tag": "classes de palavras",
+   "dif": "média",
+   "cmd": "Na frase “Trabalha-se muito nas áreas rurais da região”, o “se” é:",
+   "alts": [
+    "índice de indeterminação do sujeito, pois o verbo trabalhar é intransitivo e não tem sujeito expresso.",
+    "partícula apassivadora, pois o verbo concorda com o termo “muito” como se fosse o sujeito da frase.",
+    "pronome reflexivo, pois quem trabalha pratica a ação e também a recebe, ao mesmo tempo, na própria pessoa.",
+    "conjunção integrante, pois introduz uma oração que completa o sentido do verbo trabalhar na frase.",
+    "parte integrante de verbo pronominal, sem função sintática, por isso fica sem papel na frase inteira."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Com verbo intransitivo e sem sujeito expresso, o se indica sujeito indeterminado: o verbo fica no singular.",
+    "B": "Apassivadora pede verbo transitivo direto; trabalhar é intransitivo, e muito não é sujeito algum.",
+    "C": "Reflexivo mostra que o sujeito age sobre si; aqui não há um sujeito que trabalhe para si mesmo.",
+    "D": "Integrante liga oração a verbo de dizer ou de saber; na frase não há oração subordinada.",
+    "E": "O se tem função sintática, pois indica sujeito indeterminado, e não é parte de verbo pronominal."
+   },
+   "traps": {
+    "B": "conteudo",
+    "C": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   }
+  }
+ ]
+}

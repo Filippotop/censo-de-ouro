@@ -1,0 +1,31 @@
+Revisei os 5 arquivos `conteudo/extra/PT1–PT5.dificil.extra.json`: conferi o gabarito, as 4 erradas e as explicações de cada questão, uma por uma. A numeração segue a ordem no arquivo (1 = a primeira questão).
+
+**(a) Problemas**
+
+- PT1 | questão 4 | AJUSTE | A alternativa B se elimina sozinha. Trocar por: "receio: temor antecipado de que algo ruim aconteça durante a visita ao domicílio."
+- PT1 | questão 7 | AJUSTE | A alternativa D é ilógica (ficou frouxo porque refez com cuidado?). Trocar por: "costura: a costureira refez cada ponto da barra do vestido com bastante cuidado."
+- PT1 | questão 10 | AJUSTE | Problema 1: as alternativas já dizem se "altera" ou "não altera" o sentido, o que entrega a resposta. Deixar só o par em cada alternativa. Problema 2: "grande cidade / cidade grande" admite outra leitura (cidade importante x cidade extensa), o que abre uma segunda resposta defensável. Trocar a alternativa A por "lindo dia / dia lindo".
+- PT1 | questão 1 | AJUSTE | A explicação de D é confusa. Texto novo: "Consequência apresentaria o percurso como resultado do cronograma; a oração não traz um efeito, e sim um obstáculo que não impede o percurso."
+- PT2 | questões 1 e 2 | AJUSTE | As frases analisadas ("Essa boa recepção, portanto…" e "Os moradores, em geral, receberam bem a visita; …") não estão no texto-base. Há duas saídas:
+  - incluir as duas frases na `base`;
+  - ou retirar a `base` dessas questões.
+  
+  O mesmo vale para as questões 4 a 10: a `base` não é usada, o que fere a regra 5 do PADRAO-PROVA.
+- PT2 | questão 8 | ERRO (explicação) | A explicação de C diz "com ê e cedilha", mas sequência não tem cedilha. Texto novo: "Correto: sequência leva circunflexo no ê, c sem cedilha e não tem mais o trema." Na explicação de D, trocar "a forma correta usa cia depois do ç" por: "Diante de i não se usa ç; a forma é sequência, com c."
+- PT2 | questão 10 | ERRO (explicação) | A explicação de E diz "nenhum dos dois elementos está no plural", mas "noturnas" está no plural. Texto novo: "Guarda ficou no singular e noturnas está no feminino; o plural correto é guardas-noturnos."
+- PT3 | questão 9 | AJUSTE | Repete o conteúdo de PT2 questão 4 (meio + adjetivo) e é fácil para ser marcada como difícil. Trocar o rótulo para `dif: "média"` ou substituir a questão.
+- PT4 | questão 8 | ERRO (duas certas) | A alternativa E ("tinham vendido as casas vazias") está gramaticalmente correta. O particípio é válido; só o sentido é estranho. Nova alternativa E: "Os recenseadores tinham vido as casas vazias antes da chuva que chegou à tarde." Nova explicação: "Vido não existe; o particípio de ver é visto (vindo é de vir)." A explicação de D também está errada. Texto novo: "Vindo é particípio de vir, que não aceita objeto direto ('as casas'); o sentido pede ver."
+- PT4 | questão 7 | AJUSTE | A explicação de A dá a regra errada: "casa" não pede artigo sempre. Texto novo: "Casa, especificada por 'da supervisora', admite artigo; voltar pede a; logo a + a = à. Sem especificação (voltou a casa = ao próprio lar) não haveria crase." Também trocar o enunciado por: "Assinale a frase em que o acento indicativo de crase está correto."
+- PT4 | questão 9 | AJUSTE | A explicação de C está errada. Texto novo: "Falta o acento: no infinitivo o r cai e o a final, tônico, é acentuado: entregá-los."
+- PT4 | questão 10 | AJUSTE | Há gramáticos que aceitam "aspirar por", o que deixa a alternativa E discutível (não pude confirmar). Trocar E por "aspiram em uma remuneração…" e ajustar a explicação.
+- PT5 | questão 10 (concordância) | ERRO (duas certas) | A alternativa D ("Fez dois anos que…") está correta: fazer, indicando tempo decorrido, é impessoal e fica no singular. Nova alternativa D: "Fazem dois anos que a unidade não recebia os formulários de papel da região onde ele trabalha." Nova explicação: "Fazer, indicando tempo decorrido, é impessoal; o correto é 'faz' ou 'fez dois anos'."
+- PT5 | questão 12 | ERRO (explicações) | As explicações de A e C dizem "acento agudo" em frequência, mas o acento é circunflexo. Corrigir para "acento circunflexo". A explicação de E está errada. Texto novo: "Formulários leva só o acento em 'lá' (paroxítona terminada em ditongo); não existe acento no 'ú'."
+- PT5 | questões 11 a 13 (base) | AJUSTE | O texto-base traz "respondeu as perguntas", com erro de regência. Corrigir para "respondeu às perguntas", porque responder pede a.
+- PT5 | questões 5 a 7 (base) | AJUSTE | "Por isso, antes da coleta, o IBGE treina…" não decorre da demora citada antes. Trocar por "Além disso".
+- PT5 | questão 5 | AJUSTE | A explicação de A está confusa. Texto novo: "A oração não dá a causa do padrão; indica o objetivo do treinamento."
+- PT5 | todas | AJUSTE | Retirar o prefixo "Pergunta:" do `cmd`.
+
+**(b)**
+ESTAÇÕES COM ERRO: PT2 (só explicações: questões 8 e 10), PT4 (questão 8, duas certas), PT5 (questão 10, duas certas; questão 12, explicações).
+
+NÃO CONFERI: não há afirmação de CT nem conta de Matemática nestes arquivos (só Português). Também não abri `docs/FORMATO-CONTEUDO.md` nem as estações principais `conteudo/PT*.json`; revisei só os `qs` dos arquivos extras.

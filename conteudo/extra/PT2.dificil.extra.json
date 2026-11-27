@@ -1,0 +1,264 @@
+{
+ "qs": [
+  {
+   "tag": "vírgulas: conector 'portanto'",
+   "cmd": "Na frase 'Essa boa recepção, portanto, deve-se em parte à clareza com que a tarefa foi explicada.', as vírgulas isolam:",
+   "alts": [
+    "o conector portanto, que introduz uma conclusão e poderia ser deslocado sem alterar o sentido do período.",
+    "o sujeito da oração, que ficaria separado do verbo deve-se sem nenhum prejuízo para a norma culta da língua.",
+    "uma enumeração de três itens, cada um com verbo próprio, como exige o uso do ponto e vírgula no período.",
+    "um aposto explicativo, que nomeia a recepção e poderia ser deslocado para o início do período sem problemas.",
+    "o adjunto adverbial de lugar, que indica onde a recepção aconteceu no setor de trabalho do recenseador."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: portanto introduz uma conclusão e fica isolado entre vírgulas, podendo mudar de posição no período.",
+    "B": "O sujeito não é isolado: a oração trata de uma conclusão, e a vírgula não separa sujeito de verbo.",
+    "C": "Não há enumeração de itens; o período traz uma conclusão apoiada numa explicação, sem lista.",
+    "D": "Não há aposto: a expressão não nomeia nem explica a recepção, apenas a conclui.",
+    "E": "Não há adjunto de lugar; a frase não indica onde a recepção aconteceu, e sim uma conclusão."
+   },
+   "traps": {
+    "B": "conteudo",
+    "C": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "dif": "difícil"
+  },
+  {
+   "tag": "ponto e vírgula",
+   "cmd": "Na frase 'Os moradores, em geral, receberam bem a visita; poucos pediram que a entrevista fosse marcada para outro dia', o ponto e vírgula foi empregado para:",
+   "alts": [
+    "substituir o ponto final, porque a segunda oração depende sintaticamente da primeira para ter sentido completo.",
+    "introduzir uma enumeração, já que a segunda oração apresenta os itens que completam a ideia da primeira.",
+    "isolar um aposto que explica o sujeito 'os moradores' e que poderia vir entre vírgulas no mesmo período.",
+    "separar duas orações coordenadas independentes, sem conector explícito, mas de sentido estreitamente ligado.",
+    "marcar uma pausa de interrupção do pensamento, como se o autor deixasse a frase em suspenso no meio."
+   ],
+   "ans": "D",
+   "ex": {
+    "A": "A segunda oração é independente, com sujeito e verbo próprios; o ponto e vírgula não a torna dependente da primeira.",
+    "B": "Não há enumeração: a segunda oração traz uma ideia nova, e não uma lista de itens.",
+    "C": "Não há aposto: 'os moradores' é o sujeito da oração, e não um termo explicado por outro.",
+    "D": "Correto: são duas orações coordenadas, cada uma com sujeito e verbo, unidas pelo sentido e não por conector.",
+    "E": "Pausa de suspensão é o papel das reticências, não do ponto e vírgula."
+   },
+   "traps": {
+    "A": "oposto",
+    "B": "conteudo",
+    "C": "conteudo",
+    "E": "conteudo"
+   },
+   "dif": "difícil"
+  },
+  {
+   "tag": "vírgula e aposto",
+   "cmd": "Assinale a frase em que a vírgula isola corretamente um aposto.",
+   "alts": [
+    "O IBGE instituto, responsável pelo censo, orienta cada passo desse trabalho, desde o planejamento até a entrega.",
+    "O IBGE, instituto responsável pelo censo orienta cada passo desse trabalho, desde o planejamento até a entrega.",
+    "O IBGE, instituto responsável pelo censo, orienta cada passo desse trabalho, desde o planejamento até a entrega.",
+    "O IBGE, instituto responsável, pelo censo orienta cada passo desse trabalho, desde o planejamento até a entrega.",
+    "O IBGE, instituto responsável pelo censo; orienta cada passo desse trabalho, desde o planejamento até a entrega."
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "A vírgula ficou no lugar errado: o aposto inteiro, 'instituto responsável pelo censo', deveria estar isolado, e não só parte dele.",
+    "B": "Falta a vírgula que fecha o aposto, depois de 'censo'; o aposto precisa ser isolado nos dois lados.",
+    "C": "Correto: o aposto 'instituto responsável pelo censo' vem isolado por vírgulas antes e depois, sem separar sujeito e verbo.",
+    "D": "A vírgula está entre o adjetivo 'responsável' e o complemento 'pelo censo', o que separa termos que deveriam ficar juntos.",
+    "E": "O ponto e vírgula não isola aposto; depois de 'censo', o sinal adequado é a vírgula, e não o ponto e vírgula."
+   },
+   "traps": {
+    "A": "formula",
+    "B": "formula",
+    "D": "formula",
+    "E": "formula"
+   },
+   "dif": "difícil"
+  },
+  {
+   "tag": "concordância e 'meio' adverbial",
+   "cmd": "Assinale a frase em que o uso de 'meio' e a concordância estão corretos.",
+   "alts": [
+    "A moradora ficou meio desconfiadas com a visita inesperada, mas aceitou responder às perguntas do recenseador.",
+    "A moradora ficou meia desconfiada com a visita inesperada, mas aceitou responder às perguntas do recenseador.",
+    "A moradora ficou meio desconfiado com a visita inesperada, mas aceitou responder às perguntas do recenseador.",
+    "A moradora ficou meio desconfiança com a visita inesperada, mas aceitou responder às perguntas do recenseador.",
+    "A moradora ficou meio desconfiada com a visita inesperada, mas aceitou responder às perguntas do recenseador."
+   ],
+   "ans": "E",
+   "ex": {
+    "A": "O adjetivo está no plural, mas o sujeito, a moradora, é singular; a concordância é com ele.",
+    "B": "Meia é adjetivo, usado com sentido de metade; aqui meio é advérbio e fica invariável.",
+    "C": "Desconfiado está no masculino, mas a moradora é feminina; o adjetivo precisa concordar com ela.",
+    "D": "Desconfiança é substantivo; a frase pede um adjetivo para qualificar a moradora.",
+    "E": "Correto: meio, usado como advérbio, é invariável; o adjetivo desconfiada concorda com a moradora."
+   },
+   "traps": {
+    "A": "formula",
+    "B": "formula",
+    "C": "formula",
+    "D": "conteudo"
+   },
+   "dif": "difícil"
+  },
+  {
+   "tag": "regência: 'dedicar-se a'",
+   "cmd": "Assinale a frase em que o 'que' está precedido da preposição exigida pelo verbo.",
+   "alts": [
+    "Esta é a pesquisa a que o recenseador se dedicou com paciência durante todo o período da coleta.",
+    "Esta é a pesquisa que o recenseador se dedicou com paciência durante todo o período da coleta.",
+    "Esta é a pesquisa de que o recenseador se dedicou com paciência durante todo o período da coleta.",
+    "Esta é a pesquisa com que o recenseador se dedicou com paciência durante todo o período da coleta.",
+    "Esta é a pesquisa em que o recenseador se dedicou com paciência durante todo o período da coleta."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: dedicar-se pede a preposição a, que vem antes do pronome relativo que; a frase fica com 'a que'.",
+    "B": "Falta a preposição: dedicar-se exige a, e o que sozinho não traz essa regência.",
+    "C": "De não é a preposição do verbo: dedicar-se pede a, e não de.",
+    "D": "Com não corresponde à regência do verbo; dedicar-se exige a, e não com.",
+    "E": "Em não é a preposição que o verbo pede; o correto é a, como em dedicar-se à pesquisa."
+   },
+   "traps": {
+    "B": "formula",
+    "C": "formula",
+    "D": "formula",
+    "E": "formula"
+   },
+   "dif": "difícil"
+  },
+  {
+   "tag": "concordância e acento: contém / contêm",
+   "cmd": "Assinale a frase em que as formas verbais estão corretas quanto à concordância e à acentuação.",
+   "alts": [
+    "Cada questionário contêm perguntas obrigatórias, e os formulários de papel contêm a mesma estrutura do digital.",
+    "Cada questionário contém perguntas obrigatórias, e os formulários de papel contêm a mesma estrutura do digital.",
+    "Cada questionário contém perguntas obrigatórias, e os formulários de papel contém a mesma estrutura do digital.",
+    "Cada questionário contem perguntas obrigatórias, e os formulários de papel contem a mesma estrutura do digital.",
+    "Cada questionário contêm perguntas obrigatórias, e os formulários de papel contém a mesma estrutura do digital."
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "Contêm é plural, mas o sujeito cada questionário é singular; o verbo deve ficar no singular.",
+    "B": "Correto: com sujeito singular, cada questionário, o verbo fica no singular e recebe acento; com sujeito plural, os formulários, vai ao plural com circunflexo.",
+    "C": "Contém é singular, mas o sujeito os formulários é plural; o verbo deve ir ao plural.",
+    "D": "As duas formas perdem o acento: a singular é contém e a plural é contêm, e a grafia sem acento não é a atual.",
+    "E": "As formas estão trocadas: o singular pede contém, e o plural pede contêm, com o acento na posição certa."
+   },
+   "traps": {
+    "A": "formula",
+    "C": "formula",
+    "D": "formula",
+    "E": "formula"
+   },
+   "dif": "difícil"
+  },
+  {
+   "tag": "concordância: 'tem' e 'têm'",
+   "cmd": "Assinale a frase em que a forma verbal está correta quanto à concordância e ao acento.",
+   "alts": [
+    "Os recenseadores tem de entregar o material antes do fim do dia, conforme o cronograma definido.",
+    "O recenseador têm de entregar o material antes do fim do dia, conforme o cronograma definido.",
+    "Os recenseadores tém de entregar o material antes do fim do dia, conforme o cronograma definido.",
+    "Os recenseadores têm de entregar o material antes do fim do dia, conforme o cronograma definido.",
+    "O recenseadores têm de entregar o material antes do fim do dia, conforme o cronograma definido."
+   ],
+   "ans": "D",
+   "ex": {
+    "A": "Tem é singular; o sujeito os recenseadores é plural, e o verbo deve ir ao plural.",
+    "B": "O sujeito, o recenseador, é singular, mas a forma têm é plural; o verbo deveria ser tem.",
+    "C": "Tém não é a grafia atual: no plural, o verbo ter recebe circunflexo, como em têm.",
+    "D": "Correto: o sujeito, os recenseadores, é plural, e o verbo ter leva circunflexo no plural: têm.",
+    "E": "O artigo deve concordar com o substantivo; recenseadores é plural, e o artigo correto é os."
+   },
+   "traps": {
+    "A": "formula",
+    "B": "formula",
+    "C": "formula",
+    "E": "formula"
+   },
+   "dif": "média"
+  },
+  {
+   "tag": "grafia oficial: 'sequência'",
+   "cmd": "Assinale a frase em que a palavra que designa uma série ordenada está escrita com a grafia oficial atual.",
+   "alts": [
+    "A equipe seguiu uma seqüência de visitas definida pelo supervisor antes de sair do posto de coleta.",
+    "A equipe seguiu uma sequencia de visitas definida pelo supervisor antes de sair do posto de coleta.",
+    "A equipe seguiu uma sequência de visitas definida pelo supervisor antes de sair do posto de coleta.",
+    "A equipe seguiu uma sequençia de visitas definida pelo supervisor antes de sair do posto de coleta.",
+    "A equipe seguiu uma sequênia de visitas definida pelo supervisor antes de sair do posto de coleta."
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "Seqüência, com trema, é a grafia anterior ao Acordo de 2009 e não é mais a oficial.",
+    "B": "Sequencia sem acento perde o acento circunflexo da sílaba tônica; a grafia oficial é sequência.",
+    "C": "Correto: sequência leva circunflexo no ê, c sem cedilha e não tem mais o trema.",
+    "D": "Diante de i não se usa ç; a forma é sequência, com c.",
+    "E": "Sequênia perde o c da sílaba que o correto exige; a grafia oficial é sequência."
+   },
+   "traps": {
+    "A": "conteudo",
+    "B": "formula",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "dif": "média"
+  },
+  {
+   "tag": "hífen: prefixo 'extra'",
+   "cmd": "Assinale a frase em que a palavra formada pelo prefixo extra e pela palavra oficial está escrita de acordo com a norma atual.",
+   "alts": [
+    "O recenseador recebeu uma orientação extraoficial do supervisor, antes da abertura do posto de coleta.",
+    "O recenseador recebeu uma orientação extra-oficial do supervisor, antes da abertura do posto de coleta.",
+    "O recenseador recebeu uma orientação extra oficial do supervisor, antes da abertura do posto de coleta.",
+    "O recenseador recebeu uma orientação extra-ofical do supervisor, antes da abertura do posto de coleta.",
+    "O recenseador recebeu uma orientação estraoficial do supervisor, antes da abertura do posto de coleta."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: o hífen com extra só aparece antes de h ou de palavra que comece com a mesma vogal; oficial começa com outra vogal.",
+    "B": "O hífen não se usa aqui: extra com oficial começa com vogal diferente, e a grafia oficial é junta.",
+    "C": "Separada, a forma extra oficial não é palavra única; a grafia oficial junta os elementos.",
+    "D": "A palavra correta tem o i antes do al e não leva hífen; ofical sem o i não é a forma oficial.",
+    "E": "Estraoficial não é a forma correta; o prefixo é extra, e a palavra é extraoficial."
+   },
+   "traps": {
+    "B": "formula",
+    "C": "formula",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "dif": "média"
+  },
+  {
+   "tag": "plural de compostos: guarda-noturno",
+   "cmd": "Assinale a frase em que o plural do termo guarda-noturno está correto.",
+   "alts": [
+    "Os guarda-noturnos da região autorizaram a entrada da equipe no setor depois das dez horas da noite.",
+    "Os guardas-noturnos da região autorizaram a entrada da equipe no setor depois das dez horas da noite.",
+    "Os guardas-noturno da região autorizaram a entrada da equipe no setor depois das dez horas da noite.",
+    "Os guardas-noturnas da região autorizaram a entrada da equipe no setor depois das dez horas da noite.",
+    "Os guarda-noturnas da região autorizaram a entrada da equipe no setor depois das dez horas da noite."
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "O substantivo guarda precisa ir ao plural; guarda-noturnos deixa o plural só no adjetivo, o que não segue a regra.",
+    "B": "Correto: nos compostos formados por substantivo e adjetivo, ambos os elementos vão ao plural; guarda é substantivo e noturno é adjetivo.",
+    "C": "O adjetivo noturno também precisa ir ao plural; guardas-noturno deixa o adjetivo no singular.",
+    "D": "O termo se refere a pessoas do masculino, e o adjetivo deve concordar com elas: noturnos, e não noturnas.",
+    "E": "Guarda ficou no singular e noturnas está no feminino; o plural correto é guardas-noturnos."
+   },
+   "traps": {
+    "A": "formula",
+    "C": "formula",
+    "D": "formula",
+    "E": "formula"
+   },
+   "dif": "difícil"
+  }
+ ]
+}

@@ -1,14 +1,14 @@
 {
-  "snapshot_id": "sha256:fb45a3a022054495f67466f4079290960d5eb6fda9ffd5f3253c0abcfd2f72e6",
+  "snapshot_id": "sha256:8e6941a4fb9fcbb9ce369b8e647b9cc446f559ef3fc8989c0fbf5c6554aa6a1c",
   "format_version": 1,
   "enola_version": "0.4.21",
   "extractor_version": "v270",
-  "generated_at": "2026-11-27T10:02:48Z",
-  "duration": "758.743ms",
+  "generated_at": "2026-11-27T10:26:27Z",
+  "duration": "991.7235ms",
   "repo_path": "C:\\Users\\User\\censo-de-ouro",
   "git": {
     "ref": "main",
-    "commit": "92e55d8e6e3d4b4fc6f09b4869cd3c54babc24fd",
+    "commit": "6314583b57fbef5e11b58874cb36ead9b5b69727",
     "dirty": true,
     "remote": "github.com/filippotop/censo-de-ouro"
   },
@@ -48,15 +48,15 @@
   "config_hash": "sha256:73d78ea79f51e19979d4c7d00bd9463ae684ebcb909116abad86675323c32c05",
   "ignore_glob_hash": "sha256:7523cc6397a498e151125a682d28fbf6df20c6f51f6dfaf18fd8f5239a20d2d8",
   "output_hashes": {
-    "facts.jsonl": "sha256:46510effe11e7e7e744380917421365b1c3d5a5702ab000bcf2d48557f3a899f",
-    "insights.json": "sha256:e761b0d74cb36db5c31a0efbef18ff599a6f9432df1d3839954d104589f16764",
-    "llm_context.md": "sha256:64f1e7ab94923d45a198a809fafe5c6028851df8976f051912db28c5e7534b1c"
+    "facts.jsonl": "sha256:88a55647f3c8261561645ca4069b19b0c52ceb1938a3c39a6b9ba42f76d479f3",
+    "insights.json": "sha256:5ed3627ac0629380cb591a645652c97e4d397044fdb86630799c874bfdf3865f",
+    "llm_context.md": "sha256:e865e3522c68e59482a251676c2d96c956f39508c9b27d9f68ed58e146a5c172"
   },
-  "fact_count": 372,
+  "fact_count": 404,
   "insight_count": 19,
   "quality": {
-    "files_seen": 183,
-    "files_parsed": 66,
+    "files_seen": 229,
+    "files_parsed": 80,
     "files_skipped": 0,
     "dirs_skipped": 4,
     "skipped_sample": [
@@ -75,21 +75,21 @@
       "extraction_unresolved": 3
     },
     "census": {
-      "files_walked": 183,
-      "parsed": 66,
+      "files_walked": 229,
+      "parsed": 80,
       "excluded_by_ignore": 0,
-      "excluded_by_kind": 93,
+      "excluded_by_kind": 124,
       "excluded_kinds": {
         ".css": 4,
         ".gitignore": 1,
-        ".json": 37,
+        ".json": 56,
         ".pdf": 4,
         ".png": 4,
         ".svg": 1,
-        ".txt": 41,
+        ".txt": 53,
         ".webmanifest": 1
       },
-      "skipped_with_cause": 24,
+      "skipped_with_cause": 25,
       "top_skip_causes": [
         {
           "cause": "claimed by typescript, no facts emitted",
@@ -97,6 +97,10 @@
         },
         {
           "cause": "claimed by manifests, no facts emitted",
+          "count": 1
+        },
+        {
+          "cause": "claimed by python, no facts emitted",
           "count": 1
         }
       ]

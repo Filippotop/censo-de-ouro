@@ -1,0 +1,284 @@
+{
+ "qs": [
+  {
+   "tag": "Descontos e aumentos sucessivos",
+   "cmd": "Um produto custava R$ 200,00. Recebeu um desconto de 10% e, em seguida, um aumento de 10% sobre o novo preço. Qual é o preço final, em reais?",
+   "alts": [
+    "R$ 180,00",
+    "R$ 190,00",
+    "R$ 198,00",
+    "R$ 200,00",
+    "R$ 210,00"
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "R$ 180,00 é o preço só depois do desconto, sem o aumento.",
+    "B": "R$ 190,00 soma 10 reais ao preço reduzido, como se o aumento fosse de 10 reais e não de 10%.",
+    "C": "Correto: 200 × 0,9 = 180; depois, 180 × 1,1 = 198. A base do aumento é o preço já reduzido.",
+    "D": "R$ 200,00 supõe que desconto e aumento de 10% se anulam, mas a base muda entre um e outro.",
+    "E": "R$ 210,00 aplica 5% sobre 200, como se os dois percentuais formassem 5% do valor original."
+   },
+   "traps": {
+    "A": "detalhe",
+    "B": "unidade",
+    "D": "conteudo",
+    "E": "formula"
+   },
+   "src": "Anexo III do edital, Matemática III",
+   "dif": "difícil",
+   "ordem": true
+  },
+  {
+   "tag": "Grandezas proporcionais e tempo",
+   "cmd": "Um recenseador faz 36 entrevistas em 3 horas, sempre no mesmo ritmo. Quantas entrevistas fará em 6 horas e 30 minutos?",
+   "alts": [
+    "72",
+    "78",
+    "84",
+    "90",
+    "96"
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "72 usa só 6 horas e deixa de fora os 30 minutos.",
+    "B": "Correto: 36 ÷ 3 = 12 por hora; 12 × 6,5 = 78.",
+    "C": "84 arredonda para 7 horas.",
+    "D": "90 lê 6 h 30 min como 7,5 h.",
+    "E": "96 usa 8 horas."
+   },
+   "traps": {
+    "A": "detalhe",
+    "C": "formula",
+    "D": "unidade",
+    "E": "formula"
+   },
+   "src": "Anexo III do edital, Matemática III",
+   "dif": "difícil",
+   "ordem": true
+  },
+  {
+   "tag": "Porcentagem e fração em sequência",
+   "cmd": "Um setor tem 840 domicílios. Na primeira semana, foram recenseados 35% deles. Na segunda semana, foi recenseado 1/3 do que restava. Quantos domicílios já foram recenseados ao fim da segunda semana?",
+   "alts": [
+    "294",
+    "364",
+    "420",
+    "476",
+    "546"
+   ],
+   "ans": "D",
+   "ex": {
+    "A": "294 são só os domicílios recenseados na primeira semana.",
+    "B": "364 é o que faltava ao fim da segunda semana, e não o que já foi feito.",
+    "C": "420 é a metade do setor, como se o percentual inicial fosse de 50%.",
+    "D": "Correto: 35% de 840 = 294; restam 546; 1/3 de 546 = 182. Total: 294 + 182 = 476.",
+    "E": "546 é o que restava após a primeira semana, sem contar a segunda."
+   },
+   "traps": {
+    "A": "detalhe",
+    "B": "oposto",
+    "C": "formula",
+    "E": "detalhe"
+   },
+   "src": "Anexo III do edital, Matemática III",
+   "dif": "difícil",
+   "ordem": true
+  },
+  {
+   "tag": "Proporção inversa com prazo",
+   "cmd": "Uma equipe de 12 recenseadores termina uma coleta em 20 dias, sempre no mesmo ritmo de trabalho. Quantos recenseadores são necessários para terminar a mesma coleta em 10 dias?",
+   "alts": [
+    "6",
+    "12",
+    "18",
+    "24",
+    "30"
+   ],
+   "ans": "D",
+   "ex": {
+    "A": "6 usa proporção direta: menos dias, menos pessoas.",
+    "B": "12 mantém a equipe original.",
+    "C": "18 aumenta a equipe em 50%, quando o prazo caiu à metade.",
+    "D": "Correto: 12 × 20 = 240 recenseadores-dia, e a coleta é a mesma. Para 10 dias: 240 ÷ 10 = 24 recenseadores.",
+    "E": "30 soma os prazos (20 + 10)."
+   },
+   "traps": {
+    "A": "formula",
+    "B": "detalhe",
+    "C": "formula",
+    "E": "formula"
+   },
+   "src": "Anexo III do edital, Matemática III",
+   "dif": "difícil",
+   "ordem": true
+  },
+  {
+   "tag": "Aumento e desconto sucessivos",
+   "cmd": "O salário de um recenseador era R$ 2 000,00. Recebeu um aumento de 10% e, depois, um desconto de 5% sobre o novo valor. Qual é o salário final, em reais?",
+   "alts": [
+    "R$ 2 000,00",
+    "R$ 2 090,00",
+    "R$ 2 100,00",
+    "R$ 2 110,00",
+    "R$ 2 200,00"
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "R$ 2 000,00 é o salário antes de qualquer mudança.",
+    "B": "Correto: 2 000 × 1,10 = 2 200; depois, 2 200 × 0,95 = 2 090.",
+    "C": "R$ 2 100,00 aplica 5% sobre o salário inicial, como se o desconto incidisse sobre o valor de partida.",
+    "D": "R$ 2 110,00 usa 5,5% sobre o salário inicial: os dois percentuais estão em bases diferentes e não se somam.",
+    "E": "R$ 2 200,00 é o salário após o aumento, sem o desconto."
+   },
+   "traps": {
+    "A": "detalhe",
+    "C": "formula",
+    "D": "formula",
+    "E": "detalhe"
+   },
+   "src": "Anexo III do edital, Matemática III",
+   "dif": "difícil",
+   "ordem": true
+  },
+  {
+   "tag": "Divisão proporcional com desconto",
+   "cmd": "Uma verba de R$ 3 000,00 foi dividida entre três equipes em partes diretamente proporcionais a 1, 2 e 3. A equipe que recebeu a parte de 3 teve, depois, 10% do próprio valor descontados. Quanto ficou com essa equipe, em reais?",
+   "alts": [
+    "R$ 1 000,00",
+    "R$ 1 350,00",
+    "R$ 1 500,00",
+    "R$ 1 650,00",
+    "R$ 1 800,00"
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "R$ 1 000,00 é a parte de quem recebeu 2 partes (2 × 500), e não a de 3 partes.",
+    "B": "Correto: 1 + 2 + 3 = 6 partes, cada uma valendo 500. A parte de 3 é 1 500, e 10% dela são 150. Sobram 1 350.",
+    "C": "R$ 1 500,00 é o valor antes do desconto.",
+    "D": "R$ 1 650,00 soma 10% ao valor da parte, quando o enunciado pede um desconto.",
+    "E": "R$ 1 800,00 divide 3 000 em 5 partes, em vez de 6."
+   },
+   "traps": {
+    "A": "formula",
+    "C": "detalhe",
+    "D": "oposto",
+    "E": "formula"
+   },
+   "src": "Anexo III do edital, Matemática III",
+   "dif": "difícil",
+   "ordem": true
+  },
+  {
+   "tag": "Porcentagem em compra",
+   "cmd": "Uma cooperativa comprou 480 sacos de adubo a R$ 25,00 cada um e recebeu 8% de desconto sobre o total da compra. Quanto pagou, em reais?",
+   "alts": [
+    "R$ 11 040,00",
+    "R$ 11 520,00",
+    "R$ 12 000,00",
+    "R$ 12 960,00",
+    "R$ 13 440,00"
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: 480 × 25 = 12 000. 8% de 12 000 são 960, e 12 000 − 960 = 11 040.",
+    "B": "R$ 11 520,00 usa desconto de 4%, a metade do desconto de fato recebido.",
+    "C": "R$ 12 000,00 é o total sem o desconto.",
+    "D": "R$ 12 960,00 soma os 8% em vez de descontá-los.",
+    "E": "R$ 13 440,00 usa R$ 28,00 por saco, valor que não aparece no enunciado."
+   },
+   "traps": {
+    "B": "formula",
+    "C": "detalhe",
+    "D": "oposto",
+    "E": "formula"
+   },
+   "src": "Anexo III do edital, Matemática III",
+   "dif": "média",
+   "ordem": true
+  },
+  {
+   "tag": "Valor original após aumento",
+   "cmd": "Após um crescimento de 20%, o número de domicílios de um setor passou a ser 1 800. Quantos domicílios havia antes do crescimento?",
+   "alts": [
+    "1 200",
+    "1 350",
+    "1 440",
+    "1 480",
+    "1 500"
+   ],
+   "ans": "E",
+   "ex": {
+    "A": "1 200 é 1 800 ÷ 1,5, usando um aumento de 50%, e não de 20%.",
+    "B": "1 350 é 75% de 1 800, como se 1 800 tivesse sido reduzido em 25%.",
+    "C": "1 440 é 80% de 1 800: aplica 20% sobre o valor final, em vez de dividir por 1,2.",
+    "D": "1 480 é uma divisão mal feita de 1 800 por 1,2, que dá 1 500.",
+    "E": "Correto: 1 800 ÷ 1,2 = 1 500. Conferindo, 20% de 1 500 são 300, e 1 500 + 300 = 1 800."
+   },
+   "traps": {
+    "A": "formula",
+    "B": "formula",
+    "C": "formula",
+    "D": "formula"
+   },
+   "src": "Anexo III do edital, Matemática III",
+   "dif": "difícil",
+   "ordem": true
+  },
+  {
+   "tag": "Fração de fração de domicílios",
+   "cmd": "Em um setor, 3/8 dos 480 domicílios tinham moradores com menos de 15 anos. Desses, apenas 1/4 respondeu ao questionário no primeiro dia. Quantos desses domicílios responderam no primeiro dia?",
+   "alts": [
+    "45",
+    "135",
+    "180",
+    "300",
+    "480"
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: 3/8 de 480 = 180 domicílios com menores de 15 anos; 1/4 de 180 = 45 responderam.",
+    "B": "135 é o que não respondeu no primeiro dia, e não o que respondeu.",
+    "C": "180 é o total de domicílios com menores de 15 anos, sem o passo da resposta.",
+    "D": "300 é 480 − 180, ou seja, os domicílios sem moradores com menos de 15 anos.",
+    "E": "480 é o total de domicílios do setor."
+   },
+   "traps": {
+    "B": "oposto",
+    "C": "detalhe",
+    "D": "formula",
+    "E": "detalhe"
+   },
+   "src": "Anexo III do edital, Matemática II",
+   "dif": "difícil",
+   "ordem": true
+  },
+  {
+   "tag": "Mistura e partes proporcionais",
+   "cmd": "Uma mistura de sementes tem 3 partes de feijão para cada 2 partes de milho. Em 900 kg dessa mistura, quantos quilos são de milho?",
+   "alts": [
+    "270",
+    "300",
+    "360",
+    "450",
+    "540"
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "270 divide 900 por 10 e multiplica por 3: soma as partes errado (10 em vez de 5) e usa as 3 partes do feijão.",
+    "B": "300 divide 900 por 3, usando só o número de partes do feijão.",
+    "C": "Correto: 3 + 2 = 5 partes; 900 ÷ 5 = 180 kg por parte. Milho: 2 × 180 = 360 kg.",
+    "D": "450 é metade de 900, como se as duas partes fossem iguais.",
+    "E": "540 é a quantidade de feijão: troca os componentes da mistura."
+   },
+   "traps": {
+    "A": "formula",
+    "B": "formula",
+    "D": "formula",
+    "E": "oposto"
+   },
+   "src": "Anexo III do edital, Matemática III",
+   "dif": "difícil",
+   "ordem": true
+  }
+ ]
+}

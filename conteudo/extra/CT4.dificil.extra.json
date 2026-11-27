@@ -1,0 +1,276 @@
+{
+ "qs": [
+  {
+   "tag": "Unidades territoriais - distrito e município",
+   "dif": "difícil",
+   "cmd": "Uma unidade territorial é criada por legislação municipal, divide o município e não tem autonomia administrativa. Outra unidade é criada por lei estadual e tem autonomia. Quais são essas duas unidades, nessa ordem?",
+   "alts": [
+    "Distrito e município, respectivamente, porque o distrito é criado por lei municipal e o município por lei estadual.",
+    "Município e distrito, respectivamente, porque o município é criado por lei municipal e o distrito por lei estadual.",
+    "Setor censitário e município, respectivamente, porque o setor é criado por lei municipal e o município por lei estadual.",
+    "Distrito e Unidade da Federação, respectivamente, porque a UF é criada por legislação municipal e o distrito por lei estadual.",
+    "Subdistrito e município, respectivamente, porque o subdistrito tem autonomia administrativa e o município é subordinado ao distrito."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correta: distritos são criados por legislação municipal e não têm autonomia administrativa; municípios são criados, incorporados, fundidos ou desmembrados por lei estadual (p. 32).",
+    "B": "Errado porque a ordem está invertida: o município é criado por lei estadual, e o distrito, por legislação municipal (p. 32).",
+    "C": "Errado porque o setor censitário é uma subdivisão estatística feita pelo IBGE, e não uma unidade criada por legislação municipal (p. 33).",
+    "D": "Errado porque a UF não é criada por legislação municipal, e os estados e o Distrito Federal são as unidades de maior abrangência (p. 32).",
+    "E": "Errado porque o distrito é que está subordinado ao governo municipal, e não o contrário; subdistritos existem só em poucas cidades (p. 32 e p. 33)."
+   },
+   "traps": {
+    "B": "oposto",
+    "C": "conteudo",
+    "D": "oposto",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 32"
+  },
+  {
+   "tag": "Áreas de PCTs - afirmativas",
+   "dif": "difícil",
+   "ordem": true,
+   "cmd": "Sobre as áreas de Povos e Comunidades Tradicionais, analise. I. Agrupamentos indígenas e agrupamentos quilombolas são categoria de áreas identificadas pelo IBGE. II. Terras Indígenas e Territórios Quilombolas oficialmente delimitados integram a categoria dos territórios reconhecidos pelo Estado. III. As AIOs seguem a setorização do IBGE e, por isso, não podem ser maiores que um setor censitário. Está correto o que se afirma em:",
+   "alts": [
+    "somente I.",
+    "somente II.",
+    "I e II.",
+    "II e III.",
+    "I, II e III."
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "Errado porque a afirmativa II também está certa: terras indígenas oficialmente delimitadas integram os territórios reconhecidos pelo Estado (p. 40).",
+    "B": "Errado porque a afirmativa I também está certa: agrupamentos indígenas e quilombolas são identificados pelo IBGE (p. 40).",
+    "C": "Correta: as afirmativas I e II estão certas, e a III está errada, pois as AIOs não seguem a setorização e podem ser maiores ou menores que um setor (p. 40 e p. 41).",
+    "D": "Errado porque a afirmativa III é falsa: as AIOs não seguem a setorização do IBGE, e podem cobrir até um município inteiro (p. 41).",
+    "E": "Errado porque a afirmativa III é falsa, pois as AIOs não seguem a setorização do IBGE e não ficam limitadas a um setor (p. 41)."
+   },
+   "traps": {
+    "A": "conteudo",
+    "B": "conteudo",
+    "D": "oposto",
+    "E": "oposto"
+   },
+   "src": "apostila p. 40 e p. 41"
+  },
+  {
+   "tag": "Agrupamentos indígena e quilombola",
+   "dif": "difícil",
+   "cmd": "Em um território, há um grupo de 14 indígenas e um grupo de 15 quilombolas autodeclarados. Nos dois casos, as pessoas vivem em moradias contíguas, com vínculos familiares ou comunitários. Como esses grupos se classificam, segundo a apostila?",
+   "alts": [
+    "O grupo indígena não forma agrupamento, e o quilombola forma agrupamento, por ter 15 ou mais indivíduos autodeclarados.",
+    "Os dois formam agrupamento, pois o critério é de 14 ou mais indivíduos, sem diferença entre indígenas e quilombolas.",
+    "Nenhum forma agrupamento, pois o critério para ambos é de 50 indivíduos residindo há mais de um ano no local.",
+    "O grupo indígena forma agrupamento por ter 14 indivíduos, e o quilombola precisa de 50 para ser agrupamento.",
+    "O grupo quilombola não forma agrupamento, pois a autodeclaração precisa ser comprovada por documento oficial do grupo."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correta: o agrupamento indígena exige 15 ou mais indivíduos indígenas, e o quilombola, 15 ou mais autodeclarados, em moradias contíguas (p. 37 e p. 38).",
+    "B": "Errado porque o mínimo é de 15 indivíduos, e não de 14, nos dois casos (p. 37 e p. 38).",
+    "C": "Errado porque o número 50 é de outros tipos, como acampamento e quartel; os agrupamentos têm mínimo de 15 (p. 37 e p. 38).",
+    "D": "Errado porque 14 indivíduos fica abaixo do mínimo de 15 do agrupamento indígena, e 50 não é critério do quilombola (p. 37 e p. 38).",
+    "E": "Errado porque a apostila pede que a identificação seja registrada sem questionamentos nem comprovações (p. 40)."
+   },
+   "traps": {
+    "B": "formula",
+    "C": "conteudo",
+    "D": "oposto",
+    "E": "oposto"
+   },
+   "src": "apostila p. 37 e p. 38"
+  },
+  {
+   "tag": "Tipos de setor - afirmativas",
+   "dif": "difícil",
+   "ordem": true,
+   "cmd": "Analise as afirmativas sobre tipos de setores censitários. I. O agrupamento quilombola exige 15 ou mais indivíduos, sem precisar que sejam autodeclarados. II. A agrovila é o setor com mais de 50 domicílios associados a Projetos de Assentamento. III. O setor com baixo patamar domiciliar tem alta quantidade de domicílios. Está correto o que se afirma em:",
+   "alts": [
+    "somente I.",
+    "somente II.",
+    "I e II.",
+    "II e III.",
+    "I, II e III."
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "Errado porque a afirmativa I é falsa: o agrupamento quilombola exige indivíduos autodeclarados quilombolas (p. 38).",
+    "B": "Correta: só a afirmativa II está certa, pois agrovila tem mais de 50 domicílios em Projetos de Assentamento (p. 38), e I e III são falsas.",
+    "C": "Errado porque a afirmativa I é falsa, já que o agrupamento quilombola exige autodeclaração (p. 38).",
+    "D": "Errado porque a afirmativa III é falsa: baixo patamar domiciliar significa baixa quantidade de domicílios, ou nenhum identificado (p. 37).",
+    "E": "Errado porque I e III são falsas: a autodeclaração é exigida, e baixo patamar é baixa quantidade de domicílios (p. 37 e p. 38)."
+   },
+   "traps": {
+    "A": "conteudo",
+    "C": "oposto",
+    "D": "oposto",
+    "E": "exagero"
+   },
+   "src": "apostila p. 37 e p. 38"
+  },
+  {
+   "tag": "AIO - acesso e DMC",
+   "dif": "difícil",
+   "cmd": "Um setor rural está, total ou parcialmente, dentro de uma Área de Interesse Operacional (AIO) de povo tradicional. Segundo a apostila, o que a apostila diz sobre o acesso e o que aparece no DMC?",
+   "alts": [
+    "O acesso é negociado previamente com lideranças, associações e órgãos parceiros; no DMC, aparecem perguntas específicas para a área.",
+    "Entrar livremente no setor, pois a AIO só altera o mapa impresso; o DMC continua com o questionário padrão, sem mudanças.",
+    "Pedir autorização prévia à FUNAI em qualquer AIO; no DMC, as perguntas específicas aparecem somente para setores urbanos.",
+    "Negociar o acesso somente depois da coleta; no DMC, as perguntas específicas aparecem apenas quando a área é um município inteiro.",
+    "Definir o acesso conforme a conveniência do recenseador no dia da visita; no DMC, a área não aparece, pois não segue a setorização."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correta: as condições de acesso são negociadas previamente com lideranças, associações e órgãos parceiros, e as perguntas específicas aparecem no DMC (p. 41).",
+    "B": "Errado porque a área é carregada automaticamente no mapa digital e as perguntas específicas aparecem no DMC, o que muda a entrevista (p. 41).",
+    "C": "Errado porque a apostila fala em negociar o acesso com lideranças e parceiros, e não em autorização da FUNAI; as perguntas valem para a área (p. 41).",
+    "D": "Errado porque a negociação do acesso é prévia à coleta, e não posterior a ela (p. 41).",
+    "E": "Errado porque o acesso não é definido pela conveniência do recenseador, mas negociado previamente; a área aparece no mapa digital do setor (p. 41)."
+   },
+   "traps": {
+    "B": "conteudo",
+    "C": "conteudo",
+    "D": "oposto",
+    "E": "oposto"
+   },
+   "src": "apostila p. 41"
+  },
+  {
+   "tag": "Núcleo urbano e área rural dispersa",
+   "dif": "difícil",
+   "cmd": "Um loteamento com características urbanas fica a 1,5 km da cidade mais próxima, e um conjunto de casas espalhadas na zona rural tem estabelecimentos agropecuários. Segundo a apostila, como essas áreas se classificam, respectivamente?",
+   "alts": [
+    "Núcleo urbano, pelo loteamento com características urbanas; e área rural de ocupação dispersa, pelas casas espalhadas com estabelecimentos agropecuários.",
+    "Aglomerado rural, pela distância de 1,5 km da cidade; e área urbana de baixa densidade, pelas casas espalhadas na zona rural.",
+    "Área urbana de alta densidade, pelo loteamento; e núcleo urbano, pelas casas espalhadas na zona rural com estabelecimentos.",
+    "Núcleo urbano, por ficar a menos de 1 km da cidade; e aglomerado rural, pelas casas espalhadas na zona rural.",
+    "Massa d'água, pela extensão do loteamento; e área rural de ocupação dispersa, pelo número de domicílios do conjunto."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correta: núcleo urbano inclui loteamentos com características urbanas, mesmo a mais de 1 km da cidade; e a dispersão rural é a outra classificação (p. 36).",
+    "B": "Errado porque aglomerado rural fica excluído quando a área tem características urbanas, como loteamento; esse caso é núcleo urbano (p. 36).",
+    "C": "Errado porque alta densidade de edificações não descreve um loteamento a 1,5 km, e casas espalhadas não formam núcleo urbano (p. 36).",
+    "D": "Errado porque o loteamento não fica a menos de 1 km, e casas espalhadas na zona rural formam área de ocupação dispersa, não aglomerado (p. 36).",
+    "E": "Errado porque massa d'água é grande porção de água, que não é área de coleta, e a dispersão rural se define pelos domicílios dispersos (p. 36)."
+   },
+   "traps": {
+    "B": "conteudo",
+    "C": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 36"
+  },
+  {
+   "tag": "Massa d'água e área urbana",
+   "dif": "média",
+   "cmd": "Um setor tem uma grande porção de água interior, e outra parte é uma área urbana de baixa densidade de edificações, com presença de estabelecimentos agropecuários. Sobre esses dois elementos, o que a apostila permite afirmar?",
+   "alts": [
+    "A massa d'água não é área de coleta, mas pode interferir na operação; a área urbana de baixa densidade pode ter estabelecimentos agropecuários.",
+    "A massa d'água é área de coleta, e a área urbana de baixa densidade só tem estabelecimentos agropecuários quando é núcleo urbano.",
+    "A massa d'água deve ser visitada pelo recenseador, e a área urbana de baixa densidade não interfere na operação.",
+    "Ambas são tipos especiais de setor, visitados somente se tiverem produção agropecuária, florestal ou aquícola.",
+    "A massa d'água é um tipo de setor com pré-abordagem específica, e a área urbana de baixa densidade é sempre não especial."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correta: a apostila diz que massas d'água não são áreas de coleta, mas podem interferir, e que a baixa densidade pode ter estabelecimentos agropecuários (p. 35 e p. 36).",
+    "B": "Errado porque massa d'água não é área de coleta, e a área de baixa densidade pode ter estabelecimentos; a palavra nunca é exagero (p. 35 e p. 36).",
+    "C": "Errado porque massa d'água não é área de coleta, e ela pode interferir na operação, o que contraria a ideia de que não interfere (p. 36).",
+    "D": "Errado porque a regra de produção vale para os tipos especiais, e a massa d'água não é área de coleta (p. 36).",
+    "E": "Errado porque massa d'água é classificação do setor, não tipo com pré-abordagem, e baixa densidade não é sempre não especial (p. 36 e p. 37)."
+   },
+   "traps": {
+    "B": "exagero",
+    "C": "oposto",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 35 e p. 36"
+  },
+  {
+   "tag": "Geocódigo - identificação única",
+   "dif": "difícil",
+   "cmd": "Dois setores de um mesmo estado têm o mesmo número de setor, mas estão em municípios diferentes. Como o IBGE garante que cada setor seja identificado de forma única?",
+   "alts": [
+    "Pelo geocódigo, que reúne UF, município, distrito, subdistrito e número do setor, e não só o número.",
+    "Pelo número do setor, que é único em todo o país, independentemente do município onde o setor está localizado.",
+    "Pela situação e pelo tipo do setor, que mudam a cada município e identificam cada setor de forma única no país.",
+    "Pelo número de domicílios de cada setor, que é sempre diferente entre setores vizinhos de um mesmo município.",
+    "Pelo nome do Recenseador e pelo número de estabelecimentos, anotados no canto superior direito do Descritivo do Setor."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correta: o geocódigo identifica cada setor de forma única e reúne UF, município, distrito, subdistrito e número (p. 34).",
+    "B": "Errado porque o número sozinho não basta, pois setores de municípios diferentes podem ter o mesmo número (p. 34).",
+    "C": "Errado porque situação e tipo são dois códigos de classificação, e não identificam cada setor de forma única (p. 34 e p. 35).",
+    "D": "Errado porque número de domicílios não é código de identificação; a apostila fala em número de estabelecimentos para a carga de trabalho (p. 33 e p. 34).",
+    "E": "Errado porque o nome do Recenseador não é código do setor; o que aparece no canto superior direito do Descritivo é o geocódigo (p. 34)."
+   },
+   "traps": {
+    "B": "conteudo",
+    "C": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 34"
+  },
+  {
+   "tag": "Terras indígenas - guia e consulta",
+   "dif": "média",
+   "cmd": "Em terras indígenas, o recenseador precisa muitas vezes de acompanhamento. Quais órgãos apoiam a indicação do guia e qual norma garante a consulta aos povos tradicionais?",
+   "alts": [
+    "FUNAI e SESAI apoiam a indicação do guia; a consulta é garantida pela Convenção nº 169 da OIT.",
+    "Somente a SESAI apoia a indicação do guia; a consulta aos povos é garantida por lei municipal de cada estado.",
+    "FUNAI e IBGE apoiam a indicação do guia; a consulta aos povos é garantida pela Convenção nº 169 apenas em áreas urbanas.",
+    "FUNAI e SESAI apoiam a indicação do guia; a consulta é dispensada quando o informante fala português no domicílio.",
+    "A OIT apoia a indicação do guia; a consulta aos povos é facultativa e depende apenas da autorização do líder comunitário."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correta: a indicação do guia tem apoio da FUNAI e da SESAI, e a Convenção nº 169 da OIT determina a consulta aos povos (p. 42).",
+    "B": "Errado porque a indicação tem apoio da FUNAI, além da SESAI, e a consulta vem de convenção internacional, não de lei municipal (p. 42).",
+    "C": "Errado porque o IBGE não é citado como apoio à indicação do guia, e a Convenção nº 169 não se limita a áreas urbanas (p. 42).",
+    "D": "Errado porque a consulta é obrigatória e não depende da língua falada no domicílio; o dado de 67,1% não altera essa regra (p. 42).",
+    "E": "Errado porque a OIT garante a consulta, mas não indica guias, e a consulta é obrigatória, não facultativa (p. 42)."
+   },
+   "traps": {
+    "B": "conteudo",
+    "C": "exagero",
+    "D": "oposto",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 42"
+  },
+  {
+   "tag": "Pertencimento plural",
+   "dif": "difícil",
+   "cmd": "Durante uma entrevista, um morador diz que se reconhece como pertencente a duas comunidades tradicionais. Segundo a apostila, como o recenseador deve proceder e qual princípio sustenta essa conduta?",
+   "alts": [
+    "Registrar as duas identificações como o informante declarou, porque o pertencimento étnico é autodeclaratório e admite mais de uma identidade.",
+    "Registrar apenas uma delas, a que pareça mais formal, porque a apostila exige um único pertencimento por pessoa.",
+    "Registrar as duas, mas pedir comprovação, porque um pertencimento múltiplo precisa de documento que confirme a declaração.",
+    "Registrar a que aparecer no mapa da AIO, porque a identidade é definida pelo território, e não pela própria pessoa.",
+    "Registrar as duas somente se o morador estiver em terra indígena, pois fora dela a autodeclaração não vale para registro."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correta: a apostila diz que uma pessoa pode se reconhecer em mais de uma comunidade e que a identificação segue a declaração do informante (p. 40).",
+    "B": "Errado porque a apostila admite mais de um pertencimento, e escolher apenas um distorce a declaração do informante (p. 40).",
+    "C": "Errado porque a apostila proíbe questionamentos e tentativas de correção, e pedir comprovação seria esse tipo de questionamento (p. 40).",
+    "D": "Errado porque a identidade é a declarada pela própria pessoa ou grupo, e não definida pela AIO no mapa (p. 40 e p. 41).",
+    "E": "Errado porque o pertencimento autodeclaratório não depende de estar em terra indígena, e a apostila não restringe o registro a esse caso (p. 40)."
+   },
+   "traps": {
+    "B": "oposto",
+    "C": "oposto",
+    "D": "conteudo",
+    "E": "exagero"
+   },
+   "src": "apostila p. 40"
+  }
+ ]
+}

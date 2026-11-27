@@ -20,15 +20,15 @@
     ]
   },
   {
-    "title": "High cyclomatic complexity: tools.valida (63)",
+    "title": "High cyclomatic complexity: tools.valida (71)",
     "source": "complexity-outliers",
-    "description": "\"tools.valida\" has a cyclomatic complexity of 63 — well above the repo average. Highly branched functions are hard to test fully and are frequent defect sites.",
+    "description": "\"tools.valida\" has a cyclomatic complexity of 71 — well above the repo average. Highly branched functions are hard to test fully and are frequent defect sites.",
     "confidence": 0.7,
     "evidence": [
       {
         "file": "tools/build-conteudo.mjs",
         "symbol": "tools.valida",
-        "detail": "cyclomatic complexity 63 at line 39",
+        "detail": "cyclomatic complexity 71 at line 39",
         "line": 39,
         "fact_id": "0161c7649a63f82ea1a8176014c98b01"
       }
@@ -224,9 +224,9 @@
     ]
   },
   {
-    "title": "Additional dead-code candidates: 105 more (see find_orphans)",
+    "title": "Additional dead-code candidates: 130 more (see find_orphans)",
     "source": "dead-code",
-    "description": "0 further high/medium-confidence orphan(s) were omitted from individual insights and 105 low-confidence orphan(s) (methods/types/consts/vars — usage not edge-tracked) were not surfaced individually. Use the find_orphans tool (output_mode=full) for the complete list.",
+    "description": "0 further high/medium-confidence orphan(s) were omitted from individual insights and 130 low-confidence orphan(s) (methods/types/consts/vars — usage not edge-tracked) were not surfaced individually. Use the find_orphans tool (output_mode=full) for the complete list.",
     "confidence": 0.4,
     "evidence": null,
     "suggested_actions": [
@@ -392,7 +392,7 @@
       },
       {
         "symbol": "tools.valida",
-        "detail": "loop_depth=2, loop_count=11, cyclomatic=63",
+        "detail": "loop_depth=2, loop_count=12, cyclomatic=71",
         "fact_id": "0161c7649a63f82ea1a8176014c98b01"
       }
     ],
@@ -411,7 +411,7 @@
         "file": "tools/build-conteudo.mjs",
         "symbol": "tools.monta",
         "detail": "Loops here call other looping functions; worst-case nesting compounds across the call graph to about O(n²).",
-        "line": 75,
+        "line": 78,
         "fact_id": "ede093ca042fd9ed961029098e9fcb38"
       },
       {

@@ -1,0 +1,294 @@
+{
+ "qs": [
+  {
+   "tag": "conectivo: ainda que",
+   "cmd": "Na frase 'fazem um percurso de reconhecimento antes da coleta, ainda que o cronograma seja apertado', a oração iniciada por 'ainda que' expressa uma relação de:",
+   "alts": [
+    "causa: o cronograma apertado é o motivo que obriga o recenseador a fazer o percurso de reconhecimento antes da coleta.",
+    "concessão: o percurso é feito mesmo havendo um obstáculo, que é o cronograma apertado, sem que ele impeça a realização.",
+    "finalidade: o cronograma apertado é apresentado como objetivo que o percurso de reconhecimento pretende alcançar.",
+    "consequência: o percurso de reconhecimento é o resultado de um cronograma apertado que já havia sido definido pelo supervisor.",
+    "condição: o percurso só deve ser feito se o cronograma estiver apertado, e nunca em situações de prazo folgado."
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "Esse é o erro de quem lê 'ainda que' como 'porque'. A oração não dá a razão do percurso; ela admite um obstáculo que não o impede.",
+    "B": "Correto: a oração admite um obstáculo, o prazo curto, e mesmo assim o percurso é feito. Essa é a relação de concessão.",
+    "C": "Finalidade pede um objetivo a ser alcançado com o percurso. Aqui o prazo não é objetivo de nada, e sim um obstáculo.",
+    "D": "Consequência apresentaria o percurso como resultado do cronograma; a oração não traz um efeito, e sim um obstáculo que não impede o percurso.",
+    "E": "Condição diria que o percurso depende do prazo. O texto diz o contrário, pois o percurso é feito mesmo com prazo apertado; 'nunca' é exagero."
+   },
+   "traps": {
+    "A": "conteudo",
+    "C": "conteudo",
+    "D": "oposto",
+    "E": "exagero"
+   },
+   "dif": "difícil",
+   "base": [
+    "Antes de sair para o campo, o recenseador confere o mapa do setor e separa o material de trabalho. Essa preparação não é um detalhe: uma área mal conhecida leva a visitas repetidas e a domicílios deixados de fora. Por isso, muitos profissionais fazem um percurso de reconhecimento antes da coleta, ainda que o cronograma seja apertado. Quando encontram uma rua sem nome no mapa, anotam a referência mais próxima e informam o supervisor, que corrige a base. Assim, o trabalho avança com menos retrabalho."
+   ]
+  },
+  {
+   "tag": "pronome: referente de 'Essa'",
+   "cmd": "No segundo período do texto, o termo 'Essa' em 'Essa preparação não é um detalhe' retoma:",
+   "alts": [
+    "a rua sem nome que aparece no mapa do setor e que precisa ser anotada pelo recenseador antes da coleta.",
+    "a visita repetida a um domicílio, que a área mal conhecida costuma provocar durante o trabalho de campo.",
+    "o cronograma apertado, que muitos profissionais enfrentam ao iniciar a coleta de dados no campo.",
+    "o conjunto de ações de conferir o mapa do setor e separar o material de trabalho antes de sair para o campo.",
+    "a entrega do material ao supervisor, que corrige a base de dados depois de cada visita realizada."
+   ],
+   "ans": "D",
+   "ex": {
+    "A": "A rua sem nome é um detalhe do texto, mas não é o que 'Essa' retoma; o termo aponta para a preparação em si.",
+    "B": "A visita repetida é consequência da área mal conhecida, citada depois. 'Essa' retoma a preparação, não o problema que ela evita.",
+    "C": "O cronograma apertado aparece na frase seguinte, como ressalva. 'Essa' não retoma esse prazo.",
+    "D": "Correto: 'Essa preparação' remete às ações do início do texto, conferir o mapa e separar o material, antes da saída.",
+    "E": "A entrega ao supervisor ocorre depois da coleta e não faz parte da preparação descrita no início do texto."
+   },
+   "traps": {
+    "A": "detalhe",
+    "B": "detalhe",
+    "C": "conteudo",
+    "E": "conteudo"
+   },
+   "dif": "difícil",
+   "base": [
+    "Antes de sair para o campo, o recenseador confere o mapa do setor e separa o material de trabalho. Essa preparação não é um detalhe: uma área mal conhecida leva a visitas repetidas e a domicílios deixados de fora. Por isso, muitos profissionais fazem um percurso de reconhecimento antes da coleta, ainda que o cronograma seja apertado. Quando encontram uma rua sem nome no mapa, anotam a referência mais próxima e informam o supervisor, que corrige a base. Assim, o trabalho avança com menos retrabalho."
+   ]
+  },
+  {
+   "tag": "inferência: reconhecimento prévio",
+   "cmd": "Pelo texto, conclui-se que o reconhecimento do setor antes da coleta tende a:",
+   "alts": [
+    "eliminar totalmente a necessidade de consultar o supervisor quando surgirem dúvidas sobre o mapa do setor.",
+    "aumentar o número de visitas, já que cada rua sem nome exige uma nova passagem pelo mesmo ponto da área.",
+    "reduzir visitas repetidas e domicílios deixados de fora, porque a área fica melhor conhecida antes da coleta.",
+    "substituir a conferência do mapa pela anotação da referência mais próxima em cada domicílio visitado no setor.",
+    "adiar a coleta até que o cronograma esteja folgado, evitando qualquer atraso no percurso de campo."
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "Eliminar totalmente a consulta vai além do texto: o supervisor corrige a base, e 'totalmente' é exagero.",
+    "B": "A rua sem nome é anotada e levada ao supervisor; ela não exige nova passagem. A frase inverte o efeito descrito.",
+    "C": "Correto: o texto diz que a área mal conhecida leva a visitas repetidas; o reconhecimento prévio faz o contrário.",
+    "D": "A referência mais próxima é anotada quando a rua não tem nome; ela não substitui a conferência prévia do mapa.",
+    "E": "Adiar a coleta é o oposto do que o texto descreve: os profissionais fazem o percurso mesmo com cronograma apertado."
+   },
+   "traps": {
+    "A": "exagero",
+    "B": "oposto",
+    "D": "conteudo",
+    "E": "oposto"
+   },
+   "dif": "difícil",
+   "base": [
+    "Antes de sair para o campo, o recenseador confere o mapa do setor e separa o material de trabalho. Essa preparação não é um detalhe: uma área mal conhecida leva a visitas repetidas e a domicílios deixados de fora. Por isso, muitos profissionais fazem um percurso de reconhecimento antes da coleta, ainda que o cronograma seja apertado. Quando encontram uma rua sem nome no mapa, anotam a referência mais próxima e informam o supervisor, que corrige a base. Assim, o trabalho avança com menos retrabalho."
+   ]
+  },
+  {
+   "tag": "sentido: antônimo",
+   "cmd": "No texto, a palavra 'desconfiança' tem sentido oposto ao de:",
+   "alts": [
+    "confiança: crença firme na honestidade e na boa intenção de quem está diante da pessoa, sem receio de engano.",
+    "receio: temor antecipado de que algo ruim aconteça durante a visita ao domicílio.",
+    "suspeita: juízo desfavorável formado sobre alguém antes mesmo de qualquer contato direto com essa pessoa.",
+    "cautela: atitude de quem age com prudência e evita se expor a riscos desnecessários diante de estranhos.",
+    "dúvida: incerteza sobre a verdade de uma informação, que ainda não foi confirmada pelos fatos apresentados."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: confiança é o contrário de desconfiança; a moradora abriu a porta sem essa crença, o que torna a palavra oposta.",
+    "B": "Receio é sinônimo próximo de desconfiança, pois ambos expressam temor diante de algo ou de alguém.",
+    "C": "Suspeita é sentido próximo de desconfiança; quem suspeita já desconfia, por isso não é oposto.",
+    "D": "Cautela é uma atitude ligada à desconfiança, e não seu contrário; quem age com cautela pode continuar desconfiado.",
+    "E": "Dúvida e desconfiança se aproximam por indicar incerteza, não por serem opostas."
+   },
+   "traps": {
+    "B": "conteudo",
+    "C": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "dif": "média",
+   "base": [
+    "Dona Lúcia abriu a porta com desconfiança, mas aceitou responder às perguntas depois que o recenseador lhe mostrou o crachá. A entrevista durou pouco, porque ela já tinha anotado os dados da família em um caderno. Ao final, perguntou se os questionários seriam recolhidos em outro dia. O recenseador explicou que não e agradeceu a paciência da moradora."
+   ]
+  },
+  {
+   "tag": "conectivo: porque (causa)",
+   "cmd": "Na relação entre 'A entrevista durou pouco' e 'porque ela já tinha anotado os dados da família em um caderno', o segundo trecho expressa:",
+   "alts": [
+    "consequência: a entrevista foi breve e, por isso, a moradora passou a anotar os dados da família no caderno.",
+    "finalidade: a moradora anotou os dados no caderno para que a entrevista fosse breve, como havia combinado antes.",
+    "concessão: a entrevista foi breve, embora a moradora tivesse anotado os dados da família no caderno previamente.",
+    "condição: a entrevista só seria breve se a moradora tivesse anotado os dados da família em um caderno antes.",
+    "causa: o caderno com os dados já anotados explica por que a entrevista foi breve, de forma direta e sem rodeios."
+   ],
+   "ans": "E",
+   "ex": {
+    "A": "A relação está invertida: a brevidade é o efeito, e a anotação prévia é a causa dele, e não o contrário.",
+    "B": "Finalidade indicaria uma intenção da moradora ao anotar. O texto só dá a razão do fato, sem falar de intenção ou combinação.",
+    "C": "Concessão pede um obstáculo que não impede o fato. O texto não traz obstáculo, e o 'embora' não aparece.",
+    "D": "Condição diria que a brevidade dependia de uma anotação hipotética. O texto apresenta a anotação como fato já ocorrido.",
+    "E": "Correto: o 'porque' introduz a causa; os dados já anotados são a razão de a entrevista ter sido curta."
+   },
+   "traps": {
+    "A": "oposto",
+    "B": "conteudo",
+    "C": "formula",
+    "D": "conteudo"
+   },
+   "dif": "difícil",
+   "base": [
+    "Dona Lúcia abriu a porta com desconfiança, mas aceitou responder às perguntas depois que o recenseador lhe mostrou o crachá. A entrevista durou pouco, porque ela já tinha anotado os dados da família em um caderno. Ao final, perguntou se os questionários seriam recolhidos em outro dia. O recenseador explicou que não e agradeceu a paciência da moradora."
+   ]
+  },
+  {
+   "tag": "conectivo: depois que (tempo)",
+   "cmd": "No trecho 'mas aceitou responder às perguntas depois que o recenseador lhe mostrou o crachá', a oração iniciada por 'depois que' indica:",
+   "alts": [
+    "causa: a moradora aceitou responder por causa do crachá, sem que houvesse qualquer outro motivo para isso.",
+    "oposição: a moradora aceitou a entrevista apesar da apresentação do crachá, que ela não reconheceu como válido.",
+    "tempo: a aceitação aconteceu após a apresentação do crachá, como etapa seguinte do contato inicial feito pelo recenseador.",
+    "finalidade: o recenseador mostrou o crachá para que a moradora aceitasse responder às perguntas da pesquisa.",
+    "proporção: a moradora aceitou responder na medida em que o crachá foi mostrado, aos poucos e sem pressa."
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "Essa é a confusão com 'porque'. 'Depois que' marca sequência no tempo, e o texto não diz que o crachá causou a aceitação.",
+    "B": "Oposição pede um contraste, e o texto não contrapõe o crachá à aceitação; a relação é de sequência.",
+    "C": "Correto: a oração marca o momento em que a aceitação acontece, logo após a apresentação do crachá.",
+    "D": "Finalidade seria uma intenção do recenseador ao mostrar o crachá. O texto só descreve a ordem dos fatos.",
+    "E": "Proporção indica acompanhamento gradual, e o texto não diz que a aceitação aconteceu aos poucos."
+   },
+   "traps": {
+    "A": "formula",
+    "B": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "dif": "difícil",
+   "base": [
+    "Dona Lúcia abriu a porta com desconfiança, mas aceitou responder às perguntas depois que o recenseador lhe mostrou o crachá. A entrevista durou pouco, porque ela já tinha anotado os dados da família em um caderno. Ao final, perguntou se os questionários seriam recolhidos em outro dia. O recenseador explicou que não e agradeceu a paciência da moradora."
+   ]
+  },
+  {
+   "tag": "sentido: 'ponto' em contexto",
+   "cmd": "Na frase 'a equipe chegou ao ponto de coleta antes do horário marcado', a palavra 'ponto' tem o mesmo sentido de:",
+   "alts": [
+    "pontuação: coloque um ponto final na frase para indicar que o período terminou e a ideia foi concluída.",
+    "lugar: o ponto de ônibus fica em frente à escola, e os passageiros aguardam ali a chegada da condução.",
+    "momento: chegou ao ponto da discussão em que ninguém mais queria ceder à proposta apresentada pelo grupo.",
+    "costura: a costureira refez cada ponto da barra do vestido com bastante cuidado.",
+    "nota: a equipe obteve bons pontos na avaliação do treinamento, somando mais que a média dos demais setores."
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "Ponto final é sinal de pontuação, sentido que não se aplica à chegada da equipe a um lugar.",
+    "B": "Correto: ponto de coleta é o lugar onde a coleta se realiza; ponto de ônibus também designa um lugar determinado.",
+    "C": "Aqui ponto indica um estágio de uma discussão. O texto fala de um lugar, e não de um momento.",
+    "D": "Ponto de costura é outro sentido da mesma palavra, ligado a agulha e linha, e não ao trabalho de campo.",
+    "E": "Bons pontos significa pontuação ou nota; a frase do texto não se refere a avaliação nenhuma."
+   },
+   "traps": {
+    "A": "conteudo",
+    "C": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "dif": "média",
+   "base": [
+    "Em uma manhã de agosto, a equipe chegou ao ponto de coleta antes do horário marcado. O trabalho de campo é exaustivo, e por isso o supervisor distribuiu a rota com cuidado. Cada recenseador recebeu um mapa do setor, pois os dados precisam ser registrados de modo inequívoco. O supervisor pediu que a data de cada visita fosse anotada na ficha, para evitar repetições."
+   ]
+  },
+  {
+   "tag": "sinônimo em contexto",
+   "cmd": "Na frase 'O trabalho de campo é exaustivo', a palavra 'exaustivo' tem sentido equivalente a:",
+   "alts": [
+    "trivial: simples e sem importância, que não exige esforço maior de quem executa a tarefa no dia a dia.",
+    "extenso: longo em quantidade ou no tempo de duração, sem relação direta com o esforço de quem trabalha.",
+    "pontual: que cumpre o horário marcado e chega na hora certa aos compromissos firmados com a equipe.",
+    "cansativo: que provoca muito cansaço físico e mental, exigindo intervalos de descanso durante a jornada.",
+    "vago: impreciso e sem clareza suficiente, o que não se aplica ao trabalho organizado pelo supervisor."
+   ],
+   "ans": "D",
+   "ex": {
+    "A": "Trivial é o oposto de exaustivo: indica tarefa leve, que não cansa, e não o que exige esforço grande.",
+    "B": "Extenso fala de tamanho ou duração; o trabalho pode ser longo, mas a palavra não significa cansativo.",
+    "C": "Pontual indica pontualidade, qualidade de quem cumpre horários, e não o esforço que o trabalho exige.",
+    "D": "Correto: exaustivo significa que esgota as forças; cansativo traz esse mesmo sentido no contexto.",
+    "E": "Vago é a falta de precisão; o texto não fala em imprecisão, e sim em esgotamento."
+   },
+   "traps": {
+    "A": "oposto",
+    "B": "detalhe",
+    "C": "conteudo",
+    "E": "conteudo"
+   },
+   "dif": "média",
+   "base": [
+    "Em uma manhã de agosto, a equipe chegou ao ponto de coleta antes do horário marcado. O trabalho de campo é exaustivo, e por isso o supervisor distribuiu a rota com cuidado. Cada recenseador recebeu um mapa do setor, pois os dados precisam ser registrados de modo inequívoco. O supervisor pediu que a data de cada visita fosse anotada na ficha, para evitar repetições."
+   ]
+  },
+  {
+   "tag": "sinônimo: 'inequívoco'",
+   "cmd": "Na frase 'os dados precisam ser registrados de modo inequívoco', a expressão 'de modo inequívoco' tem sentido equivalente a:",
+   "alts": [
+    "incompleto: que deixa de lado parte das informações exigidas no questionário de cada domicílio visitado.",
+    "lento: que demora para ser registrado e exige mais tempo do que o previsto no cronograma da coleta.",
+    "claro: que não admite mais de uma interpretação possível no momento do registro, dispensando outras leituras.",
+    "duvidoso: que suscita mais de uma interpretação e exige conferência posterior feita pelo supervisor da equipe.",
+    "provisório: que vale até nova ordem e pode ser alterado a qualquer momento pela coordenação do setor."
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "Incompleto é outra falha, a de faltar informação, e não a de ser ambíguo.",
+    "B": "Lento fala de velocidade do registro, e não de clareza; a expressão não trata de tempo.",
+    "C": "Correto: inequívoco é o que não deixa dúvida; o registro claro cumpre essa exigência.",
+    "D": "Duvidoso é o contrário de inequívoco: o sentido exigido é justamente o de não haver dúvida.",
+    "E": "Provisório indica algo temporário; a expressão trata da clareza do registro, e não de sua duração."
+   },
+   "traps": {
+    "A": "conteudo",
+    "B": "conteudo",
+    "D": "oposto",
+    "E": "conteudo"
+   },
+   "dif": "difícil",
+   "base": [
+    "Em uma manhã de agosto, a equipe chegou ao ponto de coleta antes do horário marcado. O trabalho de campo é exaustivo, e por isso o supervisor distribuiu a rota com cuidado. Cada recenseador recebeu um mapa do setor, pois os dados precisam ser registrados de modo inequívoco. O supervisor pediu que a data de cada visita fosse anotada na ficha, para evitar repetições."
+   ]
+  },
+  {
+   "tag": "par que muda de sentido",
+   "cmd": "Assinale o par que muda de sentido se a posição de seus dois elementos for invertida.",
+   "alts": [
+    "lindo dia / dia lindo: as duas formas dizem a mesma coisa, sem mudança relevante de significado.",
+    "boa pessoa / pessoa boa: a inversão não altera o sentido, pois ambas descrevem alguém de bom caráter.",
+    "alta montanha / montanha alta: a inversão não altera o sentido, pois ambas designam o mesmo tipo de relevo.",
+    "única saída / saída única: a inversão não altera o sentido, pois ambas indicam que só há uma possibilidade.",
+    "certo dia / dia certo: a inversão altera o sentido, pois um indica dia indefinido e o outro, dia marcado."
+   ],
+   "ans": "E",
+   "ex": {
+    "A": "Nesse par, a inversão não muda o significado: lindo dia e dia lindo designam a mesma coisa.",
+    "B": "Nesse par, boa pessoa e pessoa boa têm o mesmo sentido, sem mudança com a inversão.",
+    "C": "Nesse par, alta montanha e montanha alta referem-se ao mesmo tipo de elevação, sem mudança de sentido.",
+    "D": "Nesse par, única saída e saída única significam a mesma coisa, sem mudança com a inversão.",
+    "E": "Correto: em certo dia, o adjetivo indica dia indeterminado; em dia certo, indica o dia marcado. A inversão muda o sentido."
+   },
+   "traps": {
+    "A": "conteudo",
+    "B": "conteudo",
+    "C": "conteudo",
+    "D": "conteudo"
+   },
+   "dif": "difícil",
+   "base": [
+    "Em uma manhã de agosto, a equipe chegou ao ponto de coleta antes do horário marcado. O trabalho de campo é exaustivo, e por isso o supervisor distribuiu a rota com cuidado. Cada recenseador recebeu um mapa do setor, pois os dados precisam ser registrados de modo inequívoco. O supervisor pediu que a data de cada visita fosse anotada na ficha, para evitar repetições."
+   ]
+  }
+ ]
+}

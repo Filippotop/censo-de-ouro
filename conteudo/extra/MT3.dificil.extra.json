@@ -1,0 +1,284 @@
+{
+ "qs": [
+  {
+   "tag": "equação com duas entregas",
+   "dif": "difícil",
+   "cmd": "Uma cooperativa recebeu duas entregas de sacas. Na primeira, a quantidade é x. Na segunda, são 3x − 8 sacas. Juntas, as duas entregas somam 92 sacas. Quantas sacas tem a primeira entrega?",
+   "alts": [
+    "21",
+    "23",
+    "25",
+    "28",
+    "29"
+   ],
+   "ans": "C",
+   "ordem": true,
+   "ex": {
+    "A": "21 vem de trocar o sinal do 8: x + 3x + 8 = 92, então 4x = 84 e x = 21. No enunciado, o termo é −8.",
+    "B": "23 vem de ignorar o −8: x + 3x = 92 e x = 23. A segunda entrega perde 8 sacas, e a conta não considera isso.",
+    "C": "Correta: x + (3x − 8) = 92, logo 4x = 100 e x = 25. Confere: 25 + (75 − 8) = 25 + 67 = 92.",
+    "D": "28 vem de tirar o 8 do total e dividir por 3, como se a primeira entrega não entrasse na soma.",
+    "E": "29 lê 3x − 8 como 3(x − 8): x + 3x − 24 = 92, então 4x = 116 e x = 29. Os parênteses não estão no enunciado."
+   },
+   "traps": {
+    "A": "formula",
+    "B": "formula",
+    "D": "formula",
+    "E": "formula"
+   },
+   "src": "Anexo III do edital, Matemática IV e V"
+  },
+  {
+   "tag": "soma de idades",
+   "dif": "média",
+   "cmd": "Ana, Bruno e Carla têm, juntos, 61 anos. Bruno tem 5 anos a mais que Ana, e Carla tem o dobro da idade de Ana. Qual é a idade de Ana?",
+   "alts": [
+    "14",
+    "19",
+    "28",
+    "33",
+    "56"
+   ],
+   "ans": "A",
+   "ordem": true,
+   "ex": {
+    "A": "Correta: Ana = a, Bruno = a + 5, Carla = 2a. Então a + (a + 5) + 2a = 61, logo 4a = 56 e a = 14.",
+    "B": "19 é a idade de Bruno, que tem 5 anos a mais que Ana. A pergunta pede a idade de Ana.",
+    "C": "28 é a idade de Carla, o dobro de Ana. O enunciado pede a de Ana.",
+    "D": "33 é a soma das idades de Ana e Bruno (14 + 19), que deixa Carla de fora da conta.",
+    "E": "56 é o total de 61 menos 5. Subtrai-se a diferença do total sem montar a equação com as três idades."
+   },
+   "traps": {
+    "B": "detalhe",
+    "C": "detalhe",
+    "D": "conteudo",
+    "E": "formula"
+   },
+   "src": "Anexo III do edital, Matemática IV e V"
+  },
+  {
+   "tag": "soma de áreas em hectares",
+   "dif": "difícil",
+   "cmd": "Um talhão tem 2 hectares e 3.500 m². Outro tem 14.000 m². Qual é a área total dos dois talhões, em hectares?",
+   "alts": [
+    "0,375 ha",
+    "2,35 ha",
+    "3,4 ha",
+    "3,75 ha",
+    "37,5 ha"
+   ],
+   "ans": "D",
+   "ordem": true,
+   "ex": {
+    "A": "0,375 ha vem de dividir 37.500 m² por 100.000. O fator de conversão está errado: 1 hectare são 10.000 m².",
+    "B": "2,35 ha soma 2 ha com 0,35 ha e esquece o segundo talhão de 14.000 m².",
+    "C": "3,4 ha converte 14.000 m² em 1,4 ha, mas esquece os 3.500 m² do primeiro talhão (2 + 1,4).",
+    "D": "Correta: 2 ha = 20.000 m²; 20.000 + 3.500 + 14.000 = 37.500 m²; 37.500 ÷ 10.000 = 3,75 ha.",
+    "E": "37,5 ha é o total em m² dividido por 1.000. Hectare é 10.000 m², e não 1.000."
+   },
+   "traps": {
+    "A": "unidade",
+    "B": "detalhe",
+    "C": "unidade",
+    "E": "unidade"
+   },
+   "src": "Anexo III do edital, Matemática IV e V"
+  },
+  {
+   "tag": "tempo de trabalho com intervalo",
+   "dif": "difícil",
+   "cmd": "Um recenseador começou o trabalho às 7 h 50 min e terminou às 13 h 20 min. Teve um intervalo de almoço de 1 h 10 min. Quantos minutos trabalhou, descontado o intervalo?",
+   "alts": [
+    "220 min",
+    "260 min",
+    "320 min",
+    "330 min",
+    "400 min"
+   ],
+   "ans": "B",
+   "ordem": true,
+   "ex": {
+    "A": "220 lê 1 h 10 min como 110 min.",
+    "B": "Correta: 5 h 30 min = 330 min; 330 − 70 = 260.",
+    "C": "320 subtrai horas e minutos separadamente (13 − 7 = 6 h; 50 − 20 = 30 min) e chega a 6 h 30 min.",
+    "D": "330 não desconta o intervalo.",
+    "E": "400 soma o intervalo em vez de descontar."
+   },
+   "traps": {
+    "A": "unidade",
+    "C": "formula",
+    "D": "detalhe",
+    "E": "oposto"
+   },
+   "src": "Anexo III do edital, Matemática IV e V"
+  },
+  {
+   "tag": "regra de três com hectare",
+   "dif": "difícil",
+   "cmd": "Uma cooperativa colheu 180 sacas em um talhão de 3 hectares. Mantida a mesma produtividade, quantas sacas se colhem em um terreno de 7.500 m²?",
+   "alts": [
+    "4,5 sacas",
+    "22,5 sacas",
+    "36 sacas",
+    "45 sacas",
+    "60 sacas"
+   ],
+   "ans": "D",
+   "ordem": true,
+   "ex": {
+    "A": "4,5 sacas usa 0,075 ha: divide 7.500 m² por 100.000, e não por 10.000.",
+    "B": "22,5 sacas usa 0,375 ha, metade de 0,75 ha: a área foi dividida por 2 sem motivo.",
+    "C": "36 sacas divide 180 por 5, como se 7.500 m² fossem 1/5 de 3 ha (o certo é 1/4).",
+    "D": "Correta: 180 ÷ 3 = 60 sacas por hectare; 7.500 m² = 0,75 ha; 0,75 × 60 = 45 sacas.",
+    "E": "60 sacas é a produtividade por hectare. A pergunta pede a colheita de uma área menor, de 0,75 ha."
+   },
+   "traps": {
+    "A": "unidade",
+    "B": "formula",
+    "C": "conteudo",
+    "E": "detalhe"
+   },
+   "src": "Anexo III do edital, Matemática IV e V"
+  },
+  {
+   "tag": "conjuntos com dois serviços",
+   "dif": "difícil",
+   "cmd": "Em um setor com 120 domicílios, 70 têm energia elétrica, 50 têm água encanada e 30 têm os dois serviços. Quantos domicílios têm pelo menos um dos dois serviços?",
+   "alts": [
+    "20 domicílios",
+    "30 domicílios",
+    "60 domicílios",
+    "90 domicílios",
+    "120 domicílios"
+   ],
+   "ans": "D",
+   "ordem": true,
+   "ex": {
+    "A": "20 é o número de domicílios que têm só água encanada (50 − 30). Deixa de fora os que têm energia.",
+    "B": "30 é o número que tem os dois serviços. Não é o total de domicílios com pelo menos um deles.",
+    "C": "60 subtrai os 30 que têm os dois serviços duas vezes: 70 + 50 − 60 = 60. A interseção entra uma só vez na união.",
+    "D": "Correta: união = 70 + 50 − 30 = 90 domicílios. Os 30 que têm os dois são contados uma vez só.",
+    "E": "120 soma 70 e 50 sem descontar os 30 que contam nos dois grupos, o que dá a soma de contagens e não de domicílios."
+   },
+   "traps": {
+    "A": "detalhe",
+    "B": "detalhe",
+    "C": "formula",
+    "E": "formula"
+   },
+   "src": "Anexo III do edital, Matemática IV e V"
+  },
+  {
+   "tag": "divisão proporcional",
+   "dif": "difícil",
+   "cmd": "Uma verba de R$ 9.000 será dividida entre três equipes, em partes proporcionais ao número de recenseadores de cada uma: 2, 3 e 4. Quanto receberá a equipe de 4 recenseadores?",
+   "alts": [
+    "R$ 2.000",
+    "R$ 3.000",
+    "R$ 4.000",
+    "R$ 6.000",
+    "R$ 9.000"
+   ],
+   "ans": "C",
+   "ordem": true,
+   "ex": {
+    "A": "R$ 2.000 é a parte da equipe de 2 recenseadores, e não a da equipe de 4.",
+    "B": "R$ 3.000 é a parte da equipe de 3 recenseadores, o valor do meio.",
+    "C": "Correta: 2 + 3 + 4 = 9 partes; 9.000 ÷ 9 = 1.000 por parte; a equipe de 4 recebe 4 × 1.000 = 4.000.",
+    "D": "R$ 6.000 soma as partes das equipes de 2 e de 4 (6 partes) e deixa a de 3 de fora.",
+    "E": "R$ 9.000 é a verba inteira. A conta não fez a divisão proporcional."
+   },
+   "traps": {
+    "A": "detalhe",
+    "B": "detalhe",
+    "D": "formula",
+    "E": "conteudo"
+   },
+   "src": "Anexo III do edital, Matemática IV e V"
+  },
+  {
+   "tag": "MDC em kits",
+   "dif": "difícil",
+   "cmd": "Um escritório tem 48 formulários e 72 canetas para distribuir em kits idênticos, sem sobra de nenhum item. Qual é o maior número de kits possível?",
+   "alts": [
+    "12 kits",
+    "24 kits",
+    "36 kits",
+    "48 kits",
+    "144 kits"
+   ],
+   "ans": "B",
+   "ordem": true,
+   "ex": {
+    "A": "12 kits também divide 48 e 72 sem sobra, mas não é o maior número: 24 também divide os dois.",
+    "B": "Correta: 48 = 2 × 24 e 72 = 3 × 24; 24 é o maior divisor comum de 48 e 72.",
+    "C": "36 é a metade de 72, sem verificar se divide 48. Não divide: 48 ÷ 36 não é inteiro.",
+    "D": "48 é o número de formulários. Confunde a quantidade de um item com o número de kits.",
+    "E": "144 é o MMC de 48 e 72, o menor múltiplo comum, que não responde ao maior número de kits."
+   },
+   "traps": {
+    "A": "detalhe",
+    "C": "formula",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "Anexo III do edital, Matemática IV e V"
+  },
+  {
+   "tag": "preço de pincel em kit",
+   "dif": "média",
+   "cmd": "Um kit tem 4 pincéis e 2 rolos de tinta e custa R$ 120. Cada rolo custa R$ 9 a mais que um pincel. Quanto custa um pincel?",
+   "alts": [
+    "R$ 9",
+    "R$ 17",
+    "R$ 18",
+    "R$ 26",
+    "R$ 102"
+   ],
+   "ans": "B",
+   "ordem": true,
+   "ex": {
+    "A": "R$ 9 é a diferença de preço entre rolo e pincel, e não o preço do pincel.",
+    "B": "Correta: 4p + 2(p + 9) = 120, logo 6p = 102 e p = 17. Confere: 4 × 17 + 2 × 26 = 68 + 52 = 120.",
+    "C": "R$ 18 é o dobro da diferença de preço. A conta não usa o total do kit.",
+    "D": "R$ 26 é o preço do rolo (17 + 9), e não o do pincel pedido.",
+    "E": "R$ 102 é o valor de 6p antes da última divisão. A conta parou antes de dividir por 6."
+   },
+   "traps": {
+    "A": "detalhe",
+    "C": "formula",
+    "D": "detalhe",
+    "E": "formula"
+   },
+   "src": "Anexo III do edital, Matemática IV e V"
+  },
+  {
+   "tag": "vazão e tempo em horas",
+   "dif": "difícil",
+   "cmd": "Um tanque de 4.000 litros tem 1.150 litros de água. Uma bomba enche o tanque à vazão de 25 litros por minuto. Quanto tempo leva para completar o tanque?",
+   "alts": [
+    "54 min",
+    "1 h 14 min",
+    "1 h 40 min",
+    "1 h 54 min",
+    "2 h 40 min"
+   ],
+   "ans": "D",
+   "ordem": true,
+   "ex": {
+    "A": "54 min é o resto de 114 min menos 60. A conta esqueceu a hora inteira.",
+    "B": "1 h 14 min lê 114 minutos como 1 h e 14 min. Mistura a base 60 com a base 100.",
+    "C": "1 h 40 min usa 1.500 litros já no tanque, em vez de 1.150, e calcula 2.500 ÷ 25 = 100 min.",
+    "D": "Correta: 4.000 − 1.150 = 2.850 litros; 2.850 ÷ 25 = 114 min; 114 min = 1 h 54 min.",
+    "E": "2 h 40 min divide os 4.000 litros por 25 = 160 min e ignora os 1.150 litros que já estavam no tanque."
+   },
+   "traps": {
+    "A": "formula",
+    "B": "unidade",
+    "C": "formula",
+    "E": "formula"
+   },
+   "src": "Anexo III do edital, Matemática IV e V"
+  }
+ ]
+}

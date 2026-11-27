@@ -1,0 +1,277 @@
+{
+ "qs": [
+  {
+   "tag": "Leitura da grade e captura rural",
+   "cmd": "Segundo a apostila, analise as afirmativas sobre a grade de coordenadas e a captura nas áreas rurais:\nI - A latitude é captada pelo valor da linha horizontal que corta o ponto.\nII - A longitude é captada pelo valor da linha horizontal que corta o ponto.\nIII - Nas áreas rurais, a captura pode ser automática pelo GPS, dispensando o posicionamento do recenseador no local.\nEstá correto o que se afirma em:",
+   "alts": [
+    "somente I",
+    "somente II",
+    "I e II",
+    "II e III",
+    "I, II e III"
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: só a I é verdadeira. A latitude é lida na linha horizontal, e a longitude na vertical (p. 48).",
+    "B": "A II inverte a leitura: a longitude é captada pela linha vertical, e não pela horizontal (p. 48).",
+    "C": "Inclui a II, que é falsa, pois a longitude não é lida na linha horizontal (p. 48).",
+    "D": "Inclui a II, que é falsa, e a III, que também é falsa: nas áreas rurais a captura é manual (p. 48 e 49).",
+    "E": "Inclui a II e a III, ambas falsas, pois a captura rural exige o DMC posicionado no local (p. 48 e 49)."
+   },
+   "traps": {
+    "B": "oposto",
+    "C": "conteudo",
+    "D": "oposto",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 48 e 49",
+   "dif": "difícil",
+   "ordem": true
+  },
+  {
+   "tag": "Endereço formal e unidade em construção",
+   "cmd": "Segundo a apostila, analise as afirmativas sobre o registro do endereço:\nI - Na ausência de endereço formal, o registro deve trazer apenas o CEP, sem referências localmente reconhecidas.\nII - Uma unidade em construção também pode ter endereço, pois o endereço identifica unidades construídas ou em construção.\nIII - O registro deve seguir o padrão do CNEFE, com prioridade para o endereço formal sobre as referências localmente reconhecidas.\nEstá correto o que se afirma em:",
+   "alts": [
+    "somente I",
+    "somente II",
+    "I e II",
+    "II e III",
+    "I, II e III"
+   ],
+   "ans": "D",
+   "ex": {
+    "A": "Só a I estaria certa, mas ela é falsa: sem endereço formal, a apostila manda usar referências localmente reconhecidas (p. 43).",
+    "B": "A II é verdadeira, mas deixa de fora a III, que também é verdadeira pelo padrão do CNEFE (p. 43).",
+    "C": "Inclui a I, que é falsa, pois o CEP sozinho não substitui as referências locais (p. 43 e 45).",
+    "D": "Correto: a II e a III são verdadeiras; a I é falsa, pois sem endereço formal usam-se referências locais (p. 43).",
+    "E": "Inclui a I, que é falsa, pois o registro não se reduz ao CEP quando falta endereço formal (p. 43 e 45)."
+   },
+   "traps": {
+    "A": "conteudo",
+    "B": "detalhe",
+    "C": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 43 e 45",
+   "dif": "difícil",
+   "ordem": true
+  },
+  {
+   "tag": "Ponto fixo e estável",
+   "cmd": "Numa fazenda, a sede tem número 80 na estrada. O recenseador pensa em usar como ponto de referência “o trator estacionado em frente à sede”. Segundo a apostila, essa escolha é:",
+   "alts": [
+    "Inadequada: o ponto deve ser fixo e estável, e um trator pode mudar de lugar; com número 80, a referência nem seria obrigatória.",
+    "Adequada, pois qualquer objeto visível no terreno serve como ponto de referência, mesmo que se desloque com facilidade.",
+    "Obrigatória, pois toda sede precisa de ponto de referência descritivo, mesmo quando há número que a localize no logradouro.",
+    "Adequada, pois a apostila admite qualquer referência como substituta das coordenadas geográficas no registro do endereço.",
+    "Inadequada, porque ponto de referência não pode ser registrado em área rural em nenhum caso, já que a apostila o proíbe."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: o ponto de referência descreve pontos fixos e estáveis, e não é obrigatório quando há número que localize a unidade (p. 46 e 47).",
+    "B": "Objeto que se desloca não é ponto fixo e estável, requisito que a apostila descreve para o ponto de referência (p. 46).",
+    "C": "Com número que localiza a unidade, o ponto deixa de ser obrigatório; usá-lo sem necessidade é redundância (p. 47).",
+    "D": "Coordenadas e ponto de referência são recursos diferentes, e a apostila não manda trocar um pelo outro (p. 47 e 49).",
+    "E": "A apostila diz que o ponto é usado principalmente em áreas rurais, e não o proíbe nelas (p. 47)."
+   },
+   "traps": {
+    "B": "conteudo",
+    "C": "exagero",
+    "D": "conteudo",
+    "E": "exagero"
+   },
+   "src": "apostila p. 46 e 47",
+   "dif": "difícil"
+  },
+  {
+   "tag": "Hemisfério dos pontos",
+   "cmd": "Um recenseador tem dois pontos. O ponto P tem latitude -22.326 e longitude -42.669. O ponto Q tem latitude 22.326 e longitude -42.669. Segundo a apostila, em relação ao ponto Q, o ponto P está:",
+   "alts": [
+    "Ao norte de Q, na mesma longitude, pois a latitude negativa indica norte.",
+    "Ao sul de Q, na mesma longitude, pois a latitude negativa indica sul e as longitudes são iguais.",
+    "Ao sul de Q, a leste, pois a longitude -42.669 indica leste.",
+    "A leste de Q, na mesma latitude, pois as duas longitudes são iguais.",
+    "Ao norte de Q, a 44,652 graus de distância, pois a latitude negativa indica norte."
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "Latitude negativa indica sul, e não norte: o exemplo da apostila é -22.326, ao sul da linha do Equador (p. 49).",
+    "B": "Correto: latitude negativa indica sul (p. 49), e a longitude -42.669 é igual nos dois pontos, a oeste de Greenwich (p. 49).",
+    "C": "Longitude negativa indica oeste, e não leste; além disso, as duas longitudes são iguais (p. 49).",
+    "D": "As latitudes são diferentes, -22.326 e 22.326, então os pontos não estão na mesma linha horizontal (p. 48).",
+    "E": "Latitude negativa indica sul, e não norte: P fica ao sul de Q. A diferença de 44,652° entre as latitudes existe, mas não faz de P um ponto ao norte (p. 48 e 49)."
+   },
+   "traps": {
+    "A": "oposto",
+    "C": "oposto",
+    "D": "conteudo",
+    "E": "oposto"
+   },
+   "src": "apostila p. 48 e 49",
+   "dif": "difícil"
+  },
+  {
+   "tag": "Logradouro e ponto de referência",
+   "cmd": "Um recenseador registra uma casa na zona rural. O logradouro tem nome oficial “Estrada Buriti”. A casa não tem número nem complemento que a localize, e os moradores chamam a via de “Estrada do Bonfim”. A casa fica é a primeira depois da ponte do Rio Pedra Linda. Segundo a apostila, o registro correto é:",
+   "alts": [
+    "Logradouro “Estrada do Bonfim”, pelo nome que os moradores usam, sem ponto de referência, pois o nome local dispensa a descrição do lugar.",
+    "Logradouro “Est. Buriti”, abreviado para caber no campo, e ponto de referência opcional, porque a casa já está na estrada.",
+    "Logradouro “Estrada Buriti”, sem ponto de referência, pois a localidade já identifica a casa dentro da estrada registrada.",
+    "Logradouro em branco até a prefeitura confirmar o nome, com a casa localizada apenas pelas coordenadas geográficas registradas.",
+    "Logradouro “Estrada Buriti”, sem abreviações, e ponto de referência “primeira casa após a ponte do Rio Pedra Linda”, obrigatório pela falta de número."
+   ],
+   "ans": "E",
+   "ex": {
+    "A": "O nome oficial tem preferência, e o nome local só entra quando não há nome oficial (p. 44). Além disso, o ponto é obrigatório aqui (p. 47).",
+    "B": "A apostila proíbe abreviações no logradouro, e o ponto é obrigatório quando não há número que localize (p. 44 e 47).",
+    "C": "A localidade não substitui o ponto: sem número que localize, o ponto de referência é obrigatório (p. 47).",
+    "D": "O nome oficial existe e deve ser registrado; deixar em branco não é o procedimento, e coordenadas não dispensam o ponto (p. 44 e 47).",
+    "E": "Correto: o logradouro leva o nome oficial sem abreviações (p. 44), e o ponto é obrigatório sem número que localize (p. 47)."
+   },
+   "traps": {
+    "A": "conteudo",
+    "B": "oposto",
+    "C": "conteudo",
+    "D": "conteudo"
+   },
+   "src": "apostila p. 44 e 47",
+   "dif": "difícil"
+  },
+  {
+   "tag": "Sigilo e ponto de referência",
+   "cmd": "Um recenseador descreve o ponto de referência de uma casa como “a casa de Dona Maria, ao lado da porteira”. Segundo a apostila, esse registro é:",
+   "alts": [
+    "Adequado, pois a casa é um ponto fixo e a porteira é um ponto estável, de fácil visualização para quem chega ao local.",
+    "Adequado, pois o ponto de referência pode identificar moradores, desde que citados apenas pelo primeiro nome.",
+    "Inadequado: o ponto de referência descreve pontos fixos e estáveis e não pode identificar pessoas, por causa do sigilo estatístico.",
+    "Inadequado, pois ponto de referência só pode ser descrito por coordenadas geográficas, nunca por palavras que descrevam o lugar.",
+    "Adequado, pois o ponto de referência é obrigatório em toda casa habitada, mesmo quando há número que a localize no logradouro."
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "Ponto fixo e estável é o critério certo, mas a descrição identifica uma pessoa, o que a apostila proíbe (p. 47).",
+    "B": "Não é permitido identificar pessoas nos componentes do endereço, nem pelo primeiro nome (p. 47).",
+    "C": "Correto: ponto de referência é ponto fixo e estável (p. 47), e identificar pessoas nos componentes fere o sigilo estatístico (p. 47).",
+    "D": "Coordenadas não são o único recurso: a apostila dá exemplos descritivos em palavras, como ao lado de uma igreja (p. 47).",
+    "E": "O ponto só é obrigatório quando não há número nem complemento que localize a unidade (p. 47)."
+   },
+   "traps": {
+    "A": "detalhe",
+    "B": "oposto",
+    "D": "conteudo",
+    "E": "exagero"
+   },
+   "src": "apostila p. 47",
+   "dif": "difícil"
+  },
+  {
+   "tag": "Limites das coordenadas",
+   "cmd": "Um recenseador registrou, para um ponto da propriedade, latitude 90° Norte e longitude 180° Leste. Segundo a apostila, esses valores são:",
+   "alts": [
+    "Inválidos, pois latitude e longitude têm o mesmo limite de 90° e não podem ser usadas juntas no registro.",
+    "Válidos somente se a longitude for Oeste, pois a longitude máxima é sempre Oeste, e não Leste.",
+    "Válidos, pois a latitude vai de 0° a 90°, Norte ou Sul, e a longitude de 0° a 180°, Leste ou Oeste.",
+    "Inválidos, pois a latitude só pode ser captada em área rural, e o valor 90° fica fora desse limite.",
+    "Válidos somente se convertidos em quilômetros, pois graus não medem latitude nem longitude."
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "A apostila dá limites diferentes para latitude e longitude, e o valor 90 cabe no limite da latitude (p. 48).",
+    "B": "A longitude pode ser Leste ou Oeste, e a apostila não exige Oeste para o valor máximo (p. 48).",
+    "C": "Correto: latitude de 0° a 90°, Norte ou Sul; longitude de 0° a 180°, Leste ou Oeste (p. 48).",
+    "D": "A captura manual é um procedimento de campo, e não um critério de validade dos valores (p. 49).",
+    "E": "Coordenadas geográficas são medidas em graus, e não em quilômetros (p. 48)."
+   },
+   "traps": {
+    "A": "conteudo",
+    "B": "oposto",
+    "D": "conteudo",
+    "E": "unidade"
+   },
+   "src": "apostila p. 48 e 49",
+   "dif": "média"
+  },
+  {
+   "tag": "Exemplos dos componentes",
+   "cmd": "Segundo a apostila, analise as afirmativas:\nI - Em área rural, a localidade pode indicar comunidades quilombolas e assentamentos.\nII - Um rio pode ser registrado como logradouro, pois a apostila o inclui entre os exemplos desse componente.\nIII - “Próximo à caixa d’água” é um exemplo válido de ponto de referência.\nEstá correto o que se afirma em:",
+   "alts": [
+    "somente I",
+    "somente II",
+    "I e II",
+    "II e III",
+    "I, II e III"
+   ],
+   "ans": "E",
+   "ex": {
+    "A": "A I é verdadeira, mas a II e a III também são, e deixá-las de fora torna a resposta incompleta (p. 44 e 47).",
+    "B": "A II é verdadeira, mas a I e a III também são, e deixá-las de fora torna a resposta incompleta (p. 44 e 47).",
+    "C": "I e II são verdadeiras, mas a III também é, e deixá-la de fora torna a resposta incompleta (p. 44 e 47).",
+    "D": "II e III são verdadeiras, mas a I também é, e deixá-la de fora torna a resposta incompleta (p. 44 e 47).",
+    "E": "Correto: as três afirmativas são verdadeiras, conforme a apostila (p. 44 e 47)."
+   },
+   "traps": {
+    "A": "detalhe",
+    "B": "detalhe",
+    "C": "detalhe",
+    "D": "detalhe"
+   },
+   "src": "apostila p. 44 e 47",
+   "dif": "média",
+   "ordem": true
+  },
+  {
+   "tag": "Complemento e modificador",
+   "cmd": "Uma sede tem número 300 na Rodovia BR 101. Atrás dela há um galpão acessado pela mesma numeração, sem outro número. Para diferenciar o galpão, segundo a apostila, o recenseador deve registrar:",
+   "alts": [
+    "Modificador, pois ele é alfanumérico e diferencia unidades que estejam sob a mesma numeração no logradouro.",
+    "O número 301, pois o número não pode repetir no mesmo logradouro, mesmo para uma unidade situada nos fundos.",
+    "Ponto de referência obrigatório, sempre que houver duas unidades com a mesma numeração no logradouro.",
+    "Complemento, como “fundos”, pois a unidade tem a mesma posição da sede no logradouro.",
+    "CEP próprio do galpão, já que cada unidade construída recebe um código de área de endereçamento."
+   ],
+   "ans": "D",
+   "ex": {
+    "A": "Modificador diferencia posições com a mesma numeração; o galpão tem a mesma posição da sede, então o caso é de complemento (p. 46).",
+    "B": "Número é a posição no logradouro, e a apostila não manda criar número novo para unidades de mesma posição (p. 46).",
+    "C": "O ponto de referência é obrigatório só sem número ou complemento que localize; aqui há número (p. 47).",
+    "D": "Correto: complemento diferencia unidades com a mesma posição no logradouro, e “fundos” é um dos exemplos (p. 46).",
+    "E": "CEP é área de endereçamento mantida pela ECT, e não diferencia unidades com a mesma posição (p. 45 e 46)."
+   },
+   "traps": {
+    "A": "conteudo",
+    "B": "conteudo",
+    "C": "exagero",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 45 a 47",
+   "dif": "difícil"
+  },
+  {
+   "tag": "Localidade e nome local",
+   "cmd": "Num povoado rural, os moradores conhecem o local como “Vila Velha”, mas o nome no mapa antigo é “Bairro Novo”. Segundo a apostila, a localidade deve ser registrada:",
+   "alts": [
+    "Como Vila Velha, o nome pelo qual o local é conhecido, confirmado perguntando-se à população local, quando possível.",
+    "Como Bairro Novo, pois o nome do mapa é o registro oficial e não pode ser contestado pelo recenseador em campo.",
+    "Como zona rural, expressão genérica que identifica toda a região do município e dispensa perguntas aos moradores.",
+    "Como o nome do logradouro principal do povoado, pois a localidade repete sempre o nome da via de acesso.",
+    "Como “Bairro de Vila Velha”, pois toda localidade rural deve ser registrada como um bairro do município."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: localidade é o nome pelo qual o local é conhecido, e a apostila recomenda perguntá-lo à população local (p. 44).",
+    "B": "A apostila define localidade como o nome pelo qual o local é conhecido e recomenda perguntá-lo à população local (p. 44).",
+    "C": "Zona rural é expressão genérica, que a apostila manda não usar na localidade (p. 44).",
+    "D": "Localidade e logradouro são componentes diferentes, e um não repete o outro (p. 44 e 45).",
+    "E": "Bairro é a comparação feita para áreas urbanas, não uma regra para toda localidade rural (p. 44)."
+   },
+   "traps": {
+    "B": "oposto",
+    "C": "exagero",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 44",
+   "dif": "média"
+  }
+ ]
+}

@@ -61,6 +61,9 @@ function valida(c, id) {
     if (!Array.isArray(q.alts) || q.alts.length !== 5 || q.alts.some(a => !txt(a))) return err(w, 'exatamente 5 alternativas não vazias');
     if (new Set(q.alts.map(a => semTags(a).trim().toLowerCase())).size !== 5) err(w, 'alternativas repetidas');
     if (!LETRAS.includes(q.ans)) err(w, 'ans deve ser A a E');
+    if (q.dif !== undefined && !['fácil', 'média', 'difícil'].includes(q.dif)) err(w, 'dif deve ser fácil, média ou difícil');
+    if (q.base !== undefined && (!Array.isArray(q.base) || q.base.some(b => !txt(b)))) err(w, 'base deve ser uma lista de parágrafos (texto-base)');
+    if (q.ordem !== undefined && q.ordem !== true) err(w, 'ordem, se existir, deve ser true (alternativas em ordem natural, sem permutar)');
     if (!q.ex || LETRAS.some(k => !txt(q.ex[k]))) err(w, 'ex precisa de explicação para as 5 alternativas');
     else if (LETRAS.some(k => /\b(alternativas?|letras?|itens?)\s+[A-E]\b/i.test(q.ex[k]) || /\b(a|b|c|d|e)\)\s/i.test(q.ex[k]))) err(w, 'explicação cita letra de alternativa (a ordem é permutada)');
     LETRAS.forEach(k => { if (k !== q.ans && !(q.traps && TRAPS.includes(q.traps[k]))) err(w, `traps.${k} deve ser um de ${TRAPS.join('/')}`); });
@@ -76,8 +79,8 @@ function monta(c) {
   const mod = c.id;
   const qs = c.qs.map((q, i) => {
     const alvo = CICLO[(c.id.charCodeAt(0) + c.id.charCodeAt(1) + c.id.charCodeAt(2) + i) % CICLO.length];
-    const p = permuta(q, alvo, LETRAS.indexOf(q.ans));
-    return { id: `${mod}-q${i + 1}`, n: i + 1, vol: c.vol, mod, tag: p.tag, base: [], cmd: p.cmd, alts: p.alts, ans: p.ans, ex: p.ex, traps: p.traps, ...(p.src ? { src: p.src } : {}) };
+    const p = q.ordem ? { ...q } : permuta(q, alvo, LETRAS.indexOf(q.ans));
+    return { id: `${mod}-q${i + 1}`, n: i + 1, vol: c.vol, mod, tag: p.tag, dif: p.dif || 'média', base: p.base || [], cmd: p.cmd, alts: p.alts, ans: p.ans, ex: p.ex, traps: p.traps, ...(p.src ? { src: p.src } : {}) };
   });
   const m = { id: mod, vol: c.vol, line: c.line, title: c.title, itens: c.itens, faixa: c.faixa, peso2023: 0, note: c.note, html: c.html, resumo: c.resumo, formulas: c.formulas || [], qs: qs.map(q => q.id), contas: [], cartoes: [] };
   const cards = c.cartoes.map((x, i) => ({ id: `${mod}-c${i + 1}`, vol: c.vol, q: x.q, a: x.a }));
@@ -93,8 +96,15 @@ for (const f of alvo) {
   const id = f.replace('.json', '');
   let c;
   try { c = JSON.parse(fs.readFileSync(path.join(DIR, f), 'utf8')); } catch (e) { err(id, 'JSON inválido: ' + e.message); continue; }
-  const xf = path.join(DIR, 'extra', id + '.extra.json');
-  if (fs.existsSync(xf)) { try { const x = JSON.parse(fs.readFileSync(xf, 'utf8')); c.qs = (c.qs || []).concat(x.qs || []); c.cartoes = (c.cartoes || []).concat(x.cartoes || []); c.vf = (c.vf || []).concat(x.vf || []); } catch (e) { err(id, 'extra inválido: ' + e.message); continue; } }
+  const xdir = path.join(DIR, 'extra');
+  const xfs = fs.existsSync(xdir) ? fs.readdirSync(xdir).filter(f => f === id + '.extra.json' || (f.startsWith(id + '.') && f.endsWith('.extra.json'))).sort() : [];
+  let xerr = false;
+  (c.qs || []).forEach(q => { if (q.dif === undefined) q.dif = 'fácil'; });
+  for (const f of xfs) { try { const x = JSON.parse(fs.readFileSync(path.join(xdir, f), 'utf8'));
+    /* dificuldade: extras comuns vêm em ordem crescente (4 fáceis, 5 médias, o resto difíceis); arquivos .dificil. são difíceis por padrão */
+    (x.qs || []).forEach((q, i) => { if (q.dif === undefined) q.dif = f.includes('.dificil.') ? 'difícil' : (i < 4 ? 'fácil' : i < 9 ? 'média' : 'difícil'); });
+    c.qs = (c.qs || []).concat(x.qs || []); c.cartoes = (c.cartoes || []).concat(x.cartoes || []); c.vf = (c.vf || []).concat(x.vf || []); } catch (e) { err(id, f + ' inválido: ' + e.message); xerr = true; } }
+  if (xerr) continue;
   if (c.id !== id) err(id, `o campo id (${c.id}) difere do nome do arquivo`);
   const antes = erros.length;
   valida(c, id);

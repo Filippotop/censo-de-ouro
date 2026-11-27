@@ -687,6 +687,8 @@ const TRAPS = {
   detalhe:{name:'Detalhe verdadeiro',tip:'É verdade sobre o tema, mas não responde ao que o comando pergunta.'},
   exagero:{name:'Exagero',tip:'Vai além do que a norma ou a teoria garantem ("sempre", "nunca", "qualquer").'}
 };
+/* q.hab: subitem do edital que a estação cobre (usado nas estatísticas por item e no rótulo da questão). */
+DATA.questions.forEach(q=>{ if(!q.hab){ const e=(DATA.edital||[]).flatMap(i=>i.sub).find(s=>s.mods&&s.mods.includes(q.mod)); q.hab=e?e.id:'—'; } });
 const Q = Object.fromEntries(DATA.questions.map(q=>[q.id,q]));
 const M = Object.fromEntries(DATA.modules.map(m=>[m.id,m]));
 const $ = (s,el=document)=>el.querySelector(s);

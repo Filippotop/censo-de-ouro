@@ -1,0 +1,276 @@
+{
+ "qs": [
+  {
+   "tag": "pronomes",
+   "dif": "difícil",
+   "base": [
+    "O recenseador chegou à propriedade no fim da tarde. A dona da casa atendeu-o com cordialidade e pediu que ele voltasse no dia seguinte, pois o marido ainda não havia chegado do campo.",
+    "Ele agradeceu-lhe a paciência e explicou a importância da pesquisa. Os dados que ela forneceu seriam conferidos com o cadastro da região, cuja revisão já estava concluída."
+   ],
+   "cmd": "No trecho “atendeu-o com cordialidade”, o pronome “o” é objeto direto. Qual alternativa apresenta um pronome com a mesma função sintática?",
+   "alts": [
+    "Pediu-lhe o cadastro completo da região na sede do censo, sem pressa e com calma.",
+    "Convidaram-no para a reunião da equipe, na sede da supervisão da área rural.",
+    "Dei-lhe o crachá de identificação na entrada da fazenda, antes do início da coleta.",
+    "Falei-lhe sobre a importância da pesquisa com os moradores da região na semana passada.",
+    "Entregaram-lhes os formulários no posto de coleta da área, logo na primeira manhã."
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "Pedir algo a alguém pede objeto indireto de pessoa: lhe é indireto, e não direto.",
+    "B": "Convidar pede objeto direto: quem é convidado recebe a ação sem preposição, e o é objeto direto.",
+    "C": "Dar algo a alguém pede objeto indireto: lhe é indireto, e não direto.",
+    "D": "Falar sobre algo a alguém pede objeto indireto de pessoa: lhe é indireto.",
+    "E": "Entregar algo a alguém pede objeto indireto de pessoa: lhes é indireto, e não direto."
+   },
+   "traps": {
+    "A": "conteudo",
+    "C": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   }
+  },
+  {
+   "tag": "pronomes relativos",
+   "dif": "difícil",
+   "base": [
+    "O recenseador chegou à propriedade no fim da tarde. A dona da casa atendeu-o com cordialidade e pediu que ele voltasse no dia seguinte, pois o marido ainda não havia chegado do campo.",
+    "Ele agradeceu-lhe a paciência e explicou a importância da pesquisa. Os dados que ela forneceu seriam conferidos com o cadastro da região, cuja revisão já estava concluída."
+   ],
+   "cmd": "No trecho “cuja revisão já estava concluída”, o pronome cujo concorda em gênero e número com:",
+   "alts": [
+    "revisão, o substantivo que vem logo depois de cujo, e não com o termo que aparece antes dele.",
+    "cadastro, o antecedente, que é o termo retomado pelo pronome relativo na oração anterior.",
+    "dados, o termo mais próximo da frase, que o pronome relativo retoma na oração que o antecede.",
+    "região, o termo que vem antes de cadastro e que concorda com o relativo na frase.",
+    "pesquisa, o assunto da visita, que o texto menciona antes do pronome, na oração principal."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Cujo concorda com o substantivo seguinte, revisão, que é feminino singular: cuja.",
+    "B": "Cujo não concorda com o antecedente; ele se liga ao substantivo que vem depois dele.",
+    "C": "A proximidade não decide: cujo se liga ao substantivo seguinte, revisão, e não aos anteriores.",
+    "D": "Região vem antes de cujo, e a regra manda olhar o termo que vem depois dele, não o que vem antes.",
+    "E": "A pesquisa é assunto do texto, mas cujo não concorda com ela; ele concorda com revisão."
+   },
+   "traps": {
+    "B": "formula",
+    "C": "formula",
+    "D": "formula",
+    "E": "conteudo"
+   }
+  },
+  {
+   "tag": "regência e pronomes",
+   "dif": "difícil",
+   "base": [
+    "O recenseador chegou à propriedade no fim da tarde. A dona da casa atendeu-o com cordialidade e pediu que ele voltasse no dia seguinte, pois o marido ainda não havia chegado do campo.",
+    "Ele agradeceu-lhe a paciência e explicou a importância da pesquisa. Os dados que ela forneceu seriam conferidos com o cadastro da região, cuja revisão já estava concluída."
+   ],
+   "cmd": "No trecho “Ele agradeceu-lhe a paciência”, a dona da casa é mulher. Qual alternativa reescreve a frase sem o pronome lhe, mantendo a norma e o sentido?",
+   "alts": [
+    "Ele agradeceu a ela a paciência, com toda a cordialidade que a visita exigia naquele dia.",
+    "Ele agradeceu ela a paciência, com toda a cordialidade que a visita exigia naquele dia.",
+    "Ele agradeceu a elas a paciência, com toda a cordialidade que a visita exigia naquele dia.",
+    "Ele agradeceu para ela a paciência, com toda a cordialidade que a visita exigia naquele dia.",
+    "Ele agradeceu-a a paciência, com toda a cordialidade que a visita exigia naquele dia."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Agradecer a alguém pede a preposição a: agradeceu a ela mantém a regência e o sentido do trecho.",
+    "B": "Sem a preposição a, ela não funciona como objeto indireto; agradecer pede a antes da pessoa.",
+    "C": "Elas é plural, e a dona da casa é uma só; a forma deve ser singular.",
+    "D": "Para não é a preposição regida por agradecer, que pede a na construção com pessoa.",
+    "E": "O pronome -a é objeto direto; com a paciência já como complemento, a frase fica com dois objetos diretos."
+   },
+   "traps": {
+    "B": "formula",
+    "C": "formula",
+    "D": "conteudo",
+    "E": "conteudo"
+   }
+  },
+  {
+   "tag": "verbos irregulares",
+   "dif": "difícil",
+   "cmd": "Assinale a alternativa em que o verbo obter está corretamente flexionado no pretérito perfeito do indicativo, com sujeito plural.",
+   "alts": [
+    "Os recenseadores obtiveram os dados de todas as áreas em apenas duas semanas de trabalho.",
+    "Os recenseadores obteram os dados de todas as áreas em apenas duas semanas de trabalho.",
+    "Os recenseadores obteveram os dados de todas as áreas em apenas duas semanas de trabalho.",
+    "Os recenseadores obtinham os dados de todas as áreas em apenas duas semanas de trabalho.",
+    "Os recenseadores obterão os dados de todas as áreas em apenas duas semanas de trabalho."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Obter segue o modelo de ter: obtiveram, na 3ª pessoa do plural do pretérito perfeito.",
+    "B": "Obteram não existe; o pretérito perfeito de obter, no plural, é obtiveram.",
+    "C": "Obteveram mistura a raiz com a terminação errada; a forma correta é obtiveram.",
+    "D": "Obtinham é pretérito imperfeito, que descreve ação contínua, e a frase pede o pretérito perfeito.",
+    "E": "Obterão é futuro do presente; a frase fala de algo já feito em duas semanas de trabalho."
+   },
+   "traps": {
+    "B": "formula",
+    "C": "formula",
+    "D": "conteudo",
+    "E": "conteudo"
+   }
+  },
+  {
+   "tag": "verbos irregulares",
+   "dif": "difícil",
+   "cmd": "Assinale a alternativa em que o verbo prever está corretamente flexionado no pretérito perfeito do indicativo, com eu.",
+   "alts": [
+    "Eu previ o atraso da coleta nas áreas mais afastadas da região, antes de sair da sede.",
+    "Eu previu o atraso da coleta nas áreas mais afastadas da região, antes de sair da sede.",
+    "Eu prevejo o atraso da coleta nas áreas mais afastadas da região, antes de sair da sede.",
+    "Eu previra o atraso da coleta nas áreas mais afastadas da região, antes de sair da sede.",
+    "Eu preveu o atraso da coleta nas áreas mais afastadas da região, antes de sair da sede."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Prever conjuga-se como ver: com eu, no pretérito perfeito, a forma é previ, sem acento.",
+    "B": "Previu é a 3ª pessoa do singular; com eu, a forma é previ, sem acento.",
+    "C": "Prevejo é presente do indicativo, e a frase pede o pretérito perfeito.",
+    "D": "Previra é mais-que-perfeito, outro tempo verbal; a frase pede o pretérito perfeito.",
+    "E": "Preveu não existe como forma de prever; a forma correta com eu é previ."
+   },
+   "traps": {
+    "B": "formula",
+    "C": "conteudo",
+    "D": "conteudo",
+    "E": "formula"
+   }
+  },
+  {
+   "tag": "voz do verbo",
+   "dif": "difícil",
+   "cmd": "Assinale a alternativa em que o verbo está na voz reflexiva.",
+   "alts": [
+    "O morador se apresentou ao recenseador logo na porta da casa, antes de qualquer pergunta.",
+    "Os formulários foram entregues ao posto de coleta da área rural no final da semana.",
+    "Vendem-se casas grandes nas proximidades da estrada principal que corta a região rural.",
+    "A equipe recebeu o mapa da área rural antes do início da coleta de dados no setor.",
+    "Existe um prazo para a entrega dos questionários preenchidos na área rural da região."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Apresentar-se: o sujeito, o morador, pratica e recebe a ação ao mesmo tempo; o se é reflexivo.",
+    "B": "Foram entregues tem ser mais particípio: é passiva analítica, e não reflexiva.",
+    "C": "Vendem-se tem o se apassivador, com o verbo concordando com o sujeito casas: passiva sintética.",
+    "D": "Recebeu tem sujeito que pratica a ação, sem se e sem ser mais particípio: é voz ativa.",
+    "E": "Existir é intransitivo, sem voz passiva nem reflexiva; a frase só afirma que o prazo existe."
+   },
+   "traps": {
+    "B": "conteudo",
+    "C": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   }
+  },
+  {
+   "tag": "crase",
+   "dif": "média",
+   "cmd": "Assinale a frase em que o acento indicativo de crase está correto.",
+   "alts": [
+    "Ele voltou a casa da supervisora antes do almoço, para conferir os formulários da área.",
+    "Ele voltou à casa da supervisora antes do almoço, para conferir os formulários da área.",
+    "Ele voltou as casa da supervisora antes do almoço, para conferir os formulários da área.",
+    "Ele voltou às casa da supervisora antes do almoço, para conferir os formulários da área.",
+    "Ele voltou aos casa da supervisora antes do almoço, para conferir os formulários da área."
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "Casa, especificada por 'da supervisora', admite artigo; voltar pede a; logo a + a = à. Sem especificação (voltou a casa = ao próprio lar) não haveria crase.",
+    "B": "Voltar pede a, e a + a casa, com artigo feminino, forma à.",
+    "C": "As é artigo plural; casa é singular, e a forma exigida é à.",
+    "D": "Às é plural; a palavra casa é singular, e a combinação certa é à.",
+    "E": "Aos é masculino plural; casa é feminina singular, e a forma é à."
+   },
+   "traps": {
+    "A": "formula",
+    "C": "formula",
+    "D": "formula",
+    "E": "formula"
+   }
+  },
+  {
+   "tag": "particípio",
+   "dif": "difícil",
+   "cmd": "Assinale a alternativa em que o particípio está de acordo com a norma, com o verbo ter.",
+   "alts": [
+    "Os recenseadores tinham visto as casas vazias antes da chuva que chegou à tarde.",
+    "Os recenseadores tinham vistos as casas vazias antes da chuva que chegou à tarde.",
+    "Os recenseadores tinham vista as casas vazias antes da chuva que chegou à tarde.",
+    "Os recenseadores tinham vindo as casas vazias antes da chuva que chegou à tarde.",
+    "Os recenseadores tinham vido as casas vazias antes da chuva que chegou à tarde."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Com ter, o particípio fica invariável; o particípio de ver é visto: tinham visto.",
+    "B": "Com ter, o particípio fica invariável; vistos concordaria com casas, mas não se usa aqui.",
+    "C": "Vista é feminina singular, e a forma com ter é invariável.",
+    "D": "Vindo é particípio de vir, que não aceita objeto direto ('as casas'); o sentido pede ver.",
+    "E": "Vido não existe; o particípio de ver é visto (vindo é de vir)."
+   },
+   "traps": {
+    "B": "formula",
+    "C": "formula",
+    "D": "conteudo",
+    "E": "conteudo"
+   }
+  },
+  {
+   "tag": "pronomes oblíquos",
+   "dif": "média",
+   "cmd": "Assinale a alternativa em que o pronome oblíquo está de acordo com a norma, referindo-se aos formulários.",
+   "alts": [
+    "O recenseador vai entregá-los à supervisora da área no fim do dia de trabalho.",
+    "O recenseador vai entregar-los à supervisora da área no fim do dia de trabalho.",
+    "O recenseador vai entrega-los à supervisora da área no fim do dia de trabalho.",
+    "O recenseador vai entregar-lhes à supervisora da área no fim do dia de trabalho.",
+    "O recenseador vai entregá-lhes à supervisora da área no fim do dia de trabalho."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Os é objeto direto; depois do r do infinitivo, o r cai e o pronome vira -los com acento: entregá-los.",
+    "B": "Entregar-los mantém o r; a regra manda cair o r e acentuar o pronome: entregá-los.",
+    "C": "Falta o acento: no infinitivo o r cai e o a final, tônico, é acentuado: entregá-los.",
+    "D": "Lhes é objeto indireto e refere-se a pessoa; os formulários recebem a ação de forma direta.",
+    "E": "Entregá-lhes também usa lhes, pronome indireto de pessoa; a frase pede o pronome direto."
+   },
+   "traps": {
+    "B": "formula",
+    "C": "formula",
+    "D": "conteudo",
+    "E": "conteudo"
+   }
+  },
+  {
+   "tag": "regência verbal",
+   "dif": "difícil",
+   "cmd": "Assinale a alternativa em que a regência do verbo aspirar está de acordo com a norma.",
+   "alts": [
+    "Os recenseadores aspiram a uma remuneração justa pelo trabalho de campo na região rural.",
+    "Os recenseadores aspiram à uma remuneração justa pelo trabalho de campo na região rural.",
+    "Os recenseadores aspiram de uma remuneração justa pelo trabalho de campo na região rural.",
+    "Os recenseadores aspiram com uma remuneração justa pelo trabalho de campo na região rural.",
+    "Os recenseadores aspiram em uma remuneração justa pelo trabalho de campo na região rural."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Aspirar pede a, no sentido de desejar: aspiram a uma remuneração; uma é artigo indefinido, sem crase.",
+    "B": "Crase só ocorre diante de artigo definido feminino; uma é indefinido, e a forma é a, sem acento.",
+    "C": "De não é a preposição que aspirar rege; esse verbo pede a.",
+    "D": "Com não é a preposição regida por aspirar; o verbo pede a, no sentido de desejar algo.",
+    "E": "Em não é a preposição de aspirar; o verbo pede a, no sentido de desejar."
+   },
+   "traps": {
+    "B": "formula",
+    "C": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   }
+  }
+ ]
+}

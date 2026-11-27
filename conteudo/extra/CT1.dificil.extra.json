@@ -1,0 +1,277 @@
+{
+ "qs": [
+  {
+   "tag": "Estabelecimento em área urbana",
+   "dif": "difícil",
+   "cmd": "Um morador urbano cultiva uma horta de 40 m² e consome toda a produção com a família. Segundo a apostila, essa unidade deve ser considerada estabelecimento agropecuário?",
+   "alts": [
+    "Não, porque a unidade fica em área urbana, e o censo agropecuário registra apenas estabelecimentos situados na área rural do País.",
+    "Não, porque a produção destinada ao sustento da família não é considerada produção pelo censo, que trata apenas de comercialização.",
+    "Sim. A horta é uma unidade dedicada à produção de alimentos para subsistência, e a área urbana e o tamanho não impedem o enquadramento.",
+    "Sim, mas somente se a área tiver pelo menos um hectare, porque o censo não registra unidades menores que esse tamanho mínimo.",
+    "Não, porque apenas estabelecimentos com personalidade jurídica e registro de empresa entram no universo investigado pelo censo agropecuário."
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "A apostila diz que o estabelecimento pode estar na área rural ou urbana, sem diferença. A localização urbana não exclui a unidade (p. 6).",
+    "B": "A apostila inclui a subsistência, o sustento do produtor e de sua família, como finalidade de produção do estabelecimento (p. 6).",
+    "C": "Correto: a finalidade de subsistência conta como produção, e a localização urbana e o tamanho da área não afastam a unidade do universo (p. 6).",
+    "D": "A apostila diz que o tamanho não importa, independentemente de seu tamanho. Não existe limite mínimo de área para o registro (p. 6).",
+    "E": "A forma jurídica não importa. A apostila diz que o estabelecimento independe de sua forma jurídica para ser investigado (p. 6)."
+   },
+   "traps": {
+    "A": "oposto",
+    "B": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 6"
+  },
+  {
+   "tag": "Florestal e agropecuário",
+   "dif": "difícil",
+   "cmd": "Um produtor faz extrativismo de castanhas em mata nativa e também cria gado de corte no mesmo estabelecimento. Segundo as definições da apostila, quais atividades entram no universo do censo?",
+   "alts": [
+    "Apenas a criação de gado, pois o extrativismo florestal é uma coleta de produtos naturais, e não uma atividade de produção do censo.",
+    "Apenas o extrativismo, pois a criação de bovinos só é classificada como aquícola quando é feita em tanques, açudes ou outros corpos de água.",
+    "Nenhuma delas, pois o censo só registra atividades realizadas em áreas plantadas, e a mata nativa fica excluída do universo investigado.",
+    "As duas, mas somente se o extrativismo ocorrer em floresta plantada, porque a apostila considera florestal apenas o cultivo de áreas plantadas.",
+    "As duas, porque o extrativismo florestal é atividade florestal e a criação de animais é atividade agropecuária, ambas no universo investigado."
+   ],
+   "ans": "E",
+   "ex": {
+    "A": "O extrativismo florestal está na definição de florestal, que a apostila inclui entre as atividades investigadas (p. 7).",
+    "B": "Criação de bovinos não é aquícola. A definição de aquícola trata de plantas e animais com ciclo de vida em meio aquático (p. 7).",
+    "C": "A definição de florestal inclui matas nativas, e não apenas áreas plantadas. Excluir a mata nativa contraria o texto da apostila (p. 7).",
+    "D": "A definição de florestal abrange matas nativas ou plantadas e também o extrativismo florestal. Não há exigência de floresta plantada (p. 7).",
+    "E": "Correto: o extrativismo florestal é atividade florestal e a criação de animais é agropecuária. Ambas as atividades são investigadas (p. 6 e 7)."
+   },
+   "traps": {
+    "A": "conteudo",
+    "B": "conteudo",
+    "C": "oposto",
+    "D": "exagero"
+   },
+   "src": "apostila p. 6 e 7"
+  },
+  {
+   "tag": "Tempo entre marcos do IBGE e do censo",
+   "dif": "difícil",
+   "ordem": true,
+   "cmd": "Quantos anos separam o primeiro Censo Agropecuário do Brasil da fundação do IBGE, segundo a apostila?",
+   "alts": [
+    "13 anos.",
+    "14 anos.",
+    "15 anos.",
+    "16 anos.",
+    "17 anos."
+   ],
+   "ans": "D",
+   "ex": {
+    "A": "Esse valor sai de errar a subtração 1936 − 1920 (por exemplo, 1936 − 1923). O intervalo é de 16 anos (p. 4 e 8).",
+    "B": "O primeiro Censo Agropecuário foi em 1920, e não em 1922. Com esse ano errado, a conta daria 14 anos (p. 8).",
+    "C": "O primeiro censo foi em 1920, e não em 1921. Esse erro de ano leva a 15 anos, valor que não corresponde ao intervalo (p. 8).",
+    "D": "Correto: o primeiro Censo Agropecuário foi realizado em 1920 e o IBGE foi fundado em 1936, uma diferença de 16 anos (p. 4 e 8).",
+    "E": "Esse número conta os dois anos extremos, 1920 e 1936, como anos a mais. O intervalo entre eles é de 16 anos, e não de 17 (p. 4 e 8)."
+   },
+   "traps": {
+    "A": "formula",
+    "B": "conteudo",
+    "C": "conteudo",
+    "E": "formula"
+   },
+   "src": "apostila p. 4 e p. 8"
+  },
+  {
+   "tag": "Total da rede do IBGE",
+   "dif": "difícil",
+   "ordem": true,
+   "cmd": "Somando as Superintendências Estaduais (SES) e as agências municipais que compõem a rede do IBGE, segundo a apostila, qual é o total de unidades?",
+   "alts": [
+    "592 unidades.",
+    "593 unidades.",
+    "594 unidades.",
+    "595 unidades.",
+    "603 unidades."
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "Esse total usa só as 26 SES das capitais e deixa de fora a do Distrito Federal. A rede tem 27 SES, somadas às 566 agências (p. 5).",
+    "B": "Correto: 27 SES mais 566 agências municipais dá 593 unidades. A apostila informa esses dois números (p. 5).",
+    "C": "Esse total conta a SES do Distrito Federal duas vezes, somando 28 SES. A apostila informa 27 SES no total, incluindo a do DF (p. 5).",
+    "D": "Esse total usa 29 SES, número que não aparece na apostila. O total correto de SES é 27 (p. 5).",
+    "E": "Esse total usa 37 SES, valor que a apostila não registra. O número de Superintendências Estaduais é 27 (p. 5)."
+   },
+   "traps": {
+    "A": "detalhe",
+    "C": "formula",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 5"
+  },
+  {
+   "tag": "Recortes e abrangência dos resultados",
+   "dif": "difícil",
+   "cmd": "Um técnico quer o total de estabelecimentos agropecuários em Terras Indígenas e em Biomas, com resultados por município. Segundo a apostila, isso é possível?",
+   "alts": [
+    "Não, porque os resultados do censo são divulgados apenas para o País como um todo, sem qualquer recorte territorial nem agregação por município.",
+    "Sim, porque os resultados são referidos aos municípios e a apostila cita Terras Indígenas e Biomas entre os recortes possíveis de agregação.",
+    "Não, porque Terras Indígenas ficam fora do universo investigado, que cobre somente estabelecimentos situados em áreas rurais fora de reservas.",
+    "Sim, mas apenas por unidade da federação, pois os municípios não são o nível de referência para a divulgação dos resultados do censo.",
+    "Sim, mas só para estabelecimentos com produção destinada à venda, pois a subsistência não entra nas agregações por recorte territorial."
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "Os resultados são referidos ao nível dos municípios, e não apenas ao País. A apostila permite agregações por recortes territoriais (p. 10).",
+    "B": "Correto: os resultados são referidos aos municípios, e Terras Indígenas e Biomas são recortes que a apostila cita para agregações e análises (p. 10).",
+    "C": "Terras Indígenas não são excluídas do universo. A apostila as cita como recorte possível de análise dos resultados (p. 10).",
+    "D": "Os resultados também são divulgados por unidade da federação e grande região, mas o município é o nível de referência (p. 9 e 10).",
+    "E": "A subsistência entra na finalidade de produção do estabelecimento. A apostila não restringe as agregações à produção para venda (p. 6 e 10)."
+   },
+   "traps": {
+    "A": "oposto",
+    "C": "conteudo",
+    "D": "oposto",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 9 e p. 10"
+  },
+  {
+   "tag": "Data de referência dos dados",
+   "dif": "difícil",
+   "cmd": "A coleta do 12º Censo será em 2027. Um recenseador visita, em 2027, um estabelecimento que estava em atividade em 2026. A que ano os dados coletados se referem, segundo a apostila?",
+   "alts": [
+    "Ao ano de 2027, pois o dado se refere à data em que o recenseador chega ao estabelecimento e faz a entrevista de coleta.",
+    "Ao ano de 2026, que é o ano de referência dos dados do censo, e não o ano da coleta no campo.",
+    "Ao ano de 2017, do último censo, porque cada censo repete como referência o ano do censo anterior realizado no século XXI.",
+    "Ao ano de 2025, pois a apostila fixa como referência o segundo ano anterior à coleta, e não o ano imediatamente anterior a ela.",
+    "Ao período que vai de 2026 a 2027, pois a referência cobre tanto o ano anterior quanto o ano da entrevista feita pelo recenseador."
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "A coleta é em 2027, mas o dado não se refere ao ano em que a entrevista acontece. A apostila dá 2026 como referência (p. 9).",
+    "B": "Correto: a coleta será em 2027, tendo como referência os dados do ano de 2026. O recenseador registra dados referentes a 2026 (p. 9).",
+    "C": "O último censo foi em 2017, mas o 12º tem referência própria. A apostila dá 2026 como referência, não 2017 (p. 8 e 9).",
+    "D": "A apostila não fixa a referência em 2025. A referência é 2026, o ano anterior à coleta de 2027 (p. 9).",
+    "E": "A referência é um único ano, 2026, e não um período. Ela não inclui 2027, ano em que a entrevista é feita (p. 9)."
+   },
+   "traps": {
+    "A": "conteudo",
+    "C": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 9"
+  },
+  {
+   "tag": "Segmentos do universo investigado",
+   "dif": "média",
+   "cmd": "Qual das atividades abaixo NÃO aparece entre os segmentos do universo investigado pelo censo, segundo a apostila?",
+   "alts": [
+    "Avicultura.",
+    "Sericicultura.",
+    "Extração de minério em jazidas.",
+    "Criação de abelhas.",
+    "Silvicultura."
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "Avicultura aparece na lista de segmentos da apostila. Ela é verdadeira, mas não é a atividade que fica de fora (p. 9).",
+    "B": "Sericicultura aparece na lista de segmentos. É verdadeira, mas não responde à pergunta (p. 9).",
+    "C": "Correto: extração de minério não consta da lista de segmentos, que trata de atividades agropecuárias, florestais e aquícolas (p. 9).",
+    "D": "Criação de abelhas aparece na lista de segmentos. É verdadeira, mas não é a resposta (p. 9).",
+    "E": "Silvicultura aparece na lista de segmentos. É verdadeira, mas não responde à pergunta (p. 9)."
+   },
+   "traps": {
+    "A": "detalhe",
+    "B": "detalhe",
+    "D": "detalhe",
+    "E": "detalhe"
+   },
+   "src": "apostila p. 9"
+  },
+  {
+   "tag": "Objetivo do censo",
+   "dif": "média",
+   "cmd": "Além de conhecer a estrutura, a dinâmica e o tipo de produção da atividade agropecuária, o censo busca conhecer o quê, segundo a apostila?",
+   "alts": [
+    "Os preços praticados pelos produtores em cada safra, para definir a política de preços agrícolas do governo federal no período.",
+    "As ações decorrentes dessa atividade sobre o meio ambiente, que integram o objetivo do censo segundo a apostila.",
+    "A renda pessoal de cada produtor e a sua declaração de imposto de renda, informadas no questionário do censo agropecuário.",
+    "A quantidade de recenseadores necessária para cada posto censitário, definida depois do treinamento de cada equipe de coleta.",
+    "Somente as ações da atividade florestal sobre a fauna silvestre, sem qualquer relação com a produção agropecuária do País."
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "Preços de safra não são objetivo do censo. A apostila fala em estrutura, dinâmica, produção e ações sobre o meio ambiente (p. 9).",
+    "B": "Correto: além da estrutura, da dinâmica e do tipo de produção, o censo busca conhecer as ações decorrentes da atividade sobre o meio ambiente (p. 9).",
+    "C": "Renda pessoal e imposto não são objetivo do censo descrito na apostila. O foco é a atividade agropecuária e seus efeitos (p. 9).",
+    "D": "Quantidade de recenseadores não é objetivo do censo, que é levantar informações sobre os estabelecimentos agropecuários (p. 9).",
+    "E": "A apostila não menciona fauna silvestre, e o termo somente torna a alternativa incorreta. O objetivo é mais amplo (p. 9)."
+   },
+   "traps": {
+    "A": "conteudo",
+    "C": "conteudo",
+    "D": "conteudo",
+    "E": "exagero"
+   },
+   "src": "apostila p. 9"
+  },
+  {
+   "tag": "Censos decenais de 1940 a 1970",
+   "dif": "difícil",
+   "ordem": true,
+   "cmd": "Segundo a apostila, quantos Censos Agropecuários foram realizados a cada dez anos no período de 1940 a 1970, incluídos os anos extremos?",
+   "alts": [
+    "4 censos.",
+    "5 censos.",
+    "6 censos.",
+    "7 censos.",
+    "8 censos."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: são 1940, 1950, 1960 e 1970, os quatro censos realizados a cada dez anos nesse período (p. 8).",
+    "B": "1975 faz parte do período de cinco anos, e não do período decenal de 1940 a 1970. Incluí-lo gera um número maior do que o correto (p. 8).",
+    "C": "Os censos de 1975 e 1980 vêm depois de 1970 e não entram no período. Contá-los leva a 6, valor errado (p. 8).",
+    "D": "Aplicar a regra de cinco anos a esse período dá 7 censos, mas o período de 1940 a 1970 é decenal (p. 8).",
+    "E": "Aplicar a regra de cinco anos até 1975 dá 8 censos, e 1975 nem está nesse período decenal de 1940 a 1970 (p. 8)."
+   },
+   "traps": {
+    "B": "conteudo",
+    "C": "conteudo",
+    "D": "formula",
+    "E": "formula"
+   },
+   "src": "apostila p. 8"
+  },
+  {
+   "tag": "Tanque de peixes para consumo",
+   "dif": "difícil",
+   "cmd": "Um morador mantém um tanque de 20 m² com tilápias, cujo ciclo de vida ocorre em meio aquático, e consome os peixes em casa. Segundo a apostila, esse tanque deve ser registrado como estabelecimento?",
+   "alts": [
+    "Não, porque o tanque tem área menor que um hectare, e a apostila só registra estabelecimentos com esse tamanho mínimo de área.",
+    "Não, porque a criação de peixes é florestal e não aquícola, e o censo só registra atividades florestais em tanques de água.",
+    "Sim. A criação de animais com ciclo de vida em meio aquático é aquícola, e tamanho e subsistência não excluem a unidade.",
+    "Sim, mas somente se a criação atingir mais de dez animais, porque abaixo disso a unidade não é dedicada à produção agropecuária.",
+    "Não, porque o consumo da família não é produção, e somente a venda dos peixes caracteriza um estabelecimento para o censo."
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "A apostila diz que o tamanho não importa. Não existe tamanho mínimo de área exigido para o estabelecimento (p. 6).",
+    "B": "Criação de peixes é aquícola, e não florestal. A definição de florestal trata de cultivo e exploração de florestas e matas (p. 7).",
+    "C": "Correto: a criação de tilápias é aquícola, e a apostila diz que tamanho e subsistência não impedem o enquadramento (p. 6 e 7).",
+    "D": "A apostila não fixa número mínimo de animais. Ela considera o estabelecimento pela dedicação à produção, independentemente do tamanho (p. 6).",
+    "E": "A apostila inclui a subsistência como finalidade de produção. O consumo pela família não exclui a unidade do universo (p. 6)."
+   },
+   "traps": {
+    "A": "conteudo",
+    "B": "conteudo",
+    "D": "exagero",
+    "E": "oposto"
+   },
+   "src": "apostila p. 6 e 7"
+  }
+ ]
+}

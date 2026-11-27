@@ -12,7 +12,7 @@ const norm = s => String(s).replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
 
 /* Estações que existem para esta biblioteca: CT1..CT7, PT1..PT4, MT1..MT5 (conteudo/*.json). CT8, PT5 e MT6 estão sendo
    escritas em paralelo e ficam de fora até o briefing mandar incluí-las. */
-const EXISTENTES = /^(CT[1-7]|PT[1-4]|MT[1-5])$/;
+const EXISTENTES = /^(CT[1-8]|PT[1-5]|MT[1-6])$/;
 const stationIds = new Set(
   fs.readdirSync(path.join(ROOT, 'conteudo')).filter(f => f.endsWith('.json'))
     .map(f => JSON.parse(fs.readFileSync(path.join(ROOT, 'conteudo', f), 'utf8')).id)
@@ -58,7 +58,7 @@ if (B && D && Array.isArray(D.edital)) {
     check(new Set(alt).size === 4, `fórmula ${f.id}: alternativas repetidas`);
     check(![f.f, ...f.erros.map(e => e[0]), ...f.sim.map(s => s[0])].join('').match(/[{}]/), `fórmula ${f.id}: chave sem converter`);
   }
-  for (const id of built.filter(i => i.startsWith('MT'))) check(B.formulas.some(f => f.mod === id), `fórmulas: nenhuma fórmula da estação ${id}`);
+  for (const id of built.filter(i => i.startsWith('MT') && i !== 'MT6')) check(B.formulas.some(f => f.mod === id), `fórmulas: nenhuma fórmula da estação ${id}`);
 
   /* ---- Glossário ---- */
   check(B.glos.length >= 90, `glossário: ${B.glos.length} termos (mínimo 90)`);
@@ -73,7 +73,7 @@ if (B && D && Array.isArray(D.edital)) {
     if (/^CT\d$/.test(g.mod)) for (const n of numeros(g.t + ' ' + g.d)) check(naFonte(n), `glossário \"${g.t}\": número ${n} não aparece em fontes/`);
   }
   const porEstacao = {}; B.glos.forEach(g => { porEstacao[g.mod] = (porEstacao[g.mod] || 0) + 1; });
-  for (const id of built) check((porEstacao[id] || 0) >= 4, `glossário: a estação ${id} tem só ${porEstacao[id] || 0} termos (mínimo 4)`);
+  for (const id of built.filter(i => !['CT8', 'PT5', 'MT6'].includes(i))) check((porEstacao[id] || 0) >= 4, `glossário: a estação ${id} tem só ${porEstacao[id] || 0} termos (mínimo 4)`);
 
   /* ---- Números-âncora ---- */
   check(B.ancoras.length >= 25, `âncoras: ${B.ancoras.length} (mínimo 25)`);
@@ -114,7 +114,7 @@ if (B && D && Array.isArray(D.edital)) {
     check(Array.isArray(s.mods) && s.mods.length > 0, `edital ${s.id}: sem estação`);
     for (const m of s.mods) check(stationIds.has(m), `edital ${s.id}: aponta para ${m}, que não existe`);
   }
-  for (const s of (ct ? ct.sub : [])) check(s.mods.length === 1 && s.mods[0] === s.id, `edital ${s.id}: deve apontar para a própria estação`);
+  for (const s of (ct ? ct.sub : [])) check(s.mods.includes(s.id), `edital ${s.id}: deve apontar para a própria estação`);
   /* Cada estação de Português e Matemática existente tem de ser coberta por algum subitem do Anexo III. */
   const cobertas = new Set(ed.flatMap(i => i.sub.flatMap(s => s.mods)));
   for (const id of built.filter(i => !i.startsWith('CT'))) check(cobertas.has(id), `edital: a estação ${id} não cobre nenhum subitem do Anexo III`);

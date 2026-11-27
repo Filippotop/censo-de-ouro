@@ -1,14 +1,14 @@
 {
-  "snapshot_id": "sha256:b7085b419ccb9f95b3f1422ba8b2e3be40ca6960febf622fb90dea37b77b6047",
+  "snapshot_id": "sha256:8e6941a4fb9fcbb9ce369b8e647b9cc446f559ef3fc8989c0fbf5c6554aa6a1c",
   "format_version": 1,
   "enola_version": "0.4.21",
   "extractor_version": "v270",
-  "generated_at": "2026-11-27T10:00:42Z",
-  "duration": "615.1432ms",
+  "generated_at": "2026-11-27T10:26:23Z",
+  "duration": "560.8994ms",
   "repo_path": "C:\\Users\\User\\censo-de-ouro",
   "git": {
     "ref": "main",
-    "commit": "92e55d8e6e3d4b4fc6f09b4869cd3c54babc24fd",
+    "commit": "6314583b57fbef5e11b58874cb36ead9b5b69727",
     "dirty": true,
     "remote": "github.com/filippotop/censo-de-ouro"
   },
@@ -48,15 +48,15 @@
   "config_hash": "sha256:73d78ea79f51e19979d4c7d00bd9463ae684ebcb909116abad86675323c32c05",
   "ignore_glob_hash": "sha256:7523cc6397a498e151125a682d28fbf6df20c6f51f6dfaf18fd8f5239a20d2d8",
   "output_hashes": {
-    "facts.jsonl": "sha256:48525857687eed0b14b44af7c722f620b9edf00de8edb52086e0a9b47be095e0",
-    "insights.json": "sha256:dbf0f255e05b28ee71849d6814cac70a57745b8d268a06fec38a6f605e81d781",
-    "llm_context.md": "sha256:cbd57628a15ef31536c1e7255a2cfdb2c45cd429421cf6fed3e17deb7fe07051"
+    "facts.jsonl": "sha256:88a55647f3c8261561645ca4069b19b0c52ceb1938a3c39a6b9ba42f76d479f3",
+    "insights.json": "sha256:5ed3627ac0629380cb591a645652c97e4d397044fdb86630799c874bfdf3865f",
+    "llm_context.md": "sha256:2522cb3fa758c333e3dfaa4b7b94b4e569e9b88ea503b1193089aecc56de758b"
   },
-  "fact_count": 367,
-  "insight_count": 18,
+  "fact_count": 404,
+  "insight_count": 19,
   "quality": {
-    "files_seen": 182,
-    "files_parsed": 65,
+    "files_seen": 229,
+    "files_parsed": 80,
     "files_skipped": 0,
     "dirs_skipped": 4,
     "skipped_sample": [
@@ -66,7 +66,7 @@
       "vendor/ (glob: **/vendor/**)"
     ],
     "parse_errors": 0,
-    "heuristic_insights": 18,
+    "heuristic_insights": 19,
     "coverage": {
       "services_total": 0,
       "coverage_gaps": 0,
@@ -75,21 +75,21 @@
       "extraction_unresolved": 3
     },
     "census": {
-      "files_walked": 182,
-      "parsed": 65,
+      "files_walked": 229,
+      "parsed": 80,
       "excluded_by_ignore": 0,
-      "excluded_by_kind": 93,
+      "excluded_by_kind": 124,
       "excluded_kinds": {
         ".css": 4,
         ".gitignore": 1,
-        ".json": 37,
+        ".json": 56,
         ".pdf": 4,
         ".png": 4,
         ".svg": 1,
-        ".txt": 41,
+        ".txt": 53,
         ".webmanifest": 1
       },
-      "skipped_with_cause": 24,
+      "skipped_with_cause": 25,
       "top_skip_causes": [
         {
           "cause": "claimed by typescript, no facts emitted",
@@ -97,6 +97,10 @@
         },
         {
           "cause": "claimed by manifests, no facts emitted",
+          "count": 1
+        },
+        {
+          "cause": "claimed by python, no facts emitted",
           "count": 1
         }
       ]

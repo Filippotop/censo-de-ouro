@@ -1,0 +1,24 @@
+Conferi as 40 questões contra `fontes/ct1.txt` a `ct4.txt`. Não achei gabarito errado nem questão com duas alternativas certas. Achei 12 ajustes.
+
+**(a) Problemas**
+
+- **CT1 | questão 7 | AJUSTE** | Cada alternativa já diz se está ou não na lista ("que integra a lista…", "que não integra a lista…"), então a resposta aparece no próprio texto. Trocar as cinco por: "Avicultura." / "Sericicultura." / "Extração de minério em jazidas." / "Criação de abelhas." / "Silvicultura." As explicações ficam como estão.
+- **CT1 | questão 3 | AJUSTE** | A explicação de A ("sai de uma subtração errada") não mostra o erro. Trocar por: "Esse valor sai de errar a subtração 1936 − 1920 (por exemplo, 1936 − 1923). O intervalo é de 16 anos (p. 4 e 8)."
+- **CT2 | questão 2 | AJUSTE** | O detalhe "de reforço da cobertura" torna A defensável. A apostila dá ao ACR a cobertura territorial (p. 15–16) e a solução de "pendências da Supervisão de Qualidade" (p. 16). Novo enunciado: "O Centro Estadual de Qualidade (CEQ) de uma SES envia uma solicitação ao posto censitário. Segundo a apostila, quem gerencia as solicitações do CEQ no posto?"
+- **CT2 | questão 5 | AJUSTE** | A alternativa D se desmente sozinha ("…e não orientam os analistas estaduais"). Nova D: "Dos Agentes Censitários de Qualidade Nacionais, que supervisionam a qualidade dos dados em âmbito nacional e repassam as demandas ao analista estadual." Nova explicação de D: "O ACQ Nacional supervisiona a qualidade em âmbito nacional, mas a apostila diz que o analista estadual atua conforme os analistas censitários nacionais do CNQ (p. 14 e 15)." A explicação atual atribui ao ACQ Nacional o papel do ACQ estadual.
+- **CT2 | questão 6 | AJUSTE** | A alternativa A se anula ("…mas não consta entre os agentes que solucionam pendências"). Nova A: "O ACS, que supervisiona o trabalho dos recenseadores e gerencia as solicitações do CEQ, sendo o elo entre a coleta e a gerência do posto." Na explicação de A, trocar "nem diz que ele se subordina ao ACR" por "essa atribuição está na lista do ACR (p. 16 e 17)". A p. 16 diz que o ACR gerencia o trabalho dos ACS.
+- **CT2 | questão 8 | AJUSTE** | A alternativa D entrega a resposta ("que integra a estrutura permanente"). Nova D: "A Superintendência Estadual (SES), que, junto com a Sede, é ligada diretamente à presidência do IBGE."
+- **CT2 | questão 9 | AJUSTE** | O enunciado já diz "é ampliada", o que elimina A, B e D sem precisar ler. Novo enunciado: "Para executar o censo, o que acontece com a estrutura organizacional permanente do IBGE, segundo a apostila?"
+- **CT3 | questão 4 | AJUSTE** | A alternativa D se contradiz (estrada municipal "só se for federal"). Nova D: "A estrada municipal só é delimitador se for estadual ou federal, e a linha seca é um caminho de terra usado para acessar a propriedade."
+- **CT3 | questão 6 | AJUSTE** | A explicação de E está imprecisa: 3,6 km vem de dois erros juntos. Nova explicação: "Errado porque 3,6 km soma os trechos (3,6 cm) em vez de subtrair e ainda usa 1 cm = 1 km. Na escala 1:50.000, 1 cm vale 500 m (p. 24)."
+- **CT3 | questão 3 | AJUSTE** | A explicação de E inventa "no momento da dificuldade", que não está na p. 28. Nova explicação: "Errado porque a apostila não prevê adiar a coleta; ela manda comunicar sempre o Supervisor ao mudar o ponto inicial, e o setor excluído não é coletado por você (p. 28 e p. 30)."
+- **CT4 | questão 5 | AJUSTE** | A alternativa A põe o recenseador negociando o acesso. A p. 41 diz que as condições "são previamente negociadas", em parceria com o IBGE, e não pelo recenseador. Nova A: "O acesso é negociado previamente com lideranças, associações e órgãos parceiros; no DMC, aparecem perguntas específicas para a área." Ajustar o enunciado para "o que a apostila diz sobre o acesso e o que aparece no DMC?"
+- **CT4 | questão 7 | AJUSTE** | O "nunca" em B é uma pista óbvia, contra a regra 2 do `PADRAO-PROVA.md`. Nova B: "A massa d'água é área de coleta, e a área urbana de baixa densidade só tem estabelecimentos agropecuários quando é núcleo urbano."
+
+CT1: tirando as questões 3 e 7, sem problemas encontrados. As contas batem: 1936 − 1920 = 16; 27 + 566 = 593 e os distratores 592, 594, 595 e 603; 1940/50/60/70 = 4, com 5, 6, 7 e 8 conferidos.
+CT3: as contas batem: 3,5 cm × 50.000 = 1,75 km, com 1,25 / 1,50 / 2,00 / 3,50 km conferidos; 1,2 cm = 600 m, com 300 m / 1,2 / 1,8 / 3,6 km conferidos.
+CT4: as questões 1, 2, 3, 4, 6, 8, 9 e 10 conferem com as p. 32–42. Os critérios de 15 indivíduos nos agrupamentos, de 50 domicílios na agrovila e de núcleo urbano a mais de 1 km com loteamento estão corretos.
+
+**(b)**
+ESTAÇÕES COM ERRO: nenhuma (só AJUSTES em CT1, CT2, CT3 e CT4).
+NÃO CONFERI: as figuras e tabelas que o texto extraído não reproduz (organograma das p. 12–13, figura de unidades de 2025 na p. 33, tabela do geocódigo na p. 34, mapas das p. 28–30). Também não verifiquei se as letras das questões com `ordem` estão bem distribuídas na versão final.
