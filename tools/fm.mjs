@@ -94,12 +94,12 @@ function principal() {
     let r;
     try { r = render(a.tex, a.bloco); } catch (e) { console.error('FALHA ao renderizar', JSON.stringify(a.tex), e.message); process.exitCode = 1; continue; }
     meta[k] = r.meta;
-    if (!fs.existsSync(arq) || fs.readFileSync(arq, 'utf8') !== r.file) { if (modo === '--check') falta.push(k + ' ' + a.tex); else fs.writeFileSync(arq, r.file); }
+    if (!fs.existsSync(arq) || fs.readFileSync(arq, 'utf8').replace(/\r\n/g, '\n') !== r.file) { if (modo === '--check') falta.push(k + ' ' + a.tex); else fs.writeFileSync(arq, r.file); }
   }
   const sobras = fs.existsSync(OUT) ? fs.readdirSync(OUT).filter(f => f.endsWith('.svg') && !usados.has(f)) : [];
   const js = `/* GERADO por tools/fm.mjs: não edite. Metadados das imagens de fórmulas (img/fm/*.svg) e o aplicador que troca ⟦tex⟧ por <img>. */\nwindow.FM_META=${JSON.stringify(meta)};${APLICADOR}`;
   if (modo === '--check') {
-    const velho = !fs.existsSync(META) || fs.readFileSync(META, 'utf8') !== js;
+    const velho = !fs.existsSync(META) || fs.readFileSync(META, 'utf8').replace(/\r\n/g, '\n') !== js;
     if (falta.length || sobras.length || velho) { console.error('fm: desatualizado.', falta.length ? 'SVG faltando/velho: ' + falta.slice(0, 5).join(' | ') : '', sobras.length ? 'sobras: ' + sobras.slice(0, 5).join(',') : '', velho ? 'data/fm.js velho' : ''); process.exit(1); }
     console.log(`fm OK: ${achados.size} fórmulas em imagem`); return;
   }
