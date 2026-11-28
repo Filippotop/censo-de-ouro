@@ -669,6 +669,7 @@ select{font:inherit;padding:8px 12px;border-radius:10px;border:1px solid var(--r
 <script src="data/estacoes/MT6.js"></script>
 <!-- estacoes:fim -->
 <script src="data/biblioteca.js"></script>
+<script src="data/fm.js"></script>
 <script src="js/calc.js"></script>
 <script src="merge.js"></script>
 <script>
@@ -687,7 +688,7 @@ const TRAPS = {
   conteudo:{name:'Conceito errado',tip:'A alternativa afirma algo que não confere com o conteúdo. Volte ao trecho da estação e compare palavra por palavra.'},
   oposto:{name:'Termo oposto',tip:'A alternativa diz o contrário do que a lei ou o enunciado afirma (aumenta × diminui, série × paralelo). Troque pelo contrário e veja qual combina com a teoria.'},
   unidade:{name:'Unidade ou prefixo',tip:'A conta está certa, mas a unidade ou o prefixo não (mA × A, kW × W, kVA × kW). Confira as unidades antes de marcar.'},
-  formula:{name:'Fórmula trocada',tip:'Usa uma fórmula parecida no lugar da certa (tensão de linha × de fase, √3 esquecido, potência aparente × ativa).'},
+  formula:{name:'Fórmula trocada',tip:'Usa uma fórmula parecida no lugar da certa (fração invertida, unidade trocada, passo esquecido, conta feita em outra ordem).'},
   detalhe:{name:'Detalhe verdadeiro',tip:'É verdade sobre o tema, mas não responde ao que o comando pergunta.'},
   exagero:{name:'Exagero',tip:'Vai além do que a norma ou a teoria garantem ("sempre", "nunca", "qualquer").'}
 };
@@ -1074,8 +1075,8 @@ function questionCard(el,q,opts={}){
 const GAMES=[
   {g:'traps',t:'Detector de armadilhas',i:'alternativas erradas das questões',p:'Uma alternativa errada de verdade. Você diz qual armadilha ela usa: termo oposto, unidade ou prefixo, fórmula trocada, detalhe verdadeiro ou exagero.'},
   {g:'cards',t:'Cartões de véspera',i:`${DATA.cards.length} cartões · caixas de Leitner`,p:'Perguntas curtas de revisão. O que você erra volta hoje; o que acerta volta cada vez mais tarde.'},
-  {g:'formula',t:'Qual é a fórmula?',i:`${DATA.bib.formulas.length} fórmulas das estações`,p:'O nome da fórmula e quatro candidatas. As três erradas são erros de verdade: expoente trocado, √3 esquecido, grandeza no lugar errado.'},
-  {g:'unid',t:'Grandeza e unidade',i:`${DATA.bib.unidades.length} grandezas · 8 segundos`,p:'A grandeza aparece e você escolhe a unidade. Watt, var ou VA? Weber ou tesla?'},
+  {g:'formula',t:'Qual é a fórmula?',i:`${DATA.bib.formulas.length} fórmulas das estações`,p:'O nome da fórmula e quatro candidatas. As três erradas são erros de verdade: operação trocada, passo esquecido, unidade no lugar errado.'},
+  {g:'unid',t:'Grandeza e unidade',i:`${DATA.bib.unidades.length} grandezas · 8 segundos`,p:'A grandeza aparece e você escolhe a unidade. Hectare ou metro quadrado? Litro ou metro cúbico?'},
   {g:'vf',t:'V ou F relâmpago',i:`${DATA.vf.length} afirmações · 8 segundos`,p:'Doze afirmações das estações. Sem tempo para enrolar: ou você sabe o conceito, ou não sabe.'}
 ];
 function vArena(){
@@ -1098,7 +1099,7 @@ function ankiText(){
   return '#separator:tab\n#html:false\n#tags column:3\n'+rows.map(r=>r.map(x=>x.replace(/\t/g,' ')).join('\t')).join('\n');
 }
 let gameTimer=null;
-function vGame(){ clearInterval(gameTimer); const g={traps:gTraps,cards:gCards,vf:gVF,formula:gFormula,nr10:gNR10,unid:gUnid}[param&&param.g]; if(g) g(); else go('arena'); }
+function vGame(){ clearInterval(gameTimer); const g={traps:gTraps,cards:gCards,vf:gVF,formula:gFormula,unid:gUnid}[param&&param.g]; if(g) g(); else go('arena'); }
 function endGame(key,score,total,lines){
   clearInterval(gameTimer);
   const rec = S.best[key]==null || score>S.best[key]; if(rec){S.best[key]=score; save();}
@@ -1323,7 +1324,7 @@ function editalStats(){
 /* ---------- PAINEL ---------- */
 function vPainel(){
   const answered=Object.entries(S.ans); const wrong=answered.filter(([,a])=>!a.ok);
-  /* O que te derruba: o tipo de erro de cada resposta errada (pico × eficaz, √3 esquecido, NA × NF…), e, abaixo, as
+  /* O que te derruba: o tipo de erro de cada resposta errada (unidade trocada, passo esquecido, fração invertida…), e, abaixo, as
      cinco armadilhas que agrupam esses tipos. */
   const traps={}, cats={}; wrong.forEach(([id,a])=>{const t=erroKey(id,a); traps[t]=(traps[t]||0)+1; const q=Q[id]; const c=t.startsWith('e:')?(DATA.erros[t.slice(2)].t):(a.trap||'conteudo'); cats[c]=(cats[c]||0)+1;});
   const topT=Object.entries(traps).sort((a,b)=>b[1]-a[1]);

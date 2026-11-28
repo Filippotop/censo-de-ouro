@@ -38,7 +38,9 @@ const S = path.join(ROOT, 'sw.js');
 let sw = fs.readFileSync(S, 'utf8');
 const m = sw.match(/const SHELL_FILES=(\[[\s\S]*?\]);/);
 if (!m) { console.error('sw.js sem SHELL_FILES'); process.exit(1); }
-const lista = JSON.parse(m[1]).filter(f => !/^data\/(estacoes\/|peso\.js|plano\.js)/.test(f)).concat(arquivos).sort();
+const fmDir = path.join(ROOT, 'img', 'fm');
+const fmArqs = [...(fs.existsSync(path.join(ROOT, 'data', 'fm.js')) ? ['data/fm.js'] : []), ...(fs.existsSync(fmDir) ? fs.readdirSync(fmDir).filter(f => f.endsWith('.svg')).map(f => 'img/fm/' + f) : [])];
+const lista = JSON.parse(m[1]).filter(f => !/^data\/(estacoes\/|peso\.js|plano\.js|fm\.js)|^img\/fm\//.test(f)).concat(arquivos, fmArqs).sort();
 sw = sw.replace(/const SHELL_FILES=\[[\s\S]*?\];/, () => `const SHELL_FILES=${JSON.stringify(lista)};`);
 fs.writeFileSync(S, sw);
 console.log(`registradas ${feitas.length} estação(ões): ${feitas.join(', ') || '(nenhuma)'}; ${n} questões no mapa de pesos`);

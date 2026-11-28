@@ -139,3 +139,9 @@
 .confira::after{content:' (confira)';font-family:var(--mono);font-size:.75em;color:var(--warn)}
 /* Figura dentro de uma questão (aba Questões, Treino, simulado). */
 .qfig figure{margin:12px 0 14px;max-width:600px}
+
+/* Fórmulas e contas em imagem (img/fm, gerado por tools/fm.mjs). As imagens são pretas: no tema escuro invertem. */
+.fm{display:inline-block;max-width:100%;vertical-align:middle}
+.fm-b{display:block;margin:10px 0;max-width:100%}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .fm{filter:invert(1)}}
+:root[data-theme="dark"] .fm{filter:invert(1)}

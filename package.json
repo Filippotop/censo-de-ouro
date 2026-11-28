@@ -3,9 +3,10 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "node tests/merge.test.mjs && node tests/biblioteca.test.mjs && node tools/build-conteudo.mjs --check && node tests/smoke.mjs"
+    "test": "node tests/merge.test.mjs && node tests/biblioteca.test.mjs && node tools/build-conteudo.mjs --check && node tools/fm.mjs --check && node tests/smoke.mjs"
   },
   "devDependencies": {
+    "mathjax-full": "^3.2.1",
     "playwright-core": "^1.65.1"
   }
 }
