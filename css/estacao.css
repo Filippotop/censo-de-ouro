@@ -155,3 +155,8 @@
 /* Cartão-resumo cresce com a fórmula: as duas faces ficam empilhadas na mesma célula e a altura é a da maior (antes era fixa e cortava o texto). */
 .flip .in{display:grid;height:auto}
 .flip .fa1,.flip .fa2{position:relative;inset:auto;grid-area:1/1;height:auto}
+
+/* fórmula em célula de tabela: o max-width:100% encolhia a imagem junto com a célula (ficava com 6 px) */
+td img.fm,th img.fm{max-width:none}
+td.mono{white-space:nowrap}
+td img.fm{font-size:1.15rem}
