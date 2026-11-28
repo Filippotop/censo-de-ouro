@@ -142,8 +142,8 @@
 
 /* Fórmulas e contas em imagem (img/fm, gerado por tools/fm.mjs). As imagens são pretas: no tema escuro invertem. */
 /* Tamanho: o width/height vêm em ex (unidade do próprio <img>), então font-size aumenta a fórmula inteira; a altura segue a largura. */
-.fm{display:inline-block;max-width:100%;vertical-align:middle;font-size:1.22em;height:auto!important}
-.fm-b{display:block;margin:12px 0;max-width:100%;font-size:1.4em}
+.fm{display:inline-block;max-width:100%;vertical-align:middle;font-size:max(1.22em,20px);height:auto!important}
+.fm-b{display:block;margin:12px 0;max-width:100%;font-size:max(1.4em,23px)}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .fm{filter:invert(1)}}
 :root[data-theme="dark"] .fm{filter:invert(1)}
 
@@ -159,4 +159,4 @@
 /* fórmula em célula de tabela: o max-width:100% encolhia a imagem junto com a célula (ficava com 6 px) */
 td img.fm,th img.fm{max-width:none}
 td.mono{white-space:nowrap}
-td img.fm{font-size:1.15rem}
+td img.fm{font-size:20px}
