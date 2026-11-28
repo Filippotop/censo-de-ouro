@@ -6,7 +6,7 @@
  "itens": "Anexo III: Matemática VII e VIII",
  "faixa": "B",
  "note": "Tabelas de municípios, gráficos de produção e croquis aparecem em quase toda prova do censo. Quem lê o título, a unidade e o total antes da conta erra muito menos.",
- "html": "<section class=\"block\"><h2>Tabelas, gráficos e mapas</h2><p>Esta estação cobre os itens VII e VIII de Matemática do Anexo III do edital: a leitura e a interpretação de tabelas, gráficos e quadros informativos, e de mapas, croquis, esquemas e representações gráficas. Como o material desta estação é apresentado em texto, os dados aparecem como linhas organizadas, e você precisa tirar deles a resposta com cálculos simples.</p></section><section class=\"block\"><h2>Como ler uma tabela</h2><p>Antes de qualquer conta, leia três coisas: o título, que diz o que está sendo medido; a unidade, como estabelecimentos, hectares, sacas ou litros; e a linha de total, quando existir. Uma tabela de municípios, por exemplo, pode trazer uma linha para cada município e uma coluna com o número de estabelecimentos. Responder “quantos” é ler um valor. Responder “quanto a mais” é fazer uma subtração. Responder “em média” é dividir a soma pelo número de valores.</p></section><section class=\"block\"><h2>Como ler um gráfico</h2><p>Em um gráfico de barras, a altura de cada barra representa o valor. Em um gráfico de linhas, a inclinação mostra se a grandeza subiu ou caiu entre dois anos. Quando o gráfico vem descrito em texto, a leitura é a mesma: o valor de cada ano é o dado, e a variação é a comparação entre os dois anos que a pergunta indicar.</p><div class=\"box exemplo\"><b class=\"box-t\">Exemplo</b><p>Produção de sacas: 2022 com 400 sacas e 2023 com 480 sacas. A diferença é 480 - 400 = 80 sacas. O aumento percentual é 80 ÷ 400 = 0,2, ou seja, 20%.</p></div></section><section class=\"block\"><h2>Porcentagem e variação</h2><p>A variação percentual é calculada assim: diferença entre o valor final e o inicial, dividida pelo valor inicial, multiplicada por 100. O valor inicial é sempre o denominador. Se a diferença for negativa, a variação é uma queda.</p><p>Para saber a participação de uma parte no total, divide-se a parte pelo total e multiplica-se por 100. Por exemplo, se a lavoura tem 300 estabelecimentos em um total de 500, a participação é 300 ÷ 500 = 0,6, ou 60%.</p><div class=\"box pegadinha\"><b class=\"box-t\">Pegadinha</b><p>Dividir pelo valor final em vez do inicial dá um percentual diferente. Se a pergunta fala em aumento “de” um ano para outro, o ano-base é o inicial.</p></div></section><section class=\"block\"><h2>Média</h2><p>A média de vários valores é a soma de todos dividida pelo número de valores. Em geral ela não é o maior valor, nem o menor, nem o valor do meio, embora possa coincidir com algum deles. Para conferir, some os valores de novo e confirme se a divisão bate.</p></section><section class=\"block\"><h2>Mapas, croquis e escalas</h2><p>Nas questões, o croqui pode vir descrito em texto, com a distância e a direção de cada trecho. Quando o percurso passa por um ponto intermediário, a distância percorrida é a soma dos trechos. Já a distância em linha reta entre os pontos inicial e final é outra grandeza, e só será pedida quando o enunciado disser que é “em linha reta”.</p><p>Na escala de um mapa, uma medida no papel corresponde a uma medida no terreno. Na escala 1 cm para 1 km, cada centímetro do mapa vale 1 km no terreno. A escala também pode vir como 1:100.000: 1 cm no mapa equivale a 100.000 cm, ou 1 km, no terreno. A distância real é a medida no mapa vezes o denominador da escala.</p></section><section class=\"block\"><h2>Conversão de unidades</h2><p>Use as relações do sistema métrico: 1 km equivale a 1.000 m; 1 m³ equivale a 1.000 litros; 1 hectare equivale a 10.000 m². Converter errado é o erro mais comum: a conta está certa, mas a unidade do resultado não. Antes de responder, confira se a unidade pedida é a mesma da resposta que você calculou.</p><div class=\"box exemplo\"><b class=\"box-t\">Exemplo</b><p>Um tanque de 3.000 litros: 3.000 ÷ 1.000 = 3 m³. Um terreno de 2,5 hectares: 2,5 × 10.000 = 25.000 m².</p></div></section><section class=\"block\"><h2>Passo a passo</h2><ol><li>Leia o título, a unidade e o total.</li><li>Identifique o que a pergunta pede: valor, diferença, média, percentual ou distância.</li><li>Faça a conta com números redondos e confira o resultado refazendo a operação.</li><li>Confira a unidade antes de marcar a resposta.</li></ol></section>",
+ "html": "<section class=\"block\"><h2>Tabelas, gráficos e mapas</h2><p>Esta estação cobre os itens VII e VIII de Matemática do Anexo III do edital: a leitura e a interpretação de tabelas, gráficos e quadros informativos, e de mapas, croquis, esquemas e representações gráficas. Como o material desta estação é apresentado em texto, os dados aparecem como linhas organizadas, e você precisa tirar deles a resposta com cálculos simples.</p></section><section class=\"block\"><h2>Como ler uma tabela</h2><p>Antes de qualquer conta, leia três coisas: o título, que diz o que está sendo medido; a unidade, como estabelecimentos, hectares, sacas ou litros; e a linha de total, quando existir. Uma tabela de municípios, por exemplo, pode trazer uma linha para cada município e uma coluna com o número de estabelecimentos. Responder “quantos” é ler um valor. Responder “quanto a mais” é fazer uma subtração. Responder “em média” é dividir a soma pelo número de valores.</p></section><section class=\"block\"><h2>Como ler um gráfico</h2><p>Em um gráfico de barras, a altura de cada barra representa o valor. Em um gráfico de linhas, a inclinação mostra se a grandeza subiu ou caiu entre dois anos. Quando o gráfico vem descrito em texto, a leitura é a mesma: o valor de cada ano é o dado, e a variação é a comparação entre os dois anos que a pergunta indicar.</p><div class=\"box exemplo\"><b class=\"box-t\">Exemplo</b><p>Produção de sacas: 2022 com 400 sacas e 2023 com 480 sacas. A diferença é ⟦480 - 400 = 80⟧ sacas. O aumento percentual é ⟦80 \\div 400 = 0{,}2⟧, ou seja, 20%.</p></div></section><section class=\"block\"><h2>Porcentagem e variação</h2><p>A variação percentual é calculada assim: diferença entre o valor final e o inicial, dividida pelo valor inicial, multiplicada por 100. O valor inicial é sempre o denominador. Se a diferença for negativa, a variação é uma queda.</p><p>Para saber a participação de uma parte no total, divide-se a parte pelo total e multiplica-se por 100. Por exemplo, se a lavoura tem 300 estabelecimentos em um total de 500, a participação é ⟦300 \\div 500 = 0{,}6⟧, ou 60%.</p><div class=\"box pegadinha\"><b class=\"box-t\">Pegadinha</b><p>Dividir pelo valor final em vez do inicial dá um percentual diferente. Se a pergunta fala em aumento “de” um ano para outro, o ano-base é o inicial.</p></div></section><section class=\"block\"><h2>Média</h2><p>A média de vários valores é a soma de todos dividida pelo número de valores. Em geral ela não é o maior valor, nem o menor, nem o valor do meio, embora possa coincidir com algum deles. Para conferir, some os valores de novo e confirme se a divisão bate.</p></section><section class=\"block\"><h2>Mapas, croquis e escalas</h2><p>Nas questões, o croqui pode vir descrito em texto, com a distância e a direção de cada trecho. Quando o percurso passa por um ponto intermediário, a distância percorrida é a soma dos trechos. Já a distância em linha reta entre os pontos inicial e final é outra grandeza, e só será pedida quando o enunciado disser que é “em linha reta”.</p><p>Na escala de um mapa, uma medida no papel corresponde a uma medida no terreno. Na escala 1 cm para 1 km, cada centímetro do mapa vale 1 km no terreno. A escala também pode vir como ⟦1:100.000⟧: 1 cm no mapa equivale a 100.000 cm, ou 1 km, no terreno. A distância real é a medida no mapa vezes o denominador da escala.</p></section><section class=\"block\"><h2>Conversão de unidades</h2><p>Use as relações do sistema métrico: 1 km equivale a 1.000 m; 1 m³ equivale a 1.000 litros; 1 hectare equivale a 10.000 m². Converter errado é o erro mais comum: a conta está certa, mas a unidade do resultado não. Antes de responder, confira se a unidade pedida é a mesma da resposta que você calculou.</p><div class=\"box exemplo\"><b class=\"box-t\">Exemplo</b><p>Um tanque de 3.000 litros: ⟦3.000 \\div 1.000 = 3\\text{ m}^3⟧. Um terreno de 2,5 hectares: ⟦2{,}5 \\times 10.000 = 25.000\\text{ m}^2⟧.</p></div></section><section class=\"block\"><h2>Passo a passo</h2><ol><li>Leia o título, a unidade e o total.</li><li>Identifique o que a pergunta pede: valor, diferença, média, percentual ou distância.</li><li>Faça a conta com números redondos e confira o resultado refazendo a operação.</li><li>Confira a unidade antes de marcar a resposta.</li></ol></section>",
  "resumo": [
   [
    "Leitura",
@@ -14,15 +14,15 @@
   ],
   [
    "Variação",
-   "<span>(final - inicial) ÷ inicial × 100; o inicial é o denominador.</span>"
+   "<span>⟦(\\text{final} - \\text{inicial}) \\div \\text{inicial} \\times 100⟧; o inicial é o denominador.</span>"
   ],
   [
    "Participação",
-   "<span>parte ÷ total × 100.</span>"
+   "<span>⟦\\text{parte} \\div \\text{total} \\times 100⟧.</span>"
   ],
   [
    "Média",
-   "<span>soma dos valores ÷ quantidade de valores.</span>"
+   "<span>⟦\\text{soma dos valores} \\div \\text{quantidade de valores}⟧.</span>"
   ],
   [
    "Croqui",
@@ -30,7 +30,7 @@
   ],
   [
    "Conversões",
-   "<span>1 km = 1.000 m; 1 m³ = 1.000 L; 1 ha = 10.000 m².</span>"
+   "<span>⟦1\\text{ km} = 1.000\\text{ m}⟧; ⟦1\\text{ m}^3 = 1.000\\text{ L}⟧; ⟦1\\text{ ha} = 10.000\\text{ m}^2⟧.</span>"
   ]
  ],
  "cartoes": [
@@ -68,7 +68,7 @@
   },
   {
    "q": "Qual é o perímetro de um retângulo?",
-   "a": "Soma de todos os lados, ou 2 × (base + altura)."
+   "a": "Soma de todos os lados, ou ⟦2 \\times (\\text{base} + \\text{altura})⟧."
   },
   {
    "q": "Quando uma variação percentual é uma queda?",
@@ -135,11 +135,11 @@
    ],
    "ans": "E",
    "ex": {
-    "A": "50 é 250 − 200: soma Alfa e Beta (120 + 80) em vez de tirar a média, que é essa soma dividida por 2.",
+    "A": "50 é ⟦250 - 200⟧: soma Alfa e Beta (⟦120 + 80⟧) em vez de tirar a média, que é essa soma dividida por 2.",
     "B": "100 é a própria média de Alfa e Beta. A pergunta pede a diferença entre Gama e essa média, e não o valor da média.",
     "C": "120 é o número de Alfa. Compara Gama com um único município, quando a pergunta usa a média de dois.",
-    "D": "130 é 250 − 120: compara Gama só com Alfa, deixando Beta fora da média.",
-    "E": "Correto: média de Alfa e Beta = (120 + 80) ÷ 2 = 100; 250 − 100 = 150. Delta não entra na conta."
+    "D": "130 é ⟦250 - 120⟧: compara Gama só com Alfa, deixando Beta fora da média.",
+    "E": "Correto: média de Alfa e Beta = ⟦(120 + 80) \\div 2 = 100⟧; ⟦250 - 100 = 150⟧. Delta não entra na conta."
    },
    "traps": {
     "A": "formula",
@@ -163,11 +163,11 @@
    ],
    "ans": "D",
    "ex": {
-    "A": "600 ÷ 5 = 120: divide a soma por cinco em vez de por quatro municípios.",
-    "B": "130 é (120 + 250 + 150) ÷ 4: esquece o município de 80 na soma.",
-    "C": "140 vem de ler 80 como 40 e depois dividir por 4: (120 + 40 + 250 + 150) ÷ 4.",
-    "D": "Correto: 120 + 80 + 250 + 150 = 600; 600 ÷ 4 = 150 estabelecimentos por município.",
-    "E": "200 é 600 ÷ 3: divide por três municípios, como se um deles não contasse."
+    "A": "⟦600 \\div 5 = 120⟧: divide a soma por cinco em vez de por quatro municípios.",
+    "B": "130 é ⟦(120 + 250 + 150) \\div 4⟧: esquece o município de 80 na soma.",
+    "C": "140 vem de ler 80 como 40 e depois dividir por 4: ⟦(120 + 40 + 250 + 150) \\div 4⟧.",
+    "D": "Correto: ⟦120 + 80 + 250 + 150 = 600⟧; ⟦600 \\div 4 = 150⟧ estabelecimentos por município.",
+    "E": "200 é ⟦600 \\div 3⟧: divide por três municípios, como se um deles não contasse."
    },
    "traps": {
     "A": "formula",
@@ -191,10 +191,10 @@
    ],
    "ans": "D",
    "ex": {
-    "A": "-28% usa 250, de 2025, como base: (180 − 250) ÷ 250. A variação pedida parte de 2024.",
-    "B": "-20% inverte os anos: (200 − 250) ÷ 250, tomando 2025 como ponto inicial.",
+    "A": "-28% usa 250, de 2025, como base: ⟦(180 - 250) \\div 250⟧. A variação pedida parte de 2024.",
+    "B": "-20% inverte os anos: ⟦(200 - 250) \\div 250⟧, tomando 2025 como ponto inicial.",
     "C": "-15% vem de ler 170 no lugar de 180 em 2026, um erro de leitura da tabela.",
-    "D": "Correto: (180 − 200) ÷ 200 = −0,10, ou seja, queda de 10% de 2024 para 2026.",
+    "D": "Correto: ⟦(180 - 200) \\div 200 = -0{,}10⟧, ou seja, queda de 10% de 2024 para 2026.",
     "E": "-5% vem de ler 190 no lugar de 180 em 2026, um dígito trocado na leitura."
    },
    "traps": {
@@ -219,10 +219,10 @@
    ],
    "ans": "D",
    "ex": {
-    "A": "180 é só o primeiro talhão (3 × 60): deixa de fora o segundo.",
-    "B": "210 inverte as produtividades: 3 × 40 + 1,5 × 60.",
-    "C": "225 usa a média de 50 sacas por hectare nos dois talhões: 4,5 × 50. Nenhum talhão tem essa produtividade.",
-    "D": "Correto: 3 × 60 = 180 sacas; 1,5 × 40 = 60 sacas; 180 + 60 = 240 sacas.",
+    "A": "180 é só o primeiro talhão (⟦3 \\times 60⟧): deixa de fora o segundo.",
+    "B": "210 inverte as produtividades: ⟦3 \\times 40 + 1{,}5 \\times 60⟧.",
+    "C": "225 usa a média de 50 sacas por hectare nos dois talhões: ⟦4{,}5 \\times 50⟧. Nenhum talhão tem essa produtividade.",
+    "D": "Correto: ⟦3 \\times 60 = 180⟧ sacas; ⟦1{,}5 \\times 40 = 60⟧ sacas; ⟦180 + 60 = 240⟧ sacas.",
     "E": "270 aplica 60 sacas por hectare aos 4,5 hectares, como se o segundo talhão tivesse a produtividade do primeiro."
    },
    "traps": {
@@ -247,11 +247,11 @@
    ],
    "ans": "D",
    "ex": {
-    "A": "625 sai de 2,5 × 1.000 ÷ 4: usa 1 hectare = 1.000 m², que não é a medida correta.",
-    "B": "2.500 m² é 2,5 × 1.000, sem dividir em lotes e com a conversão errada de hectare.",
-    "C": "5.000 m² é 25.000 ÷ 5: divide por cinco lotes em vez de quatro.",
-    "D": "Correto: 2,5 ha × 10.000 = 25.000 m²; 25.000 ÷ 4 = 6.250 m² por lote.",
-    "E": "12.500 m² é 25.000 ÷ 2: divide a área por dois em vez de por quatro lotes."
+    "A": "625 sai de ⟦2{,}5 \\times 1.000 \\div 4⟧: usa ⟦1\\text{ hectare} = 1.000\\text{ m}^2⟧, que não é a medida correta.",
+    "B": "2.500 m² é ⟦2{,}5 \\times 1.000⟧, sem dividir em lotes e com a conversão errada de hectare.",
+    "C": "5.000 m² é ⟦25.000 \\div 5⟧: divide por cinco lotes em vez de quatro.",
+    "D": "Correto: ⟦2{,}5\\text{ ha} \\times 10.000 = 25.000\\text{ m}^2⟧; ⟦25.000 \\div 4 = 6.250\\text{ m}^2⟧ por lote.",
+    "E": "12.500 m² é ⟦25.000 \\div 2⟧: divide a área por dois em vez de por quatro lotes."
    },
    "traps": {
     "A": "unidade",
@@ -276,10 +276,10 @@
    "ans": "D",
    "ex": {
     "A": "2.000 litros é só a capacidade do reservatório: deixa o tanque de fora.",
-    "B": "3.002 soma 2 m³ sem converter: 3.000 + 2 = 3.002 litros.",
+    "B": "3.002 soma 2 m³ sem converter: ⟦3.000 + 2 = 3.002⟧ litros.",
     "C": "4.000 converte 2 m³ como se fossem 1 m³ (1.000 litros) e soma esse valor ao tanque de 3.000 litros.",
-    "D": "Correto: 2 m³ = 2 × 1.000 = 2.000 litros; 3.000 + 2.000 = 5.000 litros.",
-    "E": "23.000 litros usa 1 m³ = 10.000 litros, ou seja, um zero a mais na conversão."
+    "D": "Correto: ⟦2\\text{ m}^3 = 2 \\times 1.000 = 2.000\\text{ litros}⟧; ⟦3.000 + 2.000 = 5.000\\text{ litros}⟧.",
+    "E": "23.000 litros usa ⟦1\\text{ m}^3 = 10.000\\text{ litros}⟧, ou seja, um zero a mais na conversão."
    },
    "traps": {
     "A": "detalhe",
@@ -303,11 +303,11 @@
    ],
    "ans": "A",
    "ex": {
-    "A": "Correto: a profundidade sobra 75 − 5 − 5 = 65 m; 40 × 65 = 2.600 m².",
-    "B": "2.800 m² desconta só uma das faixas (40 × 70).",
-    "C": "3.000 m² é a área total, sem descontar as faixas (40 × 75).",
-    "D": "3.200 m² soma 5 m à profundidade (40 × 80), em vez de tirar.",
-    "E": "3.400 m² soma as duas faixas à profundidade (40 × 85), em vez de descontá-las."
+    "A": "Correto: a profundidade sobra ⟦75 - 5 - 5 = 65\\text{ m}⟧; ⟦40 \\times 65 = 2.600\\text{ m}^2⟧.",
+    "B": "2.800 m² desconta só uma das faixas (⟦40 \\times 70⟧).",
+    "C": "3.000 m² é a área total, sem descontar as faixas (⟦40 \\times 75⟧).",
+    "D": "3.200 m² soma 5 m à profundidade (⟦40 \\times 80⟧), em vez de tirar.",
+    "E": "3.400 m² soma as duas faixas à profundidade (⟦40 \\times 85⟧), em vez de descontá-las."
    },
    "traps": {
     "B": "detalhe",
@@ -332,8 +332,8 @@
    "ans": "C",
    "ex": {
     "A": "-30% usa 2022 (500 sacas) como base de uma variação que vai de 2023 (600) a 2024 (450).",
-    "B": "-25% é a queda de 2023 para 2024 (150 ÷ 600), e não o período pedido.",
-    "C": "Correto: (450 − 500) ÷ 500 = −0,10, ou seja, queda de 10% de 2022 para 2024.",
+    "B": "-25% é a queda de 2023 para 2024 (⟦150 \\div 600⟧), e não o período pedido.",
+    "C": "Correto: ⟦(450 - 500) \\div 500 = -0{,}10⟧, ou seja, queda de 10% de 2022 para 2024.",
     "D": "+11,1% divide 50 pelo valor de 2024 (450) e troca o sinal. A base da variação é o valor inicial.",
     "E": "+20% é o aumento de 2022 para 2023 (500 → 600), mas a pergunta termina em 2024."
    },
@@ -361,9 +361,9 @@
    "ex": {
     "A": "5 km é a distância em linha reta de A até C (4 km e 3 km em ângulo reto). A pergunta pede o caminho percorrido.",
     "B": "7 km esquece o último trecho, de 1 km, de C até D.",
-    "C": "Correto: 4 + 3 + 1 = 8 km, somando cada trecho percorrido.",
-    "D": "11 km conta o trecho de B até C duas vezes (4 + 3 + 3 + 1).",
-    "E": "12 km conta o trecho de A até B duas vezes (4 + 4 + 3 + 1)."
+    "C": "Correto: ⟦4 + 3 + 1 = 8\\text{ km}⟧, somando cada trecho percorrido.",
+    "D": "11 km conta o trecho de B até C duas vezes (⟦4 + 3 + 3 + 1⟧).",
+    "E": "12 km conta o trecho de A até B duas vezes (⟦4 + 4 + 3 + 1⟧)."
    },
    "traps": {
     "A": "formula",
@@ -377,7 +377,7 @@
   },
   {
    "tag": "escala do mapa",
-   "cmd": "Em um mapa na escala 1:50.000, duas propriedades aparecem a 6 cm uma da outra. Os dados vêm de um levantamento de campo feito pelo recenseador da unidade. Qual é a distância real entre elas, em quilômetros?",
+   "cmd": "Em um mapa na escala ⟦1:50.000⟧, duas propriedades aparecem a 6 cm uma da outra. Os dados vêm de um levantamento de campo feito pelo recenseador da unidade. Qual é a distância real entre elas, em quilômetros?",
    "alts": [
     "0,3 km",
     "1,5 km",
@@ -388,10 +388,10 @@
    "ans": "D",
    "ex": {
     "A": "0,3 km sai de 300.000 cm lidos como 300 m: erro de casa decimal na conversão.",
-    "B": "1,5 km usa a escala 1:25.000, metade do denominador correto.",
+    "B": "1,5 km usa a escala ⟦1:25.000⟧, metade do denominador correto.",
     "C": "2,5 km resulta de ler 5 cm no mapa, e não 6 cm.",
-    "D": "Correto: 6 × 50.000 = 300.000 cm; 300.000 cm = 3.000 m = 3 km.",
-    "E": "30 km usa 1 km = 10.000 cm, e não 100.000 cm."
+    "D": "Correto: ⟦6 \\times 50.000 = 300.000\\text{ cm}⟧; ⟦300.000\\text{ cm} = 3.000\\text{ m} = 3\\text{ km}⟧.",
+    "E": "30 km usa ⟦1\\text{ km} = 10.000\\text{ cm}⟧, e não 100.000 cm."
    },
    "traps": {
     "A": "unidade",
@@ -417,7 +417,7 @@
    "ex": {
     "A": "40 sacas/ha é a produtividade de Y, que ocupa o terceiro lugar.",
     "B": "45 é a média entre 50 e 40: mistura dois municípios e não é a produtividade de nenhum.",
-    "C": "Correto: X tem 2.000 ÷ 40 = 50 sacas/ha; Z tem 60 e Y tem 40. X fica em segundo.",
+    "C": "Correto: X tem ⟦2.000 \\div 40 = 50\\text{ sacas/ha}⟧; Z tem 60 e Y tem 40. X fica em segundo.",
     "D": "55 é a média entre 50 e 60, os dois primeiros municípios, e não um valor da tabela.",
     "E": "60 é a produtividade de Z, que ocupa o primeiro lugar."
    },
@@ -443,10 +443,10 @@
    ],
    "ans": "C",
    "ex": {
-    "A": "112,5 sai de tirar o município de 90 da soma (360 − 90 + 180 = 450) e dividir por 4.",
+    "A": "112,5 sai de tirar o município de 90 da soma (⟦360 - 90 + 180 = 450⟧) e dividir por 4.",
     "B": "120 é a média antiga dos três primeiros, sem contar o município incluído.",
-    "C": "Correto: 120 + 90 + 150 + 180 = 540; 540 ÷ 4 = 135.",
-    "D": "150 é a média de só dois valores, (120 + 180) ÷ 2, deixando os outros de fora.",
+    "C": "Correto: ⟦120 + 90 + 150 + 180 = 540⟧; ⟦540 \\div 4 = 135⟧.",
+    "D": "150 é a média de só dois valores, ⟦(120 + 180) \\div 2⟧, deixando os outros de fora.",
     "E": "180 é o valor do município incluído, e não a média dos quatro."
    },
    "traps": {
@@ -473,7 +473,7 @@
    "ex": {
     "A": "-20% para no fechamento de 2025 (500 → 400) e não chega a 2026.",
     "B": "-12,5% divide a queda de 50 pelo número de 2025 (400), e não pelo de 2024.",
-    "C": "Correto: 2025 = 400; 2026 = 450; (450 − 500) ÷ 500 = −0,10, ou seja, queda de 10%.",
+    "C": "Correto: 2025 = 400; 2026 = 450; ⟦(450 - 500) \\div 500 = -0{,}10⟧, ou seja, queda de 10%.",
     "D": "+10% inverte o sinal da variação: a queda de 50 virou aumento.",
     "E": "+12,5% divide 50 por 400 e ainda troca o sinal."
    },
@@ -499,11 +499,11 @@
    ],
    "ans": "D",
    "ex": {
-    "A": "54% resulta de subtrair os 30 em vez de somar: (300 − 30) ÷ 500.",
-    "B": "60% usa a lavoura antes da revisão: 300 ÷ 500.",
-    "C": "64% soma só 20 dos 30 estabelecimentos reclassificados: (300 + 20) ÷ 500.",
-    "D": "Correto: lavoura = 300 + 30 = 330; total = 300 + 150 + 50 = 500; 330 ÷ 500 = 66%.",
-    "E": "72% soma 60 estabelecimentos à lavoura: (300 + 60) ÷ 500, número que não aparece no enunciado."
+    "A": "54% resulta de subtrair os 30 em vez de somar: ⟦(300 - 30) \\div 500⟧.",
+    "B": "60% usa a lavoura antes da revisão: ⟦300 \\div 500⟧.",
+    "C": "64% soma só 20 dos 30 estabelecimentos reclassificados: ⟦(300 + 20) \\div 500⟧.",
+    "D": "Correto: ⟦\\text{lavoura} = 300 + 30 = 330⟧; ⟦\\text{total} = 300 + 150 + 50 = 500⟧; ⟦330 \\div 500 = 66\\%⟧.",
+    "E": "72% soma 60 estabelecimentos à lavoura: ⟦(300 + 60) \\div 500⟧, número que não aparece no enunciado."
    },
    "traps": {
     "A": "formula",

@@ -1,0 +1,213 @@
+conteudo/extra/MT1.dificil.extra.json ['qs', 4, 'cmd'] 
+  A: Em uma propriedade, 1/2 hectare é plantado com milho e 2/5 de hectare, com feijão. Qual é a diferença de área, em metros quadrados, entre o milho e o feijão? (1 hectare = 10 000 m²) 
+  B: Em uma propriedade, ⟦\frac{1}{2}⟧ hectare é plantado com milho e ⟦\frac{2}{5}⟧ de hectare, com feijão. Qual é a diferença de área, em metros quadrados, entre o milho e o feijão? (⟦1\text{ hectare} = 1
+conteudo/extra/MT1.dificil.extra.json ['qs', 4, 'ex', 'C'] 
+  A: Correto: milho = 5 000 m² e feijão = 4 000 m². A diferença é 1 000 m². 
+  B: Correto: milho = 5 000 m² e feijão = 4 000 m². A diferença é ⟦5\,000 - 4\,000 = 1\,000⟧ m².
+conteudo/extra/MT1.dificil.extra.json ['qs', 9, 'ex', 'A'] 
+  A: 300 é só o que foi feito no segundo dia (0,25 de 1 200). 
+  B: 300 é só o que foi feito no segundo dia (⟦0{,}25 \text{ de } 1\,200⟧).
+conteudo/extra/MT1.dificil.extra.json ['qs', 9, 'ex', 'B'] 
+  A: 400 é só o que foi feito no primeiro dia (1/3 de 1 200). 
+  B: 400 é só o que foi feito no primeiro dia (⟦\frac{1}{3} \text{ de } 1\,200⟧).
+conteudo/extra/MT1.dificil.extra.json ['qs', 9, 'ex', 'E'] 
+  A: Correto: 1/3 de 1 200 = 400 no primeiro dia; 0,25 de 1 200 = 300 no segundo. Total: 400 + 300 = 700. 
+  B: Correto: ⟦\frac{1}{3} \text{ de } 1\,200 = 400⟧ no primeiro dia; ⟦0{,}25 \text{ de } 1\,200 = 300⟧ no segundo. Total: ⟦400 + 300 = 700⟧.
+conteudo/extra/MT1.extra.json ['qs', 2, 'ex', 'A'] 
+  A: 1 450 troca a soma de 650 m por subtração: 1 800 − 650 + 300. 
+  B: 1 450 troca a soma de 650 m por subtração: ⟦1\,800 - 650 + 300⟧.
+conteudo/extra/MT1.extra.json ['qs', 2, 'ex', 'C'] 
+  A: Correto: 1,8 km = 1 800 m. Somando 1 800 + 650 + 300 = 2 750 m. 
+  B: Correto: ⟦1{,}8 \text{ km} = 1\,800 \text{ m}⟧. Somando ⟦1\,800 + 650 + 300 = 2\,750⟧ m.
+conteudo/extra/MT1.extra.json ['qs', 10, 'ex', 'D'] 
+  A: Correto: 1/4 de 2 400 = 600 para A, e restam 1 800. 2/5 de 1 800 = 720 para B; 1 800 − 720 = 1 080 para C. 
+  B: Correto: ⟦\frac{1}{4} \text{ de } 2\,400 = 600⟧ para A, e restam 1 800. ⟦\frac{2}{5} \text{ de } 1\,800 = 720⟧ para B; ⟦1\,800 - 720 = 1\,080⟧ para C.
+conteudo/extra/MT1.extra.json ['qs', 10, 'ex', 'E'] 
+  A: 1 440 é 2 400 − 960: tira a parte de B do total e esquece A. 
+  B: 1 440 é ⟦2\,400 - 960⟧: tira a parte de B do total e esquece A.
+conteudo/extra/MT1.extra.json ['qs', 11, 'ex', 'E'] 
+  A: Correto: 30 múltiplos de 4 + 24 de 5 − 6 múltiplos de 20 (contados nos dois grupos) = 48. 
+  B: Correto: ⟦30 + 24 - 6 = 48⟧, ou seja, 30 múltiplos de 4, 24 de 5 e 6 de 20 (contados nos dois grupos).
+conteudo/extra/MT2.dificil.extra.json ['qs', 4, 'ex', 'B'] 
+  A: Correto: 2 000 × 1,10 = 2 200; depois, 2 200 × 0,95 = 2 090. 
+  B: Correto: ⟦2\,000 \times 1{,}10 = 2\,200⟧; depois, ⟦2\,200 \times 0{,}95 = 2\,090⟧.
+conteudo/extra/MT2.dificil.extra.json ['qs', 5, 'ex', 'B'] 
+  A: Correto: 1 + 2 + 3 = 6 partes, cada uma valendo 500. A parte de 3 é 1 500, e 10% dela são 150. Sobram 1 350. 
+  B: Correto: ⟦1 + 2 + 3 = 6⟧ partes, cada uma valendo 500. A parte de 3 é 1 500, e ⟦10\% \text{ de } 1\,500 = 150⟧. Sobram 1 350.
+conteudo/extra/MT2.dificil.extra.json ['qs', 7, 'ex', 'A'] 
+  A: 1 200 é 1 800 ÷ 1,5, usando um aumento de 50%, e não de 20%. 
+  B: 1 200 é ⟦1\,800 \div 1{,}5⟧, usando um aumento de 50%, e não de 20%.
+conteudo/extra/MT2.dificil.extra.json ['qs', 7, 'ex', 'B'] 
+  A: 1 350 é 75% de 1 800, como se 1 800 tivesse sido reduzido em 25%. 
+  B: 1 350 é ⟦75\% \text{ de } 1\,800⟧, como se 1 800 tivesse sido reduzido em 25%.
+conteudo/extra/MT2.dificil.extra.json ['qs', 7, 'ex', 'C'] 
+  A: 1 440 é 80% de 1 800: aplica 20% sobre o valor final, em vez de dividir por 1,2. 
+  B: 1 440 é ⟦80\% \text{ de } 1\,800⟧: aplica 20% sobre o valor final, em vez de dividir por 1,2.
+conteudo/extra/MT2.dificil.extra.json ['qs', 7, 'ex', 'D'] 
+  A: 1 480 é uma divisão mal feita de 1 800 por 1,2, que dá 1 500. 
+  B: 1 480 é uma divisão mal feita de ⟦1\,800 \div 1{,}2⟧, que dá 1 500.
+conteudo/extra/MT2.dificil.extra.json ['qs', 7, 'ex', 'E'] 
+  A: Correto: 1 800 ÷ 1,2 = 1 500. Conferindo, 20% de 1 500 são 300, e 1 500 + 300 = 1 800. 
+  B: Correto: ⟦1\,800 \div 1{,}2 = 1\,500⟧. Conferindo, ⟦20\% \text{ de } 1\,500 = 300⟧, e ⟦1\,500 + 300 = 1\,800⟧.
+conteudo/extra/MT2.extra.json ['qs', 0, 'cmd'] 
+  A: Em um mapa de escala 1:25 000, um trecho de estrada aparece com 7,2 cm. Um recenseador vai percorrer 2/3 desse trecho. Quantos metros, na realidade, ele percorrerá? 
+  B: Em um mapa de escala ⟦1:25\,000⟧, um trecho de estrada aparece com 7,2 cm. Um recenseador vai percorrer ⟦\frac{2}{3}⟧ desse trecho. Quantos metros, na realidade, ele percorrerá?
+conteudo/extra/MT2.extra.json ['qs', 0, 'ex', 'C'] 
+  A: Correto: 7,2 cm × 25 000 = 180 000 cm = 1 800 m; 2/3 de 1 800 m = 1 200 m. 
+  B: Correto: ⟦7{,}2 \text{ cm} \times 25\,000 = 180\,000 \text{ cm}⟧ = 1 800 m; ⟦\frac{2}{3} \text{ de } 1\,800 \text{ m} = 1\,200 \text{ m}⟧.
+conteudo/extra/MT2.extra.json ['qs', 1, 'ex', 'B'] 
+  A: Correto: 1/4 de 1 680 = 420 não residenciais; restam 1 260; 1 260 ÷ 7 = 180 por recenseador. 
+  B: Correto: ⟦\frac{1}{4} \text{ de } 1\,680 = 420⟧ não residenciais; restam 1 260; ⟦1\,260 \div 7 = 180⟧ por recenseador.
+conteudo/extra/MT2.extra.json ['qs', 2, 'ex', 'B'] 
+  A: Correto: 1/4 de 4 800 = 1 200 devolvidos; 5% de 1 200 = 60 com erro. 
+  B: Correto: ⟦\frac{1}{4} \text{ de } 4\,800 = 1\,200⟧ devolvidos; ⟦5\% \text{ de } 1\,200 = 60⟧ com erro.
+conteudo/extra/MT2.extra.json ['qs', 8, 'ex', 'D'] 
+  A: Correto: 2 800 ÷ 7 = 400 por parte; rurais = 2 × 400 = 800; 1/5 deles, 160, está fechado; abertos = 640. 
+  B: Correto: ⟦2\,800 \div 7 = 400⟧ por parte; rurais = ⟦2 \times 400 = 800⟧; ⟦\frac{1}{5}⟧ deles, 160, está fechado; abertos = 640.
+conteudo/extra/MT2.extra.json ['qs', 11, 'ex', 'A'] 
+  A: Correto: 12 × 500 = 6 000 cm = 60 m; 8 × 500 = 4 000 cm = 40 m; área de 2 400 m²; 3/8 dela é 900 m². 
+  B: Correto: ⟦12 \times 500 = 6\,000 \text{ cm}⟧ = 60 m; ⟦8 \times 500 = 4\,000 \text{ cm}⟧ = 40 m; área de 2 400 m²; ⟦\frac{3}{8}⟧ dela é 900 m².
+conteudo/extra/MT2.extra.json ['vf', 0, 's'] 
+  A: Em uma escala 1:100 000, 1 cm no mapa equivale a 1 km na realidade. 
+  B: Em uma escala ⟦1:100\,000⟧, 1 cm no mapa equivale a 1 km na realidade.
+conteudo/extra/MT2.extra.json ['vf', 0, 'why'] 
+  A: 1 cm × 100 000 = 100 000 cm = 1 000 m = 1 km. 
+  B: ⟦1 \text{ cm} \times 100\,000 = 100\,000 \text{ cm}⟧ = 1 000 m = 1 km.
+conteudo/extra/MT2.extra.json ['vf', 4, 'why'] 
+  A: 1 200 ÷ 0,30 = 4 000. 
+  B: ⟦1\,200 \div 0{,}30 = 4\,000⟧.
+conteudo/extra/MT3.dificil.extra.json ['qs', 2, 'ex', 'A'] 
+  A: 0,375 ha vem de dividir 37.500 m² por 100.000. O fator de conversão está errado: 1 hectare são 10.000 m². 
+  B: 0,375 ha vem de dividir ⟦37.500\text{ m}^2 \div 100.000⟧. O fator de conversão está errado: 1 hectare são 10.000 m².
+conteudo/extra/MT3.dificil.extra.json ['qs', 2, 'ex', 'D'] 
+  A: Correta: 2 ha = 20.000 m²; 20.000 + 3.500 + 14.000 = 37.500 m²; 37.500 ÷ 10.000 = 3,75 ha. 
+  B: Correta: ⟦2\text{ ha} = 20.000\text{ m}^2⟧; ⟦20.000 + 3.500 + 14.000 = 37.500⟧ m²; ⟦37.500 \div 10.000 = 3{,}75⟧ ha.
+conteudo/extra/MT3.dificil.extra.json ['qs', 3, 'ex', 'B'] 
+  A: Correta: 5 h 30 min = 330 min; 330 − 70 = 260. 
+  B: Correta: ⟦5\text{ h }30\text{ min} = 330\text{ min}⟧; ⟦330 − 70 = 260⟧.
+conteudo/extra/MT3.dificil.extra.json ['qs', 4, 'ex', 'A'] 
+  A: 4,5 sacas usa 0,075 ha: divide 7.500 m² por 100.000, e não por 10.000. 
+  B: 4,5 sacas usa 0,075 ha: divide ⟦7.500\text{ m}^2 \div 100.000⟧, e não por 10.000.
+conteudo/extra/MT3.dificil.extra.json ['qs', 4, 'ex', 'D'] 
+  A: Correta: 180 ÷ 3 = 60 sacas por hectare; 7.500 m² = 0,75 ha; 0,75 × 60 = 45 sacas. 
+  B: Correta: ⟦180 \div 3 = 60⟧ sacas por hectare; ⟦7.500\text{ m}^2 = 0{,}75\text{ ha}⟧; ⟦0{,}75 \times 60 = 45⟧ sacas.
+conteudo/extra/MT3.dificil.extra.json ['qs', 9, 'ex', 'D'] 
+  A: Correta: 4.000 − 1.150 = 2.850 litros; 2.850 ÷ 25 = 114 min; 114 min = 1 h 54 min. 
+  B: Correta: ⟦4.000 − 1.150 = 2.850⟧ litros; ⟦2.850 \div 25 = 114⟧ min; ⟦114\text{ min} = 1\text{ h }54\text{ min}⟧.
+conteudo/extra/MT3.extra.json ['qs', 2, 'ex', 'B'] 
+  A: Correta: 11 h 15 min = 10 h 75 min; 10 h 75 min − 8 h 40 min = 2 h 35 min = 155 min. 
+  B: Correta: ⟦11\text{ h }15\text{ min} = 10\text{ h }75\text{ min}⟧; ⟦10\text{ h }75\text{ min} − 8\text{ h }40\text{ min} = 2\text{ h }35\text{ min} = 155\text{ min}⟧.
+conteudo/extra/MT3.extra.json ['qs', 3, 'ex', 'A'] 
+  A: 60 ha usa 1 km² = 10 ha, um fator errado: 1 km² tem 100 hectares. 
+  B: 60 ha usa ⟦1\text{ km}^2 = 10\text{ ha}⟧, um fator errado: 1 km² tem 100 hectares.
+conteudo/extra/MT3.extra.json ['qs', 3, 'ex', 'C'] 
+  A: Correta: 1 km² = 100 ha, então 1,5 km² = 150 ha; 150 + 45 = 195 ha. 
+  B: Correta: ⟦1\text{ km}^2 = 100\text{ ha}⟧, então ⟦1{,}5\text{ km}^2 = 150\text{ ha}⟧; ⟦150 + 45 = 195⟧ ha.
+conteudo/extra/MT3.extra.json ['qs', 3, 'ex', 'D'] 
+  A: 1.500 ha usa 1 km² = 1.000 ha e esquece o segundo sítio. 
+  B: 1.500 ha usa ⟦1\text{ km}^2 = 1.000\text{ ha}⟧ e esquece o segundo sítio.
+conteudo/extra/MT3.extra.json ['qs', 3, 'ex', 'E'] 
+  A: 1.545 ha usa 1 km² = 1.000 ha e soma 45 ha ao resultado. 
+  B: 1.545 ha usa ⟦1\text{ km}^2 = 1.000\text{ ha}⟧ e soma 45 ha ao resultado.
+conteudo/extra/MT3.extra.json ['qs', 6, 'ex', 'A'] 
+  A: Correta: 3.200 cm³ = 3,2 litros; 3,2 + 1,7 = 4,9 litros. 
+  B: Correta: ⟦3.200\text{ cm}^3 = 3{,}2\text{ litros}⟧; ⟦3{,}2 + 1{,}7 = 4{,}9⟧ litros.
+conteudo/extra/MT3.extra.json ['qs', 11, 'ex', 'B'] 
+  A: Correta: 2 t = 2.000 kg; 2.000 + 750 = 2.750 kg; 2.750 ÷ 45 = 61,1. Só sacas cheias contam: 61 sacas, que levam 2.745 kg. 
+  B: Correta: ⟦2\text{ t} = 2.000\text{ kg}⟧; ⟦2.000 + 750 = 2.750⟧ kg; ⟦2.750 \div 45 = 61{,}1⟧. Só sacas cheias contam: 61 sacas, que levam ⟦61 \times 45 = 2.745⟧ kg.
+conteudo/extra/MT3.extra.json ['cartoes', 1, 'a'] 
+  A: 1.000 cm³ (1 L = 1 dm³). 
+  B: 1.000 cm³ (⟦1\text{ L} = 1\text{ dm}^3⟧).
+conteudo/extra/MT3.extra.json ['vf', 2, 'why'] 
+  A: 1 litro é 1.000 cm³ e 1.000 mL; logo 1 cm³ = 1 mL. 
+  B: 1 litro é 1.000 cm³ e 1.000 mL; logo ⟦1\text{ cm}^3 = 1\text{ mL}⟧.
+conteudo/extra/MT3.extra.json ['vf', 3, 'why'] 
+  A: 1 km² = 1.000 m × 1.000 m = 1.000.000 m²; 1 ha = 10.000 m²; logo 100 ha. 
+  B: ⟦1\text{ km}^2 = 1.000 \times 1.000 = 1.000.000\text{ m}^2⟧; ⟦1\text{ ha} = 10.000\text{ m}^2⟧; logo 100 ha.
+conteudo/extra/MT4.dificil.extra.json ['qs', 1, 'ex', 'A'] 
+  A: 18 m² é π × raio, sem elevar o raio ao quadrado. A área exige raio². 
+  B: 18 m² é ⟦\pi \times \text{raio}⟧, sem elevar o raio ao quadrado. A área exige ⟦\text{raio}^2⟧.
+conteudo/extra/MT4.dificil.extra.json ['qs', 1, 'ex', 'D'] 
+  A: Correta: 2 × π × raio = 36, logo 6 × raio = 36 e raio = 6 m; área = π × raio² = 3 × 36 = 108 m². 
+  B: Correta: ⟦2 \times \pi \times \text{raio} = 36⟧, logo ⟦6 \times \text{raio} = 36⟧ e ⟦\text{raio} = 6\text{ m}⟧; área = ⟦\pi \times \text{raio}^2 = 3 \times 36 = 108\text{ m}^2⟧.
+conteudo/extra/MT4.dificil.extra.json ['qs', 1, 'ex', 'E'] 
+  A: 216 m² é 2 × π × raio². Dobrar a fórmula da área é um erro de fórmula. 
+  B: 216 m² é ⟦2 \times \pi \times \text{raio}^2⟧. Dobrar a fórmula da área é um erro de fórmula.
+conteudo/extra/MT4.dificil.extra.json ['qs', 2, 'ex', 'A'] 
+  A: 0,15 ha vem de dividir 15.000 m² por 100.000. O fator de conversão está errado: 1 hectare são 10.000 m². 
+  B: 0,15 ha vem de dividir ⟦15.000\text{ m}^2 \div 100.000⟧. O fator de conversão está errado: 1 hectare são 10.000 m².
+conteudo/extra/MT4.dificil.extra.json ['qs', 2, 'ex', 'C'] 
+  A: Correta: área = 300 × 200 ÷ 2 = 30.000 m²; metade é 15.000 m²; 15.000 ÷ 10.000 = 1,5 ha. 
+  B: Correta: área = ⟦300 \times 200 \div 2 = 30.000\text{ m}^2⟧; metade é 15.000 m²; ⟦15.000 \div 10.000 = 1{,}5\text{ ha}⟧.
+conteudo/extra/MT4.dificil.extra.json ['qs', 2, 'ex', 'D'] 
+  A: 3 ha é a área do triângulo inteiro (30.000 m² = 3 ha). Esquece de tomar a metade destinada a pasto. 
+  B: 3 ha é a área do triângulo inteiro (⟦30.000\text{ m}^2 = 3\text{ ha}⟧). Esquece de tomar a metade destinada a pasto.
+conteudo/extra/MT4.dificil.extra.json ['qs', 2, 'ex', 'E'] 
+  A: 6 ha usa a área do retângulo 300 × 200 = 60.000 m², sem dividir por 2 na fórmula do triângulo. 
+  B: 6 ha usa a área do retângulo ⟦300 \times 200 = 60.000\text{ m}^2⟧, sem dividir por 2 na fórmula do triângulo.
+conteudo/extra/MT4.dificil.extra.json ['qs', 3, 'ex', 'D'] 
+  A: Correta: área = 4 × 5 = 20 m² = 200.000 cm²; cada placa tem 40 × 40 = 1.600 cm²; 200.000 ÷ 1.600 = 125 placas. 
+  B: Correta: área = ⟦4 \times 5 = 20\text{ m}^2 = 200.000\text{ cm}^2⟧; cada placa tem ⟦40 \times 40 = 1.600\text{ cm}^2⟧; ⟦200.000 \div 1.600 = 125⟧ placas.
+conteudo/extra/MT4.dificil.extra.json ['qs', 3, 'ex', 'E'] 
+  A: 1.250 placas usa 2.000.000 cm² como área da sala: multiplicou 20 m² por 100.000 em vez de 10.000. O certo é 200.000 cm². 
+  B: 1.250 placas usa 2.000.000 cm² como área da sala: multiplicou ⟦20\text{ m}^2 \times 100.000⟧ em vez de 10.000. O certo é 200.000 cm².
+conteudo/extra/MT4.dificil.extra.json ['qs', 4, 'ex', 'B'] 
+  A: Correta: raio externo = 3 + 1 = 4 m; área externa = 3 × 4² = 48 m²; área do tanque = 3 × 3² = 27 m²; calçada = 48 − 27 = 21 m². 
+  B: Correta: ⟦\text{raio externo} = 3 + 1 = 4\text{ m}⟧; área externa = ⟦3 \times 4^2 = 48\text{ m}^2⟧; área do tanque = ⟦3 \times 3^2 = 27\text{ m}^2⟧; calçada = ⟦48 - 27 = 21\text{ m}^2⟧.
+conteudo/extra/MT4.dificil.extra.json ['qs', 5, 'ex', 'A'] 
+  A: 3,3 L calcula uma demão só: 16,5 m² ÷ 5 = 3,3 L. O enunciado pede três demãos. 
+  B: 3,3 L calcula uma demão só: ⟦16{,}5\text{ m}^2 \div 5 = 3{,}3\text{ L}⟧. O enunciado pede três demãos.
+conteudo/extra/MT4.dificil.extra.json ['qs', 5, 'ex', 'B'] 
+  A: 6,6 L calcula duas demãos, 33 m² ÷ 5. Falta a terceira demão. 
+  B: 6,6 L calcula duas demãos, ⟦33\text{ m}^2 \div 5⟧. Falta a terceira demão.
+conteudo/extra/MT4.dificil.extra.json ['qs', 5, 'ex', 'C'] 
+  A: 7,2 L usa a parede inteira, sem descontar a janela, e duas demãos: 36 m² ÷ 5 = 7,2 L. 
+  B: 7,2 L usa a parede inteira, sem descontar a janela, e duas demãos: ⟦36\text{ m}^2 \div 5 = 7{,}2\text{ L}⟧.
+conteudo/extra/MT4.dificil.extra.json ['qs', 5, 'ex', 'D'] 
+  A: 9 L desconta 3 m² da janela, em vez de 1,5 m², e fica com 15 m² por demão: 15 × 3 = 45 m²; 45 ÷ 5 = 9 L. 
+  B: 9 L desconta 3 m² da janela, em vez de 1,5 m², e fica com 15 m² por demão: ⟦15 \times 3 = 45\text{ m}^2⟧; ⟦45 \div 5 = 9\text{ L}⟧.
+conteudo/extra/MT4.dificil.extra.json ['qs', 5, 'ex', 'E'] 
+  A: Correta: parede = 18 m²; janela = 1,5 m²; área pintada por demão = 16,5 m²; três demãos = 49,5 m²; 49,5 ÷ 5 = 9,9 L. 
+  B: Correta: parede = ⟦6 \times 3 = 18\text{ m}^2⟧; janela = 1,5 m²; área pintada por demão = ⟦18 - 1{,}5 = 16{,}5\text{ m}^2⟧; três demãos = ⟦3 \times 16{,}5 = 49{,}5\text{ m}^2⟧; ⟦49{,}5 \div 5 = 9{,}9\
+conteudo/extra/MT4.dificil.extra.json ['qs', 6, 'ex', 'D'] 
+  A: Correta: lado = 84 ÷ 4 = 21 m; área = 21 × 21 = 441 m². 
+  B: Correta: ⟦\text{lado} = 84 \div 4 = 21\text{ m}⟧; área = ⟦21 \times 21 = 441\text{ m}^2⟧.
+conteudo/extra/MT4.dificil.extra.json ['qs', 7, 'ex', 'B'] 
+  A: Correta: lado externo = 4 + 2 × 1 = 6 m; área externa = 36 m²; área do tanque = 16 m²; calçada = 36 − 16 = 20 m². 
+  B: Correta: ⟦\text{lado externo} = 4 + 2 \times 1 = 6\text{ m}⟧; área externa = 36 m²; área do tanque = 16 m²; calçada = ⟦36 - 16 = 20\text{ m}^2⟧.
+conteudo/extra/MT4.dificil.extra.json ['qs', 8, 'ex', 'B'] 
+  A: Correta: 150 cm = 1,5 m e 80 cm = 0,8 m; volume = 1,5 × 0,8 × 1 = 1,2 m³; 1,2 m³ = 1.200 litros. 
+  B: Correta: ⟦150\text{ cm} = 1{,}5\text{ m}⟧ e ⟦80\text{ cm} = 0{,}8\text{ m}⟧; volume = ⟦1{,}5 \times 0{,}8 \times 1 = 1{,}2\text{ m}^3⟧; ⟦1{,}2\text{ m}^3 = 1.200\text{ litros}⟧.
+conteudo/extra/MT4.dificil.extra.json ['qs', 9, 'ex', 'C'] 
+  A: Correta: volume = 2 × 1,5 × 0,8 = 2,4 m³ = 2.400 L; 3/4 de 2.400 = 1.800 L. 
+  B: Correta: volume = ⟦2 \times 1{,}5 \times 0{,}8 = 2{,}4\text{ m}^3 = 2.400\text{ L}⟧; ⟦\frac{3}{4} \times 2.400 = 1.800\text{ L}⟧.
+conteudo/extra/MT4.extra.json ['qs', 1, 'ex', 'E'] 
+  A: Correta: novo lado = 7 + 2 = 9 m; área = 9 × 9 = 81 m². 
+  B: Correta: novo lado = ⟦7 + 2 = 9\text{ m}⟧; área = ⟦9 \times 9 = 81\text{ m}^2⟧.
+conteudo/extra/MT4.extra.json ['qs', 2, 'ex', 'E'] 
+  A: 24 m é a área da sala, 6 × 4 m². Rodapé é medido em metros, e não em metros quadrados. 
+  B: 24 m é a área da sala, ⟦6 \times 4\text{ m}^2⟧. Rodapé é medido em metros, e não em metros quadrados.
+conteudo/extra/MT4.extra.json ['qs', 3, 'ex', 'A'] 
+  A: 0,1 ha divide 10.000 m² por 100.000: a conversão está errada. 
+  B: 0,1 ha divide ⟦10.000\text{ m}^2 \div 100.000⟧: a conversão está errada.
+conteudo/extra/MT4.extra.json ['qs', 3, 'ex', 'C'] 
+  A: Correta: área = 100 × 100 = 10.000 m² = 1 ha; metade é 5.000 m² = 0,5 ha. 
+  B: Correta: área = ⟦100 \times 100 = 10.000\text{ m}^2 = 1\text{ ha}⟧; metade é ⟦5.000\text{ m}^2 = 0{,}5\text{ ha}⟧.
+conteudo/extra/MT4.extra.json ['qs', 4, 'ex', 'B'] 
+  A: Correta: área = (10 + 6) × 4 ÷ 2 = 32 m²; metade é 16 m². 
+  B: Correta: área = ⟦(10 + 6) \times 4 \div 2 = 32\text{ m}^2⟧; metade é 16 m².
+conteudo/extra/MT4.extra.json ['qs', 6, 'ex', 'C'] 
+  A: Correta: volume total = 12 × 2,5 = 30 m³; metade da altura é 1,25 m; 12 × 1,25 = 15 m³. 
+  B: Correta: volume total = ⟦12 \times 2{,}5 = 30\text{ m}^3⟧; metade da altura é 1,25 m; ⟦12 \times 1{,}25 = 15\text{ m}^3⟧.
+conteudo/extra/MT4.extra.json ['qs', 7, 'ex', 'E'] 
+  A: Correta: raio da boca = 8 ÷ 2 = 4 m; raio com a calçada = 4 + 1 = 5 m; área = 3 × 5² = 75 m². 
+  B: Correta: raio da boca = ⟦8 \div 2 = 4\text{ m}⟧; raio com a calçada = ⟦4 + 1 = 5\text{ m}⟧; área = ⟦3 \times 5^2 = 75\text{ m}^2⟧.
+conteudo/extra/MT4.extra.json ['qs', 9, 'ex', 'D'] 
+  A: Correta: volume total = 3 × 2² × 5 = 60 m³; quatro quintos de 60 m³ = 48 m³; 48 × 1.000 = 48.000 litros. 
+  B: Correta: volume total = ⟦3 \times 2^2 \times 5 = 60\text{ m}^3⟧; ⟦\frac{4}{5} \times 60 = 48\text{ m}^3⟧; ⟦48 \times 1.000 = 48.000\text{ litros}⟧.
+conteudo/extra/MT4.extra.json ['qs', 10, 'ex', 'B'] 
+  A: Correta: quintal = 20 × 15 = 300 m²; canteiro = 5 × 5 = 25 m²; sobram 275 m²; metade é 137,5 m². 
+  B: Correta: quintal = ⟦20 \times 15 = 300\text{ m}^2⟧; canteiro = ⟦5 \times 5 = 25\text{ m}^2⟧; sobram 275 m²; metade é 137,5 m².
+conteudo/extra/MT4.extra.json ['qs', 11, 'ex', 'A'] 
+  A: 0,6 ha divide 60.000 m² por 100.000: o fator de conversão está errado. Um hectare tem 10.000 m². 
+  B: 0,6 ha divide ⟦60.000\text{ m}^2 \div 100.000⟧: o fator de conversão está errado. Um hectare tem 10.000 m².

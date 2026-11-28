@@ -3,7 +3,7 @@
   {
    "tag": "Escala e soma de trechos",
    "dif": "difícil",
-   "cmd": "No mapa de escala 1:50.000, um recenseador mede 2 cm entre o posto e a primeira entrada do setor e mais 5 cm até o estabelecimento. Qual é a distância total no terreno, somando os dois trechos (cada um medido em linha reta)?",
+   "cmd": "No mapa de escala ⟦1{:}50.000⟧, um recenseador mede 2 cm entre o posto e a primeira entrada do setor e mais 5 cm até o estabelecimento. Qual é a distância total no terreno, somando os dois trechos (cada um medido em linha reta)?",
    "alts": [
     "350 metros, obtidos ao multiplicar 7 cm por 50.000 e dividir por 1.000 em vez de 100.",
     "3,5 quilômetros, obtidos somando 2 cm e 5 cm, multiplicando o total por 50.000 e convertendo centímetros em quilômetros.",
@@ -14,9 +14,9 @@
    "ans": "B",
    "ex": {
     "A": "Erro de unidade: 350.000 centímetros são 3.500 metros, e não 350 metros (p. 25).",
-    "B": "Correta: 7 cm x 50.000 = 350.000 cm, que são 3.500 m, ou 3,5 km, na escala 1:50.000 (p. 24 e 25).",
+    "B": "Correta: 7 cm x 50.000 = 350.000 cm, que são 3.500 m, ou 3,5 km, na escala ⟦1{:}50.000⟧ (p. 24 e 25).",
     "C": "Erro de unidade: 350.000 cm são 3,5 km, e não 35 km, pois a conversão de centímetros para metros é por 100 (p. 25).",
-    "D": "Tomar 7 cm como 7 km ignora a escala de 1:50.000, que amplia a medida do mapa para o terreno (p. 24).",
+    "D": "Tomar 7 cm como 7 km ignora a escala de ⟦1{:}50.000⟧, que amplia a medida do mapa para o terreno (p. 24).",
     "E": "Considerar só o trecho de 5 cm deixa de fora a primeira parte do percurso, que também deve ser somada (p. 24 e 25)."
    },
    "traps": {
@@ -30,7 +30,7 @@
   {
    "tag": "Escala e captura da coordenada",
    "dif": "difícil",
-   "cmd": "Em área rural, um recenseador mede 3 cm no mapa de escala 1:50.000 entre o posto e um estabelecimento que tem sede. Qual é a distância no terreno e como deve ser capturada a coordenada geográfica da unidade?",
+   "cmd": "Em área rural, um recenseador mede 3 cm no mapa de escala ⟦1{:}50.000⟧ entre o posto e um estabelecimento que tem sede. Qual é a distância no terreno e como deve ser capturada a coordenada geográfica da unidade?",
    "alts": [
     "150 metros, e a coordenada é capturada manualmente na entrada da sede, com o DMC posicionado no local correto.",
     "1.500 metros, e a coordenada é capturada somente pelo GPS, dispensando o mapa de papel e o posicionamento do DMC.",
@@ -40,10 +40,10 @@
    ],
    "ans": "C",
    "ex": {
-    "A": "Erro de unidade: 3 cm x 50.000 = 150.000 cm, que são 1.500 m, e não 150 m (p. 25).",
+    "A": "Erro de unidade: ⟦3\\text{ cm} \\times 50.000 = 150.000\\text{ cm}⟧, que são 1.500 m, e não 150 m (p. 25).",
     "B": "Confiar só no GPS é erro, e o mapa de papel complementa o trabalho. O DMC deve ser posicionado no local correto (p. 49 e 50).",
     "C": "Correta: 150.000 cm são 1.500 m (p. 25), e nas áreas rurais a captura é manual, na entrada da sede (p. 49).",
-    "D": "Escala 1:500.000, e não 1:50.000, gera 15 km. A coordenada também não fica no centro, mas na entrada da sede (p. 24 e 49).",
+    "D": "Escala ⟦1{:}500.000⟧, e não ⟦1{:}50.000⟧, gera 15 km. A coordenada também não fica no centro, mas na entrada da sede (p. 24 e 49).",
     "E": "O posto não é local de captura da coordenada do estabelecimento. A captura é feita em campo, na entrada da sede (p. 49)."
    },
    "traps": {
@@ -84,20 +84,20 @@
   {
    "tag": "Mapa Municipal Estatístico e escala",
    "dif": "difícil",
-   "cmd": "Antes de sair para o setor, o recenseador consulta o Mapa Municipal Estatístico e mede, no mapa de escala 1:50.000, 5 cm até o ponto inicial do seu setor. Onde o MME fica e qual é a distância no terreno?",
+   "cmd": "Antes de sair para o setor, o recenseador consulta o Mapa Municipal Estatístico e mede, no mapa de escala ⟦1{:}50.000⟧, 5 cm até o ponto inicial do seu setor. Onde o MME fica e qual é a distância no terreno?",
    "alts": [
-    "Fixado no posto, para planejar a chegada ao setor; 2,5 km no terreno, pela escala 1:50.000.",
-    "Fixado no DMC, para planejar a chegada ao setor; 2,5 km no terreno, pela escala 1:50.000.",
-    "Fixado no posto, para planejar a chegada ao setor; 250 metros no terreno, pela escala 1:50.000.",
-    "Fixado no posto, para mostrar as sedes dos estabelecimentos; 25 km no terreno, pela escala 1:500.000.",
-    "Fixado no DMC, para mostrar as vias de acesso; 250 metros no terreno, pela escala 1:50.000."
+    "Fixado no posto, para planejar a chegada ao setor; 2,5 km no terreno, pela escala ⟦1{:}50.000⟧.",
+    "Fixado no DMC, para planejar a chegada ao setor; 2,5 km no terreno, pela escala ⟦1{:}50.000⟧.",
+    "Fixado no posto, para planejar a chegada ao setor; 250 metros no terreno, pela escala ⟦1{:}50.000⟧.",
+    "Fixado no posto, para mostrar as sedes dos estabelecimentos; 25 km no terreno, pela escala ⟦1{:}500.000⟧.",
+    "Fixado no DMC, para mostrar as vias de acesso; 250 metros no terreno, pela escala ⟦1{:}50.000⟧."
    ],
    "ans": "A",
    "ex": {
-    "A": "Correta: o MME fica no posto e serve para planejar a chegada (p. 20); 5 cm x 50.000 = 250.000 cm, ou 2,5 km (p. 25).",
+    "A": "Correta: o MME fica no posto e serve para planejar a chegada (p. 20); ⟦5\\text{ cm} \\times 50.000 = 250.000\\text{ cm}⟧, ou 2,5 km (p. 25).",
     "B": "O MME não fica no DMC. O DMC mostra o mapa digital e a lista de endereços, e a distância está certa (p. 20 e 21).",
     "C": "Erro de unidade: 250.000 cm são 2.500 m, ou 2,5 km, e não 250 m (p. 25).",
-    "D": "Escala 1:500.000 não é a do mapa. Na escala 1:50.000, a conta dá 2,5 km (p. 24 e 25).",
+    "D": "Escala ⟦1{:}500.000⟧ não é a do mapa. Na escala ⟦1{:}50.000⟧, a conta dá 2,5 km (p. 24 e 25).",
     "E": "O MME não fica no DMC, e a visão das vias de acesso é do MME, no posto (p. 20 e 21)."
    },
    "traps": {

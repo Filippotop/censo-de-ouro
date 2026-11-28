@@ -6,7 +6,7 @@
  "itens": "Anexo III: Matemática IV e V",
  "faixa": "B",
  "note": "Equações do 1º grau e conversões de medidas aparecem em problemas de campo: sacas, litros, hectares e distâncias. Errar a unidade é a causa mais comum de erro nessas questões.",
- "html": "<section class=\"block\"><h2>Equações do 1º grau e medidas</h2><p>Esta estação reúne dois assuntos que se encontram no campo: resolver equações do 1º grau em problemas simples e converter medidas de comprimento, superfície, volume, massa e tempo. O recenseador usa esses cálculos para conferir quantidades de sacas, litros, quilômetros e hectares que aparecem em formulários, tabelas de municípios e relatos de produtores. Na prova, esses temas vêm como problemas curtos, com números redondos e sem calculadora.</p></section><section class=\"block\"><h2>Equação do 1º grau</h2><p>Uma equação do 1º grau tem uma incógnita, geralmente x, com expoente 1 e nenhuma multiplicação entre incógnitas. Resolver significa descobrir o valor de x que torna a igualdade verdadeira. A regra básica é manter o equilíbrio: o que se faz de um lado da igualdade deve ser feito do outro.</p><ul><li>Ao passar um termo de um membro para o outro, troca-se o sinal dele. Em x + 5 = 12, o 5 passa subtraindo: x = 12 - 5 = 7.</li><li>Quando x está multiplicado por um número, dividem-se os dois lados por esse número. Em 4x = 24, x = 24 ÷ 4 = 6.</li></ul><div class=\"box exemplo\"><b class=\"box-t\">Exemplo</b><p>Em 4x - 6 = 18, primeiro some 6 aos dois lados: 4x = 24. Depois divida por 4: x = 6. Para conferir, substitua na equação original: 4 × 6 - 6 = 24 - 6 = 18. Confere.</p></div></section><section class=\"block\"><h3>Problemas com equações</h3><p>No problema, o primeiro passo é chamar a quantidade desconhecida de x e montar a equação com os dados do texto. Se o enunciado diz que um valor é “o dobro” de outro, escreva 2x. Se diz que um valor é “12 a mais” que outro, escreva x + 12. Depois resolva e confira se a resposta faz sentido no contexto.</p><div class=\"box exemplo\"><b class=\"box-t\">Exemplo</b><p>Uma cooperativa recebeu 90 sacas, divididas entre duas unidades. A segunda recebeu o dobro da primeira. Chamando a primeira de x: x + 2x = 90, logo 3x = 90 e x = 30. A primeira recebeu 30 sacas e a segunda, 60.</p></div></section><section class=\"block\"><h2>Sistema métrico decimal</h2><p>No sistema métrico decimal, cada unidade se relaciona com a vizinha por potências de 10. Os múltiplos são maiores que a unidade básica (quilômetro, hectômetro, decâmetro) e os submúltiplos são menores (decímetro, centímetro, milímetro). Na conversão de comprimento, cada passo do quilômetro ao milímetro multiplica ou divide por 10.</p><p>Duas regras evitam quase todos os erros de conversão:</p><ol><li>Converta para a unidade pedida antes de comparar ou somar. Comparar 3 km com 2.500 m sem converter leva a conclusões erradas.</li><li>Para ir de uma unidade maior para uma menor, multiplica-se. Para ir de uma menor para uma maior, divide-se.</li></ol></section><section class=\"block\"><h2>Comprimento, superfície, volume e massa</h2><p>Quatro conversões aparecem com frequência em provas e no campo:</p><ul><li><b>Comprimento:</b> 1 km = 1.000 m; 1 m = 100 cm.</li><li><b>Superfície:</b> 1 hectare = 10.000 m²; 1 km² = 100 hectares.</li><li><b>Volume:</b> 1 m³ = 1.000 litros; 1 litro = 1 dm³.</li><li><b>Massa:</b> 1 tonelada = 1.000 kg; 1 kg = 1.000 g. A arroba, usada na pecuária, equivale a 15 kg.</li></ul><p>Para superfície, a conversão de hectare não é uma multiplicação por 100: 1 hectare são 10.000 m². Esse é o erro mais comum em problemas de terreno.</p><div class=\"box pegadinha\"><b class=\"box-t\">Pegadinha</b><p>Confundir hectare com metro quadrado, ou metro cúbico com litro, deixa a resposta 10.000 ou 1.000 vezes errada. Confira a unidade da resposta antes de marcá-la.</p></div></section><section class=\"block\"><h2>Tempo</h2><p>O tempo não segue a base 10. Uma hora tem 60 minutos e um minuto tem 60 segundos. Assim, 2 horas e 30 minutos equivalem a 2 × 60 + 30 = 150 minutos, e não a 230 minutos. Essa é outra pegadinha clássica.</p></section><section class=\"block\"><h2>Leitura de tabelas em texto</h2><p>Quando a prova apresenta uma tabela, leia primeiro o cabeçalho com as unidades. Numa tabela de municípios com distâncias em km e em m, converta tudo para a mesma unidade antes de comparar. A mesma atenção vale para litros e sacas.</p><div class=\"box exemplo\"><b class=\"box-t\">Exemplo</b><p>Município A: 3 km. Município B: 2.500 m. Município C: 4,2 km. Convertendo para metros: A = 3.000 m, B = 2.500 m, C = 4.200 m. O maior trajeto é o do Município C.</p></div></section>",
+ "html": "<section class=\"block\"><h2>Equações do 1º grau e medidas</h2><p>Esta estação reúne dois assuntos que se encontram no campo: resolver equações do 1º grau em problemas simples e converter medidas de comprimento, superfície, volume, massa e tempo. O recenseador usa esses cálculos para conferir quantidades de sacas, litros, quilômetros e hectares que aparecem em formulários, tabelas de municípios e relatos de produtores. Na prova, esses temas vêm como problemas curtos, com números redondos e sem calculadora.</p></section><section class=\"block\"><h2>Equação do 1º grau</h2><p>Uma equação do 1º grau tem uma incógnita, geralmente x, com expoente 1 e nenhuma multiplicação entre incógnitas. Resolver significa descobrir o valor de x que torna a igualdade verdadeira. A regra básica é manter o equilíbrio: o que se faz de um lado da igualdade deve ser feito do outro.</p><ul><li>Ao passar um termo de um membro para o outro, troca-se o sinal dele. Em ⟦x + 5 = 12⟧, o 5 passa subtraindo: ⟦x = 12 - 5 = 7⟧.</li><li>Quando x está multiplicado por um número, dividem-se os dois lados por esse número. Em ⟦4x = 24⟧, ⟦x = 24 \\div 4 = 6⟧.</li></ul><div class=\"box exemplo\"><b class=\"box-t\">Exemplo</b><p>Em ⟦4x - 6 = 18⟧, primeiro some 6 aos dois lados: ⟦4x = 24⟧. Depois divida por 4: ⟦x = 6⟧. Para conferir, substitua na equação original: ⟦4 \\times 6 - 6 = 24 - 6 = 18⟧. Confere.</p></div></section><section class=\"block\"><h3>Problemas com equações</h3><p>No problema, o primeiro passo é chamar a quantidade desconhecida de x e montar a equação com os dados do texto. Se o enunciado diz que um valor é “o dobro” de outro, escreva ⟦2x⟧. Se diz que um valor é “12 a mais” que outro, escreva ⟦x + 12⟧. Depois resolva e confira se a resposta faz sentido no contexto.</p><div class=\"box exemplo\"><b class=\"box-t\">Exemplo</b><p>Uma cooperativa recebeu 90 sacas, divididas entre duas unidades. A segunda recebeu o dobro da primeira. Chamando a primeira de x: ⟦x + 2x = 90⟧, logo ⟦3x = 90⟧ e ⟦x = 30⟧. A primeira recebeu 30 sacas e a segunda, 60.</p></div></section><section class=\"block\"><h2>Sistema métrico decimal</h2><p>No sistema métrico decimal, cada unidade se relaciona com a vizinha por potências de 10. Os múltiplos são maiores que a unidade básica (quilômetro, hectômetro, decâmetro) e os submúltiplos são menores (decímetro, centímetro, milímetro). Na conversão de comprimento, cada passo do quilômetro ao milímetro multiplica ou divide por 10.</p><p>Duas regras evitam quase todos os erros de conversão:</p><ol><li>Converta para a unidade pedida antes de comparar ou somar. Comparar 3 km com 2.500 m sem converter leva a conclusões erradas.</li><li>Para ir de uma unidade maior para uma menor, multiplica-se. Para ir de uma menor para uma maior, divide-se.</li></ol></section><section class=\"block\"><h2>Comprimento, superfície, volume e massa</h2><p>Quatro conversões aparecem com frequência em provas e no campo:</p><ul><li><b>Comprimento:</b> ⟦1\\text{ km} = 1.000\\text{ m}⟧; ⟦1\\text{ m} = 100\\text{ cm}⟧.</li><li><b>Superfície:</b> ⟦1\\text{ hectare} = 10.000\\text{ m}^2⟧; ⟦1\\text{ km}^2 = 100\\text{ hectares}⟧.</li><li><b>Volume:</b> ⟦1\\text{ m}^3 = 1.000\\text{ litros}⟧; ⟦1\\text{ litro} = 1\\text{ dm}^3⟧.</li><li><b>Massa:</b> ⟦1\\text{ tonelada} = 1.000\\text{ kg}⟧; ⟦1\\text{ kg} = 1.000\\text{ g}⟧. A arroba, usada na pecuária, equivale a 15 kg.</li></ul><p>Para superfície, a conversão de hectare não é uma multiplicação por 100: 1 hectare são 10.000 m². Esse é o erro mais comum em problemas de terreno.</p><div class=\"box pegadinha\"><b class=\"box-t\">Pegadinha</b><p>Confundir hectare com metro quadrado, ou metro cúbico com litro, deixa a resposta 10.000 ou 1.000 vezes errada. Confira a unidade da resposta antes de marcá-la.</p></div></section><section class=\"block\"><h2>Tempo</h2><p>O tempo não segue a base 10. Uma hora tem 60 minutos e um minuto tem 60 segundos. Assim, 2 horas e 30 minutos equivalem a ⟦2 \\times 60 + 30 = 150⟧ minutos, e não a 230 minutos. Essa é outra pegadinha clássica.</p></section><section class=\"block\"><h2>Leitura de tabelas em texto</h2><p>Quando a prova apresenta uma tabela, leia primeiro o cabeçalho com as unidades. Numa tabela de municípios com distâncias em km e em m, converta tudo para a mesma unidade antes de comparar. A mesma atenção vale para litros e sacas.</p><div class=\"box exemplo\"><b class=\"box-t\">Exemplo</b><p>Município A: 3 km. Município B: 2.500 m. Município C: 4,2 km. Convertendo para metros: ⟦\\text{A} = 3.000\\text{ m}⟧, ⟦\\text{B} = 2.500\\text{ m}⟧, ⟦\\text{C} = 4.200\\text{ m}⟧. O maior trajeto é o do Município C.</p></div></section>",
  "resumo": [
   [
    "Equação do 1º grau",
@@ -18,7 +18,7 @@
   ],
   [
    "Problemas",
-   "<span>Chame a quantidade desconhecida de x; “o dobro” vira 2x e “a mais” vira x + n.</span>"
+   "<span>Chame a quantidade desconhecida de x; “o dobro” vira ⟦2x⟧ e “a mais” vira ⟦x + n⟧.</span>"
   ],
   [
    "Sistema métrico",
@@ -26,15 +26,15 @@
   ],
   [
    "Hectare",
-   "<span>1 ha = 10.000 m²; 1 km² = 100 ha.</span>"
+   "<span>⟦1\\text{ ha} = 10.000\\text{ m}^2⟧; ⟦1\\text{ km}^2 = 100\\text{ ha}⟧.</span>"
   ],
   [
    "Volume e massa",
-   "<span>1 m³ = 1.000 litros; 1 tonelada = 1.000 kg; 1 arroba = 15 kg.</span>"
+   "<span>⟦1\\text{ m}^3 = 1.000\\text{ litros}⟧; ⟦1\\text{ tonelada} = 1.000\\text{ kg}⟧; ⟦1\\text{ arroba} = 15\\text{ kg}⟧.</span>"
   ],
   [
    "Tempo",
-   "<span>1 h = 60 min; 2 h 30 min = 150 min, e não 230.</span>"
+   "<span>⟦1\\text{ h} = 60\\text{ min}⟧; ⟦2\\text{ h }30\\text{ min} = 150\\text{ min}⟧, e não 230.</span>"
   ]
  ],
  "cartoes": [
@@ -60,7 +60,7 @@
   },
   {
    "q": "Como se escreve “o dobro de x”?",
-   "a": "2x."
+   "a": "⟦2x⟧."
   },
   {
    "q": "Quantos metros são 4,5 km?",
@@ -86,9 +86,9 @@
    "why": "No 1º grau, a incógnita tem expoente 1. Com expoente 2, a equação já é do 2º grau."
   },
   {
-   "s": "Para isolar x em 4x = 24, dividem-se os dois lados por 4.",
+   "s": "Para isolar x em ⟦4x = 24⟧, dividem-se os dois lados por 4.",
    "v": true,
-   "why": "Dividir os dois membros pelo número que multiplica x mantém a igualdade e dá x = 6."
+   "why": "Dividir os dois membros pelo número que multiplica x mantém a igualdade e dá ⟦x = 6⟧."
   },
   {
    "s": "1 km equivale a 1.000 m.",
@@ -141,11 +141,11 @@
    "ans": "C",
    "ordem": true,
    "ex": {
-    "A": "17 vem de somar as 9 sacas da entrega ao total: 3x + 15 + 9 = 75, logo 3x = 51. A entrega saiu do depósito, então precisa ser subtraída.",
-    "B": "20 esquece a entrega de 9 sacas: 3x + 15 = 75, logo 3x = 60 e x = 20. A retirada precisa entrar na conta.",
-    "C": "Correta: 3x + 15 − 9 = 75, então 3x = 69 e x = 23. Confere: 3 × 23 + 15 − 9 = 75.",
-    "D": "28 esquece as 15 sacas avulsas: 3x − 9 = 75, logo 3x = 84 e x = 28.",
-    "E": "33 troca o sinal das 15 sacas avulsas: 3x − 15 − 9 = 75, logo 3x = 99 e x = 33."
+    "A": "17 vem de somar as 9 sacas da entrega ao total: ⟦3x + 15 + 9 = 75⟧, logo ⟦3x = 51⟧. A entrega saiu do depósito, então precisa ser subtraída.",
+    "B": "20 esquece a entrega de 9 sacas: ⟦3x + 15 = 75⟧, logo ⟦3x = 60⟧ e ⟦x = 20⟧. A retirada precisa entrar na conta.",
+    "C": "Correta: ⟦3x + 15 − 9 = 75⟧, então ⟦3x = 69⟧ e ⟦x = 23⟧. Confere: ⟦3 \\times 23 + 15 − 9 = 75⟧.",
+    "D": "28 esquece as 15 sacas avulsas: ⟦3x − 9 = 75⟧, logo ⟦3x = 84⟧ e ⟦x = 28⟧.",
+    "E": "33 troca o sinal das 15 sacas avulsas: ⟦3x − 15 − 9 = 75⟧, logo ⟦3x = 99⟧ e ⟦x = 33⟧."
    },
    "traps": {
     "A": "formula",
@@ -169,11 +169,11 @@
    "ans": "A",
    "ordem": true,
    "ex": {
-    "A": "Correta: x + (x + 9) = 63, logo 2x = 54 e x = 27 km. No segundo dia foram 36 km. Confere: 27 + 36 = 63.",
-    "B": "31,5 divide 63 por 2 e ignora que o segundo dia foi 9 km mais longo que o primeiro.",
-    "C": "36 vem de trocar o sinal dos 9 km: 2x − 9 = 63, logo x = 36. É também o valor do segundo dia, que a pergunta não pede.",
-    "D": "45 subtrai os 9 km duas vezes do total (63 − 18) e para aí, sem dividir por 2.",
-    "E": "54 subtrai só os 9 km do total (63 − 9) e para aí, sem montar a relação entre os dois dias."
+    "A": "Correta: ⟦x + (x + 9) = 63⟧, logo ⟦2x = 54⟧ e ⟦x = 27⟧ km. No segundo dia foram 36 km. Confere: ⟦27 + 36 = 63⟧.",
+    "B": "31,5 divide ⟦63 \\div 2⟧ e ignora que o segundo dia foi 9 km mais longo que o primeiro.",
+    "C": "36 vem de trocar o sinal dos 9 km: ⟦2x − 9 = 63⟧, logo ⟦x = 36⟧. É também o valor do segundo dia, que a pergunta não pede.",
+    "D": "45 subtrai os 9 km duas vezes do total (⟦63 − 18⟧) e para aí, sem dividir por 2.",
+    "E": "54 subtrai só os 9 km do total (⟦63 − 9⟧) e para aí, sem montar a relação entre os dois dias."
    },
    "traps": {
     "B": "formula",
@@ -188,19 +188,19 @@
    "dif": "média",
    "cmd": "Ao calcular a produção de um galpão, um recenseador anotou cinco equações em seu caderno. Para organizar os cálculos, ele precisa separar as equações do 1º grau das demais. Qual delas NÃO é uma equação do 1º grau?",
    "alts": [
-    "3 (x − 2) = x + 4",
-    "x/4 + 2 = 9",
-    "x (x − 3) = 0",
-    "5y − 2 = 3y + 8",
-    "2 (x + 1) − x = 7"
+    "⟦3 (x - 2) = x + 4⟧",
+    "⟦\\frac{x}{4} + 2 = 9⟧",
+    "⟦x (x - 3) = 0⟧",
+    "⟦5y - 2 = 3y + 8⟧",
+    "⟦2 (x + 1) - x = 7⟧"
    ],
    "ans": "C",
    "ex": {
-    "A": "3 (x − 2) = x + 4 fica 3x − 6 = x + 4 depois de distribuir. A incógnita tem expoente 1, por isso é do 1º grau.",
-    "B": "x/4 + 2 = 9 tem x com expoente 1, dividido por 4. É do 1º grau.",
-    "C": "Correta: x (x − 3) = x² − 3x = 0 tem x com expoente 2. Por isso é do 2º grau, e é a resposta pedida.",
-    "D": "5y − 2 = 3y + 8 tem a incógnita y com expoente 1, mesmo com letra diferente. É do 1º grau.",
-    "E": "2 (x + 1) − x = 7 fica x + 2 = 7 depois de simplificar. O x² não aparece; é do 1º grau."
+    "A": "⟦3 (x - 2) = x + 4⟧ fica ⟦3x - 6 = x + 4⟧ depois de distribuir. A incógnita tem expoente 1, por isso é do 1º grau.",
+    "B": "⟦\\frac{x}{4} + 2 = 9⟧ tem x com expoente 1, dividido por 4. É do 1º grau.",
+    "C": "Correta: ⟦x (x - 3) = x^2 - 3x = 0⟧ tem x com expoente 2. Por isso é do 2º grau, e é a resposta pedida.",
+    "D": "⟦5y - 2 = 3y + 8⟧ tem a incógnita y com expoente 1, mesmo com letra diferente. É do 1º grau.",
+    "E": "⟦2 (x + 1) - x = 7⟧ fica ⟦x + 2 = 7⟧ depois de simplificar. O ⟦x^2⟧ não aparece; é do 1º grau."
    },
    "traps": {
     "A": "conteudo",
@@ -225,9 +225,9 @@
    "ordem": true,
    "ex": {
     "A": "852,35 m soma 2,35 km com 850 m como se fossem da mesma unidade, sem converter.",
-    "B": "2.435 m divide 850 por 10 antes de somar: 2.350 m + 85 m.",
-    "C": "2.850 m trata 2,35 km como 2 km, perdendo a parte decimal, e soma 850 m: 2.000 + 850.",
-    "D": "Correta: 2,35 km = 2.350 m; 2.350 + 850 = 3.200 m. Confere: 2,35 km + 0,85 km = 3,2 km, ou seja, 3.200 m.",
+    "B": "2.435 m divide 850 por 10 antes de somar (⟦850 \\div 10 = 85⟧): ⟦2.350 + 85 = 2.435⟧ m.",
+    "C": "2.850 m trata 2,35 km como 2 km, perdendo a parte decimal, e soma 850 m: ⟦2.000 + 850 = 2.850⟧.",
+    "D": "Correta: ⟦2{,}35\\text{ km} = 2.350\\text{ m}⟧; ⟦2.350 + 850 = 3.200⟧ m. Confere: ⟦2{,}35 + 0{,}85 = 3{,}2\\text{ km}⟧, ou seja, 3.200 m.",
     "E": "3.350 m arredonda 850 m para 1.000 m e soma 2.350 m."
    },
    "traps": {
@@ -255,7 +255,7 @@
     "A": "3.751,25 m² soma 1,25 hectare com 3.750 m² sem converter a unidade do primeiro talhão.",
     "B": "5.000 m² converte 1,25 hectare como 1.250 m², com fator 1.000 em vez de 10.000, e soma 3.750.",
     "C": "12.500 m² é só o primeiro talhão convertido, e esquece o segundo.",
-    "D": "Correta: 1 hectare = 10.000 m², então 1,25 ha = 12.500 m²; 12.500 + 3.750 = 16.250 m².",
+    "D": "Correta: ⟦1\\text{ hectare} = 10.000\\text{ m}^2⟧, então ⟦1{,}25\\text{ ha} = 12.500\\text{ m}^2⟧; ⟦12.500 + 3.750 = 16.250⟧ m².",
     "E": "128.750 m² converte 1,25 hectare como 125.000 m², com fator de 100.000, e soma 3.750."
    },
    "traps": {
@@ -282,7 +282,7 @@
    "ex": {
     "A": "3.200 g é o peso de uma saca só. O lote tem 15 sacas, então falta multiplicar.",
     "B": "4.800 g usa 100 em vez de 1.000 ao converter os 48 kg do lote.",
-    "C": "Correta: 15 × 3,2 kg = 48 kg, e 48 kg = 48.000 g, pois 1 kg = 1.000 g.",
+    "C": "Correta: ⟦15 \\times 3{,}2\\text{ kg} = 48\\text{ kg}⟧, e ⟦48\\text{ kg} = 48.000\\text{ g}⟧, pois ⟦1\\text{ kg} = 1.000\\text{ g}⟧.",
     "D": "51.200 g conta 16 sacas: uma saca a mais que as 15 do lote.",
     "E": "480.000 g multiplica 48 kg por 10.000 em vez de por 1.000."
    },
@@ -308,8 +308,8 @@
    "ans": "B",
    "ordem": true,
    "ex": {
-    "A": "0,9 L converte o tanque para m³ (1.500 L = 1,5 m³) e faz 2,4 − 1,5 = 0,9. Mas esse 0,9 está em m³ e foi marcado como litros: 0,9 m³ = 900 L.",
-    "B": "Correta: 1 m³ = 1.000 L, então 2,4 m³ = 2.400 L; 2.400 − 1.500 = 900 L.",
+    "A": "0,9 L converte o tanque para m³ (⟦1.500\\text{ L} = 1{,}5\\text{ m}^3⟧) e faz ⟦2{,}4 - 1{,}5 = 0{,}9⟧. Mas esse 0,9 está em m³ e foi marcado como litros: ⟦0{,}9\\text{ m}^3 = 900\\text{ L}⟧.",
+    "B": "Correta: ⟦1\\text{ m}^3 = 1.000\\text{ L}⟧, então ⟦2{,}4\\text{ m}^3 = 2.400\\text{ L}⟧; ⟦2.400 - 1.500 = 900\\text{ L}⟧.",
     "C": "1.500 L é o volume do tanque, e a pergunta pede a diferença entre os dois.",
     "D": "2.400 L é o volume da caixa convertido, mas a pergunta pede a diferença, não o volume dela.",
     "E": "3.900 L soma 2.400 com 1.500, quando a pergunta pede a diferença."
@@ -337,9 +337,9 @@
    "ordem": true,
    "ex": {
     "A": "20 divide só a produção da lavoura A (200) pela soma das áreas (10 ha), misturando as duas lavouras.",
-    "B": "Correta: (200 + 270) ÷ (4 + 6) = 470 ÷ 10 = 47 sacas por hectare.",
-    "C": "47,5 faz a média das duas médias, (50 + 45) ÷ 2, e ignora o tamanho de cada lavoura.",
-    "D": "95 soma as duas médias (50 + 45), em vez de dividir a produção total pela área total.",
+    "B": "Correta: ⟦(200 + 270) \\div (4 + 6) = 470 \\div 10 = 47⟧ sacas por hectare.",
+    "C": "47,5 faz a média das duas médias, ⟦(50 + 45) \\div 2⟧, e ignora o tamanho de cada lavoura.",
+    "D": "95 soma as duas médias (⟦50 + 45⟧), em vez de dividir a produção total pela área total.",
     "E": "117,5 divide o total de 470 sacas pela área da lavoura A, que tem 4 hectares."
    },
    "traps": {
@@ -366,9 +366,9 @@
    "ex": {
     "A": "170 min conta só a tarde (2 h 50 min) e esquece as 1 h 25 min da manhã.",
     "B": "245 min escreve 4 h 5 min no lugar de 4 h 15 min: troca 15 min por 5 min na soma.",
-    "C": "Correta: 1 h 25 min = 85 min e 2 h 50 min = 170 min; 85 + 170 = 255 min. Outra conta: 4 h 15 min = 4 × 60 + 15 = 255.",
+    "C": "Correta: ⟦1\\text{ h }25\\text{ min} = 85\\text{ min}⟧ e ⟦2\\text{ h }50\\text{ min} = 170\\text{ min}⟧; ⟦85 + 170 = 255⟧ min. Outra conta: ⟦4\\text{ h }15\\text{ min} = 4 \\times 60 + 15 = 255⟧.",
     "D": "335 lê 2 h 50 min como 2,50 h, ou seja 250 min, e soma com 85 min.",
-    "E": "375 soma as horas como se cada uma valesse 100 min: 3 × 100 + 75 min."
+    "E": "375 soma as horas como se cada uma valesse 100 min: ⟦3 \\times 100 + 75⟧ min."
    },
    "traps": {
     "A": "detalhe",
@@ -420,8 +420,8 @@
    "ex": {
     "A": "Compara o número 2 com 2.300 sem converter as unidades. Com os 350 m, A soma 2.350 m, menor que os 2.450 m de C.",
     "B": "2.300 é o maior número cru da tabela, mas só é comparável depois de convertido. C tem 2.450 m.",
-    "C": "Correta: convertendo, A = 2.350 m, B = 2.300 m e C = 2.450 m. O maior trajeto é o de C.",
-    "D": "A soma 2 km + 350 m = 2,35 km está certa, mas 2,35 km é menor que 2,45 km de C.",
+    "C": "Correta: convertendo, ⟦A = 2.350\\text{ m}⟧, ⟦B = 2.300\\text{ m}⟧ e ⟦C = 2.450\\text{ m}⟧. O maior trajeto é o de C.",
+    "D": "A soma ⟦2\\text{ km} + 350\\text{ m} = 2{,}35\\text{ km}⟧ está certa, mas 2,35 km é menor que 2,45 km de C.",
     "E": "2.300 m equivalem a 2,3 km. A comparação correta é entre 2,30 e 2,45, e 2,30 é menor."
    },
    "traps": {
@@ -446,10 +446,10 @@
    "ans": "B",
    "ordem": true,
    "ex": {
-    "A": "19 vem de (84 − 4 − 4) ÷ 4: as 4 sacas extras são descontadas duas vezes.",
-    "B": "Correta: x + (3x + 4) = 84, logo 4x = 80 e x = 20. Confere: 20 + 64 = 84, e a segunda recebe 3 × 20 + 4 = 64.",
-    "C": "21 esquece as 4 sacas extras da segunda cooperativa: 4x = 84, e x = 21.",
-    "D": "22 troca o sinal das 4 sacas: x + 3x − 4 = 84, logo 4x = 88 e x = 22.",
+    "A": "19 vem de ⟦(84 − 4 − 4) \\div 4⟧: as 4 sacas extras são descontadas duas vezes.",
+    "B": "Correta: ⟦x + (3x + 4) = 84⟧, logo ⟦4x = 80⟧ e ⟦x = 20⟧. Confere: ⟦20 + 64 = 84⟧, e a segunda recebe ⟦3 \\times 20 + 4 = 64⟧.",
+    "C": "21 esquece as 4 sacas extras da segunda cooperativa: ⟦4x = 84⟧, e ⟦x = 21⟧.",
+    "D": "22 troca o sinal das 4 sacas: ⟦x + 3x − 4 = 84⟧, logo ⟦4x = 88⟧ e ⟦x = 22⟧.",
     "E": "28 divide o total por 3, o multiplicador da segunda cooperativa, e ignora a primeira."
    },
    "traps": {
@@ -501,10 +501,10 @@
    "ans": "C",
    "ordem": true,
    "ex": {
-    "A": "8 soma as duas vazões (25 + 5 = 30) em vez de subtrair a saída: 240 ÷ 30 = 8.",
+    "A": "8 soma as duas vazões (⟦25 + 5 = 30⟧) em vez de subtrair a saída: ⟦240 \\div 30 = 8⟧.",
     "B": "9,6 ignora o cano: divide 240 litros pela vazão da bomba, 25 L por minuto, sem descontar a saída.",
-    "C": "Correta: a variação líquida é 25 − 5 = 20 litros por minuto. Então 180 + 20m = 420, 20m = 240 e m = 12 minutos. Confere: 180 + 20 × 12 = 420.",
-    "D": "21 parte de zero e não do volume inicial: 420 ÷ 20.",
+    "C": "Correta: a variação líquida é ⟦25 − 5 = 20⟧ litros por minuto. Então ⟦180 + 20m = 420⟧, ⟦20m = 240⟧ e ⟦m = 12⟧ minutos. Confere: ⟦180 + 20 \\times 12 = 420⟧.",
+    "D": "21 parte de zero e não do volume inicial: ⟦420 \\div 20⟧.",
     "E": "48 divide os 240 L pela vazão do cano, 5 L/min, e ignora a bomba."
    },
    "traps": {

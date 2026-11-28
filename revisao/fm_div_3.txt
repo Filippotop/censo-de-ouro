@@ -1,0 +1,208 @@
+conteudo/MT4.json ['cartoes', 3, 'a'] 
+  A: 3 × raio². 
+  B: ⟦3 \times \text{raio}^2⟧.
+conteudo/MT4.json ['cartoes', 7, 'a'] 
+  A: a³, ou seja, a × a × a. 
+  B: ⟦a^3⟧, ou seja, ⟦a \times a \times a⟧.
+conteudo/MT4.json ['vf', 8, 'why'] 
+  A: 3 × 2² = 3 × 4 = 12 m². 
+  B: ⟦3 \times 2^2 = 3 \times 4 = 12\text{ m}^2⟧.
+conteudo/MT4.json ['qs', 1, 'ex', 'A'] 
+  A: 0,36 ha vem de 36.000 m² divididos por 100.000. O fator de conversão está errado: 1 hectare são 10.000 m². 
+  B: 0,36 ha vem de ⟦36.000\text{ m}^2 \div 100.000⟧. O fator de conversão está errado: 1 hectare são 10.000 m².
+conteudo/MT4.json ['qs', 1, 'ex', 'B'] 
+  A: 1,8 ha é a área dividida por 4 (72.000 ÷ 4 = 18.000 m²), e não por 2. 
+  B: 1,8 ha é a área dividida por 4 (⟦72.000 \div 4 = 18.000\text{ m}^2⟧), e não por 2.
+conteudo/MT4.json ['qs', 1, 'ex', 'C'] 
+  A: 2,4 ha é a área dividida por 3 (72.000 ÷ 3 = 24.000 m²), como se a parte fosse um terço. 
+  B: 2,4 ha é a área dividida por 3 (⟦72.000 \div 3 = 24.000\text{ m}^2⟧), como se a parte fosse um terço.
+conteudo/MT4.json ['qs', 1, 'ex', 'D'] 
+  A: Correta: 480 × 150 = 72.000 m²; metade é 36.000 m²; 36.000 ÷ 10.000 = 3,6 ha. 
+  B: Correta: ⟦480 \times 150 = 72.000\text{ m}^2⟧; metade é 36.000 m²; ⟦36.000 \div 10.000 = 3{,}6\text{ ha}⟧.
+conteudo/MT4.json ['qs', 2, 'ex', 'B'] 
+  A: 32 kg usa 8 m como base e 8 m como altura: 8 × 8 ÷ 2 = 32 m², e não 40 m². 
+  B: 32 kg usa 8 m como base e 8 m como altura: ⟦8 \times 8 \div 2 = 32\text{ m}^2⟧, e não 40 m².
+conteudo/MT4.json ['qs', 2, 'ex', 'C'] 
+  A: Correta: área = 10 × 8 ÷ 2 = 40 m²; cada aplicação usa 40 × 0,5 = 20 kg; duas aplicações dão 40 kg. 
+  B: Correta: área = ⟦10 \times 8 \div 2 = 40\text{ m}^2⟧; cada aplicação usa ⟦40 \times 0{,}5 = 20\text{ kg}⟧; duas aplicações dão 40 kg.
+conteudo/MT4.json ['qs', 2, 'ex', 'E'] 
+  A: 80 kg usa a área do retângulo, 10 × 8 = 80 m², e não a do triângulo, que tem metade dessa área. 
+  B: 80 kg usa a área do retângulo, ⟦10 \times 8 = 80\text{ m}^2⟧, e não a do triângulo, que tem metade dessa área.
+conteudo/MT4.json ['qs', 3, 'ex', 'C'] 
+  A: Correta: raio = 20 ÷ 2 = 10 m; área = π × raio² = 3 × 100 = 300 m². 
+  B: Correta: ⟦\text{raio} = 20 \div 2 = 10\text{ m}⟧; área = ⟦\pi \times \text{raio}^2 = 3 \times 100 = 300\text{ m}^2⟧.
+conteudo/MT4.json ['qs', 3, 'ex', 'D'] 
+  A: 600 m² dobra a área: usa 2 × π × raio², a fórmula com o dobro. 
+  B: 600 m² dobra a área: usa ⟦2 \times \pi \times \text{raio}^2⟧, a fórmula com o dobro.
+conteudo/MT4.json ['qs', 3, 'ex', 'E'] 
+  A: 1.200 m² usa o diâmetro, 20 m, no lugar do raio: 3 × 20² = 1.200. 
+  B: 1.200 m² usa o diâmetro, 20 m, no lugar do raio: ⟦3 \times 20^2 = 1.200⟧.
+conteudo/MT4.json ['qs', 4, 'ex', 'B'] 
+  A: Correta: volume = 2 × 1,5 × 1 = 3 m³; 80% de 3 m³ = 2,4 m³ = 2.400 litros. 
+  B: Correta: volume = ⟦2 \times 1{,}5 \times 1 = 3\text{ m}^3⟧; ⟦80\%\text{ de }3\text{ m}^3 = 2{,}4\text{ m}^3 = 2.400\text{ litros}⟧.
+conteudo/MT4.json ['qs', 4, 'ex', 'D'] 
+  A: 3.600 litros usa 120% de 3 m³: soma 20% em vez de tirar 20%. 
+  B: 3.600 litros usa ⟦120\%\text{ de }3\text{ m}^3⟧: soma 20% em vez de tirar 20%.
+conteudo/MT4.json ['qs', 5, 'ex', 'A'] 
+  A: 7,5 m² desconta uma faixa de 1 m em toda a altura da parede (1 × 2,5 = 2,5 m²), e não só a janela. 
+  B: 7,5 m² desconta uma faixa de 1 m em toda a altura da parede (⟦1 \times 2{,}5 = 2{,}5\text{ m}^2⟧), e não só a janela.
+conteudo/MT4.json ['qs', 5, 'ex', 'B'] 
+  A: Correta: parede = 4 × 2,5 = 10 m²; janela = 1 × 1,5 = 1,5 m²; pintada = 10 − 1,5 = 8,5 m². 
+  B: Correta: ⟦\text{parede} = 4 \times 2{,}5 = 10\text{ m}^2⟧; ⟦\text{janela} = 1 \times 1{,}5 = 1{,}5\text{ m}^2⟧; ⟦\text{pintada} = 10 - 1{,}5 = 8{,}5\text{ m}^2⟧.
+conteudo/MT4.json ['qs', 7, 'ex', 'C'] 
+  A: Correta: volume do cubo = 2 × 2 × 2 = 8 m³; três quartos de 8 m³ dão 6 m³. 
+  B: Correta: volume do cubo = ⟦2 \times 2 \times 2 = 8\text{ m}^3⟧; ⟦\frac{3}{4} \times 8 = 6\text{ m}^3⟧.
+conteudo/MT4.json ['qs', 8, 'ex', 'A'] 
+  A: Correta: retângulo 20 × 30 = 600 m²; quadrado 10 × 10 = 100 m²; total 700 m²; um quarto é 175 m². 
+  B: Correta: retângulo ⟦20 \times 30 = 600\text{ m}^2⟧; quadrado ⟦10 \times 10 = 100\text{ m}^2⟧; total 700 m²; um quarto é ⟦700 \div 4 = 175\text{ m}^2⟧.
+conteudo/MT4.json ['qs', 8, 'ex', 'B'] 
+  A: 225 m² usa 900 m² como total, com o quadrado calculado como 10 × 30. Um quarto de 900 dá 225. 
+  B: 225 m² usa 900 m² como total, com o quadrado calculado como ⟦10 \times 30⟧. Um quarto de 900 dá ⟦900 \div 4 = 225⟧.
+conteudo/MT4.json ['qs', 10, 'ex', 'A'] 
+  A: 600 m² usa 1 hectare = 1.000 m²: 0,6 ha × 1.000. Um hectare tem 10.000 m². 
+  B: 600 m² usa ⟦1\text{ ha} = 1.000\text{ m}^2⟧: ⟦0{,}6 \times 1.000⟧. Um hectare tem 10.000 m².
+conteudo/MT4.json ['qs', 10, 'ex', 'B'] 
+  A: 1.200 m² usa 1 hectare = 1.000 m² e ainda esquece de tomar a metade. 
+  B: 1.200 m² usa ⟦1\text{ ha} = 1.000\text{ m}^2⟧ e ainda esquece de tomar a metade.
+conteudo/MT4.json ['qs', 10, 'ex', 'C'] 
+  A: Correta: 1,2 ha = 12.000 m²; metade é 6.000 m². 
+  B: Correta: ⟦1{,}2\text{ ha} = 12.000\text{ m}^2⟧; metade é 6.000 m².
+conteudo/MT4.json ['qs', 10, 'ex', 'E'] 
+  A: 60.000 m² usa 1 hectare = 100.000 m²: 0,6 × 100.000. 
+  B: 60.000 m² usa ⟦1\text{ ha} = 100.000\text{ m}^2⟧: ⟦0{,}6 \times 100.000⟧.
+conteudo/MT4.json ['qs', 11, 'ex', 'B'] 
+  A: Correta: lote 1 = 600 m²; lote 2 = 625 m²; lote 3 = 400 m². Maior: 625; menor: 400; 625 − 400 = 225 m². 
+  B: Correta: lote 1 = 600 m²; lote 2 = ⟦25 \times 25 = 625\text{ m}^2⟧; lote 3 = 400 m². Maior: 625; menor: 400; ⟦625 - 400 = 225\text{ m}^2⟧.
+conteudo/MT4.json ['qs', 12, 'ex', 'C'] 
+  A: Correta: volume = 3 × 3 × 3 = 27 m³; dois terços de 27 m³ = 18 m³; 18 × 1.000 = 18.000 litros. 
+  B: Correta: volume = ⟦3 \times 3 \times 3 = 27\text{ m}^3⟧; ⟦\frac{2}{3} \times 27 = 18\text{ m}^3⟧; ⟦18 \times 1.000 = 18.000\text{ litros}⟧.
+conteudo/MT5.json ['html'] 
+  A: <section class="block"><h2>Tabelas, gráficos e mapas</h2><p>Esta estação cobre os itens VII e VIII de Matemática do Anexo III do edital: a leitura e a interpretação de tabelas, gráficos e quadros info 
+  B: <section class="block"><h2>Tabelas, gráficos e mapas</h2><p>Esta estação cobre os itens VII e VIII de Matemática do Anexo III do edital: a leitura e a interpretação de tabelas, gráficos e quadros info
+conteudo/MT5.json ['resumo', 5, 1] 
+  A: <span>1 km = 1.000 m; 1 m³ = 1.000 L; 1 ha = 10.000 m².</span> 
+  B: <span>⟦1\text{ km} = 1.000\text{ m}⟧; ⟦1\text{ m}^3 = 1.000\text{ L}⟧; ⟦1\text{ ha} = 10.000\text{ m}^2⟧.</span>
+conteudo/MT5.json ['qs', 4, 'ex', 'A'] 
+  A: 625 sai de 2,5 × 1.000 ÷ 4: usa 1 hectare = 1.000 m², que não é a medida correta. 
+  B: 625 sai de ⟦2{,}5 \times 1.000 \div 4⟧: usa ⟦1\text{ hectare} = 1.000\text{ m}^2⟧, que não é a medida correta.
+conteudo/MT5.json ['qs', 4, 'ex', 'D'] 
+  A: Correto: 2,5 ha × 10.000 = 25.000 m²; 25.000 ÷ 4 = 6.250 m² por lote. 
+  B: Correto: ⟦2{,}5\text{ ha} \times 10.000 = 25.000\text{ m}^2⟧; ⟦25.000 \div 4 = 6.250\text{ m}^2⟧ por lote.
+conteudo/MT5.json ['qs', 5, 'ex', 'D'] 
+  A: Correto: 2 m³ = 2 × 1.000 = 2.000 litros; 3.000 + 2.000 = 5.000 litros. 
+  B: Correto: ⟦2\text{ m}^3 = 2 \times 1.000 = 2.000\text{ litros}⟧; ⟦3.000 + 2.000 = 5.000\text{ litros}⟧.
+conteudo/MT5.json ['qs', 5, 'ex', 'E'] 
+  A: 23.000 litros usa 1 m³ = 10.000 litros, ou seja, um zero a mais na conversão. 
+  B: 23.000 litros usa ⟦1\text{ m}^3 = 10.000\text{ litros}⟧, ou seja, um zero a mais na conversão.
+conteudo/MT5.json ['qs', 6, 'ex', 'A'] 
+  A: Correto: a profundidade sobra 75 − 5 − 5 = 65 m; 40 × 65 = 2.600 m². 
+  B: Correto: a profundidade sobra ⟦75 - 5 - 5 = 65\text{ m}⟧; ⟦40 \times 65 = 2.600\text{ m}^2⟧.
+conteudo/MT6.json ['html'] 
+  A: <section class="block"><h2>Problemas do dia a dia: tempo, fração e divisores</h2><p>Esta estação reúne as contas que aparecem em quase todo problema de rotina do recenseador: parte de uma quantidade,  
+  B: <section class="block"><h2>Problemas do dia a dia: tempo, fração e divisores</h2><p>Esta estação reúne as contas que aparecem em quase todo problema de rotina do recenseador: parte de uma quantidade, 
+conteudo/MT6.json ['resumo', 2, 1] 
+  A: <span>Converta antes: 7 m 20 cm ÷ 3 = 720 ÷ 3 = 240 cm = 2 m 40 cm.</span> 
+  B: <span>Converta antes: ⟦7\text{ m }20\text{ cm} \div 3 = 720 \div 3 = 240\text{ cm}⟧ = 2 m 40 cm.</span>
+conteudo/MT6.json ['resumo', 3, 1] 
+  A: <span>Eventos periódicos: intervalos de 4 e 6 dias coincidem a cada 12 dias.</span> 
+  B: <span>Eventos periódicos: intervalos de 4 e 6 dias coincidem a cada ⟦\text{MMC}(4, 6) = 12⟧ dias.</span>
+conteudo/MT6.json ['qs', 0, 'ex', 'C'] 
+  A: 275 sai de subtrair 100 em vez de 125: erro no cálculo do terço do que restava. 
+  B: 275 sai de ⟦375 - 100 = 275⟧ em vez de ⟦375 - 125⟧: erro no cálculo do terço do que restava.
+conteudo/MT6.json ['qs', 0, 'ex', 'D'] 
+  A: 300 é a metade de 600, fração que o enunciado não usa. 
+  B: ⟦\frac{1}{2} \times 600 = 300⟧, a metade de 600, fração que o enunciado não usa.
+conteudo/MT6.json ['qs', 0, 'ex', 'E'] 
+  A: 375 é o que restava depois da primeira semana, sem aplicar o terço da segunda semana. 
+  B: ⟦600 - 225 = 375⟧ é o que restava depois da primeira semana, sem aplicar o terço da segunda semana.
+conteudo/MT6.json ['qs', 1, 'ex', 'D'] 
+  A: Correto: 9h50min + 3h45min = 13h35min, fim das visitas; 13h35min + 1h25min = 15h00min de volta ao posto. 
+  B: Correto: ⟦9\text{h}50 + 3\text{h}45 = 13\text{h}35⟧, fim das visitas; ⟦13\text{h}35 + 1\text{h}25 = 15\text{h}00⟧ de volta ao posto.
+conteudo/MT6.json ['qs', 2, 'ex', 'C'] 
+  A: Correto: 15 m 30 cm = 1.530 cm; 1.530 ÷ 6 = 255 cm por parte; 2 × 255 = 510 cm, ou 5 m 10 cm. 
+  B: Correto: ⟦15\text{ m }30\text{ cm} = 1.530\text{ cm}⟧; ⟦1.530 \div 6 = 255⟧ cm por parte; ⟦2 \times 255 = 510⟧ cm, ou 5 m 10 cm.
+conteudo/MT6.json ['qs', 2, 'ex', 'D'] 
+  A: 5 m 30 cm vem de dividir 1.530 cm por 6 como se cada parte tivesse 265 cm: erro de divisão. 
+  B: 5 m 30 cm vem de dividir 1.530 cm por 6 como se cada parte tivesse 265 cm (⟦2 \times 265 = 530⟧ cm): erro de divisão.
+conteudo/MT6.json ['qs', 2, 'ex', 'E'] 
+  A: 7 m 65 cm são três partes emendadas, uma a mais do que o pedido. 
+  B: 7 m 65 cm são três partes emendadas, ⟦3 \times 255 = 765⟧ cm, uma a mais do que o pedido.
+conteudo/MT6.json ['qs', 3, 'ex', 'B'] 
+  A: 21 resulta de uma soma errada, 105 em vez de 100, dividida por 5. 
+  B: 21 resulta de uma soma errada, 105 em vez de 100, dividida por 5 (⟦105 \div 5 = 21⟧).
+conteudo/MT6.json ['qs', 3, 'ex', 'D'] 
+  A: 25 divide o total de 100 por 4, em vez de por 5 dias. 
+  B: ⟦100 \div 4 = 25⟧: divide o total por 4, em vez de por 5 dias.
+conteudo/MT6.json ['qs', 4, 'ex', 'A'] 
+  A: 3 é o MDC de 6 e 9, o maior divisor comum, que não mostra quando os dois se encontram. 
+  B: ⟦\text{MDC}(6, 9) = 3⟧, o maior divisor comum, que não mostra quando os dois se encontram.
+conteudo/MT6.json ['qs', 4, 'ex', 'C'] 
+  A: 12 é o MMC de outros ciclos, 4 e 6, que não aparecem no enunciado. 
+  B: ⟦\text{MMC}(4, 6) = 12⟧ é o MMC de outros ciclos, 4 e 6, que não aparecem no enunciado.
+conteudo/MT6.json ['qs', 4, 'ex', 'D'] 
+  A: 15 soma 6 e 9, operação que não trata da coincidência das voltas. 
+  B: ⟦6 + 9 = 15⟧ soma 6 e 9, operação que não trata da coincidência das voltas.
+conteudo/MT6.json ['qs', 4, 'ex', 'E'] 
+  A: Correto: múltiplos de 6 são 6, 12, 18; de 9 são 9, 18; o menor comum é 18, o MMC de 6 e 9. 
+  B: Correto: múltiplos de 6 são 6, 12, 18; de 9 são 9, 18; o menor comum é 18: ⟦\text{MMC}(6, 9) = 18⟧.
+conteudo/MT6.json ['qs', 5, 'ex', 'A'] 
+  A: Correto: 720 × 5/12 = 300 na primeira semana; restam 420; um quarto de 420 é 105. 
+  B: Correto: ⟦720 \times \frac{5}{12} = 300⟧ na primeira semana; restam 420; ⟦\frac{1}{4} \times 420 = 105⟧.
+conteudo/MT6.json ['qs', 5, 'ex', 'B'] 
+  A: 120 é um sexto de 720, fração que o enunciado não usa. 
+  B: ⟦\frac{1}{6} \times 720 = 120⟧ é um sexto de 720, fração que o enunciado não usa.
+conteudo/MT6.json ['qs', 5, 'ex', 'C'] 
+  A: 210 é a metade de 420, e não a quarta parte do que faltava. 
+  B: ⟦\frac{1}{2} \times 420 = 210⟧, a metade de 420, e não a quarta parte do que faltava.
+conteudo/MT6.json ['qs', 5, 'ex', 'E'] 
+  A: 420 é o que restava depois da primeira semana, sem aplicar a fração da segunda semana. 
+  B: ⟦720 - 300 = 420⟧ é o que restava depois da primeira semana, sem aplicar a fração da segunda semana.
+conteudo/MT6.json ['qs', 6, 'ex', 'A'] 
+  A: 6h20min desconta o almoço duas vezes (100 minutos) e as pausas, tirando 130 minutos de 510. 
+  B: 6h20min desconta o almoço duas vezes (100 minutos) e as pausas, tirando 130 minutos de 510: ⟦510 - 130 = 380⟧.
+conteudo/MT6.json ['qs', 6, 'ex', 'B'] 
+  A: Correto: 16h10min − 7h40min = 8h30min, ou 510 minutos; menos 50 de almoço e 30 de pausas, sobram 430 minutos, ou 7h10min. 
+  B: Correto: ⟦16\text{h}10 - 7\text{h}40 = 8\text{h}30⟧, ou 510 minutos; menos 50 de almoço e 30 de pausas, sobram ⟦510 - 50 - 30 = 430⟧ minutos, ou 7h10min.
+conteudo/MT6.json ['qs', 7, 'ex', 'C'] 
+  A: Correto: 9 m 60 cm = 960 cm; 960 ÷ 4 = 240 cm; 240 + 135 = 375 cm, ou 3 m 75 cm. 
+  B: Correto: ⟦9\text{ m }60\text{ cm} = 960\text{ cm}⟧; ⟦960 \div 4 = 240⟧ cm; ⟦240 + 135 = 375⟧ cm, ou 3 m 75 cm.
+conteudo/MT6.json ['qs', 7, 'ex', 'D'] 
+  A: 3 m 85 cm vem de dividir 9 m 60 cm por 4 como se cada trecho tivesse 2 m 50 cm: erro de divisão. 
+  B: 3 m 85 cm vem de dividir 9 m 60 cm por 4 como se cada trecho tivesse 2 m 50 cm (⟦250 + 135 = 385⟧ cm): erro de divisão.
+conteudo/MT6.json ['qs', 8, 'ex', 'A'] 
+  A: R$ 15,15 troca o preço do suco por R$ 5,50, um erro de dígitos na conta. 
+  B: ⟦\text{R\$ }40{,}00 - (19{,}35 + 5{,}50) = \text{R\$ }15{,}15⟧ troca o preço do suco por R$ 5,50, um erro de dígitos na conta.
+conteudo/MT6.json ['qs', 8, 'ex', 'D'] 
+  A: R$ 20,65 esquece o suco e subtrai só os lanches de 40,00. 
+  B: ⟦\text{R\$ }40{,}00 - 19{,}35 = \text{R\$ }20{,}65⟧ esquece o suco e subtrai só os lanches.
+conteudo/MT6.json ['qs', 8, 'ex', 'E'] 
+  A: R$ 22,30 conta só dois lanches, e não três. 
+  B: ⟦\text{R\$ }40{,}00 - (2 \times 6{,}45 + 4{,}80) = \text{R\$ }22{,}30⟧ conta só dois lanches, e não três.
+conteudo/MT6.json ['qs', 9, 'ex', 'A'] 
+  A: R$ 60,00 é só o custo dos cadernos; as canetas não entraram na conta. 
+  B: ⟦16 \times 3{,}75 = 60{,}00⟧ é só o custo dos cadernos; as canetas não entraram na conta.
+conteudo/MT6.json ['qs', 9, 'ex', 'C'] 
+  A: R$ 78,00 conta só 15 canetas, dando 18,00 em vez de 30,00. 
+  B: R$ 78,00 conta só 15 canetas, dando ⟦15 \times 1{,}20 = 18{,}00⟧ em vez de 30,00.
+conteudo/MT6.json ['qs', 9, 'ex', 'D'] 
+  A: R$ 84,00 conta 20 canetas, e não 25. 
+  B: ⟦60{,}00 + 20 \times 1{,}20 = 84{,}00⟧ conta 20 canetas, e não 25.
+conteudo/MT6.json ['qs', 9, 'ex', 'E'] 
+  A: Correto: 16 × 3,75 = 60,00 nos cadernos; 25 × 1,20 = 30,00 nas canetas; total de 90,00. 
+  B: Correto: ⟦16 \times 3{,}75 = 60{,}00⟧ nos cadernos; ⟦25 \times 1{,}20 = 30{,}00⟧ nas canetas; total de ⟦60{,}00 + 30{,}00 = 90{,}00⟧.
+conteudo/MT6.json ['qs', 10, 'ex', 'D'] 
+  A: Correto: 54 = 2 × 3³ e 72 = 2³ × 3²; o MDC é 2 × 3² = 18. Com grupos de 18, sobra zero: 54 ÷ 18 = 3 e 72 ÷ 18 = 4. 
+  B: Correto: ⟦54 = 2 \times 3^3⟧ e ⟦72 = 2^3 \times 3^2⟧; o MDC é ⟦2 \times 3^2 = 18⟧. Com grupos de 18, sobra zero: ⟦54 \div 18 = 3⟧ e ⟦72 \div 18 = 4⟧.
+conteudo/MT6.json ['qs', 12, 'ex', 'A'] 
+  A: 45 é um quarto dos domicílios fechados (180 ÷ 4), e não um terço. 
+  B: 45 é um quarto dos domicílios fechados (⟦180 \div 4 = 45⟧), e não um terço.
+conteudo/MT6.json ['qs', 12, 'ex', 'C'] 
+  A: 80 é um terço das fazendas (240 ÷ 3), sem aplicar a fração de fechados. 
+  B: 80 é um terço das fazendas (⟦240 \div 3 = 80⟧), sem aplicar a fração de fechados.
+conteudo/MT6.json ['qs', 13, 'ex', 'A'] 
+  A: Correto: 2,25 horas é 2 horas e 15 minutos; 2h15min + 1h50min = 4h05min. 
+  B: Correto: 2,25 horas é 2 horas e 15 minutos; ⟦2\text{h}15 + 1\text{h}50 = 4\text{h}05⟧.
+conteudo/MT6.json ['qs', 13, 'ex', 'E'] 
+  A: 5h00min soma 2h15min de deslocamento com 2h45min de entrevistas, valor que o enunciado não tem. 
+  B: ⟦2\text{h}15 + 2\text{h}45 = 5\text{h}00⟧ soma o deslocamento com as entrevistas, valor que o enunciado não tem.
+divergências: 211

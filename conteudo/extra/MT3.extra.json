@@ -3,7 +3,7 @@
   {
    "tag": "equação com parênteses",
    "dif": "média",
-   "cmd": "Quatro caminhões saíram de um depósito, cada um levando x − 3 lotes de sacas. Conferindo a nota de saída, o total das cargas é igual a 3x + 2 lotes. Qual é o valor de x?",
+   "cmd": "Quatro caminhões saíram de um depósito, cada um levando ⟦x - 3⟧ lotes de sacas. Conferindo a nota de saída, o total das cargas é igual a ⟦3x + 2⟧ lotes. Qual é o valor de x?",
    "alts": [
     "−10",
     "5",
@@ -14,11 +14,11 @@
    "ans": "E",
    "ordem": true,
    "ex": {
-    "A": "−10 vem de passar o −12 para o outro lado sem trocar o sinal: x = 2 − 12 = −10.",
-    "B": "5 vem de não distribuir o 4: 4x − 3 = 3x + 2, logo x = 5.",
-    "C": "10 troca o sinal do 2 ao passar para o lado esquerdo: 4x − 12 = 3x − 2, logo x = 10.",
-    "D": "13 vem de um erro de soma: 2 + 11 em vez de 2 + 12, na passagem do −12 para o outro lado.",
-    "E": "Correta: 4 (x − 3) = 4x − 12 = 3x + 2, então x = 14. Confere: 4 × 11 = 44 e 3 × 14 + 2 = 44."
+    "A": "−10 vem de passar o −12 para o outro lado sem trocar o sinal: ⟦x = 2 - 12 = -10⟧.",
+    "B": "5 vem de não distribuir o 4: ⟦4x − 3 = 3x + 2⟧, logo ⟦x = 5⟧.",
+    "C": "10 troca o sinal do 2 ao passar para o lado esquerdo: ⟦4x − 12 = 3x − 2⟧, logo ⟦x = 10⟧.",
+    "D": "13 vem de um erro de soma: ⟦2 + 11⟧ em vez de ⟦2 + 12⟧, na passagem do −12 para o outro lado.",
+    "E": "Correta: ⟦4 (x − 3) = 4x − 12 = 3x + 2⟧, então ⟦x = 14⟧. Confere: ⟦4 \\times 11 = 44⟧ e ⟦3 \\times 14 + 2 = 44⟧."
    },
    "traps": {
     "A": "formula",
@@ -43,10 +43,10 @@
    "ordem": true,
    "ex": {
     "A": "34 é o estoque restante, e não o total de antes da venda. Esquece de somar as 10 sacas vendidas.",
-    "B": "36 troca o sinal do 8: 2z + 8 = 60, logo z = 26 e y = 26 + 10 = 36.",
-    "C": "40 esquece o −8: 2z = 60, z = 30 e y = 30 + 10 = 40.",
-    "D": "Correta: 2z − 8 = 60, então 2z = 68 e z = 34 sacas restantes. Antes da venda havia 34 + 10 = 44 sacas. Confere: 2 × 34 − 8 = 60.",
-    "E": "48 aplica o dobro ao total: 2 (z − 8) = 60, z = 38 e y = 38 + 10 = 48."
+    "B": "36 troca o sinal do 8: ⟦2z + 8 = 60⟧, logo ⟦z = 26⟧ e ⟦y = 26 + 10 = 36⟧.",
+    "C": "40 esquece o −8: ⟦2z = 60⟧, ⟦z = 30⟧ e ⟦y = 30 + 10 = 40⟧.",
+    "D": "Correta: ⟦2z − 8 = 60⟧, então ⟦2z = 68⟧ e ⟦z = 34⟧ sacas restantes. Antes da venda havia ⟦34 + 10 = 44⟧ sacas. Confere: ⟦2 \\times 34 − 8 = 60⟧.",
+    "E": "48 aplica o dobro ao total: ⟦2 (z − 8) = 60⟧, ⟦z = 38⟧ e ⟦y = 38 + 10 = 48⟧."
    },
    "traps": {
     "A": "detalhe",
@@ -71,9 +71,9 @@
    "ordem": true,
    "ex": {
     "A": "135 lê o minuto final, 15, como se fosse a duração: 2 h 15 min.",
-    "B": "Correta: 11 h 15 min = 10 h 75 min; 10 h 75 min − 8 h 40 min = 2 h 35 min = 155 min.",
-    "C": "165 é 3 h − 15 min: ignora os 40 min do início e subtrai só 15 min.",
-    "D": "195 é 3 h 15 min: subtrai só as horas (11 − 8) e ignora os minutos do início.",
+    "B": "Correta: ⟦11\\text{ h }15\\text{ min} = 10\\text{ h }75\\text{ min}⟧; ⟦10\\text{ h }75\\text{ min} − 8\\text{ h }40\\text{ min} = 2\\text{ h }35\\text{ min} = 155\\text{ min}⟧.",
+    "C": "165 é ⟦3\\text{ h} − 15\\text{ min}⟧: ignora os 40 min do início e subtrai só 15 min.",
+    "D": "195 é 3 h 15 min: subtrai só as horas (⟦11 − 8⟧) e ignora os minutos do início.",
     "E": "235 lê 2 h 35 min como 2,35 h e converte esse decimal como 235 minutos."
    },
    "traps": {
@@ -98,11 +98,11 @@
    "ans": "C",
    "ordem": true,
    "ex": {
-    "A": "60 ha usa 1 km² = 10 ha, um fator errado: 1 km² tem 100 hectares.",
+    "A": "60 ha usa ⟦1\\text{ km}^2 = 10\\text{ ha}⟧, um fator errado: 1 km² tem 100 hectares.",
     "B": "150 ha é só o sítio de 1,5 km² convertido, e esquece o segundo sítio de 45 hectares.",
-    "C": "Correta: 1 km² = 100 ha, então 1,5 km² = 150 ha; 150 + 45 = 195 ha.",
-    "D": "1.500 ha usa 1 km² = 1.000 ha e esquece o segundo sítio.",
-    "E": "1.545 ha usa 1 km² = 1.000 ha e soma 45 ha ao resultado."
+    "C": "Correta: ⟦1\\text{ km}^2 = 100\\text{ ha}⟧, então ⟦1{,}5\\text{ km}^2 = 150\\text{ ha}⟧; ⟦150 + 45 = 195⟧ ha.",
+    "D": "1.500 ha usa ⟦1\\text{ km}^2 = 1.000\\text{ ha}⟧ e esquece o segundo sítio.",
+    "E": "1.545 ha usa ⟦1\\text{ km}^2 = 1.000\\text{ ha}⟧ e soma 45 ha ao resultado."
    },
    "traps": {
     "A": "unidade",
@@ -127,10 +127,10 @@
    "ordem": true,
    "ex": {
     "A": "49 kg soma 14 arrobas com 35 kg, sem converter a arroba em quilogramas.",
-    "B": "175 kg usa 10 kg por arroba em vez de 15 kg: 14 × 10 = 140, mais 35.",
+    "B": "175 kg usa 10 kg por arroba em vez de 15 kg: ⟦14 \\times 10 = 140⟧, mais 35.",
     "C": "210 kg converte as 14 arrobas, mas esquece os 35 kg que completam o peso.",
-    "D": "Correta: 14 × 15 = 210 kg; 210 + 35 = 245 kg.",
-    "E": "280 kg usa 20 kg por arroba (14 × 20) e não soma os 35 kg."
+    "D": "Correta: ⟦14 \\times 15 = 210⟧ kg; ⟦210 + 35 = 245⟧ kg.",
+    "E": "280 kg usa 20 kg por arroba (⟦14 \\times 20⟧) e não soma os 35 kg."
    },
    "traps": {
     "A": "unidade",
@@ -156,7 +156,7 @@
    "ex": {
     "A": "1,5 L considera só os 6 frascos e esquece o galão de 0,75 litro.",
     "B": "1,575 L trata 0,75 litro como 0,075 litro, um erro na casa decimal.",
-    "C": "Correta: 6 × 250 mL = 1.500 mL = 1,5 L; 1,5 + 0,75 = 2,25 L.",
+    "C": "Correta: ⟦6 \\times 250\\text{ mL} = 1.500\\text{ mL} = 1{,}5\\text{ L}⟧; ⟦1{,}5 + 0{,}75 = 2{,}25⟧ L.",
     "D": "2,5 L arredonda o galão de 0,75 litro para 1 litro, e o total fica impreciso.",
     "E": "1.500,75 L soma 0,75 ao número de mililitros, sem converter 1.500 mL em litros."
    },
@@ -182,10 +182,10 @@
    "ans": "A",
    "ordem": true,
    "ex": {
-    "A": "Correta: 3.200 cm³ = 3,2 litros; 3,2 + 1,7 = 4,9 litros.",
+    "A": "Correta: ⟦3.200\\text{ cm}^3 = 3{,}2\\text{ litros}⟧; ⟦3{,}2 + 1{,}7 = 4{,}9⟧ litros.",
     "B": "5,2 L arredonda 1,7 litro para 2 litros, e o total sai maior que o correto.",
     "C": "20,2 L lê 1,7 litro como 17 litros, sem atenção à vírgula decimal.",
-    "D": "33,7 L divide 3.200 por 100 em vez de por 1.000 ao converter cm³ em litros.",
+    "D": "33,7 L divide ⟦3.200 \\div 100⟧ em vez de por 1.000 ao converter cm³ em litros.",
     "E": "3.201,7 L soma 1,7 ao número de cm³, sem converter a unidade."
    },
    "traps": {
@@ -212,7 +212,7 @@
    "ex": {
     "A": "42,25 min soma 2,25 horas com 40 minutos, sem converter as horas em minutos.",
     "B": "135 min esquece os 40 minutos do segundo setor.",
-    "C": "Correta: 2,25 h = 2 h + 0,25 h = 120 + 15 = 135 min; 135 + 40 = 175 min.",
+    "C": "Correta: ⟦2{,}25\\text{ h} = 2\\text{ h} + 0{,}25\\text{ h} = 120 + 15 = 135\\text{ min}⟧; ⟦135 + 40 = 175⟧ min.",
     "D": "185 min lê 2,25 h como 2 h 25 min, ou seja 145 min, e soma 40.",
     "E": "265 min trata 2,25 horas como 225 minutos e soma 40."
    },
@@ -238,11 +238,11 @@
    "ans": "C",
    "ordem": true,
    "ex": {
-    "A": "31,25 ha multiplica 50 por 5/8 em vez de dividir. Falta achar o total de que 50 ha é a parte.",
+    "A": "31,25 ha multiplica ⟦50 \\times \\frac{5}{8}⟧ em vez de dividir. Falta achar o total de que 50 ha é a parte.",
     "B": "50 ha é só a pastagem, e a pergunta pede a área do talhão inteiro.",
-    "C": "Correta: a pastagem é 5/8 do talhão (1 − 3/8). Então 5/8 de x = 50, logo x = 50 × 8 ÷ 5 = 80 ha. Confere: 3/8 de 80 = 30, e 30 + 50 = 80.",
+    "C": "Correta: a pastagem é ⟦\\frac{5}{8}⟧ do talhão (⟦1 − \\frac{3}{8}⟧). Então ⟦\\frac{5}{8}\\text{ de }x = 50⟧, logo ⟦x = 50 \\times 8 \\div 5 = 80⟧ ha. Confere: ⟦\\frac{3}{8}\\text{ de }80 = 30⟧, e ⟦30 + 50 = 80⟧.",
     "D": "100 ha supõe que a pastagem é metade do talhão, o que o enunciado não diz.",
-    "E": "133,33 ha divide 50 por 3/8, usando a fração do milho no lugar da fração da pastagem."
+    "E": "133,33 ha divide 50 por ⟦\\frac{3}{8}⟧, usando a fração do milho no lugar da fração da pastagem."
    },
    "traps": {
     "A": "formula",
@@ -266,10 +266,10 @@
    "ans": "B",
    "ordem": true,
    "ex": {
-    "A": "58,33 divide o total por 6, como se houvesse seis partes; são 1 + 4 = 5 partes.",
-    "B": "Correta: menor = x, maior = 4x; x + 4x = 350, logo 5x = 350 e x = 70. Confere: 70 + 280 = 350.",
+    "A": "58,33 divide o total por 6, como se houvesse seis partes; são ⟦1 + 4 = 5⟧ partes.",
+    "B": "Correta: ⟦\\text{menor} = x⟧, ⟦\\text{maior} = 4x⟧; ⟦x + 4x = 350⟧, logo ⟦5x = 350⟧ e ⟦x = 70⟧. Confere: ⟦70 + 280 = 350⟧.",
     "C": "87,5 divide o total por 4, usando o multiplicador da parte maior como divisor.",
-    "D": "280 é a parte maior (4 × 70), e não a menor que a pergunta pede.",
+    "D": "280 é a parte maior (⟦4 \\times 70⟧), e não a menor que a pergunta pede.",
     "E": "350 é o total das duas partes, e não a parte menor."
    },
    "traps": {
@@ -283,7 +283,7 @@
   {
    "tag": "equação em situação de campo",
    "dif": "difícil",
-   "cmd": "Um recenseador percorreu três dias de trabalho: no 1º dia, x km; no 2º dia, 2x − 4 km; e no 3º dia, x + 8 km. O total dos três dias foi de 96 km. Quantos quilômetros ele percorreu no 2º dia?",
+   "cmd": "Um recenseador percorreu três dias de trabalho: no 1º dia, x km; no 2º dia, ⟦2x − 4⟧ km; e no 3º dia, ⟦x + 8⟧ km. O total dos três dias foi de 96 km. Quantos quilômetros ele percorreu no 2º dia?",
    "alts": [
     "31",
     "38",
@@ -294,11 +294,11 @@
    "ans": "C",
    "ordem": true,
    "ex": {
-    "A": "31 km é o percurso do 3º dia (23 + 8), e não do 2º dia que a pergunta pede.",
-    "B": "38 troca o sinal do −4: x + 2x + 4 + x + 8 = 96, logo x = 21 e o 2º dia tem 2 × 21 − 4 = 38 km.",
-    "C": "Correta: x + (2x − 4) + (x + 8) = 96, logo 4x + 4 = 96, x = 23 e 2 × 23 − 4 = 42 km. Confere: 23 + 42 + 31 = 96.",
-    "D": "44 ignora as constantes −4 e +8 na soma: 4x = 96, x = 24, e o 2º dia daria 2 × 24 − 4 = 44.",
-    "E": "46 é 2 × 23, e esquece de subtrair os 4 km da expressão do 2º dia."
+    "A": "31 km é o percurso do 3º dia (⟦23 + 8⟧), e não do 2º dia que a pergunta pede.",
+    "B": "38 troca o sinal do −4: ⟦x + 2x + 4 + x + 8 = 96⟧, logo ⟦x = 21⟧ e o 2º dia tem ⟦2 \\times 21 − 4 = 38⟧ km.",
+    "C": "Correta: ⟦x + (2x − 4) + (x + 8) = 96⟧, logo ⟦4x + 4 = 96⟧, ⟦x = 23⟧ e ⟦2 \\times 23 − 4 = 42⟧ km. Confere: ⟦23 + 42 + 31 = 96⟧.",
+    "D": "44 ignora as constantes −4 e +8 na soma: ⟦4x = 96⟧, ⟦x = 24⟧, e o 2º dia daria ⟦2 \\times 24 − 4 = 44⟧.",
+    "E": "46 é ⟦2 \\times 23⟧, e esquece de subtrair os 4 km da expressão do 2º dia."
    },
    "traps": {
     "A": "detalhe",
@@ -323,8 +323,8 @@
    "ordem": true,
    "ex": {
     "A": "60 lê 750 kg como 700 kg: 2.700 kg dá 60 sacas exatas, mas o peso total é maior.",
-    "B": "Correta: 2 t = 2.000 kg; 2.000 + 750 = 2.750 kg; 2.750 ÷ 45 = 61,1. Só sacas cheias contam: 61 sacas, que levam 2.745 kg.",
-    "C": "62 arredonda 61,1 para cima; a 62ª saca ficaria incompleta, pois 62 × 45 = 2.790 kg, mais que o total.",
+    "B": "Correta: ⟦2\\text{ t} = 2.000\\text{ kg}⟧; ⟦2.000 + 750 = 2.750⟧ kg; ⟦2.750 \\div 45 \\approx 61{,}1⟧. Só sacas cheias contam: 61 sacas, que levam ⟦61 \\times 45 = 2.745⟧ kg.",
+    "C": "62 arredonda 61,1 para cima; a 62ª saca ficaria incompleta, pois ⟦62 \\times 45 = 2.790⟧ kg, mais que o total.",
     "D": "275 divide 2.750 por 10 em vez de dividir pelo peso da saca de 45 kg.",
     "E": "2.750 é o peso total em kg, e não o número de sacas; falta dividir por 45."
    },
@@ -339,12 +339,12 @@
  ],
  "cartoes": [
   {
-   "q": "Como resolver 3(x − 2) = 2x + 1?",
-   "a": "Distribui: 3x − 6 = 2x + 1; logo x = 7."
+   "q": "Como resolver ⟦3(x - 2) = 2x + 1⟧?",
+   "a": "Distribui: ⟦3x - 6 = 2x + 1⟧; logo ⟦x = 7⟧."
   },
   {
    "q": "Quantos centímetros cúbicos há em 1 litro?",
-   "a": "1.000 cm³ (1 L = 1 dm³)."
+   "a": "1.000 cm³ (⟦1\\text{ L} = 1\\text{ dm}^3⟧)."
   },
   {
    "q": "Quantos m² tem 1 km²?",
@@ -367,7 +367,7 @@
   {
    "s": "Uma semana tem 7 dias, e duas semanas têm 14 dias.",
    "v": true,
-   "why": "2 × 7 = 14 dias."
+   "why": "⟦2 \\times 7 = 14⟧ dias."
   },
   {
    "s": "1 hora equivale a 100 minutos.",
@@ -377,12 +377,12 @@
   {
    "s": "1 cm³ equivale a 1 mL.",
    "v": true,
-   "why": "1 litro é 1.000 cm³ e 1.000 mL; logo 1 cm³ = 1 mL."
+   "why": "1 litro é 1.000 cm³ e 1.000 mL; logo ⟦1\\text{ cm}^3 = 1\\text{ mL}⟧."
   },
   {
    "s": "1 km² equivale a 100 hectares.",
    "v": true,
-   "why": "1 km² = 1.000 m × 1.000 m = 1.000.000 m²; 1 ha = 10.000 m²; logo 100 ha."
+   "why": "⟦1\\text{ km}^2 = 1.000\\text{ m} \\times 1.000\\text{ m} = 1.000.000\\text{ m}^2⟧; ⟦1\\text{ ha} = 10.000\\text{ m}^2⟧; logo 100 ha."
   },
   {
    "s": "1 kg equivale a 1 arroba.",
@@ -390,9 +390,9 @@
    "why": "1 arroba equivale a 15 kg."
   },
   {
-   "s": "Na equação 5x + 2 = 17, o valor de x é 4.",
+   "s": "Na equação ⟦5x + 2 = 17⟧, o valor de x é 4.",
    "v": false,
-   "why": "5x = 15 e x = 3. Com x = 4, 5 × 4 + 2 = 22, que não é 17."
+   "why": "⟦5x = 15⟧ e ⟦x = 3⟧. Com ⟦x = 4⟧, ⟦5 \\times 4 + 2 = 22⟧, que não é 17."
   }
  ]
 }

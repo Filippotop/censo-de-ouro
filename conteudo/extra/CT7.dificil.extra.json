@@ -122,11 +122,11 @@
    ],
    "ans": "A",
    "ex": {
-    "A": "Correta: 20 + 15 = 35 ha; a área de outro município é outro estabelecimento, e o recenseador deve contatar o supervisor (p. 62 e 63).",
+    "A": "Correta: ⟦20 + 15 = 35\\text{ ha}⟧; a área de outro município é outro estabelecimento, e o recenseador deve contatar o supervisor (p. 62 e 63).",
     "B": "Mesmo produtor não basta: áreas em outro município não compõem o mesmo estabelecimento (p. 62 e 63).",
     "C": "Somar a área de Y no mesmo registro é o erro que a apostila manda evitar, e o supervisor deve ser contatado (p. 62).",
     "D": "Ambas as áreas do mesmo município entram na soma, desde que atendam às condições; não só uma delas (p. 63).",
-    "E": "Soma 15 + 30 = 45 ha, misturando a área de Y com só uma das áreas de X. A área de Y não é descartada: é outro estabelecimento, com contato ao supervisor (p. 62 e 63)."
+    "E": "Soma ⟦15 + 30 = 45\\text{ ha}⟧, misturando a área de Y com só uma das áreas de X. A área de Y não é descartada: é outro estabelecimento, com contato ao supervisor (p. 62 e 63)."
    },
    "traps": {
     "B": "formula",
@@ -237,7 +237,7 @@
     "B": "Conta um por família na área coletiva, como se fosse produção individual, e esquece a produção individual (p. 66).",
     "C": "Conta 1 pela produção coletiva e só 3 pela individual, trocando o número de famílias de cada caso (p. 66).",
     "D": "Conta só as cinco famílias da produção individual e esquece o questionário da produção coletiva (p. 66).",
-    "E": "Correta: a produção coletiva rende um questionário, e a individual rende um por família, ou seja, 1 + 5 = 6 (p. 66)."
+    "E": "Correta: a produção coletiva rende um questionário, e a individual rende um por família, ou seja, ⟦1 + 5 = 6⟧ (p. 66)."
    },
    "traps": {
     "A": "formula",
@@ -260,7 +260,7 @@
    ],
    "ans": "A",
    "ex": {
-    "A": "Correta: havendo sede, o estabelecimento é recenseado no setor dela, e a área contínua do mesmo estabelecimento é somada: 30 + 12 = 42 ha (p. 61 e 63).",
+    "A": "Correta: havendo sede, o estabelecimento é recenseado no setor dela, e a área contínua do mesmo estabelecimento é somada: ⟦30 + 12 = 42\\text{ ha}⟧ (p. 61 e 63).",
     "B": "Área contínua no mesmo município faz parte do mesmo estabelecimento, e não de outro. Por isso a soma é 42 ha (p. 63).",
     "C": "A menor parte não é critério. Havendo sede, o que vale é a localização dela, no setor 1 (p. 61).",
     "D": "O estabelecimento é recenseado em um só setor, o da sede, e não em dois questionários (p. 61).",

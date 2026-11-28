@@ -112,20 +112,20 @@
   {
    "tag": "Escala - conta",
    "dif": "difícil",
-   "cmd": "Em um mapa na escala 1:50.000, a distância entre duas casas de um mesmo setor mede 6 cm. Você precisa estimar, antes de sair, quanto vai caminhar no terreno entre uma casa e outra. Qual é a distância real aproximada?",
+   "cmd": "Em um mapa na escala ⟦1{:}50.000⟧, a distância entre duas casas de um mesmo setor mede 6 cm. Você precisa estimar, antes de sair, quanto vai caminhar no terreno entre uma casa e outra. Qual é a distância real aproximada?",
    "alts": [
-    "Trezentos metros, pois 6 × 50.000 = 300.000 cm, e a conversão deveria dividir por 1.000 em vez de dividir por 100.",
-    "Três quilômetros, pois 6 × 50.000 = 300.000 cm, que dividido por 100 dá 3.000 m, ou seja, 3 km no terreno.",
+    "Trezentos metros, pois ⟦6 \\times 50.000 = 300.000\\text{ cm}⟧, e a conversão deveria dividir por 1.000 em vez de dividir por 100.",
+    "Três quilômetros, pois ⟦6 \\times 50.000 = 300.000\\text{ cm}⟧, que dividido por 100 dá 3.000 m, ou seja, 3 km no terreno.",
     "Trinta quilômetros, pois o resultado em centímetros deve ser multiplicado por dez para se converter em quilômetros no terreno.",
-    "Seis quilômetros, pois a escala 1:100.000 foi usada no cálculo, e a distância no terreno dobra com ela.",
+    "Seis quilômetros, pois a escala ⟦1{:}100.000⟧ foi usada no cálculo, e a distância no terreno dobra com ela.",
     "Um quilômetro e meio, pois a conta usa 3 cm em vez de 6 cm, que é a distância marcada no mapa entre as casas."
    ],
    "ans": "B",
    "ex": {
     "A": "Erro de unidade: 300.000 cm são 3.000 m. Dividir por 1.000 dá 300 m, o que está errado (p. 25).",
-    "B": "Correta: 6 × 50.000 = 300.000 cm; dividindo por 100, temos 3.000 m, ou 3 km (p. 24 e p. 25).",
-    "C": "Erro de unidade: 30 km é dez vezes o valor correto. A conta é 300.000 cm ÷ 100 = 3.000 m (p. 25).",
-    "D": "Erro de escala: 6 km sai de usar 1:100.000, e não 1:50.000 (p. 24).",
+    "B": "Correta: ⟦6 \\times 50.000 = 300.000\\text{ cm}⟧; dividindo por 100, temos 3.000 m, ou 3 km (p. 24 e p. 25).",
+    "C": "Erro de unidade: 30 km é dez vezes o valor correto. A conta é ⟦300.000\\text{ cm} \\div 100 = 3.000\\text{ m}⟧ (p. 25).",
+    "D": "Erro de escala: 6 km sai de usar ⟦1{:}100.000⟧, e não ⟦1{:}50.000⟧ (p. 24).",
     "E": "Erro de conta: 1,5 km é a metade do correto. Esse valor aparece se a conta for feita com 3 cm, e não com 6 cm (p. 25)."
    },
    "traps": {
@@ -248,18 +248,18 @@
   {
    "tag": "Escala - soma de trechos",
    "dif": "difícil",
-   "cmd": "Em um mapa na escala 1:50.000, um recenseador percorre em linha reta um primeiro trecho de 2 cm e, em seguida, um segundo trecho de 3 cm, sem voltar. Ele quer saber a distância total aproximada a percorrer no terreno. Qual é esse valor?",
+   "cmd": "Em um mapa na escala ⟦1{:}50.000⟧, um recenseador percorre em linha reta um primeiro trecho de 2 cm e, em seguida, um segundo trecho de 3 cm, sem voltar. Ele quer saber a distância total aproximada a percorrer no terreno. Qual é esse valor?",
    "alts": [
     "Duzentos e cinquenta metros, pois 250.000 cm devem ser divididos por 1.000, e não por 100, para virar metros.",
-    "Dois quilômetros e meio, pois 2 + 3 = 5 cm, e 5 × 50.000 = 250.000 cm, que dá 2,5 km no terreno.",
+    "Dois quilômetros e meio, pois ⟦2 + 3 = 5\\text{ cm}⟧, e ⟦5 \\times 50.000 = 250.000\\text{ cm}⟧, que dá 2,5 km no terreno.",
     "Vinte e cinco quilômetros, pois o total em centímetros deve ser multiplicado por dez para se converter em quilômetros.",
-    "Cinco quilômetros, pois o total de 5 cm foi multiplicado por 100.000, quando a escala correta é a de 1:50.000 no mapa.",
-    "Um quilômetro e um quarto, pois o total foi dividido por dois, o que não tem base na escala 1:50.000."
+    "Cinco quilômetros, pois o total de 5 cm foi multiplicado por 100.000, quando a escala correta é a de ⟦1{:}50.000⟧ no mapa.",
+    "Um quilômetro e um quarto, pois o total foi dividido por dois, o que não tem base na escala ⟦1{:}50.000⟧."
    ],
    "ans": "B",
    "ex": {
     "A": "Erro de unidade: 250.000 cm dão 2.500 m, e dividir por 1.000 daria 250 m (p. 25).",
-    "B": "Correta: 2 + 3 = 5 cm; 5 × 50.000 = 250.000 cm; dividindo por 100, temos 2.500 m, ou 2,5 km (p. 24 e p. 25).",
+    "B": "Correta: ⟦2 + 3 = 5\\text{ cm}⟧; ⟦5 \\times 50.000 = 250.000\\text{ cm}⟧; dividindo por 100, temos 2.500 m, ou 2,5 km (p. 24 e p. 25).",
     "C": "Erro de unidade: 25 km é dez vezes o valor correto. 2.500 m equivalem a 2,5 km (p. 25).",
     "D": "Erro de escala: 5 km sai de multiplicar 5 cm por 100.000, e não por 50.000 (p. 24).",
     "E": "Erro de conta: 1,25 km é a metade do correto. Dividir o total por dois não tem base na escala (p. 24 e p. 25)."
@@ -275,21 +275,21 @@
   {
    "tag": "Escala - inversa",
    "dif": "difícil",
-   "cmd": "Um recenseador precisa marcar no mapa, na escala 1:50.000, a distância real de 2,5 km entre a sede de uma propriedade e a estrada. Qual medida deve ser desenhada no mapa?",
+   "cmd": "Um recenseador precisa marcar no mapa, na escala ⟦1{:}50.000⟧, a distância real de 2,5 km entre a sede de uma propriedade e a estrada. Qual medida deve ser desenhada no mapa?",
    "alts": [
     "Meio centímetro, pois 2,5 km equivalem a 250.000 cm, que devem ser divididos por 500.000 para obter a medida no mapa.",
     "Dois centímetros e meio, pois 2,5 é o valor em quilômetros, e a medida no mapa corresponde a esse mesmo número.",
-    "Cinco centímetros, pois 2,5 km equivalem a 250.000 cm, e 250.000 dividido por 50.000 dá 5 cm no mapa.",
+    "Cinco centímetros, pois 2,5 km equivalem a 250.000 cm, e ⟦250.000 \\div 50.000 = 5\\text{ cm}⟧ no mapa.",
     "Cinquenta centímetros, pois 250.000 cm devem ser divididos por 5.000, em vez de 50.000, para obter a medida no mapa.",
     "Um centímetro, pois 1 cm no mapa representa 2,5 km no terreno, qualquer que seja a escala utilizada no mapa do setor."
    ],
    "ans": "C",
    "ex": {
-    "A": "Erro de conta: dividir por 500.000 em vez de 50.000 dá 0,5 cm. A escala é 1:50.000 (p. 24 e p. 25).",
+    "A": "Erro de conta: dividir por 500.000 em vez de 50.000 dá 0,5 cm. A escala é ⟦1{:}50.000⟧ (p. 24 e p. 25).",
     "B": "Erro de unidade: 2,5 é o valor em km, e não a medida no mapa. A conta correta dá 5 cm (p. 25).",
-    "C": "Correta: 2,5 km = 250.000 cm; 250.000 ÷ 50.000 = 5 cm (p. 24 e p. 25).",
+    "C": "Correta: ⟦2{,}5\\text{ km} = 250.000\\text{ cm}⟧; ⟦250.000 \\div 50.000 = 5\\text{ cm}⟧ (p. 24 e p. 25).",
     "D": "Erro de unidade: 50 cm sai de dividir por 5.000, em vez de 50.000. O resultado correto é 5 cm (p. 25).",
-    "E": "Na escala 1:50.000, 1 cm no mapa equivale a 500 m, e não a 2,5 km. Tomar 1 cm como medida fixa é o erro (p. 24)."
+    "E": "Na escala ⟦1{:}50.000⟧, 1 cm no mapa equivale a 500 m, e não a 2,5 km. Tomar 1 cm como medida fixa é o erro (p. 24)."
    },
    "traps": {
     "A": "formula",

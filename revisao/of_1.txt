@@ -1,0 +1,24 @@
+Encontrei 8 itens com problema. Nenhuma conta está errada; os problemas são de redação e de informação que se perdeu.
+
+conteudo/extra/MT1.extra.json ['qs', 11, 'ex', 'E'] -> AJUSTE: B tirou o "menos" do texto. A frase "6 de 20 (contados nos dois grupos)" ficou solta e não diz mais que esses 6 são subtraídos. -> Correto: ⟦30 + 24 - 6 = 48⟧: 30 múltiplos de 4, mais 24 de 5, menos os 6 múltiplos de 20 (contados nos dois grupos).
+
+conteudo/extra/MT3.dificil.extra.json ['qs', 2, 'ex', 'A'] -> AJUSTE: "dividir ⟦X ÷ Y⟧" repete a divisão ("dividir … dividido por"). -> 0,375 ha vem de ⟦37.500\text{ m}^2 \div 100.000 = 0{,}375⟧. O fator de conversão está errado: 1 hectare são 10.000 m².
+
+conteudo/extra/MT3.dificil.extra.json ['qs', 4, 'ex', 'A'] -> AJUSTE: o "por" foi para dentro da imagem, e "e não por 10.000" ficou sem par. A divisão também aparece duas vezes ("divide … ÷"). -> 4,5 sacas usa 0,075 ha: divide 7.500 m² por 100.000 (⟦7.500 \div 100.000 = 0{,}075⟧), e não por 10.000.
+
+conteudo/extra/MT3.extra.json ['qs', 11, 'ex', 'B'] -> AJUSTE: 2.750 ÷ 45 dá 61,11…, então "= 61,1" dentro da imagem não é exato. -> Correta: ⟦2\text{ t} = 2.000\text{ kg}⟧; ⟦2.000 + 750 = 2.750⟧ kg; ⟦2.750 \div 45 \approx 61{,}1⟧. Só sacas cheias contam: 61 sacas, que levam ⟦61 \times 45 = 2.745⟧ kg.
+
+conteudo/extra/MT3.extra.json ['vf', 3, 'why'] -> AJUSTE: B tirou as unidades "m" dos fatores, que A tinha. -> ⟦1\text{ km}^2 = 1.000\text{ m} \times 1.000\text{ m} = 1.000.000\text{ m}^2⟧; ⟦1\text{ ha} = 10.000\text{ m}^2⟧; logo 100 ha.
+
+conteudo/extra/MT4.dificil.extra.json ['qs', 2, 'ex', 'A'] -> AJUSTE: mesmo problema de "dividir ⟦X ÷ Y⟧". -> 0,15 ha vem de ⟦15.000\text{ m}^2 \div 100.000 = 0{,}15⟧. O fator de conversão está errado: 1 hectare são 10.000 m².
+
+conteudo/extra/MT4.extra.json ['qs', 3, 'ex', 'A'] -> AJUSTE: "divide ⟦X ÷ Y⟧" repete a divisão. -> 0,1 ha vem de ⟦10.000\text{ m}^2 \div 100.000 = 0{,}1⟧: a conversão está errada.
+
+conteudo/extra/MT4.extra.json ['qs', 11, 'ex', 'A'] -> AJUSTE: "divide ⟦X ÷ Y⟧" repete a divisão. -> 0,6 ha vem de ⟦60.000\text{ m}^2 \div 100.000 = 0{,}6⟧: o fator de conversão está errado. Um hectare tem 10.000 m².
+
+itens sem problema: 63 de 71
+
+**Não conferi:**
+- **Sinal "−" Unicode:** em MT3.dificil (qs 3 e 9) e em MT3.extra qs 2, o LaTeX usa "−" em vez do hífen "-". O MathJax costuma aceitar, mas não renderizei para confirmar.
+- **Ponto de milhar:** "37.500" dentro do LaTeX deve aparecer certo, mas os arquivos MT1/MT2 usam `\,` como separador e os MT3/MT4 usam ponto, então o formato fica diferente entre estações.
+- **Enunciados:** li só os de MT1.dificil qs 4 e MT4.dificil qs 5. Nos outros, conferi as contas pelos dados que estão nas próprias explicações.

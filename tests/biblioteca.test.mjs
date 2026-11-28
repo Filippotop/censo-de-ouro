@@ -8,7 +8,8 @@ import { fileURLToPath } from 'node:url';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const fails = [];
 const check = (ok, msg) => { if (!ok) fails.push(msg); };
-const norm = s => String(s).replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+/* Os marcadores ⟦ ⟧ (e o ! de abertura) são do fm.mjs: somem antes de comparar o texto. */
+const norm = s => String(s).replace(/⟦!?|⟧/g, '').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
 
 /* Estações que existem para esta biblioteca: CT1..CT7, PT1..PT4, MT1..MT5 (conteudo/*.json). CT8, PT5 e MT6 estão sendo
    escritas em paralelo e ficam de fora até o briefing mandar incluí-las. */
@@ -56,7 +57,8 @@ if (B && D && Array.isArray(D.edital)) {
     for (const e of f.erros) check(e[0] && e[1] && e[1].length >= 20 && /\.$/.test(norm(e[1])), `fórmula ${f.id}: erro sem explicação clara (\"${norm(e[0])}\")`);
     const alt = [f.f, ...f.erros.map(e => e[0])].map(norm);
     check(new Set(alt).size === 4, `fórmula ${f.id}: alternativas repetidas`);
-    check(![f.f, ...f.erros.map(e => e[0]), ...f.sim.map(s => s[0])].join('').match(/[{}]/), `fórmula ${f.id}: chave sem converter`);
+    /* Chaves são permitidas dentro de ⟦ ⟧ (LaTeX); fora deles, chave sobrando é {V} sem converter. */
+    check(!/[{}]/.test([f.f, ...f.erros.map(e => e[0]), ...f.sim.map(s => s[0])].join('').replace(/⟦[\s\S]*?⟧/g, '')), `fórmula ${f.id}: chave sem converter`);
   }
   for (const id of built.filter(i => i.startsWith('MT') && i !== 'MT6')) check(B.formulas.some(f => f.mod === id), `fórmulas: nenhuma fórmula da estação ${id}`);
 

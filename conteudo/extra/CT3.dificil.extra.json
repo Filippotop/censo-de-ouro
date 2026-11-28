@@ -4,7 +4,7 @@
    "tag": "Escala - dois trechos",
    "dif": "difícil",
    "ordem": true,
-   "cmd": "Um recenseador percorre, em linha reta, um trecho de 2 cm no mapa de escala 1:50.000 e, em seguida, mais 1,5 cm. Qual é a distância total aproximada no terreno?",
+   "cmd": "Um recenseador percorre, em linha reta, um trecho de 2 cm no mapa de escala ⟦1{:}50.000⟧ e, em seguida, mais 1,5 cm. Qual é a distância total aproximada no terreno?",
    "alts": [
     "1,25 km.",
     "1,50 km.",
@@ -14,11 +14,11 @@
    ],
    "ans": "C",
    "ex": {
-    "A": "Errado porque 1,25 km sai de tomar 1 cm como primeiro trecho (1 + 1,5 = 2,5 cm). O primeiro trecho mede 2 cm, e não 1 cm.",
-    "B": "Errado porque 1,50 km sai de tomar 1,5 cm como os dois trechos (1,5 + 1,5 = 3 cm). O primeiro trecho mede 2 cm (p. 25).",
-    "C": "Correta: 2 + 1,5 = 3,5 cm; 3,5 × 50.000 = 175.000 cm, ou 1.750 m, ou 1,75 km (p. 24 e p. 25).",
-    "D": "Errado porque 2,00 km sai de tomar 2 cm como segundo trecho (2 + 2 = 4 cm). O segundo trecho mede 1,5 cm.",
-    "E": "Errado porque 3,50 km sai de usar a escala 1:100.000 (3,5 × 100.000 cm = 3,5 km). Na escala 1:50.000, o valor é 1,75 km."
+    "A": "Errado porque 1,25 km sai de tomar 1 cm como primeiro trecho (⟦1 + 1{,}5 = 2{,}5\\text{ cm}⟧). O primeiro trecho mede 2 cm, e não 1 cm.",
+    "B": "Errado porque 1,50 km sai de tomar 1,5 cm como os dois trechos (⟦1{,}5 + 1{,}5 = 3\\text{ cm}⟧). O primeiro trecho mede 2 cm (p. 25).",
+    "C": "Correta: ⟦2 + 1{,}5 = 3{,}5\\text{ cm}⟧; ⟦3{,}5 \\times 50.000 = 175.000\\text{ cm}⟧, ou 1.750 m, ou 1,75 km (p. 24 e p. 25).",
+    "D": "Errado porque 2,00 km sai de tomar 2 cm como segundo trecho (⟦2 + 2 = 4\\text{ cm}⟧). O segundo trecho mede 1,5 cm.",
+    "E": "Errado porque 3,50 km sai de usar a escala ⟦1{:}100.000⟧ (⟦3{,}5 \\times 100.000\\text{ cm} = 3{,}5\\text{ km}⟧). Na escala ⟦1{:}50.000⟧, o valor é 1,75 km."
    },
    "traps": {
     "A": "formula",
@@ -32,7 +32,7 @@
    "tag": "Escala - afirmativas",
    "dif": "difícil",
    "ordem": true,
-   "cmd": "Analise as afirmativas sobre o mapa do setor, na escala 1:50.000. I. Dois centímetros no mapa correspondem a 1.000 m no terreno. II. Um centímetro no mapa corresponde a 5.000 m no terreno. III. A legenda pode ser dispensada quando o símbolo parecer óbvio. Está correto o que se afirma em:",
+   "cmd": "Analise as afirmativas sobre o mapa do setor, na escala ⟦1{:}50.000⟧. I. Dois centímetros no mapa correspondem a 1.000 m no terreno. II. Um centímetro no mapa corresponde a 5.000 m no terreno. III. A legenda pode ser dispensada quando o símbolo parecer óbvio. Está correto o que se afirma em:",
    "alts": [
     "somente I.",
     "somente II.",
@@ -42,11 +42,11 @@
    ],
    "ans": "A",
    "ex": {
-    "A": "Correta: só a afirmativa I está certa, pois 2 × 50.000 = 100.000 cm, ou 1.000 m (p. 24 e p. 25).",
-    "B": "Errado porque a afirmativa I também está certa: 2 cm na escala 1:50.000 correspondem a 1.000 m.",
+    "A": "Correta: só a afirmativa I está certa, pois ⟦2 \\times 50.000 = 100.000\\text{ cm}⟧, ou 1.000 m (p. 24 e p. 25).",
+    "B": "Errado porque a afirmativa I também está certa: 2 cm na escala ⟦1{:}50.000⟧ correspondem a 1.000 m.",
     "C": "Errado porque a afirmativa II está errada: 1 cm corresponde a 500 m, e não a 5.000 m (p. 24).",
     "D": "Errado porque as afirmativas II e III estão erradas: 1 cm vale 500 m, e a legenda deve ser consultada antes de interpretar símbolos (p. 24).",
-    "E": "Errado porque as afirmativas II e III estão erradas, e só a I se sustenta na escala 1:50.000 (p. 24 e p. 25)."
+    "E": "Errado porque as afirmativas II e III estão erradas, e só a I se sustenta na escala ⟦1{:}50.000⟧ (p. 24 e p. 25)."
    },
    "traps": {
     "B": "oposto",
@@ -141,7 +141,7 @@
    "tag": "Escala - diferença entre trechos",
    "dif": "difícil",
    "ordem": true,
-   "cmd": "No mapa de escala 1:50.000, um trecho do setor mede 2,4 cm e outro, paralelo a ele, mede 1,2 cm. Qual é a diferença real, aproximada, entre os dois trechos no terreno?",
+   "cmd": "No mapa de escala ⟦1{:}50.000⟧, um trecho do setor mede 2,4 cm e outro, paralelo a ele, mede 1,2 cm. Qual é a diferença real, aproximada, entre os dois trechos no terreno?",
    "alts": [
     "300 m.",
     "600 m.",
@@ -152,10 +152,10 @@
    "ans": "B",
    "ex": {
     "A": "Errado porque 300 m sai de dividir a diferença por dois. A diferença de 1,2 cm já equivale a 600 m, e a escala não pede divisão por dois (p. 24 e p. 25).",
-    "B": "Correta: 2,4 − 1,2 = 1,2 cm; 1,2 × 50.000 = 60.000 cm, ou 600 m (p. 24 e p. 25).",
+    "B": "Correta: ⟦2{,}4 - 1{,}2 = 1{,}2\\text{ cm}⟧; ⟦1{,}2 \\times 50.000 = 60.000\\text{ cm}⟧, ou 600 m (p. 24 e p. 25).",
     "C": "Errado porque 1,2 km é o valor do trecho maior, de 2,4 cm, e não a diferença entre os dois trechos (p. 25).",
     "D": "Errado porque 1,8 km é a soma dos dois trechos, de 3,6 cm, e a pergunta pede a diferença (p. 25).",
-    "E": "Errado porque 3,6 km soma os trechos (3,6 cm) em vez de subtrair e ainda usa 1 cm = 1 km. Na escala 1:50.000, 1 cm vale 500 m (p. 24)."
+    "E": "Errado porque 3,6 km soma os trechos (3,6 cm) em vez de subtrair e ainda usa 1 cm = 1 km. Na escala ⟦1{:}50.000⟧, 1 cm vale 500 m (p. 24)."
    },
    "traps": {
     "A": "formula",

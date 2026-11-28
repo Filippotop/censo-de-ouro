@@ -14,11 +14,11 @@
    "ans": "A",
    "ordem": true,
    "ex": {
-    "A": "Correta: perímetro = 2 × (35 + 20) = 110 m; 110 − 4 = 106 m; 106 × 18 = R$ 1.908.",
-    "B": "R$ 1.980 é 110 m × R$ 18: o perímetro inteiro, sem descontar o portão.",
-    "C": "R$ 2.052 é 114 m × R$ 18: soma o portão ao perímetro, em vez de descontá-lo.",
-    "D": "R$ 2.160 usa 120 m, que é 2 × (35 + 25): trocou 20 m por 25 m no cálculo do perímetro.",
-    "E": "R$ 2.520 usa 140 m, que é 2 × (35 + 35): trocou 20 m por 35 m no cálculo do perímetro."
+    "A": "Correta: perímetro = ⟦2 \\times (35 + 20) = 110\\text{ m}⟧; ⟦110 - 4 = 106\\text{ m}⟧; ⟦106 \\times 18 = \\text{R\\$ }1.908⟧.",
+    "B": "R$ 1.980 é ⟦110\\text{ m} \\times \\text{R\\$ }18⟧: o perímetro inteiro, sem descontar o portão.",
+    "C": "R$ 2.052 é ⟦114\\text{ m} \\times \\text{R\\$ }18⟧: soma o portão ao perímetro, em vez de descontá-lo.",
+    "D": "R$ 2.160 usa 120 m, que é ⟦2 \\times (35 + 25)⟧: trocou 20 m por 25 m no cálculo do perímetro.",
+    "E": "R$ 2.520 usa 140 m, que é ⟦2 \\times (35 + 35)⟧: trocou 20 m por 35 m no cálculo do perímetro."
    },
    "traps": {
     "B": "formula",
@@ -31,7 +31,7 @@
   {
    "tag": "circunferência e área",
    "dif": "difícil",
-   "cmd": "O comprimento da circunferência de uma pista circular é de 36 m. Considere π = 3. Qual é a área do círculo delimitado por essa pista, em m²?",
+   "cmd": "O comprimento da circunferência de uma pista circular é de 36 m. Considere ⟦\\pi = 3⟧. Qual é a área do círculo delimitado por essa pista, em m²?",
    "alts": [
     "18 m²",
     "36 m²",
@@ -42,11 +42,11 @@
    "ans": "D",
    "ordem": true,
    "ex": {
-    "A": "18 m² é π × raio, sem elevar o raio ao quadrado. A área exige raio².",
+    "A": "18 m² é ⟦\\pi \\times \\text{raio}⟧, sem elevar o raio ao quadrado. A área exige ⟦\\text{raio}^2⟧.",
     "B": "36 m² é o próprio comprimento da circunferência. Ele mede o contorno, e não a superfície.",
     "C": "72 m² dobra o comprimento da circunferência. A conta não usa nenhuma fórmula de área.",
-    "D": "Correta: 2 × π × raio = 36, logo 6 × raio = 36 e raio = 6 m; área = π × raio² = 3 × 36 = 108 m².",
-    "E": "216 m² é 2 × π × raio². Dobrar a fórmula da área é um erro de fórmula."
+    "D": "Correta: ⟦2 \\times \\pi \\times \\text{raio} = 36⟧, logo ⟦6 \\times \\text{raio} = 36⟧ e ⟦\\text{raio} = 6\\text{ m}⟧; área = ⟦\\pi \\times \\text{raio}^2 = 3 \\times 36 = 108\\text{ m}^2⟧.",
+    "E": "216 m² é ⟦2 \\times \\pi \\times \\text{raio}^2⟧. Dobrar a fórmula da área é um erro de fórmula."
    },
    "traps": {
     "A": "formula",
@@ -70,11 +70,11 @@
    "ans": "C",
    "ordem": true,
    "ex": {
-    "A": "0,15 ha vem de dividir 15.000 m² por 100.000. O fator de conversão está errado: 1 hectare são 10.000 m².",
+    "A": "0,15 ha vem de ⟦15.000\\text{ m}^2 \\div 100.000 = 0{,}15⟧. O fator de conversão está errado: 1 hectare são 10.000 m².",
     "B": "0,75 ha divide a área duas vezes por 2 e fica com 7.500 m². A metade do triângulo é 15.000 m².",
-    "C": "Correta: área = 300 × 200 ÷ 2 = 30.000 m²; metade é 15.000 m²; 15.000 ÷ 10.000 = 1,5 ha.",
-    "D": "3 ha é a área do triângulo inteiro (30.000 m² = 3 ha). Esquece de tomar a metade destinada a pasto.",
-    "E": "6 ha usa a área do retângulo 300 × 200 = 60.000 m², sem dividir por 2 na fórmula do triângulo."
+    "C": "Correta: área = ⟦300 \\times 200 \\div 2 = 30.000\\text{ m}^2⟧; metade é 15.000 m²; ⟦15.000 \\div 10.000 = 1{,}5\\text{ ha}⟧.",
+    "D": "3 ha é a área do triângulo inteiro (⟦30.000\\text{ m}^2 = 3\\text{ ha}⟧). Esquece de tomar a metade destinada a pasto.",
+    "E": "6 ha usa a área do retângulo ⟦300 \\times 200 = 60.000\\text{ m}^2⟧, sem dividir por 2 na fórmula do triângulo."
    },
    "traps": {
     "A": "unidade",
@@ -100,9 +100,9 @@
    "ex": {
     "A": "50 placas divide a área de 20 m² pelo lado da placa em metros (0,4 m). Divide-se pela área da placa, e não pelo lado.",
     "B": "80 placas usa 0,25 m² por placa, o que corresponde a placas de 50 cm de lado.",
-    "C": "100 placas usa 0,2 m² por placa (0,4 × 0,5), como se a placa tivesse 40 cm por 50 cm.",
-    "D": "Correta: área = 4 × 5 = 20 m² = 200.000 cm²; cada placa tem 40 × 40 = 1.600 cm²; 200.000 ÷ 1.600 = 125 placas.",
-    "E": "1.250 placas usa 2.000.000 cm² como área da sala: multiplicou 20 m² por 100.000 em vez de 10.000. O certo é 200.000 cm²."
+    "C": "100 placas usa 0,2 m² por placa (⟦0{,}4 \\times 0{,}5⟧), como se a placa tivesse 40 cm por 50 cm.",
+    "D": "Correta: área = ⟦4 \\times 5 = 20\\text{ m}^2 = 200.000\\text{ cm}^2⟧; cada placa tem ⟦40 \\times 40 = 1.600\\text{ cm}^2⟧; ⟦200.000 \\div 1.600 = 125⟧ placas.",
+    "E": "1.250 placas usa 2.000.000 cm² como área da sala: multiplicou ⟦20\\text{ m}^2 \\times 100.000⟧ em vez de 10.000. O certo é 200.000 cm²."
    },
    "traps": {
     "A": "formula",
@@ -115,7 +115,7 @@
   {
    "tag": "calçada circular",
    "dif": "difícil",
-   "cmd": "Um tanque circular tem raio de 3 m e é cercado por uma calçada circular de 1 m de largura. Considere π = 3. Qual é a área da calçada, em m²?",
+   "cmd": "Um tanque circular tem raio de 3 m e é cercado por uma calçada circular de 1 m de largura. Considere ⟦\\pi = 3⟧. Qual é a área da calçada, em m²?",
    "alts": [
     "12 m²",
     "21 m²",
@@ -126,10 +126,10 @@
    "ans": "B",
    "ordem": true,
    "ex": {
-    "A": "12 m² é π × raio externo (3 × 4), sem elevar o raio ao quadrado.",
-    "B": "Correta: raio externo = 3 + 1 = 4 m; área externa = 3 × 4² = 48 m²; área do tanque = 3 × 3² = 27 m²; calçada = 48 − 27 = 21 m².",
+    "A": "12 m² é ⟦\\pi \\times \\text{raio externo} = 3 \\times 4⟧, sem elevar o raio ao quadrado.",
+    "B": "Correta: ⟦\\text{raio externo} = 3 + 1 = 4\\text{ m}⟧; área externa = ⟦3 \\times 4^2 = 48\\text{ m}^2⟧; área do tanque = ⟦3 \\times 3^2 = 27\\text{ m}^2⟧; calçada = ⟦48 - 27 = 21\\text{ m}^2⟧.",
     "C": "27 m² é a área do tanque, sem a calçada. A pergunta pede só a faixa em volta.",
-    "D": "42 m² é o dobro da área correta (2 × 21): a faixa foi contada duas vezes.",
+    "D": "42 m² é o dobro da área correta (⟦2 \\times 21⟧): a faixa foi contada duas vezes.",
     "E": "48 m² é a área do círculo externo. Esquece de subtrair a área do tanque."
    },
    "traps": {
@@ -154,11 +154,11 @@
    "ans": "E",
    "ordem": true,
    "ex": {
-    "A": "3,3 L calcula uma demão só: 16,5 m² ÷ 5 = 3,3 L. O enunciado pede três demãos.",
-    "B": "6,6 L calcula duas demãos, 33 m² ÷ 5. Falta a terceira demão.",
-    "C": "7,2 L usa a parede inteira, sem descontar a janela, e duas demãos: 36 m² ÷ 5 = 7,2 L.",
-    "D": "9 L desconta 3 m² da janela, em vez de 1,5 m², e fica com 15 m² por demão: 15 × 3 = 45 m²; 45 ÷ 5 = 9 L.",
-    "E": "Correta: parede = 18 m²; janela = 1,5 m²; área pintada por demão = 16,5 m²; três demãos = 49,5 m²; 49,5 ÷ 5 = 9,9 L."
+    "A": "3,3 L calcula uma demão só: ⟦16{,}5\\text{ m}^2 \\div 5 = 3{,}3\\text{ L}⟧. O enunciado pede três demãos.",
+    "B": "6,6 L calcula duas demãos, ⟦33\\text{ m}^2 \\div 5⟧. Falta a terceira demão.",
+    "C": "7,2 L usa a parede inteira, sem descontar a janela, e duas demãos: ⟦36\\text{ m}^2 \\div 5 = 7{,}2\\text{ L}⟧.",
+    "D": "9 L desconta 3 m² da janela, em vez de 1,5 m², e fica com 15 m² por demão: ⟦15 \\times 3 = 45\\text{ m}^2⟧; ⟦45 \\div 5 = 9\\text{ L}⟧.",
+    "E": "Correta: parede = ⟦6 \\times 3 = 18\\text{ m}^2⟧; janela = 1,5 m²; área pintada por demão = ⟦18 - 1{,}5 = 16{,}5\\text{ m}^2⟧; três demãos = ⟦3 \\times 16{,}5 = 49{,}5\\text{ m}^2⟧; ⟦49{,}5 \\div 5 = 9{,}9\\text{ L}⟧."
    },
    "traps": {
     "A": "formula",
@@ -182,10 +182,10 @@
    "ans": "D",
    "ordem": true,
    "ex": {
-    "A": "21 m² é o lado do quadrado, e não a área. Área exige lado × lado.",
+    "A": "21 m² é o lado do quadrado, e não a área. Área exige ⟦\\text{lado} \\times \\text{lado}⟧.",
     "B": "42 m² é a metade do perímetro, que corresponde à soma de dois lados. Não é a área.",
     "C": "84 m² é o próprio perímetro, o contorno em metros. Área é superfície, em metros quadrados.",
-    "D": "Correta: lado = 84 ÷ 4 = 21 m; área = 21 × 21 = 441 m².",
+    "D": "Correta: ⟦\\text{lado} = 84 \\div 4 = 21\\text{ m}⟧; área = ⟦21 \\times 21 = 441\\text{ m}^2⟧.",
     "E": "1.764 m² usa 42 m como lado, metade do perímetro. Um quadrado tem quatro lados iguais, e o lado é 21 m."
    },
    "traps": {
@@ -211,10 +211,10 @@
    "ordem": true,
    "ex": {
     "A": "16 m² é a área do tanque, sem a calçada. A pergunta pede só a faixa em volta.",
-    "B": "Correta: lado externo = 4 + 2 × 1 = 6 m; área externa = 36 m²; área do tanque = 16 m²; calçada = 36 − 16 = 20 m².",
-    "C": "24 m² é o perímetro do quadrado externo (4 × 6). Perímetro é contorno, e não área.",
+    "B": "Correta: ⟦\\text{lado externo} = 4 + 2 \\times 1 = 6\\text{ m}⟧; área externa = 36 m²; área do tanque = 16 m²; calçada = ⟦36 - 16 = 20\\text{ m}^2⟧.",
+    "C": "24 m² é o perímetro do quadrado externo (⟦4 \\times 6⟧). Perímetro é contorno, e não área.",
     "D": "36 m² é a área externa inteira. Esquece de subtrair a área do tanque.",
-    "E": "40 m² conta a calçada duas vezes: 2 × 20. A faixa é uma só."
+    "E": "40 m² conta a calçada duas vezes: ⟦2 \\times 20⟧. A faixa é uma só."
    },
    "traps": {
     "A": "detalhe",
@@ -239,8 +239,8 @@
    "ordem": true,
    "ex": {
     "A": "120 L usa 100 litros por m³ em vez de 1.000. O fator de conversão de volume está errado.",
-    "B": "Correta: 150 cm = 1,5 m e 80 cm = 0,8 m; volume = 1,5 × 0,8 × 1 = 1,2 m³; 1,2 m³ = 1.200 litros.",
-    "C": "1.500 L esquece a largura de 80 cm: multiplica só comprimento, altura e 1.000 (1,5 × 1 × 1.000).",
+    "B": "Correta: ⟦150\\text{ cm} = 1{,}5\\text{ m}⟧ e ⟦80\\text{ cm} = 0{,}8\\text{ m}⟧; volume = ⟦1{,}5 \\times 0{,}8 \\times 1 = 1{,}2\\text{ m}^3⟧; ⟦1{,}2\\text{ m}^3 = 1.200\\text{ litros}⟧.",
+    "C": "1.500 L esquece a largura de 80 cm: multiplica só comprimento, altura e 1.000 (⟦1{,}5 \\times 1 \\times 1.000⟧).",
     "D": "12.000 L multiplica o volume por 10, como se a altura fosse 10 m.",
     "E": "120.000 L multiplica o volume por 100 antes de converter para litros."
    },
@@ -255,7 +255,7 @@
   {
    "tag": "volume de reservatório com fração",
    "dif": "difícil",
-   "cmd": "Um reservatório tem base retangular de 2 m por 1,5 m e altura de 80 cm. Ele está com 3/4 de sua capacidade ocupada por água. Quantos litros de água há nele?",
+   "cmd": "Um reservatório tem base retangular de 2 m por 1,5 m e altura de 80 cm. Ele está com ⟦\\frac{3}{4}⟧ de sua capacidade ocupada por água. Quantos litros de água há nele?",
    "alts": [
     "600 L",
     "1.200 L",
@@ -266,9 +266,9 @@
    "ans": "C",
    "ordem": true,
    "ex": {
-    "A": "600 L é um quarto do volume total de 2.400 L, que corresponde à fração 1/4, e não 3/4.",
+    "A": "600 L é um quarto do volume total de 2.400 L, que corresponde à fração ⟦\\frac{1}{4}⟧, e não ⟦\\frac{3}{4}⟧.",
     "B": "1.200 L é metade do volume total, uma fração que não é a do enunciado.",
-    "C": "Correta: volume = 2 × 1,5 × 0,8 = 2,4 m³ = 2.400 L; 3/4 de 2.400 = 1.800 L.",
+    "C": "Correta: volume = ⟦2 \\times 1{,}5 \\times 0{,}8 = 2{,}4\\text{ m}^3 = 2.400\\text{ L}⟧; ⟦\\frac{3}{4} \\times 2.400 = 1.800\\text{ L}⟧.",
     "D": "2.400 L é o volume total do reservatório. A conta não considera que só 3/4 está ocupado.",
     "E": "3.600 L multiplica o volume por 1,5, uma conta sem sentido geométrico."
    },

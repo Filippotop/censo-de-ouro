@@ -1,0 +1,21 @@
+Encontrei 8 itens com problema em 69. Os problemas reais são dois: o html do MT6 mostra uma igualdade falsa numa imagem, e a explicação E da questão 13 do MT6 mudou de sentido. Os outros seis são ajustes de redação (valor repetido em imagem e texto, ou unidade que sumiu).
+
+**Itens com problema**
+
+- arquivo conteudo/MT6.json ['html'] (parágrafo "Dinheiro e troco") -> a imagem ⟦24 \times 0{,}35 = 24 \times 35 = 840\text{ centavos}⟧ afirma que 24 × 0,35 = 24 × 35, o que é falso; a explicação pede para fazer a conta como inteiros e só depois pôr a vírgula, mas a imagem junta os dois passos numa igualdade só -> trecho corrigido (o resto do html fica igual): `Para multiplicar, faça a conta como se fossem inteiros e coloque a vírgula no fim: em ⟦24 \times 0{,}35⟧, calcule ⟦24 \times 35 = 840⟧ centavos, ou seja, ⟦\text{R\$ }8{,}40⟧.`
+- arquivo conteudo/MT6.json ['qs', 13, 'ex', 'E'] -> B diz "soma o deslocamento com as entrevistas", como se as entrevistas durassem 2h45. O enunciado dá 1h50 de entrevistas. O "valor que o enunciado não tem" ficou sem referência, porque o 2h45 sumiu do texto -> `5h00min soma 2h15min de deslocamento com 2h45min de entrevistas (⟦2\text{h}15 + 2\text{h}45 = 5\text{h}00⟧), valor de entrevistas que o enunciado não tem: são 1h50min.`
+- arquivo conteudo/MT4.json ['qs', 10, 'ex', 'A'] -> A tinha "0,6 ha × 1.000"; B tirou o "ha", e a origem do 0,6 (metade de 1,2 ha) ficou sem unidade -> `600 m² usa ⟦1\text{ ha} = 1.000\text{ m}^2⟧: ⟦0{,}6\text{ ha} \times 1.000 = 600\text{ m}^2⟧. Um hectare tem 10.000 m².`
+- arquivo conteudo/MT6.json ['qs', 0, 'ex', 'D'] -> repete a mesma ideia ("½ × 600 = 300" e logo depois "a metade de 600"), e a frase fica sem verbo -> `300 é a metade de 600 (⟦\frac{1}{2} \times 600 = 300⟧), fração que o enunciado não usa.`
+- arquivo conteudo/MT6.json ['qs', 4, 'ex', 'C'] -> a imagem mostra o MMC e o texto repete "é o MMC" -> `12 é ⟦\text{MMC}(4, 6) = 12⟧, de outros ciclos, 4 e 6, que não aparecem no enunciado.`
+- arquivo conteudo/MT6.json ['qs', 4, 'ex', 'D'] -> a imagem mostra 6 + 9 e o texto repete "soma 6 e 9" -> `15 é a soma ⟦6 + 9 = 15⟧, operação que não trata da coincidência das voltas.`
+- arquivo conteudo/MT6.json ['qs', 5, 'ex', 'B'] -> a imagem mostra "1/6 × 720" e o texto repete "é um sexto de 720" -> `120 é um sexto de 720 (⟦\frac{1}{6} \times 720 = 120⟧), fração que o enunciado não usa.`
+- arquivo conteudo/MT6.json ['qs', 5, 'ex', 'C'] -> a imagem mostra "1/2 × 420" e o texto repete "a metade de 420" -> `210 é a metade de 420 (⟦\frac{1}{2} \times 420 = 210⟧), e não a quarta parte do que faltava.`
+
+Nos outros itens, refiz as contas com os enunciados dos arquivos: lotes 30×20, 25×25 e 40×10; troco com 3 × 6,45 + 4,80; 16 cadernos e 25 canetas; 840 × 2/7 × 3/4; cerca de 9 m 60 cm mais 1 m 35 cm. Todas batem, e cada explicação de alternativa errada leva ao valor daquela alternativa.
+
+itens sem problema: 61 de 69
+
+**Não conferi:**
+- No html do MT5 e do MT6 só olhei os trechos dentro de ⟦ ⟧. O texto A completo veio cortado, então não comparei esses dois html palavra por palavra com o original.
+- Não abri as imagens geradas: conferi só o LaTeX. Não verifiquei se o `\text{R\$ }` funciona no gerador de imagens (tools/fm.mjs).
+- Fora da lista, vi que a imagem do resumo 0 do MT6 (⟦\frac{3}{4} \text{ de } 192 = 48 \times 3 = 144⟧) pula o passo 192 ÷ 4 = 48. Não é falsa, mas fica confusa.

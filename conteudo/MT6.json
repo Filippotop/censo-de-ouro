@@ -6,31 +6,31 @@
  "itens": "Anexo III: Matemática I, II e V",
  "faixa": "A",
  "note": "Fração de uma quantidade, horas e minutos, medidas divididas em partes e MMC/MDC em situação de campo aparecem em quase toda prova do censo. Quem separa o que a pergunta pede (parte, intervalo, encontro ou grupo) e converte as unidades antes de contar erra muito menos.",
- "html": "<section class=\"block\"><h2>Problemas do dia a dia: tempo, fração e divisores</h2><p>Esta estação reúne as contas que aparecem em quase todo problema de rotina do recenseador: parte de uma quantidade, horas e minutos, medidas divididas em partes, encontros periódicos, divisão em grupos iguais, média simples e dinheiro. Não há calculadora na prova, então o método precisa ser simples e conferido. Antes de calcular, identifique o que a pergunta pede: uma parte, um intervalo, um encontro, um grupo ou um total.</p></section><section class=\"block\"><h2>Fração de uma quantidade</h2><p>Para achar uma fração de um número, divida o número pelo denominador e multiplique o resultado pelo numerador. Assim, 3/4 de 192 é 192 ÷ 4 = 48 e 48 × 3 = 144. Frações em sequência funcionam do mesmo jeito: metade de um terço é 1/2 × 1/3 = 1/6.</p><div class=\"box exemplo\"><b class=\"box-t\">Exemplo</b><p>Um setor tem 240 domicílios e 3/8 deles foram recenseados na primeira semana. 240 ÷ 8 = 30 domicílios por oitavo; 30 × 3 = 90 domicílios.</p></div><div class=\"box pegadinha\"><b class=\"box-t\">Pegadinha</b><p>Dividir pelo denominador dá o valor de uma parte, não a resposta. Sem multiplicar pelo numerador, o resultado fica pequeno demais.</p></div></section><section class=\"block\"><h2>Horas e minutos</h2><p>Uma hora tem 60 minutos. Para somar ou subtrair horários, trabalhe com horas e minutos separados, e lembre que 60 minutos formam 1 hora. Exemplo: de 7h50 até 10h são 2 horas e 10 minutos; somando os 20 minutos que faltam até 10h20, o total é 2h30. Em jornada, a conta é a mesma: se um recenseador começa às 8h15 e termina às 17h05, a jornada é 8h50 (17h05 − 8h15), e um intervalo de 1 hora dá 7h50 de trabalho efetivo.</p><p>Para converter fração de hora em minutos, multiplique por 60: 1,5 hora é 1 hora e 30 minutos, e 0,5 hora são 30 minutos.</p><div class=\"box pegadinha\"><b class=\"box-t\">Pegadinha</b><p>Não converta 0,4 hora em 40 minutos. São 0,4 × 60 = 24 minutos. Depois da vírgula, o número de horas é uma fração de 60 minutos, e não um número de minutos.</p></div></section><section class=\"block\"><h2>Medidas divididas em partes</h2><p>Para dividir uma medida em partes iguais, converta tudo para a menor unidade antes de dividir. Um fio de 7 m 20 cm tem 720 cm. Em 3 partes iguais, cada uma mede 720 ÷ 3 = 240 cm, ou seja, 2 m 40 cm.</p><div class=\"box exemplo\"><b class=\"box-t\">Exemplo</b><p>Uma faixa de 4 m 50 cm dividida em 3 partes: 450 cm ÷ 3 = 150 cm = 1 m 50 cm.</p></div><div class=\"box pegadinha\"><b class=\"box-t\">Pegadinha</b><p>Dividir 7 m por 3 dá 2 m, com sobra de 1 m. Se a sobra for esquecida, a resposta sai errada. Converta para centímetros antes de dividir.</p></div></section><section class=\"block\"><h2>Múltiplos e divisores em situação</h2><p>O <b>MMC</b> (mínimo múltiplo comum) responde quando eventos periódicos coincidem. Dois recenseadores que voltam ao posto a cada 4 e a cada 6 dias se encontram a cada MMC(4, 6) = 12 dias: os múltiplos de 4 são 4, 8, 12, e os de 6 são 6, 12; o menor comum é 12.</p><p>O <b>MDC</b> (máximo divisor comum) responde quando um conjunto deve ser dividido em grupos iguais e do maior tamanho possível. Para 24 e 36 pessoas, MDC(24, 36) = 12: são 2 grupos de 12 e 3 grupos de 12, sem sobra. Os divisores de 24 são 1, 2, 3, 4, 6, 8, 12 e 24; os de 36 são 1, 2, 3, 4, 6, 9, 12, 18 e 36; o maior comum é 12.</p><div class=\"box pegadinha\"><b class=\"box-t\">Pegadinha</b><p>Quando a pergunta fala em “encontro” ou “a cada”, pense em MMC. Quando fala em “grupos iguais”, “sem sobra” ou “maior possível”, pense em MDC. Trocar os dois é o erro mais comum.</p></div></section><section class=\"block\"><h2>Média simples</h2><p>A média simples é a soma dos valores dividida pelo número de valores. Se um recenseador fez 6, 9 e 12 questionários em três dias, a média é (6 + 9 + 12) ÷ 3 = 27 ÷ 3 = 9 questionários por dia. Quando a média e todos os valores menos um são conhecidos, o valor faltante é o total (média × quantidade) menos a soma dos conhecidos.</p></section><section class=\"block\"><h2>Dinheiro e troco</h2><p>Em preços, a conta é feita com centavos. Para multiplicar, faça a conta como se fossem inteiros e coloque a vírgula no fim: 24 × 0,35 = 24 × 35 = 840 centavos = R$ 8,40. Para o troco, subtraia o preço do valor entregue: R$ 20,00 − R$ 17,85 = R$ 2,15. Alinhe a vírgula antes de subtrair.</p><div class=\"box exemplo\"><b class=\"box-t\">Exemplo</b><p>Três sacos de adubo custam R$ 12,35 cada: 3 × 12,35 = 37,05 reais. Pagando com R$ 40,00, o troco é 40,00 − 37,05 = R$ 2,95.</p></div></section>",
+ "html": "<section class=\"block\"><h2>Problemas do dia a dia: tempo, fração e divisores</h2><p>Esta estação reúne as contas que aparecem em quase todo problema de rotina do recenseador: parte de uma quantidade, horas e minutos, medidas divididas em partes, encontros periódicos, divisão em grupos iguais, média simples e dinheiro. Não há calculadora na prova, então o método precisa ser simples e conferido. Antes de calcular, identifique o que a pergunta pede: uma parte, um intervalo, um encontro, um grupo ou um total.</p></section><section class=\"block\"><h2>Fração de uma quantidade</h2><p>Para achar uma fração de um número, divida o número pelo denominador e multiplique o resultado pelo numerador. Assim, ⟦\\frac{3}{4}⟧ de 192 é ⟦192 \\div 4 = 48⟧ e ⟦48 \\times 3 = 144⟧. Frações em sequência funcionam do mesmo jeito: metade de um terço é ⟦\\frac{1}{2} \\times \\frac{1}{3} = \\frac{1}{6}⟧.</p><div class=\"box exemplo\"><b class=\"box-t\">Exemplo</b><p>Um setor tem 240 domicílios e ⟦\\frac{3}{8}⟧ deles foram recenseados na primeira semana. ⟦240 \\div 8 = 30⟧ domicílios por oitavo; ⟦30 \\times 3 = 90⟧ domicílios.</p></div><div class=\"box pegadinha\"><b class=\"box-t\">Pegadinha</b><p>Dividir pelo denominador dá o valor de uma parte, não a resposta. Sem multiplicar pelo numerador, o resultado fica pequeno demais.</p></div></section><section class=\"block\"><h2>Horas e minutos</h2><p>Uma hora tem 60 minutos. Para somar ou subtrair horários, trabalhe com horas e minutos separados, e lembre que 60 minutos formam 1 hora. Exemplo: de 7h50 até 10h são 2 horas e 10 minutos; somando os 20 minutos que faltam até 10h20, o total é 2h30. Em jornada, a conta é a mesma: se um recenseador começa às 8h15 e termina às 17h05, a jornada é 8h50 (⟦17\\text{h}05 - 8\\text{h}15⟧), e um intervalo de 1 hora dá 7h50 de trabalho efetivo.</p><p>Para converter fração de hora em minutos, multiplique por 60: 1,5 hora é 1 hora e 30 minutos, e 0,5 hora são 30 minutos.</p><div class=\"box pegadinha\"><b class=\"box-t\">Pegadinha</b><p>Não converta 0,4 hora em 40 minutos. São ⟦0{,}4 \\times 60 = 24⟧ minutos. Depois da vírgula, o número de horas é uma fração de 60 minutos, e não um número de minutos.</p></div></section><section class=\"block\"><h2>Medidas divididas em partes</h2><p>Para dividir uma medida em partes iguais, converta tudo para a menor unidade antes de dividir. Um fio de 7 m 20 cm tem 720 cm. Em 3 partes iguais, cada uma mede ⟦720 \\div 3 = 240\\text{ cm}⟧, ou seja, 2 m 40 cm.</p><div class=\"box exemplo\"><b class=\"box-t\">Exemplo</b><p>Uma faixa de 4 m 50 cm dividida em 3 partes: ⟦450\\text{ cm} \\div 3 = 150\\text{ cm}⟧ = 1 m 50 cm.</p></div><div class=\"box pegadinha\"><b class=\"box-t\">Pegadinha</b><p>Dividir 7 m por 3 dá 2 m, com sobra de 1 m. Se a sobra for esquecida, a resposta sai errada. Converta para centímetros antes de dividir.</p></div></section><section class=\"block\"><h2>Múltiplos e divisores em situação</h2><p>O <b>MMC</b> (mínimo múltiplo comum) responde quando eventos periódicos coincidem. Dois recenseadores que voltam ao posto a cada 4 e a cada 6 dias se encontram a cada ⟦\\text{MMC}(4, 6) = 12⟧ dias: os múltiplos de 4 são 4, 8, 12, e os de 6 são 6, 12; o menor comum é 12.</p><p>O <b>MDC</b> (máximo divisor comum) responde quando um conjunto deve ser dividido em grupos iguais e do maior tamanho possível. Para 24 e 36 pessoas, ⟦\\text{MDC}(24, 36) = 12⟧: são 2 grupos de 12 e 3 grupos de 12, sem sobra. Os divisores de 24 são 1, 2, 3, 4, 6, 8, 12 e 24; os de 36 são 1, 2, 3, 4, 6, 9, 12, 18 e 36; o maior comum é 12.</p><div class=\"box pegadinha\"><b class=\"box-t\">Pegadinha</b><p>Quando a pergunta fala em “encontro” ou “a cada”, pense em MMC. Quando fala em “grupos iguais”, “sem sobra” ou “maior possível”, pense em MDC. Trocar os dois é o erro mais comum.</p></div></section><section class=\"block\"><h2>Média simples</h2><p>A média simples é a soma dos valores dividida pelo número de valores. Se um recenseador fez 6, 9 e 12 questionários em três dias, a média é ⟦(6 + 9 + 12) \\div 3 = 27 \\div 3 = 9⟧ questionários por dia. Quando a média e todos os valores menos um são conhecidos, o valor faltante é o total (média × quantidade) menos a soma dos conhecidos.</p></section><section class=\"block\"><h2>Dinheiro e troco</h2><p>Em preços, a conta é feita com centavos. Para multiplicar, faça a conta como se fossem inteiros e coloque a vírgula no fim: em ⟦24 \\times 0{,}35⟧, calcule ⟦24 \\times 35 = 840⟧ centavos, ou seja, ⟦\\text{R\\$ }8{,}40⟧. Para o troco, subtraia o preço do valor entregue: ⟦\\text{R\\$ }20{,}00 - \\text{R\\$ }17{,}85 = \\text{R\\$ }2{,}15⟧. Alinhe a vírgula antes de subtrair.</p><div class=\"box exemplo\"><b class=\"box-t\">Exemplo</b><p>Três sacos de adubo custam R$ 12,35 cada: ⟦3 \\times 12{,}35 = 37{,}05⟧ reais. Pagando com R$ 40,00, o troco é ⟦40{,}00 - 37{,}05 = \\text{R\\$ }2{,}95⟧.</p></div></section>",
  "resumo": [
   [
    "Fração de quantidade",
-   "<span>Divida pelo denominador e multiplique pelo numerador: 3/4 de 192 = 48 × 3 = 144.</span>"
+   "<span>Divida pelo denominador e multiplique pelo numerador: ⟦\\frac{3}{4} \\text{ de } 192 = 48 \\times 3 = 144⟧.</span>"
   ],
   [
    "Horas",
-   "<span>1 h = 60 min. De 7h50 a 10h20 são 2h30.</span>"
+   "<span>⟦1\\text{ h} = 60\\text{ min}⟧. De 7h50 a 10h20 são 2h30.</span>"
   ],
   [
    "Medidas divididas",
-   "<span>Converta antes: 7 m 20 cm ÷ 3 = 720 ÷ 3 = 240 cm = 2 m 40 cm.</span>"
+   "<span>Converta antes: ⟦7\\text{ m }20\\text{ cm} \\div 3 = 720 \\div 3 = 240\\text{ cm}⟧ = 2 m 40 cm.</span>"
   ],
   [
    "MMC",
-   "<span>Eventos periódicos: intervalos de 4 e 6 dias coincidem a cada 12 dias.</span>"
+   "<span>Eventos periódicos: intervalos de 4 e 6 dias coincidem a cada ⟦\\text{MMC}(4, 6) = 12⟧ dias.</span>"
   ],
   [
    "MDC",
-   "<span>Grupos iguais, do maior tamanho possível: MDC(24, 36) = 12.</span>"
+   "<span>Grupos iguais, do maior tamanho possível: ⟦\\text{MDC}(24, 36) = 12⟧.</span>"
   ],
   [
    "Média e dinheiro",
-   "<span>Média: soma ÷ quantidade. Troco: valor entregue − preço.</span>"
+   "<span>⟦\\text{Média} = \\text{soma} \\div \\text{quantidade}⟧. Troco: ⟦\\text{valor entregue} - \\text{preço}⟧.</span>"
   ]
  ],
  "cartoes": [
@@ -44,11 +44,11 @@
   },
   {
    "q": "Quanto é metade de um terço?",
-   "a": "1/6."
+   "a": "⟦\\frac{1}{6}⟧."
   },
   {
    "q": "Como se transforma 7 m 20 cm em centímetros?",
-   "a": "7 × 100 + 20 = 720 cm."
+   "a": "⟦7 \\times 100 + 20 = 720\\text{ cm}⟧."
   },
   {
    "q": "O que é o MMC de dois números?",
@@ -67,8 +67,8 @@
    "a": "Subtrai-se o preço do valor entregue, com as vírgulas alinhadas."
   },
   {
-   "q": "Quanto é 0,35 × 24?",
-   "a": "8,40 (24 × 35 = 840 centavos)."
+   "q": "Quanto é ⟦0{,}35 \\times 24⟧?",
+   "a": "8,40 (⟦24 \\times 35 = 840\\text{ centavos}⟧)."
   },
   {
    "q": "Como se calcula a duração entre dois horários?",
@@ -89,32 +89,32 @@
   {
    "s": "Um terço de 240 é 80.",
    "v": true,
-   "why": "240 ÷ 3 = 80."
+   "why": "⟦240 \\div 3 = 80⟧."
   },
   {
    "s": "Um quarto de 360 é 120.",
    "v": false,
-   "why": "360 ÷ 4 = 90. Os 120 são um terço de 360."
+   "why": "⟦360 \\div 4 = 90⟧. Os 120 são um terço de 360."
   },
   {
    "s": "Uma hora e meia equivale a 90 minutos.",
    "v": true,
-   "why": "60 + 30 = 90 minutos."
+   "why": "⟦60 + 30 = 90⟧ minutos."
   },
   {
    "s": "0,5 hora equivale a 50 minutos.",
    "v": false,
-   "why": "0,5 × 60 = 30 minutos."
+   "why": "⟦0{,}5 \\times 60 = 30⟧ minutos."
   },
   {
    "s": "Dividir 7 m por 3 sem converter para centímetros deixa de fora a sobra de 1 m.",
    "v": true,
-   "why": "7 ÷ 3 = 2 m com sobra de 1 m, que só é repartida depois de convertida em centímetros."
+   "why": "⟦7 \\div 3 = 2⟧ m com sobra de 1 m, que só é repartida depois de convertida em centímetros."
   },
   {
    "s": "Na média de 6, 9 e 12, o resultado é 9.",
    "v": true,
-   "why": "(6 + 9 + 12) ÷ 3 = 27 ÷ 3 = 9."
+   "why": "⟦(6 + 9 + 12) \\div 3 = 27 \\div 3 = 9⟧."
   }
  ],
  "qs": [
@@ -131,10 +131,10 @@
    "ans": "B",
    "ex": {
     "A": "225 são os domicílios recenseados na primeira semana (três oitavos de 600), e não o que faltou depois da segunda.",
-    "B": "Correto: 600 × 3/8 = 225 na primeira semana; restam 375; um terço de 375 é 125 na segunda; 375 − 125 = 250 faltando.",
-    "C": "275 sai de subtrair 100 em vez de 125: erro no cálculo do terço do que restava.",
-    "D": "300 é a metade de 600, fração que o enunciado não usa.",
-    "E": "375 é o que restava depois da primeira semana, sem aplicar o terço da segunda semana."
+    "B": "Correto: ⟦600 \\times \\frac{3}{8} = 225⟧ na primeira semana; restam 375; um terço de 375 é 125 na segunda; ⟦375 - 125 = 250⟧ faltando.",
+    "C": "275 sai de ⟦375 - 100 = 275⟧ em vez de ⟦375 - 125⟧: erro no cálculo do terço do que restava.",
+    "D": "300 é a metade de 600 (⟦\\frac{1}{2} \\times 600 = 300⟧), fração que o enunciado não usa.",
+    "E": "⟦600 - 225 = 375⟧ é o que restava depois da primeira semana, sem aplicar o terço da segunda semana."
    },
    "traps": {
     "A": "detalhe",
@@ -161,7 +161,7 @@
     "A": "14h20min soma só 45 minutos de viagem ao horário em que as visitas terminaram (13h35min).",
     "B": "14h35min usa 1 hora de viagem, e não 1 hora e 25 minutos.",
     "C": "14h50min soma 1 hora e 15 minutos de viagem, um erro de minutos na conta.",
-    "D": "Correto: 9h50min + 3h45min = 13h35min, fim das visitas; 13h35min + 1h25min = 15h00min de volta ao posto.",
+    "D": "Correto: ⟦9\\text{h}50 + 3\\text{h}45 = 13\\text{h}35⟧, fim das visitas; ⟦13\\text{h}35 + 1\\text{h}25 = 15\\text{h}00⟧ de volta ao posto.",
     "E": "15h25min soma 4 horas e 10 minutos de visitas, em vez de 3h45min, antes de somar a viagem."
    },
    "traps": {
@@ -188,9 +188,9 @@
    "ex": {
     "A": "2 m 55 cm é uma parte só: a segunda parte não entrou na emenda.",
     "B": "5 m 1 cm lê 5,10 m como 5 m e 1 cm, trocando a vírgula decimal pela escrita em centímetros.",
-    "C": "Correto: 15 m 30 cm = 1.530 cm; 1.530 ÷ 6 = 255 cm por parte; 2 × 255 = 510 cm, ou 5 m 10 cm.",
-    "D": "5 m 30 cm vem de dividir 1.530 cm por 6 como se cada parte tivesse 265 cm: erro de divisão.",
-    "E": "7 m 65 cm são três partes emendadas, uma a mais do que o pedido."
+    "C": "Correto: ⟦15\\text{ m }30\\text{ cm} = 1.530\\text{ cm}⟧; ⟦1.530 \\div 6 = 255⟧ cm por parte; ⟦2 \\times 255 = 510⟧ cm, ou 5 m 10 cm.",
+    "D": "5 m 30 cm vem de dividir 1.530 cm por 6 como se cada parte tivesse 265 cm (⟦2 \\times 265 = 530⟧ cm): erro de divisão.",
+    "E": "7 m 65 cm são três partes emendadas, ⟦3 \\times 255 = 765⟧ cm, uma a mais do que o pedido."
    },
    "traps": {
     "A": "detalhe",
@@ -214,10 +214,10 @@
    ],
    "ans": "A",
    "ex": {
-    "A": "Correto: 14 + 22 + 18 + 26 + 20 = 100; 100 ÷ 5 = 20 questionários por dia.",
-    "B": "21 resulta de uma soma errada, 105 em vez de 100, dividida por 5.",
+    "A": "Correto: ⟦14 + 22 + 18 + 26 + 20 = 100⟧; ⟦100 \\div 5 = 20⟧ questionários por dia.",
+    "B": "21 resulta de uma soma errada, 105 em vez de 100, dividida por 5 (⟦105 \\div 5 = 21⟧).",
     "C": "22 é o valor do segundo dia, e não a média dos cinco.",
-    "D": "25 divide o total de 100 por 4, em vez de por 5 dias.",
+    "D": "⟦100 \\div 4 = 25⟧: divide o total por 4, em vez de por 5 dias.",
     "E": "26 é o maior valor do conjunto, e não a média."
    },
    "traps": {
@@ -242,11 +242,11 @@
    ],
    "ans": "E",
    "ex": {
-    "A": "3 é o MDC de 6 e 9, o maior divisor comum, que não mostra quando os dois se encontram.",
+    "A": "⟦\\text{MDC}(6, 9) = 3⟧, o maior divisor comum, que não mostra quando os dois se encontram.",
     "B": "9 é o intervalo de um só recenseador, e não o momento do encontro.",
-    "C": "12 é o MMC de outros ciclos, 4 e 6, que não aparecem no enunciado.",
-    "D": "15 soma 6 e 9, operação que não trata da coincidência das voltas.",
-    "E": "Correto: múltiplos de 6 são 6, 12, 18; de 9 são 9, 18; o menor comum é 18, o MMC de 6 e 9."
+    "C": "12 é ⟦\\text{MMC}(4, 6) = 12⟧, de outros ciclos, 4 e 6, que não aparecem no enunciado.",
+    "D": "15 é a soma ⟦6 + 9 = 15⟧, operação que não trata da coincidência das voltas.",
+    "E": "Correto: múltiplos de 6 são 6, 12, 18; de 9 são 9, 18; o menor comum é 18: ⟦\\text{MMC}(6, 9) = 18⟧."
    },
    "traps": {
     "A": "conteudo",
@@ -270,11 +270,11 @@
    ],
    "ans": "A",
    "ex": {
-    "A": "Correto: 720 × 5/12 = 300 na primeira semana; restam 420; um quarto de 420 é 105.",
-    "B": "120 é um sexto de 720, fração que o enunciado não usa.",
-    "C": "210 é a metade de 420, e não a quarta parte do que faltava.",
+    "A": "Correto: ⟦720 \\times \\frac{5}{12} = 300⟧ na primeira semana; restam 420; ⟦\\frac{1}{4} \\times 420 = 105⟧.",
+    "B": "120 é um sexto de 720 (⟦\\frac{1}{6} \\times 720 = 120⟧), fração que o enunciado não usa.",
+    "C": "210 é a metade de 420 (⟦\\frac{1}{2} \\times 420 = 210⟧), e não a quarta parte do que faltava.",
     "D": "300 é a parte recenseada na primeira semana, não na segunda.",
-    "E": "420 é o que restava depois da primeira semana, sem aplicar a fração da segunda semana."
+    "E": "⟦720 - 300 = 420⟧ é o que restava depois da primeira semana, sem aplicar a fração da segunda semana."
    },
    "traps": {
     "B": "conteudo",
@@ -298,8 +298,8 @@
    ],
    "ans": "B",
    "ex": {
-    "A": "6h20min desconta o almoço duas vezes (100 minutos) e as pausas, tirando 130 minutos de 510.",
-    "B": "Correto: 16h10min − 7h40min = 8h30min, ou 510 minutos; menos 50 de almoço e 30 de pausas, sobram 430 minutos, ou 7h10min.",
+    "A": "6h20min desconta o almoço duas vezes (100 minutos) e as pausas, tirando 130 minutos de 510: ⟦510 - 130 = 380⟧.",
+    "B": "Correto: ⟦16\\text{h}10 - 7\\text{h}40 = 8\\text{h}30⟧, ou 510 minutos; menos 50 de almoço e 30 de pausas, sobram ⟦510 - 50 - 30 = 430⟧ minutos, ou 7h10min.",
     "C": "7h25min desconta só uma pausa de 15 minutos e esquece a segunda.",
     "D": "7h40min desconta só o almoço e ignora as pausas.",
     "E": "8h30min é a jornada inteira, sem descontar almoço nem pausas."
@@ -328,8 +328,8 @@
    "ex": {
     "A": "1 m 35 cm é só o trecho de emenda, sem o trecho que foi dividido.",
     "B": "2 m 40 cm é o trecho dividido, sem a emenda.",
-    "C": "Correto: 9 m 60 cm = 960 cm; 960 ÷ 4 = 240 cm; 240 + 135 = 375 cm, ou 3 m 75 cm.",
-    "D": "3 m 85 cm vem de dividir 9 m 60 cm por 4 como se cada trecho tivesse 2 m 50 cm: erro de divisão.",
+    "C": "Correto: ⟦9\\text{ m }60\\text{ cm} = 960\\text{ cm}⟧; ⟦960 \\div 4 = 240⟧ cm; ⟦240 + 135 = 375⟧ cm, ou 3 m 75 cm.",
+    "D": "3 m 85 cm vem de dividir 9 m 60 cm por 4 como se cada trecho tivesse 2 m 50 cm (⟦250 + 135 = 385⟧ cm): erro de divisão.",
     "E": "9 m 60 cm é a cerca inteira, sem a divisão nem a emenda."
    },
    "traps": {
@@ -354,11 +354,11 @@
    ],
    "ans": "B",
    "ex": {
-    "A": "R$ 15,15 troca o preço do suco por R$ 5,50, um erro de dígitos na conta.",
-    "B": "Correto: 3 × 6,45 = 19,35; 19,35 + 4,80 = 24,15; 40,00 − 24,15 = 15,85.",
-    "C": "R$ 16,75 multiplica errado: 3 × 6,45 dá 18,45, e não 19,35.",
-    "D": "R$ 20,65 esquece o suco e subtrai só os lanches de 40,00.",
-    "E": "R$ 22,30 conta só dois lanches, e não três."
+    "A": "⟦\\text{R\\$ }40{,}00 - (19{,}35 + 5{,}50) = \\text{R\\$ }15{,}15⟧ troca o preço do suco por R$ 5,50, um erro de dígitos na conta.",
+    "B": "Correto: ⟦3 \\times 6{,}45 = 19{,}35⟧; ⟦19{,}35 + 4{,}80 = 24{,}15⟧; ⟦40{,}00 - 24{,}15 = 15{,}85⟧.",
+    "C": "R$ 16,75 multiplica errado: ⟦3 \\times 6{,}45⟧ dá 18,45, e não 19,35.",
+    "D": "⟦\\text{R\\$ }40{,}00 - 19{,}35 = \\text{R\\$ }20{,}65⟧ esquece o suco e subtrai só os lanches.",
+    "E": "⟦\\text{R\\$ }40{,}00 - (2 \\times 6{,}45 + 4{,}80) = \\text{R\\$ }22{,}30⟧ conta só dois lanches, e não três."
    },
    "traps": {
     "A": "formula",
@@ -382,11 +382,11 @@
    ],
    "ans": "E",
    "ex": {
-    "A": "R$ 60,00 é só o custo dos cadernos; as canetas não entraram na conta.",
-    "B": "R$ 63,00 usa R$ 0,12 por caneta em vez de R$ 1,20: 25 × 0,12 = 3,00, erro de vírgula.",
-    "C": "R$ 78,00 conta só 15 canetas, dando 18,00 em vez de 30,00.",
-    "D": "R$ 84,00 conta 20 canetas, e não 25.",
-    "E": "Correto: 16 × 3,75 = 60,00 nos cadernos; 25 × 1,20 = 30,00 nas canetas; total de 90,00."
+    "A": "⟦16 \\times 3{,}75 = 60{,}00⟧ é só o custo dos cadernos; as canetas não entraram na conta.",
+    "B": "R$ 63,00 usa R$ 0,12 por caneta em vez de R$ 1,20: ⟦25 \\times 0{,}12 = 3{,}00⟧, erro de vírgula.",
+    "C": "R$ 78,00 conta só 15 canetas, dando ⟦15 \\times 1{,}20 = 18{,}00⟧ em vez de 30,00.",
+    "D": "⟦60{,}00 + 20 \\times 1{,}20 = 84{,}00⟧ conta 20 canetas, e não 25.",
+    "E": "Correto: ⟦16 \\times 3{,}75 = 60{,}00⟧ nos cadernos; ⟦25 \\times 1{,}20 = 30{,}00⟧ nas canetas; total de ⟦60{,}00 + 30{,}00 = 90{,}00⟧."
    },
    "traps": {
     "A": "detalhe",
@@ -411,10 +411,10 @@
    "ans": "D",
    "ex": {
     "A": "6 divide 54 e 72 sem sobra, mas não é o maior divisor comum.",
-    "B": "9 divide os dois grupos, mas também não é o maior: o MDC de 54 e 72 é 18.",
-    "C": "12 divide 72, mas não divide 54 sem sobra, pois 54 ÷ 12 = 4,5.",
-    "D": "Correto: 54 = 2 × 3³ e 72 = 2³ × 3²; o MDC é 2 × 3² = 18. Com grupos de 18, sobra zero: 54 ÷ 18 = 3 e 72 ÷ 18 = 4.",
-    "E": "36 divide 72, mas não divide 54 sem sobra, pois 54 ÷ 36 = 1,5."
+    "B": "9 divide os dois grupos, mas também não é o maior: ⟦\\text{MDC}(54, 72) = 18⟧.",
+    "C": "12 divide 72, mas não divide 54 sem sobra, pois ⟦54 \\div 12 = 4{,}5⟧.",
+    "D": "Correto: ⟦54 = 2 \\times 3^3⟧ e ⟦72 = 2^3 \\times 3^2⟧; o MDC é ⟦2 \\times 3^2 = 18⟧. Com grupos de 18, sobra zero: ⟦54 \\div 18 = 3⟧ e ⟦72 \\div 18 = 4⟧.",
+    "E": "36 divide 72, mas não divide 54 sem sobra, pois ⟦54 \\div 36 = 1{,}5⟧."
    },
    "traps": {
     "A": "detalhe",
@@ -439,7 +439,7 @@
    "ans": "B",
    "ex": {
     "A": "3 conta 24, 48 e 72, esquecendo o 96, que está dentro do intervalo.",
-    "B": "Correto: MMC de 8 e 12 é 24; os encontros são 24, 48, 72 e 96, quatro dias entre 1 e 100.",
+    "B": "Correto: ⟦\\text{MMC}(8, 12) = 24⟧; os encontros são 24, 48, 72 e 96, quatro dias entre 1 e 100.",
     "C": "5 inclui o dia zero (0, 24, 48, 72 e 96), que não está no intervalo pedido.",
     "D": "8 conta os múltiplos de 12 no intervalo, ignorando que as duas equipes precisam coincidir.",
     "E": "12 conta os múltiplos de 8 no intervalo, sem exigir que as duas equipes estejam juntas."
@@ -466,9 +466,9 @@
    ],
    "ans": "B",
    "ex": {
-    "A": "45 é um quarto dos domicílios fechados (180 ÷ 4), e não um terço.",
-    "B": "Correto: 840 × 2/7 = 240 fazendas; 240 × 3/4 = 180 fechadas; 180 ÷ 3 = 60 com moradores em viagem.",
-    "C": "80 é um terço das fazendas (240 ÷ 3), sem aplicar a fração de fechados.",
+    "A": "45 é um quarto dos domicílios fechados (⟦180 \\div 4 = 45⟧), e não um terço.",
+    "B": "Correto: ⟦840 \\times \\frac{2}{7} = 240⟧ fazendas; ⟦240 \\times \\frac{3}{4} = 180⟧ fechadas; ⟦180 \\div 3 = 60⟧ com moradores em viagem.",
+    "C": "80 é um terço das fazendas (⟦240 \\div 3 = 80⟧), sem aplicar a fração de fechados.",
     "D": "180 são todas as fazendas fechadas, sem o terço dos moradores em viagem.",
     "E": "240 são todas as fazendas do setor, sem aplicar as frações seguintes."
    },
@@ -494,11 +494,11 @@
    ],
    "ans": "A",
    "ex": {
-    "A": "Correto: 2,25 horas é 2 horas e 15 minutos; 2h15min + 1h50min = 4h05min.",
+    "A": "Correto: 2,25 horas é 2 horas e 15 minutos; ⟦2\\text{h}15 + 1\\text{h}50 = 4\\text{h}05⟧.",
     "B": "4h15min lê 2,25 horas como 2 horas e 25 minutos.",
-    "C": "4h20min arredonda 2,25 horas para 2,5 hora, ou 2h30min, antes de somar.",
+    "C": "4h20min arredonda 2,25 horas para ⟦2{,}5 \\text{ h}⟧, ou 2h30min, antes de somar.",
     "D": "4h35min lê 2,25 como 2 horas e 45 minutos, misturando a casa decimal com a escrita de minutos.",
-    "E": "5h00min soma 2h15min de deslocamento com 2h45min de entrevistas, valor que o enunciado não tem."
+    "E": "5h00min soma 2h15min de deslocamento com 2h45min de entrevistas (⟦2\\text{h}15 + 2\\text{h}45 = 5\\text{h}00⟧), valor de entrevistas que o enunciado não tem: são 1h50min."
    },
    "traps": {
     "B": "unidade",
@@ -524,8 +524,8 @@
    "ex": {
     "A": "2 m 95 cm é o menor trecho, e não a média dos quatro.",
     "B": "3 m 35 cm é o último trecho medido, e não a média.",
-    "C": "Correto: 320 + 295 + 410 + 335 = 1.360 cm; 1.360 ÷ 4 = 340 cm, ou 3 m 40 cm.",
-    "D": "3 m 45 cm vem de uma soma errada de 20 cm (1.380 cm ÷ 4 = 345 cm).",
+    "C": "Correto: ⟦320 + 295 + 410 + 335 = 1.360⟧ cm; ⟦1.360 \\div 4 = 340⟧ cm, ou 3 m 40 cm.",
+    "D": "3 m 45 cm vem de uma soma errada de 20 cm (⟦1.380 \\div 4 = 345⟧ cm).",
     "E": "13 m 60 cm é a soma dos quatro trechos, ainda sem a divisão por 4."
    },
    "traps": {

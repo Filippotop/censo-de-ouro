@@ -12,10 +12,10 @@
    ],
    "ans": "B",
    "ex": {
-    "A": "20% é o aumento de 100 estabelecimentos dividido pelo total de 2024 (100 ÷ 500). Esse número mede o crescimento, e não a participação da agricultura familiar.",
-    "B": "Correto: 400 × 1,25 = 500 estabelecimentos em 2024; 125 ÷ 500 = 0,25, ou seja, 25%.",
+    "A": "20% é o aumento de 100 estabelecimentos dividido pelo total de 2024 (⟦100 \\div 500⟧). Esse número mede o crescimento, e não a participação da agricultura familiar.",
+    "B": "Correto: ⟦400 \\times 1{,}25 = 500⟧ estabelecimentos em 2024; ⟦125 \\div 500 = 0{,}25⟧, ou seja, 25%.",
     "C": "31,25% divide 125 pelo total de 2023 (400), e não pelo de 2024. O denominador deve ser o total do ano pedido.",
-    "D": "23,8% divide 125 por 525 (400 + 125): soma a agricultura familiar ao total de 2023 em vez de aplicar o crescimento de 25%.",
+    "D": "23,8% divide 125 por 525 (⟦400 + 125⟧): soma a agricultura familiar ao total de 2023 em vez de aplicar o crescimento de 25%.",
     "E": "125% divide a agricultura familiar pelo aumento de 100 estabelecimentos. A participação usa o total, não a variação."
    },
    "traps": {
@@ -40,9 +40,9 @@
    ],
    "ans": "C",
    "ex": {
-    "A": "45% é a parte que restou em 2024 (450 ÷ 1.000), e não a queda.",
-    "B": "50% mede só a queda de 2021 a 2023 (500 ÷ 1.000), deixando de fora a queda de 2023 para 2024.",
-    "C": "Correto: 1.000 − 450 = 550 sacas de queda; 550 ÷ 1.000 = 0,55, ou seja, 55%.",
+    "A": "45% é a parte que restou em 2024 (⟦450 \\div 1.000⟧), e não a queda.",
+    "B": "50% mede só a queda de 2021 a 2023 (⟦500 \\div 1.000⟧), deixando de fora a queda de 2023 para 2024.",
+    "C": "Correto: ⟦1.000 - 450 = 550⟧ sacas de queda; ⟦550 \\div 1.000 = 0{,}55⟧, ou seja, 55%.",
     "D": "110% divide a queda de 550 pelo valor de 2023 (500). A base da variação é o valor inicial, que é o de 2021.",
     "E": "122,2% divide a queda pelo valor final (450). O denominador é sempre o valor inicial."
    },
@@ -58,7 +58,7 @@
   },
   {
    "tag": "área real em hectares",
-   "cmd": "Em um mapa na escala 1:25.000, um terreno retangular aparece com 2 cm de frente e 3 cm de fundo. Qual é a área real do terreno, em hectares, sabendo que 1 hectare equivale a 10.000 m²?",
+   "cmd": "Em um mapa na escala ⟦1:25.000⟧, um terreno retangular aparece com 2 cm de frente e 3 cm de fundo. Qual é a área real do terreno, em hectares, sabendo que 1 hectare equivale a 10.000 m²?",
    "alts": [
     "0,375 ha",
     "3,75 ha",
@@ -70,9 +70,9 @@
    "ex": {
     "A": "0,375 ha divide 375.000 m² por 1.000.000, que é a relação de quilômetro quadrado, e não a de hectare.",
     "B": "3,75 ha divide 375.000 m² por 100.000; 1 hectare são 10.000 m².",
-    "C": "Correto: 2 cm × 25.000 = 500 m e 3 cm × 25.000 = 750 m; 500 × 750 = 375.000 m² = 37,5 ha.",
+    "C": "Correto: ⟦2\\text{ cm} \\times 25.000 = 50.000\\text{ cm} = 500\\text{ m}⟧ e ⟦3\\text{ cm} \\times 25.000 = 75.000\\text{ cm} = 750\\text{ m}⟧; ⟦500 \\times 750 = 375.000\\text{ m}^2 = 37{,}5\\text{ ha}⟧.",
     "D": "75 ha aplica a escala 1:50.000 a apenas um dos lados. As duas medidas do mapa devem usar a mesma escala.",
-    "E": "375 ha usa 1 hectare = 1.000 m², relação que não corresponde ao hectare."
+    "E": "375 ha usa ⟦1\\text{ hectare} = 1.000\\text{ m}^2⟧, relação que não corresponde ao hectare."
    },
    "traps": {
     "A": "unidade",
@@ -96,11 +96,11 @@
    ],
    "ans": "C",
    "ex": {
-    "A": "30 é a diferença em pontos percentuais (60 − 30). Falta aplicar 30% sobre 800.",
-    "B": "120 é a metade da diferença correta (240 ÷ 2), como se a diferença fosse dividida ao meio sem motivo.",
-    "C": "Correto: lavoura = 60% de 800 = 480; pecuária = 30% de 800 = 240; 480 − 240 = 240.",
+    "A": "30 é a diferença em pontos percentuais (⟦60 - 30⟧). Falta aplicar 30% sobre 800.",
+    "B": "120 é a metade da diferença correta (⟦240 \\div 2⟧), como se a diferença fosse dividida ao meio sem motivo.",
+    "C": "Correto: lavoura = ⟦60\\% \\times 800 = 480⟧; pecuária = ⟦30\\% \\times 800 = 240⟧; ⟦480 - 240 = 240⟧.",
     "D": "480 é só a lavoura. A pergunta pede a diferença entre lavoura e pecuária, e não o número da lavoura.",
-    "E": "720 soma lavoura e pecuária (480 + 240) em vez de subtrair."
+    "E": "720 soma lavoura e pecuária (⟦480 + 240⟧) em vez de subtrair."
    },
    "traps": {
     "A": "formula",
@@ -127,7 +127,7 @@
     "A": "15 sacas/ha divide 9.000 kg por 600, usando uma saca de 600 kg, que não é a do enunciado.",
     "B": "37,5 sacas/ha divide 150 sacas por 4 hectares, quando a lavoura tem apenas 2.",
     "C": "60 sacas/ha confunde o peso de uma saca (60 kg) com o rendimento por hectare.",
-    "D": "Correto: 9 t = 9.000 kg; 9.000 ÷ 60 = 150 sacas; 150 ÷ 2 ha = 75 sacas por hectare.",
+    "D": "Correto: ⟦9\\text{ t} = 9.000\\text{ kg}⟧; ⟦9.000 \\div 60 = 150⟧ sacas; ⟦150 \\div 2 = 75⟧ sacas por hectare.",
     "E": "150 sacas/ha é o total de sacas da lavoura, sem dividir pelos 2 hectares."
    },
    "traps": {
@@ -152,10 +152,10 @@
    ],
    "ans": "C",
    "ex": {
-    "A": "5% usa 20 sacas, a diferença entre 2022 e 2023 (400 − 380), que não é a variação pedida.",
+    "A": "5% usa 20 sacas, a diferença entre 2022 e 2023 (⟦400 - 380⟧), que não é a variação pedida.",
     "B": "16,7% divide o aumento de 80 pelo valor de 2024 (480). A variação usa o valor inicial, que é o de 2023.",
-    "C": "Correto: a soma dos três anos é 3 × 420 = 1.260; 2024 = 1.260 − 380 − 400 = 480; (480 − 400) ÷ 400 = 20%.",
-    "D": "25% divide 100 sacas, a diferença entre 2022 e 2024 (480 − 380), por 400. Esses anos não são consecutivos.",
+    "C": "Correto: a soma dos três anos é ⟦3 \\times 420 = 1.260⟧; 2024 = ⟦1.260 - 380 - 400 = 480⟧; ⟦(480 - 400) \\div 400 = 20\\%⟧.",
+    "D": "25% divide 100 sacas, a diferença entre 2022 e 2024 (⟦480 - 380⟧), por 400. Esses anos não são consecutivos.",
     "E": "80% usa o aumento de 80 sacas como se fosse percentual, sem dividir pelo valor de 2023."
    },
    "traps": {
@@ -184,7 +184,7 @@
     "B": "9% divide 90 por 1.000, base que não aparece no enunciado.",
     "C": "12,5% divide 90 (a mista de 2023, sem o aumento) por 720. Falta aplicar o crescimento de 20%.",
     "D": "13,5% divide 108 por 800, base que não é o total de 2024, que é 720.",
-    "E": "Correto: 90 × 1,2 = 108 estabelecimentos mistos em 2024; 108 ÷ 720 = 0,15, ou seja, 15%."
+    "E": "Correto: ⟦90 \\times 1{,}2 = 108⟧ estabelecimentos mistos em 2024; ⟦108 \\div 720 = 0{,}15⟧, ou seja, 15%."
    },
    "traps": {
     "A": "unidade",
@@ -209,7 +209,7 @@
    "ans": "B",
    "ex": {
     "A": "Somente I deixa de fora a queda de B, que é verdadeira: 180 é 10% menos que 200.",
-    "B": "Correto: A cresceu 60 sacas sobre 300 (20%); B caiu 20 sacas sobre 200 (10%); a afirmativa III é falsa, pois 360 + 180 = 540, e não 530.",
+    "B": "Correto: A cresceu 60 sacas sobre 300 (20%); B caiu 20 sacas sobre 200 (10%); a afirmativa III é falsa, pois ⟦360 + 180 = 540⟧, e não 530.",
     "C": "I e III aceita a soma de 530, que está errada: a produção de 2023 é 540 sacas.",
     "D": "II e III aceita a soma de 530 como correta e deixa de fora o crescimento de A, que é verdadeiro.",
     "E": "I, II e III aceita a soma de 530 como correta. Com 360 e 180, o total é 540."
@@ -226,7 +226,7 @@
   },
   {
    "tag": "trajeto em mapa com escala",
-   "cmd": "Em um mapa na escala 1:100.000, um recenseador percorre o trecho de A a B, que mede 4 cm, e depois o trecho de B a C, que mede 2,5 cm. Qual é a distância percorrida, em quilômetros, de A até C?",
+   "cmd": "Em um mapa na escala ⟦1:100.000⟧, um recenseador percorre o trecho de A a B, que mede 4 cm, e depois o trecho de B a C, que mede 2,5 cm. Qual é a distância percorrida, em quilômetros, de A até C?",
    "alts": [
     "0,65 km",
     "1,5 km",
@@ -238,8 +238,8 @@
    "ex": {
     "A": "0,65 km divide 650.000 cm por 1.000.000, fator errado: 1 km tem 100.000 cm.",
     "B": "1,5 km subtrai 2,5 cm de 4 cm; trechos percorridos somam-se, e não se subtraem.",
-    "C": "4 km é só o primeiro trecho (4 cm × 100.000 = 400.000 cm = 4 km), deixando de fora o segundo.",
-    "D": "Correto: 4 + 2,5 = 6,5 cm; 6,5 × 100.000 = 650.000 cm = 6.500 m = 6,5 km.",
+    "C": "4 km é só o primeiro trecho (⟦4\\text{ cm} \\times 100.000 = 400.000\\text{ cm} = 4\\text{ km}⟧), deixando de fora o segundo.",
+    "D": "Correto: ⟦4 + 2{,}5 = 6{,}5\\text{ cm}⟧; ⟦6{,}5 \\times 100.000 = 650.000\\text{ cm} = 6.500\\text{ m} = 6{,}5\\text{ km}⟧.",
     "E": "65 km multiplica por 10 sem motivo. 650.000 cm são 6.500 m, ou seja, 6,5 km."
    },
    "traps": {

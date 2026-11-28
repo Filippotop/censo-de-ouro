@@ -12,10 +12,10 @@
    ],
    "ans": "A",
    "ex": {
-    "A": "Correta: perímetro = 12 + 9 + 15 = 36 m; tirando o portão de 3 m, sobram 33 m de arame.",
+    "A": "Correta: perímetro = ⟦12 + 9 + 15 = 36\\text{ m}⟧; tirando o portão de 3 m, sobram 33 m de arame.",
     "B": "36 m é o perímetro inteiro. Ignora o portão, que não recebe arame.",
-    "C": "39 m soma o portão em vez de descontá-lo: 36 + 3.",
-    "D": "42 m soma o portão duas vezes: 36 + 2 × 3.",
+    "C": "39 m soma o portão em vez de descontá-lo: ⟦36 + 3⟧.",
+    "D": "42 m soma o portão duas vezes: ⟦36 + 2 \\times 3⟧.",
     "E": "45 m soma um lado de 9 m a mais ao perímetro; o triângulo tem só três lados."
    },
    "traps": {
@@ -40,11 +40,11 @@
    ],
    "ans": "E",
    "ex": {
-    "A": "49 m² é a área antiga, 7 × 7. Esquece o aumento.",
-    "B": "56 m² aumenta só um lado, 7 × 8, e deixa o outro igual.",
-    "C": "64 m² é 8 × 8: aumenta os lados em 1 m, e não em 2 m.",
+    "A": "49 m² é a área antiga, ⟦7 \\times 7⟧. Esquece o aumento.",
+    "B": "56 m² aumenta só um lado, ⟦7 \\times 8⟧, e deixa o outro igual.",
+    "C": "64 m² é ⟦8 \\times 8⟧: aumenta os lados em 1 m, e não em 2 m.",
     "D": "72 m² aumenta um lado em 1 m e o outro em 2 m, o que não corresponde a um quadrado.",
-    "E": "Correta: novo lado = 7 + 2 = 9 m; área = 9 × 9 = 81 m²."
+    "E": "Correta: novo lado = ⟦7 + 2 = 9\\text{ m}⟧; área = ⟦9 \\times 9 = 81\\text{ m}^2⟧."
    },
    "traps": {
     "A": "detalhe",
@@ -68,11 +68,11 @@
    ],
    "ans": "B",
    "ex": {
-    "A": "18,4 m desconta a porta duas vezes: 20 − 2 × 0,8.",
-    "B": "Correta: perímetro = 2 × (6 + 4) = 20 m; a porta tira 0,8 m; 20 − 0,8 = 19,2 m.",
+    "A": "18,4 m desconta a porta duas vezes: ⟦20 - 2 \\times 0{,}8⟧.",
+    "B": "Correta: perímetro = ⟦2 \\times (6 + 4) = 20\\text{ m}⟧; a porta tira 0,8 m; ⟦20 - 0{,}8 = 19{,}2\\text{ m}⟧.",
     "C": "20 m é o contorno inteiro. Não desconta a porta.",
     "D": "20,8 m soma a porta ao contorno, em vez de descontá-la.",
-    "E": "24 m é a área da sala, 6 × 4 m². Rodapé é medido em metros, e não em metros quadrados."
+    "E": "24 m é a área da sala, ⟦6 \\times 4\\text{ m}^2⟧. Rodapé é medido em metros, e não em metros quadrados."
    },
    "traps": {
     "A": "formula",
@@ -96,9 +96,9 @@
    ],
    "ans": "C",
    "ex": {
-    "A": "0,1 ha divide 10.000 m² por 100.000: a conversão está errada.",
-    "B": "0,25 ha divide a área duas vezes por 2 (10.000 ÷ 4).",
-    "C": "Correta: área = 100 × 100 = 10.000 m² = 1 ha; metade é 5.000 m² = 0,5 ha.",
+    "A": "0,1 ha vem de ⟦10.000\\text{ m}^2 \\div 100.000 = 0{,}1⟧: a conversão está errada.",
+    "B": "0,25 ha divide a área duas vezes por 2 (⟦10.000 \\div 4⟧).",
+    "C": "Correta: área = ⟦100 \\times 100 = 10.000\\text{ m}^2 = 1\\text{ ha}⟧; metade é ⟦5.000\\text{ m}^2 = 0{,}5\\text{ ha}⟧.",
     "D": "1 ha é o terreno inteiro. A pergunta quer só o pasto, que é metade.",
     "E": "10 ha usa 100.000 m² para o terreno: erro de unidade ao converter."
    },
@@ -125,10 +125,10 @@
    "ans": "B",
    "ex": {
     "A": "8 m² divide a área por 4, dividindo por 2 uma vez a mais do que a metade pede.",
-    "B": "Correta: área = (10 + 6) × 4 ÷ 2 = 32 m²; metade é 16 m².",
-    "C": "20 m² usa só a base maior, como se fosse um triângulo: 10 × 4 ÷ 2.",
+    "B": "Correta: área = ⟦(10 + 6) \\times 4 \\div 2 = 32\\text{ m}^2⟧; metade é 16 m².",
+    "C": "20 m² usa só a base maior, como se fosse um triângulo: ⟦10 \\times 4 \\div 2⟧.",
     "D": "32 m² é a área total do terreno. Esquece que só metade é usada.",
-    "E": "40 m² calcula um retângulo 10 × 4, com a base maior, e não o trapézio."
+    "E": "40 m² calcula um retângulo ⟦10 \\times 4⟧, com a base maior, e não o trapézio."
    },
    "traps": {
     "A": "formula",
@@ -152,8 +152,8 @@
    ],
    "ans": "B",
    "ex": {
-    "A": "36 m desconta o canto de 4 m do contorno. Retirar o canto troca dois lados por outros dois de mesma soma; o contorno continua 2 × (12 + 8) = 40 m.",
-    "B": "Correta: contorno do L = 2 × (12 + 8) = 40 m; o portão tira 2 m: 40 − 2 = 38 m.",
+    "A": "36 m desconta o canto de 4 m do contorno. Retirar o canto troca dois lados por outros dois de mesma soma; o contorno continua ⟦2 \\times (12 + 8) = 40\\text{ m}⟧.",
+    "B": "Correta: contorno do L = ⟦2 \\times (12 + 8) = 40\\text{ m}⟧; o portão tira 2 m: ⟦40 - 2 = 38\\text{ m}⟧.",
     "C": "40 m é o contorno sem descontar o portão.",
     "D": "42 m soma o portão, em vez de descontá-lo.",
     "E": "44 m soma o canto de 4 m ao contorno. O canto retirado não faz mais parte da cerca."
@@ -180,9 +180,9 @@
    ],
    "ans": "C",
    "ex": {
-    "A": "7,5 m³ toma um quarto do volume total (30 ÷ 4), em vez da metade.",
+    "A": "7,5 m³ toma um quarto do volume total (⟦30 \\div 4⟧), em vez da metade.",
     "B": "12 m³ é só a área da base. Falta multiplicar pela altura da água.",
-    "C": "Correta: volume total = 12 × 2,5 = 30 m³; metade da altura é 1,25 m; 12 × 1,25 = 15 m³.",
+    "C": "Correta: volume total = ⟦12 \\times 2{,}5 = 30\\text{ m}^3⟧; metade da altura é 1,25 m; ⟦12 \\times 1{,}25 = 15\\text{ m}^3⟧.",
     "D": "30 m³ é o volume do reservatório inteiro, sem considerar que está cheio só até a metade.",
     "E": "60 m³ dobra a altura, usando 5 m em vez de 2,5 m."
    },
@@ -198,7 +198,7 @@
   },
   {
    "tag": "área de círculo pelo diâmetro",
-   "cmd": "Uma boca de poço circular tem 8 m de diâmetro. Em volta dela será feita uma calçada circular de 1 m de largura, que forma um círculo maior com a boca. Considere π = 3. Qual é a área desse círculo maior, somando a boca e a calçada, em m²?",
+   "cmd": "Uma boca de poço circular tem 8 m de diâmetro. Em volta dela será feita uma calçada circular de 1 m de largura, que forma um círculo maior com a boca. Considere ⟦\\pi = 3⟧. Qual é a área desse círculo maior, somando a boca e a calçada, em m²?",
    "alts": [
     "12 m²",
     "24 m²",
@@ -208,11 +208,11 @@
    ],
    "ans": "E",
    "ex": {
-    "A": "12 m² é π × raio (3 × 4), sem elevar o raio ao quadrado.",
-    "B": "24 m² é π × diâmetro (3 × 8). A área usa raio ao quadrado, e não o diâmetro.",
-    "C": "27 m² é só a calçada, 75 − 48. A pergunta pede o círculo inteiro.",
+    "A": "12 m² é ⟦\\pi \\times \\text{raio} = 3 \\times 4⟧, sem elevar o raio ao quadrado.",
+    "B": "24 m² é ⟦\\pi \\times \\text{diâmetro} = 3 \\times 8⟧. A área usa raio ao quadrado, e não o diâmetro.",
+    "C": "27 m² é só a calçada, ⟦75 - 48⟧. A pergunta pede o círculo inteiro.",
     "D": "48 m² é a área da boca do poço, sem a calçada.",
-    "E": "Correta: raio da boca = 8 ÷ 2 = 4 m; raio com a calçada = 4 + 1 = 5 m; área = 3 × 5² = 75 m²."
+    "E": "Correta: raio da boca = ⟦8 \\div 2 = 4\\text{ m}⟧; raio com a calçada = ⟦4 + 1 = 5\\text{ m}⟧; área = ⟦3 \\times 5^2 = 75\\text{ m}^2⟧."
    },
    "traps": {
     "A": "formula",
@@ -226,7 +226,7 @@
   },
   {
    "tag": "comprimento da circunferência",
-   "cmd": "Uma pista circular tem 20 m de diâmetro. Considere π = 3. Um corredor dá cinco voltas completas em torno dessa pista. Quantos metros ele percorre no total?",
+   "cmd": "Uma pista circular tem 20 m de diâmetro. Considere ⟦\\pi = 3⟧. Um corredor dá cinco voltas completas em torno dessa pista. Quantos metros ele percorre no total?",
    "alts": [
     "60 m",
     "240 m",
@@ -238,9 +238,9 @@
    "ex": {
     "A": "60 m é uma volta só. O corredor dá cinco.",
     "B": "240 m conta quatro voltas, e não cinco.",
-    "C": "Correta: circunferência = π × diâmetro = 3 × 20 = 60 m; cinco voltas = 5 × 60 = 300 m.",
-    "D": "600 m usa 2 × π × diâmetro = 120 m por volta. A circunferência é π × diâmetro, sem o dobro.",
-    "E": "1.200 m multiplica o comprimento pelo diâmetro (60 × 20). A conta não corresponde a voltas."
+    "C": "Correta: circunferência = ⟦\\pi \\times \\text{diâmetro} = 3 \\times 20 = 60\\text{ m}⟧; cinco voltas = ⟦5 \\times 60 = 300\\text{ m}⟧.",
+    "D": "600 m usa ⟦2 \\times \\pi \\times \\text{diâmetro} = 120\\text{ m}⟧ por volta. A circunferência é ⟦\\pi \\times \\text{diâmetro}⟧, sem o dobro.",
+    "E": "1.200 m multiplica o comprimento pelo diâmetro (⟦60 \\times 20⟧). A conta não corresponde a voltas."
    },
    "traps": {
     "A": "detalhe",
@@ -254,7 +254,7 @@
   },
   {
    "tag": "volume de cilindro em litros",
-   "cmd": "Um tanque cilíndrico tem raio de 2 m e altura de 5 m. Considere π = 3. O tanque está cheio de água até quatro quintos da sua altura. Considere 1 m³ igual a 1.000 litros. Quantos litros de água ele contém?",
+   "cmd": "Um tanque cilíndrico tem raio de 2 m e altura de 5 m. Considere ⟦\\pi = 3⟧. O tanque está cheio de água até quatro quintos da sua altura. Considere 1 m³ igual a 1.000 litros. Quantos litros de água ele contém?",
    "alts": [
     "4.800 litros",
     "12.000 litros",
@@ -265,9 +265,9 @@
    "ans": "D",
    "ex": {
     "A": "4.800 litros multiplica 48 m³ por 100 em vez de por 1.000: erro de unidade.",
-    "B": "12.000 litros usa um quinto da altura, trocando 4/5 por 1/5.",
+    "B": "12.000 litros usa um quinto da altura, trocando ⟦\\frac{4}{5}⟧ por ⟦\\frac{1}{5}⟧.",
     "C": "24.000 litros usa dois quintos, e não quatro quintos.",
-    "D": "Correta: volume total = 3 × 2² × 5 = 60 m³; quatro quintos de 60 m³ = 48 m³; 48 × 1.000 = 48.000 litros.",
+    "D": "Correta: volume total = ⟦3 \\times 2^2 \\times 5 = 60\\text{ m}^3⟧; ⟦\\frac{4}{5} \\times 60 = 48\\text{ m}^3⟧; ⟦48 \\times 1.000 = 48.000\\text{ litros}⟧.",
     "E": "60.000 litros é o tanque inteiro. Não considera que está cheio só até quatro quintos."
    },
    "traps": {
@@ -292,8 +292,8 @@
    ],
    "ans": "B",
    "ex": {
-    "A": "125 m² desconta o canteiro duas vezes (300 − 2 × 25 = 250) e depois divide por 2.",
-    "B": "Correta: quintal = 20 × 15 = 300 m²; canteiro = 5 × 5 = 25 m²; sobram 275 m²; metade é 137,5 m².",
+    "A": "125 m² desconta o canteiro duas vezes (⟦300 - 2 \\times 25 = 250⟧) e depois divide por 2.",
+    "B": "Correta: quintal = ⟦20 \\times 15 = 300\\text{ m}^2⟧; canteiro = ⟦5 \\times 5 = 25\\text{ m}^2⟧; sobram 275 m²; metade é 137,5 m².",
     "C": "150 m² é metade do quintal inteiro. Esquece o canteiro, que não recebe grama.",
     "D": "275 m² é a área livre, mas a grama cobre só metade dela.",
     "E": "300 m² é o quintal inteiro, incluindo o canteiro."
@@ -320,9 +320,9 @@
    ],
    "ans": "C",
    "ex": {
-    "A": "0,6 ha divide 60.000 m² por 100.000: o fator de conversão está errado. Um hectare tem 10.000 m².",
+    "A": "0,6 ha vem de ⟦60.000\\text{ m}^2 \\div 100.000 = 0{,}6⟧: o fator de conversão está errado. Um hectare tem 10.000 m².",
     "B": "1,5 ha divide a área por 4, e não por 2.",
-    "C": "Correta: perímetro = 2 × (comprimento + 200) = 1.000, logo comprimento = 300 m; área = 300 × 200 = 60.000 m²; metade é 30.000 m² = 3 ha.",
+    "C": "Correta: perímetro = ⟦2 \\times (\\text{comprimento} + 200) = 1.000⟧, logo comprimento = 300 m; área = ⟦300 \\times 200 = 60.000\\text{ m}^2⟧; metade é ⟦30.000\\text{ m}^2 = 3\\text{ ha}⟧.",
     "D": "6 ha é o campo inteiro, 60.000 m². A soja ocupa só a metade.",
     "E": "60 ha confunde metros quadrados com hectares: 60.000 m² são 6 ha, não 60."
    },
@@ -344,15 +344,15 @@
   },
   {
    "q": "Qual é a fórmula da área do trapézio?",
-   "a": "(base maior + base menor) × altura ÷ 2."
+   "a": "⟦(\\text{base maior} + \\text{base menor}) \\times \\text{altura} \\div 2⟧."
   },
   {
    "q": "Qual é a fórmula do comprimento da circunferência, com π?",
-   "a": "π × diâmetro, ou 2 × π × raio."
+   "a": "⟦\\pi \\times \\text{diâmetro}⟧, ou ⟦2 \\times \\pi \\times \\text{raio}⟧."
   },
   {
    "q": "Qual é a fórmula do volume de um cilindro?",
-   "a": "Área da base × altura (π × raio² × altura)."
+   "a": "⟦\\text{área da base} \\times \\text{altura}⟧ (⟦\\pi \\times \\text{raio}^2 \\times \\text{altura}⟧)."
   },
   {
    "q": "Quantos hectares tem 10.000 m²?",
@@ -372,7 +372,7 @@
   {
    "s": "Em um retângulo com 8 m de base e 5 m de altura, a área é 13 m².",
    "v": false,
-   "why": "A área é base × altura = 8 × 5 = 40 m². 13 é a soma."
+   "why": "A área é ⟦\\text{base} \\times \\text{altura} = 8 \\times 5 = 40\\text{ m}^2⟧. 13 é a soma."
   },
   {
    "s": "Retirar um canto quadrado de um retângulo sempre diminui o seu perímetro.",
@@ -382,7 +382,7 @@
   {
    "s": "Um cilindro de base 12 m² e altura 2 m tem volume de 14 m³.",
    "v": false,
-   "why": "Volume = área da base × altura = 12 × 2 = 24 m³."
+   "why": "Volume = ⟦\\text{área da base} \\times \\text{altura}⟧ = ⟦12 \\times 2 = 24\\text{ m}^3⟧."
   },
   {
    "s": "Um quadrado de 10 m de lado tem perímetro de 40 m.",
@@ -390,9 +390,9 @@
    "why": "Perímetro = 4 × 10 = 40 m."
   },
   {
-   "s": "Um círculo de diâmetro 2 m tem área de 3 m², com π = 3.",
+   "s": "Um círculo de diâmetro 2 m tem área de 3 m², com ⟦\\pi = 3⟧.",
    "v": true,
-   "why": "Raio = 1 m; área = 3 × 1² = 3 m²."
+   "why": "Raio = 1 m; área = ⟦3 \\times 1^2 = 3\\text{ m}^2⟧."
   }
  ]
 }

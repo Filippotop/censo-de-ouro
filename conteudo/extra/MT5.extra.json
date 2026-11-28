@@ -12,11 +12,11 @@
    ],
    "ans": "D",
    "ex": {
-    "A": "55 é lavoura mais mista depois da transferência (45 + 10): deixa a pecuária de fora da soma.",
-    "B": "70 é lavoura mais mista antes da transferência (45 + 25): deixa a pecuária de fora.",
-    "C": "75 é lavoura mais pecuária (45 + 30): esquece a atividade mista, que ficou com 10.",
-    "D": "Correto: 45 + 30 + 10 = 85 estabelecimentos, com a mista reduzida para 10.",
-    "E": "100 ignora a transferência e soma a mista antiga (45 + 30 + 25)."
+    "A": "55 é lavoura mais mista depois da transferência (⟦45 + 10⟧): deixa a pecuária de fora da soma.",
+    "B": "70 é lavoura mais mista antes da transferência (⟦45 + 25⟧): deixa a pecuária de fora.",
+    "C": "75 é lavoura mais pecuária (⟦45 + 30⟧): esquece a atividade mista, que ficou com 10.",
+    "D": "Correto: ⟦45 + 30 + 10 = 85⟧ estabelecimentos, com a mista reduzida para 10.",
+    "E": "100 ignora a transferência e soma a mista antiga (⟦45 + 30 + 25⟧)."
    },
    "traps": {
     "A": "formula",
@@ -40,11 +40,11 @@
    ],
    "ans": "A",
    "ex": {
-    "A": "Correto: 1.240 − 700 − 380 = 160 domicílios em C e D juntos; 160 ÷ 2 = 80 em cada um.",
+    "A": "Correto: ⟦1.240 - 700 - 380 = 160⟧ domicílios em C e D juntos; ⟦160 \\div 2 = 80⟧ em cada um.",
     "B": "160 é o total de C e D juntos. A pergunta pede o valor de cada setor, e falta dividir por 2.",
-    "C": "270 é (1.240 − 700) ÷ 2: esquece o setor B ao subtrair.",
-    "D": "430 é (1.240 − 380) ÷ 2: esquece o setor A ao subtrair.",
-    "E": "540 é 1.240 − 700: deixa o setor B de fora e não divide por 2."
+    "C": "270 é ⟦(1.240 - 700) \\div 2⟧: esquece o setor B ao subtrair.",
+    "D": "430 é ⟦(1.240 - 380) \\div 2⟧: esquece o setor A ao subtrair.",
+    "E": "540 é ⟦1.240 - 700⟧: deixa o setor B de fora e não divide por 2."
    },
    "traps": {
     "B": "detalhe",
@@ -69,10 +69,10 @@
    "ans": "B",
    "ex": {
     "A": "802,5 soma 2,5 e 800 sem converter os quilômetros para metros.",
-    "B": "Correto: 2,5 km = 2.500 m; 2.500 + 800 = 3.300 m.",
-    "C": "3.500 converte 800 m para 1 km e soma: 2,5 km + 1 km = 3,5 km, ou 3.500 m.",
+    "B": "Correto: ⟦2{,}5\\text{ km} = 2.500\\text{ m}⟧; ⟦2.500 + 800 = 3.300\\text{ m}⟧.",
+    "C": "3.500 converte 800 m para 1 km e soma: ⟦2{,}5\\text{ km} + 1\\text{ km} = 3{,}5\\text{ km}⟧, ou 3.500 m.",
     "D": "4.000 arredonda 2,5 km para 3 km e 800 m para 1 km.",
-    "E": "25.800 m usa 1 km = 10.000 m: 2,5 × 10.000 + 800."
+    "E": "25.800 m usa ⟦1\\text{ km} = 10.000\\text{ m}⟧: ⟦2{,}5 \\times 10.000 + 800⟧."
    },
    "traps": {
     "A": "unidade",
@@ -96,10 +96,10 @@
    ],
    "ans": "A",
    "ex": {
-    "A": "Correto: média = (60 + 120 + 30) ÷ 3 = 70; 120 − 70 = 50.",
-    "B": "60 é 120 − 60: compara Beta com Alfa, e não com a média.",
+    "A": "Correto: média = ⟦(60 + 120 + 30) \\div 3 = 70⟧; ⟦120 - 70 = 50⟧.",
+    "B": "60 é ⟦120 - 60⟧: compara Beta com Alfa, e não com a média.",
     "C": "70 é a média, não a diferença: a pergunta pede quanto Beta fica acima dela.",
-    "D": "90 é 120 − 30: compara Beta com o município de menor número.",
+    "D": "90 é ⟦120 - 30⟧: compara Beta com o município de menor número.",
     "E": "210 é a soma dos três municípios, e não a diferença com a média."
    },
    "traps": {
@@ -127,8 +127,8 @@
     "A": "8 são as fêmeas que não são brancas. A pergunta pede os coelhos não brancos, machos incluídos.",
     "B": "11 são os machos que não são brancos. Deixa de fora as fêmeas não brancas.",
     "C": "17 é o total de brancos. A pergunta pede o contrário, os que não são brancos.",
-    "D": "Correto: brancos = 12 + 5 = 17; não brancos = 36 − 17 = 19.",
-    "E": "24 é 36 − 12: tira só as fêmeas brancas e esquece os 5 machos brancos."
+    "D": "Correto: ⟦\\text{brancos} = 12 + 5 = 17⟧; ⟦\\text{não brancos} = 36 - 17 = 19⟧.",
+    "E": "24 é ⟦36 - 12⟧: tira só as fêmeas brancas e esquece os 5 machos brancos."
    },
    "traps": {
     "A": "detalhe",
@@ -180,11 +180,11 @@
    ],
    "ans": "B",
    "ex": {
-    "A": "1 km sai de 4 − 3, subtraindo um trecho de outro eixo.",
-    "B": "Correto: norte e sul se anulam (3 − 3 = 0); leste menos oeste dá 4 − 2 = 2 km.",
+    "A": "1 km sai de ⟦4 - 3⟧, subtraindo um trecho de outro eixo.",
+    "B": "Correto: norte e sul se anulam (⟦3 - 3 = 0⟧); leste menos oeste dá ⟦4 - 2 = 2\\text{ km}⟧.",
     "C": "4 km é só o trecho para o leste, sem descontar o retorno para oeste.",
     "D": "5 km é a hipotenusa de 3 e 4, que ignora o retorno ao sul e a volta ao oeste.",
-    "E": "12 km soma todos os trechos percorridos (3 + 4 + 3 + 2), e não a distância em linha reta."
+    "E": "12 km soma todos os trechos percorridos (⟦3 + 4 + 3 + 2⟧), e não a distância em linha reta."
    },
    "traps": {
     "A": "formula",
@@ -208,7 +208,7 @@
    ],
    "ans": "A",
    "ex": {
-    "A": "Correto: a soma dos quatro é 4 × 150 = 600; 600 − (120 + 180 + 210) = 90.",
+    "A": "Correto: a soma dos quatro é ⟦4 \\times 150 = 600⟧; ⟦600 - (120 + 180 + 210) = 90⟧.",
     "B": "120 é o valor de um dos municípios conhecidos, e não o do quarto.",
     "C": "150 é a própria média. Ela não é o valor do quarto município.",
     "D": "510 é a soma dos três conhecidos. Falta subtrair esse total do total de 600.",
@@ -236,11 +236,11 @@
    ],
    "ans": "A",
    "ex": {
-    "A": "Correto: vazios = 320 − 40 = 280; 280 ÷ 800 = 0,35, ou seja, 35%.",
-    "B": "40% é o percentual de vazios antes da nova visita (320 ÷ 800).",
-    "C": "45% soma os 40 ao total de vazios (360 ÷ 800), em vez de tirar.",
-    "D": "60% é o percentual de ocupados antes da visita (480 ÷ 800).",
-    "E": "65% é o percentual de ocupados depois da visita (520 ÷ 800), o oposto do pedido."
+    "A": "Correto: ⟦\\text{vazios} = 320 - 40 = 280⟧; ⟦280 \\div 800 = 0{,}35⟧, ou seja, 35%.",
+    "B": "40% é o percentual de vazios antes da nova visita (⟦320 \\div 800⟧).",
+    "C": "45% soma os 40 ao total de vazios (⟦360 \\div 800⟧), em vez de tirar.",
+    "D": "60% é o percentual de ocupados antes da visita (⟦480 \\div 800⟧).",
+    "E": "65% é o percentual de ocupados depois da visita (⟦520 \\div 800⟧), o oposto do pedido."
    },
    "traps": {
     "B": "detalhe",
@@ -254,7 +254,7 @@
   },
   {
    "tag": "escala de mapa inversa",
-   "cmd": "Em um mapa na escala 1:50.000, um percurso aparece em dois trechos de uma mesma estrada, de 4 cm e de 6 cm, um depois do outro. Qual é a distância real total do percurso, em quilômetros?",
+   "cmd": "Em um mapa na escala ⟦1:50.000⟧, um percurso aparece em dois trechos de uma mesma estrada, de 4 cm e de 6 cm, um depois do outro. Qual é a distância real total do percurso, em quilômetros?",
    "alts": [
     "0,5 km",
     "2 km",
@@ -265,9 +265,9 @@
    "ans": "C",
    "ex": {
     "A": "0,5 km sai de 500.000 cm lidos como 500 m: erro de casa decimal na conversão.",
-    "B": "2 km considera só o trecho de 4 cm (4 × 50.000 = 200.000 cm).",
-    "C": "Correto: 4 + 6 = 10 cm; 10 × 50.000 = 500.000 cm = 5.000 m = 5 km.",
-    "D": "10 km usa a escala 1:100.000 (10 × 100.000 = 1.000.000 cm).",
+    "B": "2 km considera só o trecho de 4 cm (⟦4 \\times 50.000 = 200.000\\text{ cm}⟧).",
+    "C": "Correto: ⟦4 + 6 = 10\\text{ cm}⟧; ⟦10 \\times 50.000 = 500.000\\text{ cm} = 5.000\\text{ m} = 5\\text{ km}⟧.",
+    "D": "10 km usa a escala ⟦1:100.000⟧ (⟦10 \\times 100.000 = 1.000.000\\text{ cm}⟧).",
     "E": "50 km multiplica o resultado por dez na conversão de unidades."
    },
    "traps": {
@@ -295,7 +295,7 @@
     "A": "432,5 é a média se 2025 tivesse caído 25% em relação a 2024 (330 sacas), e não subido.",
     "B": "460 é a produção de 2023, e não a média dos quatro anos.",
     "C": "466,7 é a média de 2022 a 2024, sem contar 2025.",
-    "D": "Correto: 2025 = 440 × 1,25 = 550; (500 + 460 + 440 + 550) ÷ 4 = 487,5.",
+    "D": "Correto: 2025 = ⟦440 \\times 1{,}25 = 550⟧; ⟦(500 + 460 + 440 + 550) \\div 4 = 487{,}5⟧.",
     "E": "550 é a produção de 2025, e não a média."
    },
    "traps": {
@@ -320,11 +320,11 @@
    ],
    "ans": "C",
    "ex": {
-    "A": "28 é (900 + 500) ÷ (30 + 20): deixa Z de fora das duas somas.",
+    "A": "28 é ⟦(900 + 500) \\div (30 + 20)⟧: deixa Z de fora das duas somas.",
     "B": "28,3 é a média simples das três produtividades (30, 25 e 30), sem ponderar pela área.",
-    "C": "Correto: 900 + 500 + 1.500 = 2.900 sacas; 30 + 20 + 50 = 100 hectares; 2.900 ÷ 100 = 29.",
+    "C": "Correto: ⟦900 + 500 + 1.500 = 2.900⟧ sacas; ⟦30 + 20 + 50 = 100⟧ hectares; ⟦2.900 \\div 100 = 29⟧.",
     "D": "30 é a produtividade de X ou de Z, e não a do conjunto.",
-    "E": "58 divide o total de sacas pela área de Z (2.900 ÷ 50), e não pela área total."
+    "E": "58 divide o total de sacas pela área de Z (⟦2.900 \\div 50⟧), e não pela área total."
    },
    "traps": {
     "A": "formula",
@@ -351,7 +351,7 @@
    "a": "1.000 metros."
   },
   {
-   "q": "Em um mapa na escala 1:50.000, quantos centímetros do terreno correspondem a 1 cm do mapa?",
+   "q": "Em um mapa na escala ⟦1:50.000⟧, quantos centímetros do terreno correspondem a 1 cm do mapa?",
    "a": "50.000 cm."
   },
   {
@@ -372,7 +372,7 @@
   {
    "s": "Para converter 2,5 km em metros, multiplica-se por 100.",
    "v": false,
-   "why": "Multiplica-se por 1.000: 2,5 km = 2.500 m. Por 100 daria 250 m."
+   "why": "Multiplica-se por 1.000: ⟦2{,}5\\text{ km} = 2.500\\text{ m}⟧. Por 100 daria 250 m."
   },
   {
    "s": "Em um croqui, a distância percorrida é a soma dos trechos, mesmo quando o trajeto volta ao ponto de partida.",
@@ -380,7 +380,7 @@
    "why": "Cada trecho percorrido conta, inclusive a volta; a linha reta é outra medida."
   },
   {
-   "s": "Na escala 1:50.000, 1 cm no mapa corresponde a 50.000 cm no terreno.",
+   "s": "Na escala ⟦1:50.000⟧, 1 cm no mapa corresponde a 50.000 cm no terreno.",
    "v": true,
    "why": "É a própria definição da escala."
   },

@@ -21,7 +21,7 @@ let n = 0; const mapa = {};
 feitas.forEach(id => { for (let i = 0; i < PESO[id]; i++) mapa[++n] = id; });
 fs.writeFileSync(path.join(ROOT, 'data', 'peso.js'), `/* Gerado por tools/registra-estacoes.mjs. ESTIMATIVA (não oficial) de quantas questões da prova caem em cada estação. */\nwindow.DATA = window.DATA || {};\nwindow.DATA.mapa2023 = ${JSON.stringify(mapa)};\n`);
 
-const arquivos = ['data/peso.js', ...(fs.existsSync(path.join(ROOT, 'data', 'plano.js')) ? ['data/plano.js'] : []), ...feitas.map(id => `data/estacoes/${id}.js`)];
+const arquivos = ['data/peso.js', ...(fs.existsSync(path.join(ROOT, 'data', 'plano.js')) ? ['data/plano.js'] : []), ...feitas.map(id => `data/estacoes/${id}.js`), ...(fs.existsSync(path.join(ROOT, 'data', 'provas')) ? fs.readdirSync(path.join(ROOT, 'data', 'provas')).filter(f => f.endsWith('.js')).sort().map(f => `data/provas/${f}`) : [])];
 
 const H = path.join(ROOT, 'index.html');
 let html = fs.readFileSync(H, 'utf8'); const crlf = html.includes('\r\n'); html = html.replace(/\r\n/g, '\n');
@@ -40,7 +40,7 @@ const m = sw.match(/const SHELL_FILES=(\[[\s\S]*?\]);/);
 if (!m) { console.error('sw.js sem SHELL_FILES'); process.exit(1); }
 const fmDir = path.join(ROOT, 'img', 'fm');
 const fmArqs = [...(fs.existsSync(path.join(ROOT, 'data', 'fm.js')) ? ['data/fm.js'] : []), ...(fs.existsSync(fmDir) ? fs.readdirSync(fmDir).filter(f => f.endsWith('.svg')).map(f => 'img/fm/' + f) : [])];
-const lista = JSON.parse(m[1]).filter(f => !/^data\/(estacoes\/|peso\.js|plano\.js|fm\.js)|^img\/fm\//.test(f)).concat(arquivos, fmArqs).sort();
+const lista = JSON.parse(m[1]).filter(f => !/^data\/(estacoes\/|provas\/|peso\.js|plano\.js|fm\.js)|^img\/fm\//.test(f)).concat(arquivos, fmArqs).sort();
 sw = sw.replace(/const SHELL_FILES=\[[\s\S]*?\];/, () => `const SHELL_FILES=${JSON.stringify(lista)};`);
 fs.writeFileSync(S, sw);
 console.log(`registradas ${feitas.length} estação(ões): ${feitas.join(', ') || '(nenhuma)'}; ${n} questões no mapa de pesos`);

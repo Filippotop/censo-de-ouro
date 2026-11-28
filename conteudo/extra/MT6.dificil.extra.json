@@ -12,11 +12,11 @@
    ],
    "ans": "C",
    "ex": {
-    "A": "1h30min são 90 minutos: dividiu os 1.500 litros por 15 e leu 100 minutos como 1h30, como se 1 hora tivesse 100 minutos.",
-    "B": "1h20min são 80 minutos, ou 1.200 litros: a conta subtrai 600 litros do volume total, em vez dos 300 que já estavam no tanque.",
-    "C": "Correto: faltam 1.800 − 300 = 1.500 litros; 1.500 ÷ 15 = 100 minutos, ou seja, 1h40min.",
-    "D": "2h é o tempo para encher o tanque vazio, esquecendo os 300 litros que já estavam nele.",
-    "E": "2h10min equivale a 130 minutos, ou 1.950 litros, mais que os 1.500 que faltam."
+    "A": "1h30min são 90 minutos: dividiu os 1.500 litros por 15 (⟦1.500 \\div 15 = 100⟧) e leu 100 minutos como 1h30, como se 1 hora tivesse 100 minutos.",
+    "B": "1h20min são 80 minutos, ou 1.200 litros: a conta faz ⟦1.800 - 600 = 1.200⟧ litros, subtraindo 600 do volume total em vez dos 300 que já estavam no tanque.",
+    "C": "Correto: faltam ⟦1.800 - 300 = 1.500⟧ litros; ⟦1.500 \\div 15 = 100⟧ minutos, ou seja, 1h40min.",
+    "D": "2h é o tempo para encher o tanque vazio (⟦1.800 \\div 15 = 120⟧ min), esquecendo os 300 litros que já estavam nele.",
+    "E": "2h10min equivale a 130 minutos, ou ⟦130 \\times 15 = 1.950⟧ litros, mais que os 1.500 que faltam."
    },
    "traps": {
     "A": "conteudo",
@@ -39,9 +39,9 @@
    ],
    "ans": "C",
    "ex": {
-    "A": "180 sai de tomar um quinto do setor (240) e depois três quartos: a fração de apartamentos foi lida como um quinto.",
-    "B": "300 é um quarto do setor (1.200 ÷ 4), fração que o enunciado não usa.",
-    "C": "Correto: 1.200 ÷ 5 = 240; 240 × 2 = 480 apartamentos; 480 ÷ 4 = 120; 120 × 3 = 360 ocupados.",
+    "A": "180 sai de tomar um quinto do setor (⟦\\frac{1}{5} \\times 1.200 = 240⟧) e depois três quartos: a fração de apartamentos foi lida como um quinto.",
+    "B": "300 é um quarto do setor (⟦1.200 \\div 4 = 300⟧), fração que o enunciado não usa.",
+    "C": "Correto: ⟦1.200 \\div 5 = 240⟧; ⟦240 \\times 2 = 480⟧ apartamentos; ⟦480 \\div 4 = 120⟧; ⟦120 \\times 3 = 360⟧ ocupados.",
     "D": "480 são todos os apartamentos, sem aplicar a fração de ocupação.",
     "E": "600 é metade do setor, fração que não aparece no enunciado."
    },
@@ -67,10 +67,10 @@
    ],
    "ans": "A",
    "ex": {
-    "A": "Correto: 12 m 50 cm = 1.250 cm; 1.250 ÷ 5 = 250 cm; 250 ÷ 2 = 125 cm = 1 m 25 cm.",
+    "A": "Correto: ⟦12\\text{ m }50\\text{ cm} = 1.250\\text{ cm}⟧; ⟦1.250 \\div 5 = 250⟧ cm; ⟦250 \\div 2 = 125⟧ cm = 1 m 25 cm.",
     "B": "2 m 50 cm é só a primeira divisão, em 5 partes; falta a segunda, ao meio.",
     "C": "1 m 5 cm lê 1,25 m como 1 m e 5 cm, trocando a vírgula decimal pela escrita em centímetros.",
-    "D": "6 m 25 cm é a metade de 12 m 50 cm, feita sem a divisão em 5 partes.",
+    "D": "⟦\\frac{1}{2} \\times 1.250 = 625⟧ cm, ou 6 m 25 cm, é a metade de 12 m 50 cm, feita sem a divisão em 5 partes.",
     "E": "12 m 50 cm é o comprimento total do fio, sem nenhuma divisão."
    },
    "traps": {
@@ -94,10 +94,10 @@
    ],
    "ans": "A",
    "ex": {
-    "A": "Correto: MDC(36, 48) = 12 kits; 36 ÷ 12 = 3 caixas por kit, e 48 ÷ 12 = 4 pacotes por kit.",
-    "B": "4 é o número de pacotes de canetas por kit (48 ÷ 12), e não o de caixas.",
-    "C": "6 caixas por kit corresponde a 6 kits (com 8 pacotes cada). 6 é um divisor comum, mas não o maior; o MDC é 12.",
-    "D": "9 caixas por kit resultaria de montar 4 kits (36 ÷ 4), um divisor comum que não é o maior.",
+    "A": "Correto: ⟦\\text{MDC}(36, 48) = 12⟧ kits; ⟦36 \\div 12 = 3⟧ caixas por kit, e ⟦48 \\div 12 = 4⟧ pacotes por kit.",
+    "B": "4 é o número de pacotes de canetas por kit (⟦48 \\div 12 = 4⟧), e não o de caixas.",
+    "C": "6 caixas por kit corresponde a 6 kits (com ⟦48 \\div 6 = 8⟧ pacotes cada). 6 é um divisor comum, mas não o maior; o MDC é 12.",
+    "D": "9 caixas por kit resultaria de montar 4 kits (⟦36 \\div 4 = 9⟧), um divisor comum que não é o maior.",
     "E": "12 é o número de kits, e não o de caixas por kit."
    },
    "traps": {
@@ -122,11 +122,11 @@
    ],
    "ans": "D",
    "ex": {
-    "A": "7h40 soma 10 minutos, que é o MDC de 80 e 90, e não o MMC.",
+    "A": "7h40 soma 10 minutos, que é ⟦\\text{MDC}(80, 90) = 10⟧, e não o MMC.",
     "B": "8h50 soma 1h20 ao horário de saída, considerando só a primeira viatura.",
     "C": "9h30 soma 2 horas, ou 120 minutos, valor que não é múltiplo de 80 nem de 90.",
-    "D": "Correto: 1h20min = 80 min e 1h30min = 90 min; MMC(80, 90) = 720 min = 12 h; 7h30 + 12 h = 19h30.",
-    "E": "21h30 soma 14 horas (840 min), que não é múltiplo comum de 80 e 90; o MMC é 720 min = 12 h."
+    "D": "Correto: ⟦1\\text{h}20\\text{min} = 80\\text{ min}⟧ e ⟦1\\text{h}30\\text{min} = 90\\text{ min}⟧; ⟦\\text{MMC}(80, 90) = 720\\text{ min} = 12\\text{ h}⟧; ⟦7\\text{h}30 + 12\\text{ h} = 19\\text{h}30⟧.",
+    "E": "21h30 soma 14 horas (⟦14 \\times 60 = 840⟧ min), que não é múltiplo comum de 80 e 90; o MMC é 720 min = 12 h."
    },
    "traps": {
     "A": "formula",
@@ -150,8 +150,8 @@
    "ans": "C",
    "ex": {
     "A": "R$ 12,50 é o gasto do primeiro dia, e não a média dos quatro.",
-    "B": "R$ 12,70 resulta de um erro de soma: o total correto é R$ 51,00, e não R$ 50,80.",
-    "C": "Correto: 12,50 + 15,00 + 9,80 + 13,70 = 51,00; 51,00 ÷ 4 = 12,75.",
+    "B": "R$ 12,70 resulta de um erro de soma: o total correto é ⟦12{,}50 + 15{,}00 + 9{,}80 + 13{,}70 = 51{,}00⟧ reais, e não R$ 50,80, que dá ⟦50{,}80 \\div 4 = 12{,}70⟧.",
+    "C": "Correto: ⟦12{,}50 + 15{,}00 + 9{,}80 + 13{,}70 = 51{,}00⟧; ⟦51{,}00 \\div 4 = 12{,}75⟧.",
     "D": "R$ 13,70 é o gasto do último dia, e não a média.",
     "E": "R$ 51,00 é a soma dos quatro dias, que ainda precisa ser dividida por 4."
    },
@@ -177,8 +177,8 @@
    "ans": "B",
    "ex": {
     "A": "3h é o tempo de coleta (dois quintos de 7h30), e não o da revisão.",
-    "B": "Correto: dois quintos de 450 min = 180 min (3 h) para a coleta; 450 − 180 = 270 min = 4 h 30 min.",
-    "C": "4h50min resulta de subtrair 160 min, um erro na conversão de dois quintos da jornada.",
+    "B": "Correto: ⟦\\frac{2}{5} \\times 450 = 180⟧ min (3 h) para a coleta; ⟦450 - 180 = 270⟧ min = 4 h 30 min.",
+    "C": "4h50min resulta de ⟦450 - 160 = 290⟧ min, um erro na conversão de dois quintos da jornada.",
     "D": "5h30min subtrai apenas 2 horas, em vez das 3 horas da coleta.",
     "E": "7h30min é a jornada inteira, sem descontar o tempo de coleta."
    },
@@ -204,9 +204,9 @@
    ],
    "ans": "B",
    "ex": {
-    "A": "R$ 9,80 subtrai 20,20 de 30,00, e 20,20 usa 5,20 para os sucos, valor que não é o do enunciado.",
-    "B": "Correto: 4 × 3,75 = 15,00; 2 × 2,40 = 4,80; total de 19,80; 30,00 − 19,80 = 10,20.",
-    "C": "R$ 11,20 usa R$ 3,80 para os dois sucos (15,00 + 3,80 = 18,80) em vez de R$ 4,80.",
+    "A": "R$ 9,80 faz ⟦30{,}00 - 20{,}20 = 9{,}80⟧, e 20,20 usa 5,20 para os sucos, valor que não é o do enunciado.",
+    "B": "Correto: ⟦4 \\times 3{,}75 = 15{,}00⟧; ⟦2 \\times 2{,}40 = 4{,}80⟧; total de ⟦15{,}00 + 4{,}80 = 19{,}80⟧; ⟦30{,}00 - 19{,}80 = 10{,}20⟧.",
+    "C": "R$ 11,20 usa R$ 3,80 para os dois sucos (⟦15{,}00 + 3{,}80 = 18{,}80⟧) em vez de R$ 4,80.",
     "D": "R$ 15,00 é o total dos lanches, sem os sucos e sem a subtração do troco.",
     "E": "R$ 19,80 é o total da compra, e não o troco."
    },
@@ -233,9 +233,9 @@
    "ex": {
     "A": "4 m cabe nos dois lados sem sobra, mas não é o maior tamanho possível: 12 m também cabe.",
     "B": "6 m também divide 60 e 84, mas não é o maior divisor comum.",
-    "C": "8 m não divide 60 de forma exata (60 ÷ 8 = 7,5), então não serve ao terreno.",
-    "D": "10 m divide 60, mas 84 ÷ 10 não é exato; o lote não cabe sem sobra no lado de 84 m.",
-    "E": "Correto: MDC(60, 84) = 12; 60 ÷ 12 = 5 e 84 ÷ 12 = 7 lotes por lado."
+    "C": "8 m não divide 60 de forma exata (⟦60 \\div 8 = 7{,}5⟧), então não serve ao terreno.",
+    "D": "10 m divide 60, mas ⟦84 \\div 10 = 8{,}4⟧ não é exato; o lote não cabe sem sobra no lado de 84 m.",
+    "E": "Correto: ⟦\\text{MDC}(60, 84) = 12⟧; ⟦60 \\div 12 = 5⟧ e ⟦84 \\div 12 = 7⟧ lotes por lado."
    },
    "traps": {
     "A": "detalhe",
@@ -259,11 +259,11 @@
    ],
    "ans": "D",
    "ex": {
-    "A": "R$ 540,00 é a parte da equipe de 3, e não da equipe de 7.",
-    "B": "R$ 900,00 é metade da verba, uma divisão igual que ignora as proporções.",
-    "C": "R$ 1.080,00 usa 6 partes, número que o enunciado não traz.",
-    "D": "Correto: 3 + 7 = 10 partes; R$ 1.800 ÷ 10 = R$ 180 por parte; 7 × R$ 180 = R$ 1.260.",
-    "E": "R$ 1.620,00 usa 9 partes, somando 7 com 2, valor que não aparece no enunciado."
+    "A": "⟦\\frac{3}{10} \\times \\text{R\\$ }1.800 = \\text{R\\$ }540⟧ é a parte da equipe de 3, e não da equipe de 7.",
+    "B": "⟦\\frac{1}{2} \\times \\text{R\\$ }1.800 = \\text{R\\$ }900⟧ é metade da verba, uma divisão igual que ignora as proporções.",
+    "C": "⟦6 \\times \\text{R\\$ }180 = \\text{R\\$ }1.080⟧ usa 6 partes, número que o enunciado não traz.",
+    "D": "Correto: ⟦3 + 7 = 10⟧ partes; ⟦\\text{R\\$ }1.800 \\div 10 = \\text{R\\$ }180⟧ por parte; ⟦7 \\times \\text{R\\$ }180 = \\text{R\\$ }1.260⟧.",
+    "E": "⟦9 \\times \\text{R\\$ }180 = \\text{R\\$ }1.620⟧ usa 9 partes, somando 7 com 2, valor que não aparece no enunciado."
    },
    "traps": {
     "A": "detalhe",

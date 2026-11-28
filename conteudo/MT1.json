@@ -6,7 +6,7 @@
  "itens": "Anexo III: Matemática I e II",
  "faixa": "A",
  "note": "Naturais, inteiros e racionais sustentam as contas de quase toda questão de Matemática. Quem erra um sinal ou uma fração perde pontos em problemas de saldo, de divisão de sacas e de área de terreno.",
- "html": "<section class=\"block\"><h2>Números naturais, inteiros e racionais</h2><p>Esta estação reúne a base das contas que aparecem em quase toda questão de Matemática da prova: contar, dividir, somar saldos e trabalhar com frações e decimais. Na prova não há calculadora, então o objetivo é fazer as contas com segurança no papel. Os exemplos usam números redondos do tipo que aparece em campo, como sacas, domicílios e hectares.</p></section><section class=\"block\"><h2>Números naturais</h2><p>O conjunto dos números naturais é formado por 0, 1, 2, 3 e assim por diante. Eles servem para contar domicílios, pessoas e questionários. Duas operações exigem atenção: a divisão, que pode deixar resto, e a subtração, que só dá natural quando o primeiro número é maior ou igual ao que se tira.</p><p>Algumas propriedades facilitam o cálculo:</p><ul><li><b>Comutativa:</b> a + b = b + a e a × b = b × a.</li><li><b>Associativa:</b> (a + b) + c = a + (b + c).</li><li><b>Elemento neutro:</b> a + 0 = a e a × 1 = a.</li><li><b>Distributiva:</b> a × (b + c) = a × b + a × c. Vale também com a subtração: 7 × 98 = 7 × 100 − 7 × 2 = 700 − 14 = 686.</li></ul></section><section class=\"block\"><h2>Divisibilidade, múltiplos e divisores</h2><p>Um número é divisível por outro quando a divisão dá resto zero. Alguns atalhos ajudam: um número é divisível por 2 quando termina em 0, 2, 4, 6 ou 8; por 5, quando termina em 0 ou 5; por 3 e por 9, quando a soma dos seus algarismos é divisível por 3 ou por 9. Assim, 36 é divisível por 3 e por 9, mas não por 5.</p><p>Dois conceitos aparecem muito em problemas:</p><ul><li><b>MDC</b> (máximo divisor comum): o maior número que divide os dois. Serve para dividir coisas em grupos iguais, no maior tamanho possível. MDC(48, 72) = 24.</li><li><b>MMC</b> (mínimo múltiplo comum): o menor número que os dois dividem. Serve para descobrir quando dois ciclos coincidem. MMC(12, 18) = 36.</li></ul><div class=\"box exemplo\"><b class=\"box-t\">Exemplo</b><p>Uma cooperativa tem 48 sacas de feijão e 72 de milho e quer pacotes iguais, sem sobra, no maior número possível. A resposta é o MDC: 24 pacotes, cada um com 2 sacas de feijão e 3 de milho.</p></div></section><section class=\"block\"><h2>Números inteiros</h2><p>Os inteiros incluem os naturais e os seus opostos negativos: ..., -2, -1, 0, 1, 2, ... Em saldos e temperaturas, o sinal indica se o valor está acima ou abaixo de zero.</p><p>Na soma de números com sinais diferentes, subtraem-se os valores absolutos e fica o sinal do número de maior valor absoluto. Exemplo: -320 + 450 = 130. Na multiplicação, sinais iguais dão positivo e sinais diferentes dão negativo: (-3) × (-4) = 12 e (-3) × 4 = -12.</p><div class=\"box pegadinha\"><b class=\"box-t\">Pegadinha</b><p>Zero não é positivo nem negativo, mas é natural e inteiro. Em prova, quem trata o zero como positivo erra questões sobre o conjunto dos naturais.</p></div></section><section class=\"block\"><h2>Números racionais</h2><p>Racional é todo número que pode ser escrito como fração a/b, com a e b inteiros e b diferente de zero. Isso inclui frações, decimais exatos (0,75 = 3/4) e dízimas periódicas (1/3 = 0,333...). Todo inteiro também é racional, pois pode ser escrito com denominador 1.</p><ul><li><b>Soma:</b> reduza ao mesmo denominador. 1/2 + 1/3 = 3/6 + 2/6 = 5/6.</li><li><b>Multiplicação:</b> multiplique numeradores e denominadores. 2/3 × 3/4 = 6/12 = 1/2.</li><li><b>Divisão:</b> multiplique pelo inverso. 2/3 ÷ 4/5 = 2/3 × 5/4 = 10/12 = 5/6.</li></ul><p>Em uma expressão, a ordem é: parênteses, depois multiplicações e divisões, por fim somas e subtrações. Assim, 12 − 3 × (5 − 9) = 12 − 3 × (−4) = 12 + 12 = 24.</p><div class=\"box exemplo\"><b class=\"box-t\">Exemplo</b><p>Um terreno de 1 200 m² teve 3/4 da área plantada. A parte que sobrou é 1/4 de 1 200, ou seja, 300 m². Conta curta: 1 200 ÷ 4 = 300.</p></div></section>",
+ "html": "<section class=\"block\"><h2>Números naturais, inteiros e racionais</h2><p>Esta estação reúne a base das contas que aparecem em quase toda questão de Matemática da prova: contar, dividir, somar saldos e trabalhar com frações e decimais. Na prova não há calculadora, então o objetivo é fazer as contas com segurança no papel. Os exemplos usam números redondos do tipo que aparece em campo, como sacas, domicílios e hectares.</p></section><section class=\"block\"><h2>Números naturais</h2><p>O conjunto dos números naturais é formado por 0, 1, 2, 3 e assim por diante. Eles servem para contar domicílios, pessoas e questionários. Duas operações exigem atenção: a divisão, que pode deixar resto, e a subtração, que só dá natural quando o primeiro número é maior ou igual ao que se tira.</p><p>Algumas propriedades facilitam o cálculo:</p><ul><li><b>Comutativa:</b> ⟦a + b = b + a⟧ e ⟦a \\times b = b \\times a⟧.</li><li><b>Associativa:</b> ⟦(a + b) + c = a + (b + c)⟧.</li><li><b>Elemento neutro:</b> ⟦a + 0 = a⟧ e ⟦a \\times 1 = a⟧.</li><li><b>Distributiva:</b> ⟦a \\times (b + c) = a \\times b + a \\times c⟧. Vale também com a subtração: ⟦7 \\times 98 = 7 \\times 100 - 7 \\times 2 = 700 - 14 = 686⟧.</li></ul></section><section class=\"block\"><h2>Divisibilidade, múltiplos e divisores</h2><p>Um número é divisível por outro quando a divisão dá resto zero. Alguns atalhos ajudam: um número é divisível por 2 quando termina em 0, 2, 4, 6 ou 8; por 5, quando termina em 0 ou 5; por 3 e por 9, quando a soma dos seus algarismos é divisível por 3 ou por 9. Assim, 36 é divisível por 3 e por 9, mas não por 5.</p><p>Dois conceitos aparecem muito em problemas:</p><ul><li><b>MDC</b> (máximo divisor comum): o maior número que divide os dois. Serve para dividir coisas em grupos iguais, no maior tamanho possível. ⟦\\text{MDC}(48, 72) = 24⟧.</li><li><b>MMC</b> (mínimo múltiplo comum): o menor número que os dois dividem. Serve para descobrir quando dois ciclos coincidem. ⟦\\text{MMC}(12, 18) = 36⟧.</li></ul><div class=\"box exemplo\"><b class=\"box-t\">Exemplo</b><p>Uma cooperativa tem 48 sacas de feijão e 72 de milho e quer pacotes iguais, sem sobra, no maior número possível. A resposta é o MDC: 24 pacotes, cada um com 2 sacas de feijão e 3 de milho.</p></div></section><section class=\"block\"><h2>Números inteiros</h2><p>Os inteiros incluem os naturais e os seus opostos negativos: ..., -2, -1, 0, 1, 2, ... Em saldos e temperaturas, o sinal indica se o valor está acima ou abaixo de zero.</p><p>Na soma de números com sinais diferentes, subtraem-se os valores absolutos e fica o sinal do número de maior valor absoluto. Exemplo: ⟦-320 + 450 = 130⟧. Na multiplicação, sinais iguais dão positivo e sinais diferentes dão negativo: ⟦(-3) \\times (-4) = 12⟧ e ⟦(-3) \\times 4 = -12⟧.</p><div class=\"box pegadinha\"><b class=\"box-t\">Pegadinha</b><p>Zero não é positivo nem negativo, mas é natural e inteiro. Em prova, quem trata o zero como positivo erra questões sobre o conjunto dos naturais.</p></div></section><section class=\"block\"><h2>Números racionais</h2><p>Racional é todo número que pode ser escrito como fração ⟦\\frac{a}{b}⟧, com a e b inteiros e b diferente de zero. Isso inclui frações, decimais exatos (⟦0{,}75 = \\frac{3}{4}⟧) e dízimas periódicas (⟦\\frac{1}{3} = 0{,}333...⟧). Todo inteiro também é racional, pois pode ser escrito com denominador 1.</p><ul><li><b>Soma:</b> reduza ao mesmo denominador. ⟦\\frac{1}{2} + \\frac{1}{3} = \\frac{3}{6} + \\frac{2}{6} = \\frac{5}{6}⟧.</li><li><b>Multiplicação:</b> multiplique numeradores e denominadores. ⟦\\frac{2}{3} \\times \\frac{3}{4} = \\frac{6}{12} = \\frac{1}{2}⟧.</li><li><b>Divisão:</b> multiplique pelo inverso. ⟦\\frac{2}{3} \\div \\frac{4}{5} = \\frac{2}{3} \\times \\frac{5}{4}⟧ = ⟦\\frac{10}{12} = \\frac{5}{6}⟧.</li></ul><p>Em uma expressão, a ordem é: parênteses, depois multiplicações e divisões, por fim somas e subtrações. Assim, ⟦12 - 3 \\times (5 - 9) = 12 - 3 \\times (-4) = 12 + 12 = 24⟧.</p><div class=\"box exemplo\"><b class=\"box-t\">Exemplo</b><p>Um terreno de 1 200 m² teve ⟦\\frac{3}{4}⟧ da área plantada. A parte que sobrou é ⟦\\frac{1}{4} \\text{ de } 1\\,200⟧, ou seja, 300 m². Conta curta: ⟦1\\,200 \\div 4 = 300⟧.</p></div></section>",
  "resumo": [
   [
    "Naturais",
@@ -18,15 +18,15 @@
   ],
   [
    "MDC",
-   "<span>Maior divisor comum: dividir em grupos iguais do maior tamanho possível. MDC(48, 72) = 24.</span>"
+   "<span>Maior divisor comum: dividir em grupos iguais do maior tamanho possível. ⟦\\text{MDC}(48, 72) = 24⟧.</span>"
   ],
   [
    "MMC",
-   "<span>Menor múltiplo comum: quando dois ciclos coincidem. MMC(12, 18) = 36.</span>"
+   "<span>Menor múltiplo comum: quando dois ciclos coincidem. ⟦\\text{MMC}(12, 18) = 36⟧.</span>"
   ],
   [
    "Inteiros",
-   "<span>Sinais diferentes: subtrai os valores absolutos e fica com o sinal do número de maior valor absoluto. -320 + 450 = 130.</span>"
+   "<span>Sinais diferentes: subtrai os valores absolutos e fica com o sinal do número de maior valor absoluto. ⟦-320 + 450 = 130⟧.</span>"
   ],
   [
    "Racionais",
@@ -51,7 +51,7 @@
    "a": "Multiplica-se a primeira pelo inverso da segunda."
   },
   {
-   "q": "Quanto é -320 + 450?",
+   "q": "Quanto é ⟦-320 + 450⟧?",
    "a": "130."
   },
   {
@@ -63,15 +63,15 @@
    "a": "Quando termina em 0 ou em 5."
   },
   {
-   "q": "Quanto é 1/2 + 1/3?",
-   "a": "5/6."
+   "q": "Quanto é ⟦\\frac{1}{2} + \\frac{1}{3}⟧?",
+   "a": "⟦\\frac{5}{6}⟧."
   },
   {
    "q": "Todo número inteiro é racional?",
    "a": "Sim, pois pode ser escrito como fração com denominador 1."
   },
   {
-   "q": "Qual propriedade justifica 7 × 98 = 7 × 100 − 7 × 2?",
+   "q": "Qual propriedade justifica ⟦7 \\times 98 = 7 \\times 100 - 7 \\times 2⟧?",
    "a": "A distributiva."
   }
  ],
@@ -87,7 +87,7 @@
    "why": "Os números negativos são inteiros, mas não são naturais."
   },
   {
-   "s": "Em (−3) × (−4), o produto é −12.",
+   "s": "Em ⟦(-3) \\times (-4)⟧, o produto é −12.",
    "v": false,
    "why": "Sinais iguais dão resultado positivo: o produto é 12."
   },
@@ -99,32 +99,32 @@
   {
    "s": "O MDC de 12 e 18 é 36.",
    "v": false,
-   "why": "MDC(12, 18) = 6. O número 36 é o MMC dos dois."
+   "why": "⟦\\text{MDC}(12, 18) = 6⟧. O número 36 é o MMC dos dois."
   },
   {
    "s": "Para somar frações com denominadores diferentes, é preciso reduzi-las ao mesmo denominador.",
    "v": true,
-   "why": "1/2 + 1/3 = 3/6 + 2/6 = 5/6."
+   "why": "⟦\\frac{1}{2} + \\frac{1}{3} = \\frac{3}{6} + \\frac{2}{6} = \\frac{5}{6}⟧."
   },
   {
-   "s": "Para dividir 2/3 por 4/5, multiplica-se 2/3 por 5/4.",
+   "s": "Para dividir ⟦\\frac{2}{3}⟧ por ⟦\\frac{4}{5}⟧, multiplica-se ⟦\\frac{2}{3}⟧ por ⟦\\frac{5}{4}⟧.",
    "v": true,
    "why": "Dividir por uma fração é multiplicar pelo seu inverso."
   },
   {
    "s": "Toda dízima periódica é um número inteiro.",
    "v": false,
-   "why": "1/3 = 0,333..., que é racional, mas não é inteiro."
+   "why": "⟦\\frac{1}{3} = 0{,}333...⟧, que é racional, mas não é inteiro."
   },
   {
-   "s": "Em 2 + 3 × 4, a soma é feita antes da multiplicação.",
+   "s": "Em ⟦2 + 3 \\times 4⟧, a soma é feita antes da multiplicação.",
    "v": false,
-   "why": "A multiplicação vem primeiro: 2 + 12 = 14."
+   "why": "A multiplicação vem primeiro: ⟦2 + 12 = 14⟧."
   },
   {
-   "s": "0,75 é igual a 3/4.",
+   "s": "0,75 é igual a ⟦\\frac{3}{4}⟧.",
    "v": true,
-   "why": "0,75 = 75/100 = 3/4."
+   "why": "⟦0{,}75 = \\frac{75}{100} = \\frac{3}{4}⟧."
   }
  ],
  "qs": [
@@ -140,11 +140,11 @@
    ],
    "ans": "E",
    "ex": {
-    "A": "4 divide 252 (252 ÷ 4 = 63 equipes), então é um tamanho possível e não a resposta.",
-    "B": "6 divide 252 (252 ÷ 6 = 42 equipes), então também é um tamanho possível.",
-    "C": "9 divide 252 (252 ÷ 9 = 28 equipes), sem sobra, por isso não é a resposta.",
-    "D": "12 divide 252 (252 ÷ 12 = 21 equipes), e a conta fecha sem sobra.",
-    "E": "Correto: 252 ÷ 16 = 15,75. Não dá número inteiro, então sobrariam domicílios."
+    "A": "4 divide 252 (⟦252 \\div 4 = 63⟧ equipes), então é um tamanho possível e não a resposta.",
+    "B": "6 divide 252 (⟦252 \\div 6 = 42⟧ equipes), então também é um tamanho possível.",
+    "C": "9 divide 252 (⟦252 \\div 9 = 28⟧ equipes), sem sobra, por isso não é a resposta.",
+    "D": "12 divide 252 (⟦252 \\div 12 = 21⟧ equipes), e a conta fecha sem sobra.",
+    "E": "Correto: ⟦252 \\div 16 = 15{,}75⟧. Não dá número inteiro, então sobrariam domicílios."
    },
    "traps": {
     "A": "detalhe",
@@ -169,9 +169,9 @@
    "ans": "B",
    "ex": {
     "A": "6 pacotes também não deixam sobra (10 sacas de feijão e 14 de milho em cada), mas não é o maior número possível.",
-    "B": "Correto: MDC(60, 84) = 12. Cada pacote terá 5 sacas de feijão e 7 de milho, sem sobra.",
-    "C": "20 vem de dividir só o feijão por 3 (60 ÷ 3) e ignorar o milho.",
-    "D": "28 é 84 ÷ 3: divide só o milho e deixa o feijão fora da conta.",
+    "B": "Correto: ⟦\\text{MDC}(60, 84) = 12⟧. Cada pacote terá 5 sacas de feijão e 7 de milho, sem sobra.",
+    "C": "20 vem de dividir só o feijão por 3 (⟦60 \\div 3⟧) e ignorar o milho.",
+    "D": "28 é ⟦84 \\div 3⟧: divide só o milho e deixa o feijão fora da conta.",
     "E": "420 é o MMC de 60 e 84, que mede quando os ciclos se repetem, e não o maior divisor comum."
    },
    "traps": {
@@ -196,11 +196,11 @@
    ],
    "ans": "C",
    "ex": {
-    "A": "−1 390 esquece a entrada de 1 240 reais: é só −860 − 530.",
+    "A": "−1 390 esquece a entrada de 1 240 reais: é só ⟦-860 - 530⟧.",
     "B": "−530 ignora o saldo de janeiro e a entrada, considerando só a conta paga.",
-    "C": "Correto: −860 + 1 240 = 380, e 380 − 530 = −150. O saldo termina negativo.",
+    "C": "Correto: ⟦-860 + 1\\,240 = 380⟧, e ⟦380 - 530 = -150⟧. O saldo termina negativo.",
     "D": "150 é o oposto de −150: troca o sinal do saldo final.",
-    "E": "710 é 1 240 − 530 e esquece o saldo negativo de janeiro."
+    "E": "710 é ⟦1\\,240 - 530⟧ e esquece o saldo negativo de janeiro."
    },
    "traps": {
     "A": "formula",
@@ -214,7 +214,7 @@
   },
   {
    "tag": "Fração de terreno",
-   "cmd": "Um terreno de 2 400 m² teve 3/8 de sua área usada para plantio. Do que sobrou, 1/3 foi reservado para estrada e armazém. Quantos metros quadrados ficaram livres, sem uso?",
+   "cmd": "Um terreno de 2 400 m² teve ⟦\\frac{3}{8}⟧ de sua área usada para plantio. Do que sobrou, ⟦\\frac{1}{3}⟧ foi reservado para estrada e armazém. Quantos metros quadrados ficaram livres, sem uso?",
    "alts": [
     "500",
     "800",
@@ -225,10 +225,10 @@
    "ans": "D",
    "ex": {
     "A": "500 é a área reservada para estrada e armazém, e não a que ficou livre.",
-    "B": "800 é 1/3 de 2 400 aplicado ao total, e não ao que restou depois do plantio.",
+    "B": "800 é ⟦\\frac{1}{3} \\text{ de } 2\\,400⟧ aplicado ao total, e não ao que restou depois do plantio.",
     "C": "900 é a área plantada, e não a que sobrou.",
-    "D": "Correto: 3/8 de 2 400 = 900 plantados e restam 1 500. 1/3 de 1 500 = 500 reservados; livres ficam 1 500 − 500 = 1 000 m².",
-    "E": "1 500 é o que sobrou após o plantio; esquece a reserva de 1/3 do restante."
+    "D": "Correto: ⟦\\frac{3}{8} \\text{ de } 2\\,400 = 900⟧ plantados e restam 1 500. ⟦\\frac{1}{3} \\text{ de } 1\\,500 = 500⟧ reservados; livres ficam ⟦1\\,500 - 500 = 1\\,000⟧ m².",
+    "E": "1 500 é o que sobrou após o plantio; esquece a reserva de ⟦\\frac{1}{3}⟧ do restante."
    },
    "traps": {
     "A": "detalhe",
@@ -252,9 +252,9 @@
    ],
    "ans": "C",
    "ex": {
-    "A": "2,35 km esquece o trecho da tarde: 0,75 + 1,6.",
-    "B": "2,45 km esquece o trecho da manhã: 1,6 + 0,85.",
-    "C": "Correto: 850 m = 0,85 km; 0,75 + 1,6 + 0,85 = 3,20 km.",
+    "A": "2,35 km esquece o trecho da tarde: ⟦0{,}75 + 1{,}6⟧.",
+    "B": "2,45 km esquece o trecho da manhã: ⟦1{,}6 + 0{,}85⟧.",
+    "C": "Correto: ⟦850\\text{ m} = 0{,}85\\text{ km}⟧; ⟦0{,}75 + 1{,}6 + 0{,}85 = 3{,}20⟧ km.",
     "D": "3,25 km arredonda 0,85 km para 0,9 km, uma troca que não corresponde à medida dada.",
     "E": "3,35 km arredonda 0,85 km para 1 km, em vez de usar a medida dada."
    },
@@ -280,11 +280,11 @@
    ],
    "ans": "A",
    "ex": {
-    "A": "Correto: 3 840 ÷ 4 = 960 por equipe, e 960 ÷ 6 = 160 por dia. Conferindo: 160 × 6 × 4 = 3 840.",
+    "A": "Correto: ⟦3\\,840 \\div 4 = 960⟧ por equipe, e ⟦960 \\div 6 = 160⟧ por dia. Conferindo: ⟦160 \\times 6 \\times 4 = 3\\,840⟧.",
     "B": "240 divide 960 por 4 de novo: a divisão pelas equipes foi repetida.",
     "C": "640 divide 3 840 por 6 dias e esquece as 4 equipes.",
     "D": "960 é o total de uma equipe no período, e não o que ela fez por dia.",
-    "E": "1 920 é 3 840 ÷ 2: divide pela metade, sem usar o número de equipes nem o de dias."
+    "E": "1 920 é ⟦3\\,840 \\div 2⟧: divide pela metade, sem usar o número de equipes nem o de dias."
    },
    "traps": {
     "B": "formula",
@@ -298,7 +298,7 @@
   },
   {
    "tag": "Prioridade das operações",
-   "cmd": "Um contador de estoque usa a expressão 20 − 2 × (3 − 8) + 6 ÷ 3 para registrar o saldo de questionários. Qual é o valor dessa expressão?",
+   "cmd": "Um contador de estoque usa a expressão ⟦20 - 2 \\times (3 - 8) + 6 \\div 3⟧ para registrar o saldo de questionários. Qual é o valor dessa expressão?",
    "alts": [
     "−88",
     "8",
@@ -308,11 +308,11 @@
    ],
    "ans": "E",
    "ex": {
-    "A": "−88 faz tudo da esquerda para a direita: (20 − 2) × (3 − 8) = −90, e depois −90 + 2 = −88.",
-    "B": "8 ignora os parênteses: 20 − 2 × 3 − 8 + 6 ÷ 3 = 20 − 6 − 8 + 2 = 8.",
-    "C": "12 inverte a subtração dentro do parêntese: 8 − 3 = 5, e 20 − 10 + 2 = 12.",
-    "D": "30 esquece a divisão 6 ÷ 3 no final da expressão.",
-    "E": "Correto: 3 − 8 = −5; 2 × (−5) = −10; 20 − (−10) = 30; 6 ÷ 3 = 2; 30 + 2 = 32."
+    "A": "−88 faz tudo da esquerda para a direita: ⟦(20 - 2) \\times (3 - 8) = -90⟧, e depois ⟦-90 + 2 = -88⟧.",
+    "B": "8 ignora os parênteses: ⟦20 - 2 \\times 3 - 8 + 6 \\div 3 = 20 - 6 - 8 + 2 = 8⟧.",
+    "C": "12 inverte a subtração dentro do parêntese: ⟦8 - 3 = 5⟧, e ⟦20 - 10 + 2 = 12⟧.",
+    "D": "30 esquece a divisão ⟦6 \\div 3⟧ no final da expressão.",
+    "E": "Correto: ⟦3 - 8 = -5⟧; ⟦2 \\times (-5) = -10⟧; ⟦20 - (-10) = 30⟧; ⟦6 \\div 3 = 2⟧; ⟦30 + 2 = 32⟧."
    },
    "traps": {
     "A": "formula",
@@ -336,7 +336,7 @@
    ],
    "ans": "A",
    "ex": {
-    "A": "Correto: Y + Z = 115 + 97 = 212; depois 212 − 180 = 32 sacas.",
+    "A": "Correto: Y + Z = ⟦115 + 97 = 212⟧; depois ⟦212 - 180 = 32⟧ sacas.",
     "B": "83 é a diferença entre X e Z, e não envolve o município Y.",
     "C": "212 é a soma de Y e Z, sem subtrair a produção de X.",
     "D": "277 soma X e Z, deixando Y de fora da conta.",
@@ -367,8 +367,8 @@
     "A": "2 é o MDC de 8, 12 e 18: mede o divisor comum, e não o reencontro dos ciclos.",
     "B": "24 é o MMC de 8 e 12, e esquece a equipe C.",
     "C": "36 é o MMC de 12 e 18, e esquece a equipe A.",
-    "D": "Correto: MMC(8, 12, 18) = 72. Em 72 dias, 72 ÷ 8 = 9, 72 ÷ 12 = 6 e 72 ÷ 18 = 4, todos inteiros.",
-    "E": "144 é 8 × 18, produto que não dá o MMC aqui, porque 8 e 18 têm o divisor comum 2."
+    "D": "Correto: ⟦\\text{MMC}(8, 12, 18) = 72⟧. Em 72 dias, ⟦72 \\div 8 = 9⟧, ⟦72 \\div 12 = 6⟧ e ⟦72 \\div 18 = 4⟧, todos inteiros.",
+    "E": "144 é ⟦8 \\times 18⟧, produto que não dá o MMC aqui, porque 8 e 18 têm o divisor comum 2."
    },
    "traps": {
     "A": "conteudo",
@@ -382,7 +382,7 @@
   },
   {
    "tag": "Propriedades",
-   "cmd": "Um recenseador calcula 6 × 49 de cabeça: escreve 49 como 50 − 1, multiplica cada parte por 6 e subtrai o resultado. Qual propriedade da multiplicação justifica escrever 6 × (50 − 1) como 6 × 50 − 6 × 1?",
+   "cmd": "Um recenseador calcula ⟦6 \\times 49⟧ de cabeça: escreve 49 como ⟦50 - 1⟧, multiplica cada parte por 6 e subtrai o resultado. Qual propriedade da multiplicação justifica escrever ⟦6 \\times (50 - 1)⟧ como ⟦6 \\times 50 - 6 \\times 1⟧?",
    "alts": [
     "Comutativa da multiplicação",
     "Associativa da adição",
@@ -392,9 +392,9 @@
    ],
    "ans": "C",
    "ex": {
-    "A": "A comutativa troca a ordem dos fatores (6 × 49 = 49 × 6). Não explica a separação de 49 em 50 − 1.",
+    "A": "A comutativa troca a ordem dos fatores (⟦6 \\times 49 = 49 \\times 6⟧). Não explica a separação de 49 em ⟦50 - 1⟧.",
     "B": "A associativa agrupa parcelas de uma soma, e aqui não há soma de três parcelas.",
-    "C": "Correto: 6 × (50 − 1) = 6 × 50 − 6 × 1. Multiplicar um fator por uma diferença equivale a multiplicar cada termo.",
+    "C": "Correto: ⟦6 \\times (50 - 1) = 6 \\times 50 - 6 \\times 1⟧. Multiplicar um fator por uma diferença equivale a multiplicar cada termo.",
     "D": "O elemento neutro é o 1, que não altera o produto. Não explica a separação feita no cálculo.",
     "E": "O fechamento diz que a soma de números naturais continua natural. Não justifica a troca."
    },
@@ -412,17 +412,17 @@
    "cmd": "Em um material de revisão, um recenseador encontrou cinco afirmações sobre números racionais, usadas para calcular áreas e distâncias em um levantamento. Qual delas está INCORRETA?",
    "alts": [
     "Toda fração com numerador e denominador inteiros, e denominador diferente de zero, é um número racional.",
-    "O número 0,5 é racional, pois é igual a 1/2.",
-    "Todo número inteiro é racional, pois pode ser escrito como fração, como −3 = −3/1.",
+    "O número 0,5 é racional, pois é igual a ⟦\\frac{1}{2}⟧.",
+    "Todo número inteiro é racional, pois pode ser escrito como fração, como ⟦-3 = \\frac{-3}{1}⟧.",
     "Dividir por uma fração equivale a multiplicar pela fração inversa dela.",
     "Uma fração pode ter denominador igual a zero, desde que o numerador seja zero."
    ],
    "ans": "E",
    "ex": {
     "A": "Essa afirmação está correta: é a definição de número racional, com denominador diferente de zero.",
-    "B": "Essa afirmação está correta: 0,5 = 5/10 = 1/2.",
+    "B": "Essa afirmação está correta: ⟦0{,}5 = \\frac{5}{10} = \\frac{1}{2}⟧.",
     "C": "Essa afirmação está correta: inteiros são racionais, pois podem ser escritos com denominador 1.",
-    "D": "Essa afirmação está correta: 2/3 ÷ 4/5 = 2/3 × 5/4.",
+    "D": "Essa afirmação está correta: ⟦\\frac{2}{3} \\div \\frac{4}{5} = \\frac{2}{3} \\times \\frac{5}{4}⟧.",
     "E": "Esta é a afirmação incorreta. O denominador nunca pode ser zero, nem quando o numerador é zero, pois a divisão por zero não está definida."
    },
    "traps": {
@@ -436,21 +436,21 @@
   },
   {
    "tag": "Soma de frações",
-   "cmd": "Um recenseador tem de percorrer toda a vila. Pela manhã percorreu 2/5 dela e, à tarde, mais 1/4. Que fração da vila ainda falta percorrer?",
+   "cmd": "Um recenseador tem de percorrer toda a vila. Pela manhã percorreu ⟦\\frac{2}{5}⟧ dela e, à tarde, mais ⟦\\frac{1}{4}⟧. Que fração da vila ainda falta percorrer?",
    "alts": [
-    "3/20",
-    "7/20",
-    "3/5",
-    "13/20",
-    "17/20"
+    "⟦\\frac{3}{20}⟧",
+    "⟦\\frac{7}{20}⟧",
+    "⟦\\frac{3}{5}⟧",
+    "⟦\\frac{13}{20}⟧",
+    "⟦\\frac{17}{20}⟧"
    ],
    "ans": "B",
    "ex": {
-    "A": "3/20 é 2/5 − 1/4: subtrai as partes, quando a pergunta pede o que falta.",
-    "B": "Correto: 2/5 = 8/20 e 1/4 = 5/20; juntos somam 13/20. Falta 20/20 − 13/20 = 7/20.",
-    "C": "3/5 é 1 − 2/5: esquece a parte percorrida à tarde.",
-    "D": "13/20 é o que já foi percorrido, e não o que falta.",
-    "E": "17/20 é 1 − 2/5 + 1/4: soma a parte da tarde em vez de tirá-la do total."
+    "A": "⟦\\frac{3}{20}⟧ é ⟦\\frac{2}{5} - \\frac{1}{4}⟧: subtrai as partes, quando a pergunta pede o que falta.",
+    "B": "Correto: ⟦\\frac{2}{5} = \\frac{8}{20}⟧ e ⟦\\frac{1}{4} = \\frac{5}{20}⟧; juntos somam ⟦\\frac{13}{20}⟧. Falta ⟦\\frac{20}{20} - \\frac{13}{20} = \\frac{7}{20}⟧.",
+    "C": "⟦\\frac{3}{5}⟧ é ⟦1 - \\frac{2}{5}⟧: esquece a parte percorrida à tarde.",
+    "D": "⟦\\frac{13}{20}⟧ é o que já foi percorrido, e não o que falta.",
+    "E": "⟦\\frac{17}{20}⟧ é ⟦1 - \\frac{2}{5} + \\frac{1}{4}⟧: soma a parte da tarde em vez de tirá-la do total."
    },
    "traps": {
     "A": "formula",
@@ -474,10 +474,10 @@
    ],
    "ans": "B",
    "ex": {
-    "A": "36 é o número de ovos de cada caixa (3 × 12), e não o de caixas.",
-    "B": "Correto: 4 320 ÷ 12 = 360 cartelas; 360 ÷ 3 = 120 caixas completas, sem sobra.",
+    "A": "36 é o número de ovos de cada caixa (⟦3 \\times 12⟧), e não o de caixas.",
+    "B": "Correto: ⟦4\\,320 \\div 12 = 360⟧ cartelas; ⟦360 \\div 3 = 120⟧ caixas completas, sem sobra.",
     "C": "360 é o número de cartelas, e a pergunta pede as caixas.",
-    "D": "1 440 é 4 320 ÷ 3: esquece de dividir pelos 12 ovos de cada cartela.",
+    "D": "1 440 é ⟦4\\,320 \\div 3⟧: esquece de dividir pelos 12 ovos de cada cartela.",
     "E": "51 840 multiplica 4 320 por 12, quando a pergunta pede uma divisão."
    },
    "traps": {

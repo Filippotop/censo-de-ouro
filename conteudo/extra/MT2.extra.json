@@ -2,7 +2,7 @@
  "qs": [
   {
    "tag": "Escala",
-   "cmd": "Em um mapa de escala 1:25 000, um trecho de estrada aparece com 7,2 cm. Um recenseador vai percorrer 2/3 desse trecho. Quantos metros, na realidade, ele percorrerá?",
+   "cmd": "Em um mapa de escala ⟦1:25\\,000⟧, um trecho de estrada aparece com 7,2 cm. Um recenseador vai percorrer ⟦\\frac{2}{3}⟧ desse trecho. Quantos metros, na realidade, ele percorrerá?",
    "alts": [
     "120 m",
     "600 m",
@@ -12,11 +12,11 @@
    ],
    "ans": "C",
    "ex": {
-    "A": "120 m vem de dividir a conversão por 1 000 em vez de 100, e depois tomar 2/3.",
-    "B": "600 m é 1/3 do trecho real, e não os 2/3 pedidos.",
-    "C": "Correto: 7,2 cm × 25 000 = 180 000 cm = 1 800 m; 2/3 de 1 800 m = 1 200 m.",
-    "D": "1 800 m é o trecho inteiro, sem a fração de 2/3.",
-    "E": "18 000 m divide 180 000 cm por 10 em vez de 100 e ainda esquece de tomar 2/3."
+    "A": "120 m vem de dividir a conversão por 1 000 em vez de 100, e depois tomar ⟦\\frac{2}{3}⟧.",
+    "B": "600 m é ⟦\\frac{1}{3}⟧ do trecho real, e não os ⟦\\frac{2}{3}⟧ pedidos.",
+    "C": "Correto: ⟦7{,}2 \\text{ cm} \\times 25\\,000 = 180\\,000 \\text{ cm}⟧ = 1 800 m; ⟦\\frac{2}{3} \\text{ de } 1\\,800 \\text{ m} = 1\\,200 \\text{ m}⟧.",
+    "D": "1 800 m é o trecho inteiro, sem a fração de ⟦\\frac{2}{3}⟧.",
+    "E": "18 000 m divide 180 000 cm por 10 em vez de 100 e ainda esquece de tomar ⟦\\frac{2}{3}⟧."
    },
    "traps": {
     "A": "unidade",
@@ -30,7 +30,7 @@
   },
   {
    "tag": "Razão unitária",
-   "cmd": "Um setor tem 1 680 domicílios, dos quais 1/4 são de uso não residencial. Os domicílios residenciais serão divididos igualmente entre 7 recenseadores. Quantos domicílios residenciais caberão a cada recenseador?",
+   "cmd": "Um setor tem 1 680 domicílios, dos quais ⟦\\frac{1}{4}⟧ são de uso não residencial. Os domicílios residenciais serão divididos igualmente entre 7 recenseadores. Quantos domicílios residenciais caberão a cada recenseador?",
    "alts": [
     "150",
     "180",
@@ -40,9 +40,9 @@
    ],
    "ans": "B",
    "ex": {
-    "A": "150 tira 3/8 do setor, em vez de 1/4, antes de dividir por 7.",
-    "B": "Correto: 1/4 de 1 680 = 420 não residenciais; restam 1 260; 1 260 ÷ 7 = 180 por recenseador.",
-    "C": "210 tira 1/8 do setor em vez de 1/4 e divide o restante por 7.",
+    "A": "150 tira ⟦\\frac{3}{8}⟧ do setor, em vez de ⟦\\frac{1}{4}⟧, antes de dividir por 7.",
+    "B": "Correto: ⟦\\frac{1}{4} \\text{ de } 1\\,680 = 420⟧ não residenciais; restam 1 260; ⟦1\\,260 \\div 7 = 180⟧ por recenseador.",
+    "C": "210 tira ⟦\\frac{1}{8}⟧ do setor em vez de ⟦\\frac{1}{4}⟧ e divide o restante por 7.",
     "D": "240 divide os 1 680 domicílios por 7, esquecendo de retirar os não residenciais.",
     "E": "1 260 é o total de residenciais, sem a divisão entre os 7 recenseadores."
    },
@@ -68,8 +68,8 @@
    ],
    "ans": "B",
    "ex": {
-    "A": "48 usa 1/5 do total como devolvidos (960), em vez de 1/4.",
-    "B": "Correto: 1/4 de 4 800 = 1 200 devolvidos; 5% de 1 200 = 60 com erro.",
+    "A": "48 usa ⟦\\frac{1}{5}⟧ do total como devolvidos (960), em vez de ⟦\\frac{1}{4}⟧.",
+    "B": "Correto: ⟦\\frac{1}{4} \\text{ de } 4\\,800 = 1\\,200⟧ devolvidos; ⟦5\\% \\text{ de } 1\\,200 = 60⟧ com erro.",
     "C": "120 usa 10% dos devolvidos em vez de 5%.",
     "D": "240 aplica 5% ao total inteiro, esquecendo a fração de devolvidos.",
     "E": "300 é 25% dos devolvidos, percentual que não corresponde ao erro."
@@ -86,7 +86,7 @@
   },
   {
    "tag": "Percentual de uma parte",
-   "cmd": "Uma equipe previa recensear 480 domicílios de um setor. Na primeira semana, recenseou 3/8 desse total; na segunda, mais 180 domicílios. Que percentual do total previsto já foi recenseado?",
+   "cmd": "Uma equipe previa recensear 480 domicílios de um setor. Na primeira semana, recenseou ⟦\\frac{3}{8}⟧ desse total; na segunda, mais 180 domicílios. Que percentual do total previsto já foi recenseado?",
    "alts": [
     "25%",
     "37,5%",
@@ -96,11 +96,11 @@
    ],
    "ans": "D",
    "ex": {
-    "A": "25% é 120 ÷ 480: lê só a segunda semana, e como 1/4 do total, sem somar a primeira.",
-    "B": "37,5% é só a primeira semana: 3/8 de 480 = 180, sem somar a segunda.",
-    "C": "62,5% soma 3/8 e 1/4 do total, tratando os 180 da segunda semana como 120.",
-    "D": "Correto: 3/8 de 480 = 180 na primeira semana; mais 180 na segunda dá 360; 360 ÷ 480 = 75%.",
-    "E": "87,5% soma 3/8 com 180 ÷ 360: compara a segunda semana com o que já foi feito, e não com o total previsto."
+    "A": "25% é ⟦120 \\div 480⟧: lê só a segunda semana, e como ⟦\\frac{1}{4}⟧ do total, sem somar a primeira.",
+    "B": "37,5% é só a primeira semana: ⟦\\frac{3}{8} \\text{ de } 480 = 180⟧, sem somar a segunda.",
+    "C": "62,5% soma ⟦\\frac{3}{8}⟧ e ⟦\\frac{1}{4}⟧ do total, tratando os 180 da segunda semana como 120.",
+    "D": "Correto: ⟦\\frac{3}{8} \\text{ de } 480 = 180⟧ na primeira semana; mais 180 na segunda dá 360; ⟦360 \\div 480 = 75\\%⟧.",
+    "E": "87,5% soma ⟦\\frac{3}{8}⟧ com ⟦180 \\div 360⟧: compara a segunda semana com o que já foi feito, e não com o total previsto."
    },
    "traps": {
     "A": "detalhe",
@@ -114,7 +114,7 @@
   },
   {
    "tag": "Proporção",
-   "cmd": "A razão entre o número de recenseadores e o número de domicílios de um setor é 2/15. O setor tem 450 domicílios, e 1/3 dos recenseadores foi transferido para outro setor. Quantos recenseadores ficaram no setor?",
+   "cmd": "A razão entre o número de recenseadores e o número de domicílios de um setor é ⟦\\frac{2}{15}⟧. O setor tem 450 domicílios, e ⟦\\frac{1}{3}⟧ dos recenseadores foi transferido para outro setor. Quantos recenseadores ficaram no setor?",
    "alts": [
     "20",
     "30",
@@ -126,7 +126,7 @@
    "ex": {
     "A": "20 é o número de recenseadores transferidos, e não o que ficou.",
     "B": "30 tira metade dos recenseadores, em vez de um terço.",
-    "C": "Correto: 2/15 de 450 = 60 recenseadores; 1/3 deles, 20, saiu; restam 40.",
+    "C": "Correto: ⟦\\frac{2}{15} \\text{ de } 450 = 60⟧ recenseadores; ⟦\\frac{1}{3}⟧ deles, 20, saiu; restam 40.",
     "D": "60 é o total antes da transferência: esqueceu de retirar os 20 que saíram.",
     "E": "450 é o número de domicílios: troca a razão e compara domicílios com recenseadores."
    },
@@ -154,8 +154,8 @@
    "ex": {
     "A": "R$ 400,00 aplica proporção direta, dando à equipe mais rápida a parte menor.",
     "B": "R$ 600,00 divide o restante igualmente, ignorando o tempo de cada equipe.",
-    "C": "Correto: inversos de 3 e 6 são 1/3 e 1/6, na razão 2 : 1; restam R$ 1 200,00, e 2/3 deles são R$ 800,00.",
-    "D": "R$ 1 000,00 é 2/3 de R$ 1 500,00: esquece os R$ 300,00 separados antes.",
+    "C": "Correto: inversos de 3 e 6 são ⟦\\frac{1}{3}⟧ e ⟦\\frac{1}{6}⟧, na razão ⟦2 : 1⟧; restam R$ 1 200,00, e ⟦\\frac{2}{3}⟧ deles são R$ 800,00.",
+    "D": "R$ 1 000,00 é ⟦\\frac{2}{3}⟧ de R$ 1 500,00: esquece os R$ 300,00 separados antes.",
     "E": "R$ 1 200,00 entrega à equipe de 3 dias todo o restante, sem dividir."
    },
    "traps": {
@@ -180,7 +180,7 @@
    ],
    "ans": "A",
    "ex": {
-    "A": "Correto: 920 × 0,80 = 736; (736 − 800) ÷ 800 = −8%: o número caiu.",
+    "A": "Correto: ⟦920 \\times 0{,}80 = 736⟧; ⟦(736 - 800) \\div 800 = -8\\%⟧: o número caiu.",
     "B": "+8% troca o sinal da variação: o cadastro diminuiu, não aumentou.",
     "C": "+15% é só o aumento da atualização; esquece a exclusão de 20%.",
     "D": "+20% confunde o percentual excluído com um aumento.",
@@ -198,7 +198,7 @@
   },
   {
    "tag": "Regra de três",
-   "cmd": "Um recenseador percorre 4 km em 36 minutos, em ritmo constante. Quanto tempo, em minutos, levará para percorrer 3/4 de um trajeto de 8 km?",
+   "cmd": "Um recenseador percorre 4 km em 36 minutos, em ritmo constante. Quanto tempo, em minutos, levará para percorrer ⟦\\frac{3}{4}⟧ de um trajeto de 8 km?",
    "alts": [
     "27",
     "36",
@@ -208,11 +208,11 @@
    ],
    "ans": "D",
    "ex": {
-    "A": "27 é o tempo de 3 km: confunde 3/8 com 3/4 do trajeto.",
+    "A": "27 é o tempo de 3 km: confunde ⟦\\frac{3}{8}⟧ com ⟦\\frac{3}{4}⟧ do trajeto.",
     "B": "36 é o tempo de 4 km, metade do trajeto, e não de 3/4 dele.",
-    "C": "45 corresponde a 5 km: usa 5/8 do trajeto em vez de 3/4.",
-    "D": "Correto: 36 ÷ 4 = 9 min por km; 3/4 de 8 km = 6 km; 6 × 9 = 54 min.",
-    "E": "63 corresponde a 7 km: usa 7/8 do trajeto, que não é o pedido."
+    "C": "45 corresponde a 5 km: usa ⟦\\frac{5}{8}⟧ do trajeto em vez de ⟦\\frac{3}{4}⟧.",
+    "D": "Correto: ⟦36 \\div 4 = 9⟧ min por km; ⟦\\frac{3}{4} \\text{ de } 8 \\text{ km} = 6 \\text{ km}⟧; ⟦6 \\times 9 = 54⟧ min.",
+    "E": "63 corresponde a 7 km: usa ⟦\\frac{7}{8}⟧ do trajeto, que não é o pedido."
    },
    "traps": {
     "A": "formula",
@@ -226,7 +226,7 @@
   },
   {
    "tag": "Razão entre domicílios",
-   "cmd": "Em um município, a razão entre domicílios urbanos e rurais é 5 para 2, e há 2 800 domicílios no total. Se 1/5 dos domicílios rurais estiver fechado, quantos rurais abertos haverá?",
+   "cmd": "Em um município, a razão entre domicílios urbanos e rurais é 5 para 2, e há 2 800 domicílios no total. Se ⟦\\frac{1}{5}⟧ dos domicílios rurais estiver fechado, quantos rurais abertos haverá?",
    "alts": [
     "160",
     "480",
@@ -237,9 +237,9 @@
    "ans": "D",
    "ex": {
     "A": "160 são os rurais fechados, e não os abertos.",
-    "B": "480 tira 2/5 dos rurais, em vez de 1/5.",
-    "C": "600 tira 1/4 dos rurais, em vez de 1/5.",
-    "D": "Correto: 2 800 ÷ 7 = 400 por parte; rurais = 2 × 400 = 800; 1/5 deles, 160, está fechado; abertos = 640.",
+    "B": "480 tira ⟦\\frac{2}{5}⟧ dos rurais, em vez de ⟦\\frac{1}{5}⟧.",
+    "C": "600 tira ⟦\\frac{1}{4}⟧ dos rurais, em vez de ⟦\\frac{1}{5}⟧.",
+    "D": "Correto: ⟦2\\,800 \\div 7 = 400⟧ por parte; rurais = ⟦2 \\times 400 = 800⟧; ⟦\\frac{1}{5}⟧ deles, 160, está fechado; abertos = 640.",
     "E": "800 é o total de rurais, sem tirar os fechados."
    },
    "traps": {
@@ -254,7 +254,7 @@
   },
   {
    "tag": "Regra de três composta",
-   "cmd": "Em 5 dias de trabalho, 4 recenseadores coletaram 240 questionários. Mantido o ritmo de cada um, quantos questionários coletarão 6 recenseadores em 3 dias, descontado 1/6 do total por refação?",
+   "cmd": "Em 5 dias de trabalho, 4 recenseadores coletaram 240 questionários. Mantido o ritmo de cada um, quantos questionários coletarão 6 recenseadores em 3 dias, descontado ⟦\\frac{1}{6}⟧ do total por refação?",
    "alts": [
     "144",
     "180",
@@ -264,9 +264,9 @@
    ],
    "ans": "B",
    "ex": {
-    "A": "144 retira 1/3 dos questionários em vez de 1/6, como se o erro fosse o dobro.",
-    "B": "Correto: 4 × 5 = 20 recenseador-dia para 240 questionários: 12 por recenseador-dia. 6 × 3 = 18; 18 × 12 = 216; retirando 1/6 (36), sobram 180.",
-    "C": "216 é o total coletado; esqueceu de descontar o 1/6 que precisa ser refeito.",
+    "A": "144 retira ⟦\\frac{1}{3}⟧ dos questionários em vez de ⟦\\frac{1}{6}⟧, como se o erro fosse o dobro.",
+    "B": "Correto: ⟦4 \\times 5 = 20⟧ recenseador-dia para 240 questionários: 12 por recenseador-dia. ⟦6 \\times 3 = 18⟧; ⟦18 \\times 12 = 216⟧; retirando ⟦\\frac{1}{6}⟧ (36), sobram 180.",
+    "C": "216 é o total coletado; esqueceu de descontar o ⟦\\frac{1}{6}⟧ que precisa ser refeito.",
     "D": "240 é a coleta de 4 recenseadores em 5 dias, sem alterar a equipe nem o prazo.",
     "E": "288 usa 4 dias em vez de 3 para os 6 recenseadores."
    },
@@ -293,7 +293,7 @@
    "ans": "B",
    "ex": {
     "A": "R$ 450,00 é o preço depois do desconto: desfez o acréscimo, mas não o desconto.",
-    "B": "Correto: 540 ÷ 1,20 = 450, preço antes do acréscimo; 450 ÷ 0,90 = 500, preço antes do desconto.",
+    "B": "Correto: ⟦540 \\div 1{,}20 = 450⟧, preço antes do acréscimo; ⟦450 \\div 0{,}90 = 500⟧, preço antes do desconto.",
     "C": "R$ 540,00 é o preço final, que não pode ser o preço original.",
     "D": "R$ 600,00 divide 540 por 0,90 sem desfazer o acréscimo primeiro.",
     "E": "R$ 648,00 multiplica 540 por 1,20, aplicando o acréscimo a um preço que já é o final."
@@ -310,7 +310,7 @@
   },
   {
    "tag": "Escala e área",
-   "cmd": "Em um mapa de escala 1:500, um terreno retangular aparece com 12 cm de comprimento e 8 cm de largura. Um recenseador precisa cobrir apenas 3/8 da área real do terreno. Quantos metros quadrados ele deverá cobrir?",
+   "cmd": "Em um mapa de escala ⟦1:500⟧, um terreno retangular aparece com 12 cm de comprimento e 8 cm de largura. Um recenseador precisa cobrir apenas ⟦\\frac{3}{8}⟧ da área real do terreno. Quantos metros quadrados ele deverá cobrir?",
    "alts": [
     "900 m²",
     "1 440 m²",
@@ -320,8 +320,8 @@
    ],
    "ans": "A",
    "ex": {
-    "A": "Correto: 12 × 500 = 6 000 cm = 60 m; 8 × 500 = 4 000 cm = 40 m; área de 2 400 m²; 3/8 dela é 900 m².",
-    "B": "1 440 m² usa 3/5 da área em vez de 3/8.",
+    "A": "Correto: ⟦12 \\times 500 = 6\\,000 \\text{ cm}⟧ = 60 m; ⟦8 \\times 500 = 4\\,000 \\text{ cm}⟧ = 40 m; área de 2 400 m²; ⟦\\frac{3}{8}⟧ dela é 900 m².",
+    "B": "1 440 m² usa ⟦\\frac{3}{5}⟧ da área em vez de ⟦\\frac{3}{8}⟧.",
     "C": "2 400 m² é a área total do terreno, sem a fração pedida.",
     "D": "4 800 m² dobra a área total, como se o terreno fosse contado duas vezes.",
     "E": "9 000 m² trata 1 m² como 1 000 cm², e não como 10 000 cm²; a área sai 10 vezes maior."
@@ -343,8 +343,8 @@
    "a": "Multiplica-se a distância no mapa pelo denominador da escala, usando a mesma unidade."
   },
   {
-   "q": "Como se escreve a proporção a/b = c/d com produtos cruzados?",
-   "a": "a × d = b × c."
+   "q": "Como se escreve a proporção ⟦\\frac{a}{b} = \\frac{c}{d}⟧ com produtos cruzados?",
+   "a": "⟦a \\times d = b \\times c⟧."
   },
   {
    "q": "Como se divide um total em partes inversamente proporcionais?",
@@ -352,11 +352,11 @@
   },
   {
    "q": "Como se calcula a variação percentual de um valor?",
-   "a": "(valor novo − valor antigo) ÷ valor antigo × 100."
+   "a": "⟦\\frac{\\text{valor novo} - \\text{valor antigo}}{\\text{valor antigo}} \\times 100⟧."
   },
   {
    "q": "Qual é o fator que multiplica um valor para dar um desconto de 20%?",
-   "a": "0,8 (ou 1 − 20/100)."
+   "a": "⟦0{,}8⟧ (ou ⟦1 - \\frac{20}{100}⟧)."
   },
   {
    "q": "O que caracteriza a regra de três composta?",
@@ -365,29 +365,29 @@
  ],
  "vf": [
   {
-   "s": "Em uma escala 1:100 000, 1 cm no mapa equivale a 1 km na realidade.",
+   "s": "Em uma escala ⟦1:100\\,000⟧, 1 cm no mapa equivale a 1 km na realidade.",
    "v": true,
-   "why": "1 cm × 100 000 = 100 000 cm = 1 000 m = 1 km."
+   "why": "⟦1 \\text{ cm} \\times 100\\,000 = 100\\,000 \\text{ cm}⟧ = 1 000 m = 1 km."
   },
   {
    "s": "Em grandezas inversamente proporcionais, a soma dos valores correspondentes é constante.",
    "v": false,
-   "why": "O que se mantém constante é o produto: 4 × 15 = 6 × 10 = 60."
+   "why": "O que se mantém constante é o produto: ⟦4 \\times 15 = 6 \\times 10 = 60⟧."
   },
   {
    "s": "Ao dividir 900 em partes inversamente proporcionais a 2 e 3, a parte correspondente a 2 é a maior.",
    "v": true,
-   "why": "Os inversos 1/2 e 1/3 estão na razão 3 : 2. A parte de 2 é 540 e a de 3 é 360."
+   "why": "Os inversos ⟦\\frac{1}{2}⟧ e ⟦\\frac{1}{3}⟧ estão na razão ⟦3 : 2⟧. A parte de 2 é 540 e a de 3 é 360."
   },
   {
-   "s": "Para aumentar um valor em 5%, multiplica-se esse valor por 1,5.",
+   "s": "Para aumentar um valor em 5%, multiplica-se esse valor por ⟦1{,}5⟧.",
    "v": false,
-   "why": "Um aumento de 5% é multiplicar por 1,05."
+   "why": "Um aumento de 5% é multiplicar por ⟦1{,}05⟧."
   },
   {
    "s": "Se 1 200 é 30% de um total, esse total é 3 600.",
    "v": false,
-   "why": "1 200 ÷ 0,30 = 4 000."
+   "why": "⟦1\\,200 \\div 0{,}30 = 4\\,000⟧."
   },
   {
    "s": "Uma regra de três composta relaciona três ou mais grandezas.",

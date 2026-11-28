@@ -1,0 +1,21 @@
+Dos 66 itens, 6 têm problema e 57 estão certos. As contas de todos os itens que eu conferi estão matematicamente corretas e batem com os enunciados: não achei nenhum ERRO de valor. Os 6 problemas são de forma: unidades incoerentes, texto que se perdeu e contas que não chegam ao valor da alternativa errada. Os 3 itens `html` não conferi, porque A e B chegaram cortados no mesmo ponto e nenhum trecho mudado aparece.
+
+**Itens com problema**
+
+1. `conteudo/extra/MT5.dificil.extra.json ['qs', 2, 'ex', 'C']` -> AJUSTE: a imagem afirma "2 cm × 25.000 = 500 m". As unidades não batem, porque 2 cm × 25.000 dá 50.000 cm. Em texto corrido passava; como equação em imagem, fica errado. O mesmo vale para 3 cm. -> `Correto: ⟦2\text{ cm} \times 25.000 = 50.000\text{ cm} = 500\text{ m}⟧ e ⟦3\text{ cm} \times 25.000 = 75.000\text{ cm} = 750\text{ m}⟧; ⟦500 \times 750 = 375.000\text{ m}^2 = 37{,}5\text{ ha}⟧.`
+
+2. `conteudo/extra/MT6.dificil.extra.json ['qs', 5, 'ex', 'B']` -> AJUSTE: a explicação de uma alternativa errada mostra só a conta certa (51,00) e não chega ao valor dela, 12,70. Também perdeu o "R$" do total. -> `R$ 12,70 resulta de um erro de soma: o total correto é ⟦12{,}50 + 15{,}00 + 9{,}80 + 13{,}70 = 51{,}00⟧ reais, e não R$ 50,80, que dá ⟦50{,}80 \div 4 = 12{,}70⟧.`
+
+3. `conteudo/MT3.json ['qs', 3, 'ex', 'B']` -> AJUSTE: "divide 850 por 10" virou "divide ⟦850 ÷ 10⟧". A frase fica sem sentido e a imagem não mostra o resultado 85. -> `2.435 m divide 850 por 10 antes de somar (⟦850 \div 10 = 85⟧): ⟦2.350 + 85 = 2.435⟧ m.`
+
+4. `conteudo/MT2.json ['qs', 4, 'ex', 'D']` -> AJUSTE: duas imagens ficaram soltas e sem conta, "⟦ocupados = 1 440⟧" e um "⟦1/3⟧" isolado. A frase também tem erro de concordância ("1/3 deles recusou"). -> `Correto: ⟦20\% \text{ de } 1\,800 = 360⟧ vazios; ocupados ⟦1\,800 - 360 = 1\,440⟧; ⟦\frac{1}{3} \text{ de } 1\,440 = 480⟧ recusaram; aceitaram ⟦1\,440 - 480 = 960⟧.`
+
+5. `conteudo/MT2.json ['qs', 11, 'ex', 'B']` -> AJUSTE: a imagem é só texto dentro de `\text{}` e não mostra o valor da alternativa (33,3%). -> `33,3% inverte a razão: ocupados ÷ desocupados, ⟦1\,250 \div 3\,750 \approx 33{,}3\%⟧.`
+
+6. `conteudo/MT3.json ['qs', 6, 'ex', 'A']` e `['qs', 6, 'ex', 'B']` -> AJUSTE: o LaTeX usa o sinal "−" (U+2212) em vez do hífen "-" usado nos outros itens. Talvez renderize, mas fica fora do padrão. -> A: `0,9 L converte o tanque para m³ (⟦1.500\text{ L} = 1{,}5\text{ m}^3⟧) e faz ⟦2{,}4 - 1{,}5 = 0{,}9⟧. Mas esse 0,9 está em m³ e foi marcado como litros: ⟦0{,}9\text{ m}^3 = 900\text{ L}⟧.` / B: `Correta: ⟦1\text{ m}^3 = 1.000\text{ L}⟧, então ⟦2{,}4\text{ m}^3 = 2.400\text{ L}⟧; ⟦2.400 - 1.500 = 900\text{ L}⟧.`
+
+**itens sem problema: 57 de 66** (não contei os 3 `html` nos 57; o item 6 conta como 2).
+
+**Não conferi:**
+- **Os 3 itens `html`** (MT1, MT2, MT3/MT4): para revisá-los preciso do diff completo desses campos.
+- **O sinal "−" no MathJax:** não testei se o "−" Unicode quebra a imagem (`tools/fm.mjs`, MathJax SVG). O mesmo sinal aparece também em `MT3.json` qs 0 ex C, que não estava na lista.

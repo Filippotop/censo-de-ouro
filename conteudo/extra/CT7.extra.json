@@ -206,9 +206,9 @@
    "ex": {
     "A": "Errado: a área de 25 ha pertence ao mesmo estabelecimento e entra na soma (p. 62 a 64).",
     "B": "Errado: as terras arrendadas também são área do estabelecimento contínuo (p. 63).",
-    "C": "Correta: a área contínua é 12,5 + 7,5 = 20 ha; somada aos 25 ha do município X, dá 45 ha (p. 62 a 64).",
+    "C": "Correta: a área contínua é ⟦12{,}5 + 7{,}5 = 20\\text{ ha}⟧; somada aos 25 ha do município X, dá 45 ha (p. 62 a 64).",
     "D": "Errado: a área de 10 ha do município Y forma outro estabelecimento (p. 62 e 63).",
-    "E": "Errado: a área contínua é contada uma só vez; a soma correta é 20 + 25 = 45 ha (p. 63 e 64)."
+    "E": "Errado: a área contínua é contada uma só vez; a soma correta é ⟦20 + 25 = 45\\text{ ha}⟧ (p. 63 e 64)."
    },
    "traps": {
     "A": "detalhe",
@@ -316,7 +316,7 @@
     "A": "Errado: a área B também atende às condições e entra no estabelecimento (p. 61, 62 e 64).",
     "B": "Errado: a área C não forma estabelecimento com as outras, por ter administração independente (p. 62).",
     "C": "Errado: a área C tem outra administração, e a condição de administração única falha (p. 62).",
-    "D": "Correta: as áreas A e B atendem às quatro condições, e 40 + 35 = 75 ha (p. 61, 62 e 64).",
+    "D": "Correta: as áreas A e B atendem às quatro condições, e ⟦40 + 35 = 75\\text{ ha}⟧ (p. 61, 62 e 64).",
     "E": "Errado: a área C não entra no estabelecimento por ter administração independente (p. 62)."
    },
    "traps": {

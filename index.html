@@ -667,6 +667,8 @@ select{font:inherit;padding:8px 12px;border-radius:10px;border:1px solid var(--r
 <script src="data/estacoes/MT4.js"></script>
 <script src="data/estacoes/MT5.js"></script>
 <script src="data/estacoes/MT6.js"></script>
+<script src="data/provas/p10.js"></script>
+<script src="data/provas/p17.js"></script>
 <!-- estacoes:fim -->
 <script src="data/biblioteca.js"></script>
 <script src="data/fm.js"></script>
@@ -687,7 +689,7 @@ const BLOCKS = {EL:{name:'Conhecimentos Técnicos',lines:['E']},MT:{name:'Matem�
 const TRAPS = {
   conteudo:{name:'Conceito errado',tip:'A alternativa afirma algo que não confere com o conteúdo. Volte ao trecho da estação e compare palavra por palavra.'},
   oposto:{name:'Termo oposto',tip:'A alternativa diz o contrário do que a lei ou o enunciado afirma (aumenta × diminui, série × paralelo). Troque pelo contrário e veja qual combina com a teoria.'},
-  unidade:{name:'Unidade ou prefixo',tip:'A conta está certa, mas a unidade ou o prefixo não (mA × A, kW × W, kVA × kW). Confira as unidades antes de marcar.'},
+  unidade:{name:'Unidade ou prefixo',tip:'A conta está certa, mas a unidade ou o prefixo não (cm × m, m² × ha, litros × m³). Confira as unidades antes de marcar.'},
   formula:{name:'Fórmula trocada',tip:'Usa uma fórmula parecida no lugar da certa (fração invertida, unidade trocada, passo esquecido, conta feita em outra ordem).'},
   detalhe:{name:'Detalhe verdadeiro',tip:'É verdade sobre o tema, mas não responde ao que o comando pergunta.'},
   exagero:{name:'Exagero',tip:'Vai além do que a norma ou a teoria garantem ("sempre", "nunca", "qualquer").'}
@@ -1043,7 +1045,7 @@ function questionCard(el,q,opts={}){
       fbz.innerHTML=`<div class="fb ${okFirst?'ok':'no'}${fresh?' novo':''}"><strong>${okFirst?(q.dif==='difícil'?'Certa de primeira, e era difícil.':'Certa de primeira.'):(st.tries.includes(q.ans)?'Certa na segunda tentativa. Conta como erro na sua estatística.':'Gabarito: '+q.ans+'.')}</strong> ${okFirst?'':'Leia o porquê de cada alternativa.'}</div>
         ${qFigResp(q)}
         <div class="ex">${L.split('').map(k=>`<div class="${k===q.ans?'c':''}"><span class="L">${k}</span><span>${q.ex[k]||''}${q.erros&&q.erros[k]&&DATA.erros&&DATA.erros[q.erros[k]]?`<span class="tg">${esc(DATA.erros[q.erros[k]].n)}</span>`:q.traps[k]?`<span class="tg">${TRAPS[q.traps[k]].name}</span>`:''}</span></div>`).join('')}</div>
-        ${elimLine(q)}${!okFirst&&opts.regra!==false?`<div class="regra"><label class="eyebrow" for="rg-${esc(q.id)}">a regra que teria evitado este erro (em uma frase, sua)</label><textarea id="rg-${esc(q.id)}" placeholder="Ex.: em trifásico, conferir se a tensão dada é de linha ou de fase antes de usar √3.">${esc(S.notes[q.id]||'')}</textarea></div>`:''}
+        ${elimLine(q)}${!okFirst&&opts.regra!==false?`<div class="regra"><label class="eyebrow" for="rg-${esc(q.id)}">a regra que teria evitado este erro (em uma frase, sua)</label><textarea id="rg-${esc(q.id)}" placeholder="Ex.: na escala, converter cm para m antes de multiplicar.">${esc(S.notes[q.id]||'')}</textarea></div>`:''}
         <div class="meta">Item ${esc(q.hab)} do edital · dificuldade ${esc(q.dif)}${prev&&opts.showPrev!==false?` · primeira resposta registrada: ${prev.first} (${prev.ok?'certa':'errada'})`:''}</div>
         <div class="qtools"><button class="chipbtn mk" aria-pressed="${!!S.marks[q.id]}">${S.marks[q.id]?'★ marcada para revisar':'☆ revisar depois'}</button>${S.ans[q.id]&&S.ans[q.id].ok?`<button class="chipbtn ch" aria-pressed="${!!S.chute[q.id]}">${S.chute[q.id]?'chute: vai para o caderno de erros':'acertei no chute'}</button>`:''}</div>
         <div class="row" style="margin-top:10px">${prev?'<button class="btn redo">Tentar de novo (não muda a estatística)</button>':''}<button class="btn tex tutor-only">Explique de outro jeito</button></div><div class="tx"></div>`;
@@ -1467,7 +1469,7 @@ function vErros(){
   host().querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{param.f=b.dataset.f; vErros();});
   const el=$('#el'); if(!el) return;
   list.forEach(([id,a])=>{ const q=Q[id]; const d=document.createElement('details'); d.className='err';
-    d.innerHTML=`<summary><span class="chip" style="background:var(--bad-soft);color:var(--bad)">${esc(names[kOf([id,a])])}</span>${q.mod&&M[q.mod]?stationBtn(q.mod):''}<b>${esc(q.n)}</b><span style="font-family:var(--read)">${strip(q.cmd).slice(0,90)}…</span><span class="mono muted" style="font-size:12px">sua: ${a.first} · gab: ${q.ans}</span>${S.notes[id]?'<span class="done-mark">● regra escrita</span>':''}${S.redo[id]?`<span class="mono" style="font-size:11px;color:${S.redo[id].ok?'var(--ok)':'var(--bad)'}">refeita: ${S.redo[id].ok?'acertou':'errou de novo'}</span>`:''}</summary><div class="inner"><div class="qq"></div><label class="eyebrow" for="n-${id}">a regra que teria evitado este erro</label><textarea id="n-${id}" placeholder="Ex.: em trifásico, conferir se a tensão dada é de linha ou de fase antes de usar √3.">${esc(S.notes[id]||'')}</textarea></div>`;
+    d.innerHTML=`<summary><span class="chip" style="background:var(--bad-soft);color:var(--bad)">${esc(names[kOf([id,a])])}</span>${q.mod&&M[q.mod]?stationBtn(q.mod):''}<b>${esc(q.n)}</b><span style="font-family:var(--read)">${strip(q.cmd).slice(0,90)}…</span><span class="mono muted" style="font-size:12px">sua: ${a.first} · gab: ${q.ans}</span>${S.notes[id]?'<span class="done-mark">● regra escrita</span>':''}${S.redo[id]?`<span class="mono" style="font-size:11px;color:${S.redo[id].ok?'var(--ok)':'var(--bad)'}">refeita: ${S.redo[id].ok?'acertou':'errou de novo'}</span>`:''}</summary><div class="inner"><div class="qq"></div><label class="eyebrow" for="n-${id}">a regra que teria evitado este erro</label><textarea id="n-${id}" placeholder="Ex.: na escala, converter cm para m antes de multiplicar.">${esc(S.notes[id]||'')}</textarea></div>`;
     el.appendChild(d); bindStations(d);
     d.addEventListener('toggle',()=>{ if(d.open && !d.dataset.ok){ d.dataset.ok=1; questionCard(d.querySelector('.qq'),q,{regra:false}); } });
     const ta=d.querySelector('textarea'); let tm; ta.addEventListener('input',()=>{ clearTimeout(tm); tm=setTimeout(()=>{ S.notes[id]=ta.value.trim(); save(); },700); });
@@ -1890,20 +1892,23 @@ pomoPaint();
 const EX = DATA.exams;
 /* Blocos da prova IBGE (60 questões), conferidos na capa do caderno de 2023: Português 1–10 e Matemática 11–20
    (Conhecimentos Básicos, 1,0 ponto cada) e Conhecimentos Específicos 21–60 (1,0 ponto cada). */
-const AREAS = {P:{name:'Português',short:'Português',a:1,b:10},M:{name:'Matemática',short:'Matemática',a:11,b:20},E:{name:'Conhecimentos Específicos',short:'Específicas',a:21,b:60}};
-const FULL_AREAS = 'PME';
+const AREAS0 = {P:{name:'Português',short:'Português',a:1,b:10},M:{name:'Matemática',short:'Matemática',a:11,b:20},E:{name:'Conhecimentos Específicos',short:'Específicas',a:21,b:60}};
+let AREAS = AREAS0, FULL_AREAS = 'PME', CURX = null;
+const LETS = () => (CURX && CURX.alts) || 'ABCDE';
+/* Cada prova tem os seus blocos (e.areas) e a sua duração (e.dur, em minutos): useExam(id) liga a prova antes de qualquer conta. */
+function useExam(id){ CURX = EX[id] || null; AREAS = (CURX && CURX.areas) || AREAS0; FULL_AREAS = Object.keys(AREAS).join(''); }
 const imgUrl = (ex,n) => `provas/${ex}/${EX[ex].img[n].f}`;
 function pvState(ex){ S.pv=S.pv||{}; S.pv[ex]=S.pv[ex]||{runs:[],notes:{}}; return S.pv[ex]; }
 function areaNums(areas){ const out=[]; areas.split('').forEach(a=>{ for(let n=AREAS[a].a;n<=AREAS[a].b;n++) out.push(n); }); return out; }
 function examAreas(ex){ return FULL_AREAS; }
 /* 4 h para as 60 questões: 4 minutos por questão. */
-function runLimit(areas){ return areaNums(areas).length*4; }
+function runLimit(areas){ const q=CURX&&CURX.dur?CURX.dur/(CURX.last-CURX.first+1):4; return Math.round(areaNums(areas).length*q); }
 function synthRun(ex){ const e=EX[ex]; if(!e.his) return null; return {id:'papel',areas:FULL_AREAS,mode:'prova',ans:Object.assign({},e.his),flag:{},cut:{},start:Date.parse('2026-09-20T12:00:00-03:00'),done:true,end:Date.parse('2026-09-21T12:00:00-03:00'),time:null,papel:true}; }
 function runReal(r){ if(!r||!r.done) return false; if(r.papel) return true; const n=areaNums(r.areas).length; return Object.keys(r.ans||{}).length>=Math.ceil(n*0.6); }
 function allRuns(ex){ const st=pvState(ex); const r=st.runs.slice(); const s=synthRun(ex); if(s) r.unshift(s); return r; }
 /* Correção como a da Cesgranrio: questão anulada vale ponto para todos (edital, 9.1.4), então entra como certa. */
 function scoreRun(ex,run){
-  const e=EX[ex], res={total:0,ok:0,blank:0,anul:0,areas:{},wrong:[],flagWrong:0,flagOk:0,thirds:[[0,0],[0,0],[0,0]]};
+  useExam(ex); const e=EX[ex], res={total:0,ok:0,blank:0,anul:0,areas:{},wrong:[],flagWrong:0,flagOk:0,thirds:[[0,0],[0,0],[0,0]]};
   const nums=areaNums(run.areas);
   run.areas.split('').forEach(a=>res.areas[a]={n:0,ok:0,blank:0,anul:0});
   nums.forEach((n,i)=>{ const k=e.key[n]; const a=Object.keys(AREAS).find(x=>n>=AREAS[x].a&&n<=AREAS[x].b); const r=res.areas[a];
@@ -1916,18 +1921,17 @@ function scoreRun(ex,run){
   });
   return res;
 }
-/* Corte do edital (7.1.4.3): menos de 50% dos pontos nas Específicas, menos de 50% nas Gerais (Português + Matemática)
-   ou zero em Português ou em Matemática elimina. Só avalia os blocos que a tentativa cobriu. */
+/* Critério do edital 03/2026 (item 11.1): aprovado quem faz 30% dos pontos (18 de 60) e ao menos 1 ponto em cada disciplina.
+   Nas provas anteriores (outros censos) o mesmo critério é aplicado em proporção ao total de questões que a tentativa cobriu. */
 function cutRun(sc){
-  const A=sc.areas, blocks=[], why=[];
-  if(A.P&&A.M){ const ok=A.P.ok+A.M.ok, n=A.P.n+A.M.n; blocks.push({k:'G',name:'Conhecimentos Gerais (Português + Matemática)',ok,n,pass:ok>=n/2}); if(ok<n/2) why.push(`menos de 50% nas Gerais (${ok} de ${n})`); }
-  if(A.E) { blocks.push({k:'E',name:'Conhecimentos Específicos',ok:A.E.ok,n:A.E.n,pass:A.E.ok>=A.E.n/2}); if(A.E.ok<A.E.n/2) why.push(`menos de 50% nas Específicas (${A.E.ok} de ${A.E.n})`); }
-  ['P','M'].forEach(a=>{ if(A[a]&&A[a].ok===0) why.push(`zero em ${AREAS[a].name}`); });
-  return {blocks,why,elim:why.length>0,full:!!(A.P&&A.M&&A.E)};
+  const A=sc.areas, why=[], ok=Object.values(A).reduce((x,v)=>x+v.ok,0), n=Object.values(A).reduce((x,v)=>x+v.n,0), cut=Math.ceil(n*0.3);
+  const blocks=[{k:'T',name:'Total da tentativa',ok,n,cut,pass:ok>=cut}]; if(ok<cut) why.push(`menos de 30% no total (${ok} de ${n}; o corte é ${cut})`);
+  Object.keys(A).forEach(a=>{ if(a!=='A'&&A[a].n&&A[a].ok===0) why.push(`zero em ${AREAS[a].name}`); });
+  return {blocks,why,elim:why.length>0,full:Object.keys(A).length===Object.keys(AREAS).length};
 }
 function pts(v){ return String(v).replace('.',',')+(v===1?' ponto':' pontos'); }
 /* Estação de cada questão (mapa2023): a estação em breve abre o mapa das linhas, onde ela aparece como "em breve". */
-function provaStBtn(n){ const id=(DATA.mapa2023||{})[n], m=id&&M[id]; if(!m) return '';
+function provaStBtn(n){ const id=null, m=null; if(!m) return '';
   return `<button class="chipbtn" data-st="${id}">Estação ${id} · ${esc(m.title)}${m.emBreve?' (em breve)':''} →</button>`; }
 function bindStationBtns(el){ el.querySelectorAll('[data-st]').forEach(b=>b.onclick=()=>{ const id=b.dataset.st, m=M[id];
   if(!m.emBreve){ go('mod',{id,tab:'teoria'}); return; }
@@ -1936,20 +1940,20 @@ function runLabel(run){ if(run.id==='papel') return 'Diagnóstico no papel (set/
 
 /* ---------- lista ---------- */
 function vProvas(){
-  const card=id=>{ const e=EX[id]; const runs=allRuns(id); const st=pvState(id); const cur=st.runs.find(r=>!r.done);
+  const card=id=>{ useExam(id); const e=EX[id]; const runs=allRuns(id); const st=pvState(id); const cur=st.runs.find(r=>!r.done);
     const done=runs.filter(r=>r.done); const real=done.filter(runReal); const last=real[real.length-1]||done[done.length-1]; const sc=last?scoreRun(id,last):null;
     const badge={pendente:['Ainda não feita','warn'],feita:['Feita no papel','ok'],guardada:['Guardada para simulado','muted']}[e.status]||['Prova','muted'];
     return `<article class="excard ${e.status}">
       <div class="row" style="justify-content:space-between"><span class="pill ${badge[1]}">${badge[0]}</span><span class="mono muted" style="font-size:12px">${e.last-e.first+1} questões</span></div>
       <h2>${e.title}</h2><p class="muted" style="margin:0">${e.sub}</p>
       ${sc?`<div class="exscore">${Object.entries(sc.areas).map(([a,v])=>`<div><span class="big3">${v.ok}<small>/${v.n}</small></span><span class="lbl">${AREAS[a].name}</span></div>`).join('')}</div><p class="mono muted" style="font-size:12px;margin:0">${runLabel(last)}</p>`:''}
-      ${e.status==='pendente'&&!sc?`<p class="note">Faça para saber onde você está em cada bloco: o corte é 50% em cada um.</p>`:''}
+      ${e.status==='pendente'&&!sc?`<p class="note">Faça inteira e cronometrada para ver onde você está em cada bloco.</p>`:''}
       ${e.status==='guardada'&&!sc?`<p class="note">Faça uma vez só, inteira e cronometrada, como no dia. Depois de ver o gabarito, ela deixa de valer como simulado.</p>`:''}
       <div class="exactions">${cur?`<button class="btn gold" data-cont="${id}">Continuar (${Object.keys(cur.ans).length}/${areaNums(cur.areas).length})</button><button class="btn ghost" data-drop="${id}">Descartar esta tentativa</button>`:startButtons(id,!(e.status==='feita'&&done.length))}
       ${done.length?`<button class="btn ${e.status==='feita'?'gold':''}" data-res="${id}">Ver correção</button>`:''}<button class="btn ghost" data-papel="${id}">Fiz no papel: lançar respostas</button></div>
       <p class="fonte">${e.fonte}</p></article>`};
   const ids=Object.keys(EX);
-  app.innerHTML=`<div class="pagehead"><div><div class="eyebrow">provas anteriores da Cesgranrio</div><h1>Provas</h1><p class="lede">A prova de verdade, questão por questão, com cartão-resposta, cronômetro (4 h para 60 questões) e correção pelo gabarito oficial. As imagens são recortes do caderno original.</p></div></div>
+  app.innerHTML=`<div class="pagehead"><div><div class="eyebrow">provas anteriores de outros censos</div><h1>Provas</h1><p class="lede">Provas reais de Recenseador do IBGE (Censo 2010 e Censo Agropecuário 2017), questão por questão, com cartão-resposta, cronômetro e correção pelo gabarito oficial. As imagens são recortes do caderno original. Servem de estilo e de nível: a prova de 2027 tem 60 questões de 5 alternativas e o conteúdo é o do edital 03/2026.</div></div>
   ${ids.length?`<div class="exgrid">${ids.map(card).join('')}</div>`:'<div class="panel"><p class="empty">O app não tem a prova do Recenseador Agropecuário. A Cesgranrio divulga o caderno e o gabarito preliminar depois da prova de 31/01/2027.</p><h3 style="font-size:17px;font-weight:800;margin-top:12px">Para treinar no papel (outros censos)</h3><p class="muted">Servem de estilo e de nível, não de conteúdo: o edital de 2027 é o que vale.</p><ul style="margin:8px 0 0 18px;line-height:1.9"><li>Censo Demográfico 2010, Cesgranrio (50 questões, 4 alternativas): <a href="fontes/provas/2010-cesgranrio-recenseador-prova-branca.pdf" target="_blank" rel="noopener">prova</a> · <a href="fontes/provas/2010-cesgranrio-gabarito-prova-branca.pdf" target="_blank" rel="noopener">gabarito</a></li><li>Censo Agropecuário 2017, FGV (40 questões, 5 alternativas): <a href="fontes/provas/2017-fgv-recenseador-tipo1-branca.pdf" target="_blank" rel="noopener">prova</a> · <a href="fontes/provas/2017-fgv-gabaritos-definitivos.pdf" target="_blank" rel="noopener">gabarito</a></li></ul></div>'}
   <div class="panel" style="margin-top:18px"><b>Sobre o resultado.</b> <span class="muted">Cada questão vale 1,0 ponto: 15 de Português, 15 de Matemática e 30 de Conhecimentos Técnicos. Pelo edital 03/2026 (item 11.1), é aprovado quem fizer ao menos 18 pontos no total e ao menos 1 ponto em cada disciplina. Questão anulada vale ponto para todos (item 10.39.8). A correção mostra os pontos de cada bloco contra o corte, o ritmo até o fim da prova e quantas certezas estavam erradas.</span></div>`;
   app.querySelectorAll('[data-start]').forEach(b=>b.onclick=()=>{ const [id,areas,mode]=b.dataset.start.split('|');
@@ -1963,11 +1967,13 @@ function vProvas(){
 /* Um botão principal por cartão: a prova inteira, cronometrada. */
 function startButtons(id,primary){
   const e=EX[id], full=examAreas(id);
-  const opts=[[`${id}|${FULL_AREAS}|prova`,'Prova inteira · 4h'],[`${id}|E|prova`,'Só específicas · 2h40'],[`${id}|PM|prova`,'Só gerais · 1h20']];
+  const fmt=m=>m>=60?`${Math.floor(m/60)}h${m%60?String(m%60).padStart(2,'0'):''}`:`${m} min`; useExam(id);
+  const opts=[[`${id}|${FULL_AREAS}|prova`,`Prova inteira · ${fmt(runLimit(FULL_AREAS))}`],...Object.keys(AREAS).map(a=>[`${id}|${a}|prova`,`Só ${AREAS[a].short} · ${fmt(runLimit(a))}`])];
   const gi=primary?0:-1;
   return opts.map(([k,l],i)=>`<button class="btn ${i===gi?'gold':''}" data-start="${k}">${l}</button>`).join('')+`<button class="btn ghost" data-start="${id}|${full}|estudo">Modo estudo</button>`;
 }
 function startRun(id,areas,mode){
+  useExam(id);
   const st=pvState(id); st.runs.push({id:Date.now().toString(36),areas,mode,ans:{},flag:{},cut:{},start:Date.now(),limit:runLimit(areas)*60000,done:false,cur:0});
   save(); go('prova',{id,run:st.runs.length-1});
 }
@@ -1975,10 +1981,10 @@ function startRun(id,areas,mode){
 
 /* ---------- lançar respostas feitas no papel ---------- */
 function vPapel(){
-  const id=param.id, e=EX[id]; if(!e){ go('provas'); return; } const dk='cdo-papel-'+id;
+  const id=param.id, e=EX[id]; if(!e){ go('provas'); return; } useExam(id); const dk='cdo-papel-'+id;
   const D=lsGet(dk)||{areas:param.areas||FULL_AREAS,ans:{},min:''}; if(param.areas) D.areas=param.areas;
   const keep=()=>lsSet(dk,D);
-  const opts=[[FULL_AREAS,'Prova inteira'],['E','Só específicas'],['PM','Só gerais']];
+  const opts=[[FULL_AREAS,'Prova inteira'],...Object.keys(AREAS).map(a=>[a,'Só '+AREAS[a].short])];
   let warned=false;
   const paint=()=>{
     const nums=areaNums(D.areas);
@@ -1990,7 +1996,7 @@ function vPapel(){
       <div><label class="eyebrow" for="pseq">atalho: digite as letras em sequência</label><p class="muted" style="font-size:12.5px;margin:4px 0 6px">Começa na questão ${nums[0]}, uma letra por questão. Use - ou . para deixar em branco. Exemplo: ABDCE-EA</p><input id="pseq" class="pin mono" autocomplete="off" autocapitalize="characters" spellcheck="false" style="width:100%;letter-spacing:.14em"></div>
     </div>
     <div class="sec-title"><h2>Cartão-resposta</h2><span class="mono muted" id="pcount"></span></div>
-    <div class="pgrid">${nums.map(x=>`<div class="prow" data-n="${x}"><span class="mono">${x}</span>${'ABCDE'.split('').map(L=>`<button data-l="${L}" aria-label="Questão ${x}, letra ${L}">${L}</button>`).join('')}</div>`).join('')}</div>
+    <div class="pgrid">${nums.map(x=>`<div class="prow" data-n="${x}"><span class="mono">${x}</span>${LETS().split('').map(L=>`<button data-l="${L}" aria-label="Questão ${x}, letra ${L}">${L}</button>`).join('')}</div>`).join('')}</div>
     <div class="row" style="margin-top:18px"><button class="btn gold" id="pfix">Corrigir pelo gabarito</button><button class="btn ghost" id="pclr">Limpar tudo</button></div>
     <p class="muted" id="pst" style="font-size:13px" aria-live="polite"></p>`;
     const sync=(fromSeq)=>{ const n=nums.filter(x=>D.ans[x]).length; $('#pcount').textContent=`${n}/${nums.length} marcadas`;
@@ -2000,7 +2006,7 @@ function vPapel(){
     $('#back').onclick=()=>go('provas');
     app.querySelectorAll('#parea button').forEach(b=>b.onclick=()=>{ D.areas=b.dataset.a; keep(); paint(); });
     $('#pmin').oninput=ev=>{ D.min=ev.target.value; keep(); };
-    $('#pseq').oninput=ev=>{ const s=ev.target.value.toUpperCase().replace(/\s/g,''); s.split('').forEach((c,i)=>{ const x=nums[i]; if(x==null) return; if('ABCDE'.includes(c)) D.ans[x]=c; else delete D.ans[x]; }); keep(); sync(true); };
+    $('#pseq').oninput=ev=>{ const s=ev.target.value.toUpperCase().replace(/\s/g,''); s.split('').forEach((c,i)=>{ const x=nums[i]; if(x==null) return; if(LETS().includes(c)) D.ans[x]=c; else delete D.ans[x]; }); keep(); sync(true); };
     app.querySelectorAll('.prow button').forEach(b=>b.onclick=()=>{ const x=b.parentElement.dataset.n; if(D.ans[x]===b.dataset.l) delete D.ans[x]; else D.ans[x]=b.dataset.l; keep(); sync(); });
     $('#pclr').onclick=()=>{ const b=$('#pclr'); if(!b.dataset.ok){ b.dataset.ok=1; b.textContent='Toque de novo para limpar'; return; } D.ans={}; keep(); paint(); };
     $('#pfix').onclick=()=>{ const ans={}; nums.forEach(x=>{ if(D.ans[x]) ans[x]=D.ans[x]; }); const n=Object.keys(ans).length;
@@ -2017,7 +2023,7 @@ function vPapel(){
 let pvTimer=null;
 function vProva(){
   clearInterval(pvTimer);
-  const id=param.id, e=EX[id]; if(!e){ go('provas'); return; } const st=pvState(id), run=st.runs[param.run];
+  const id=param.id, e=EX[id]; if(!e){ go('provas'); return; } useExam(id); const st=pvState(id), run=st.runs[param.run];
   if(!run){ go('provas'); return; }
   if(run.done){ go('provares',{id,run:param.run}); return; }
   const nums=areaNums(run.areas); run.cur=Math.min(run.cur||0,nums.length-1); const n=nums[run.cur];
@@ -2035,7 +2041,7 @@ function vProva(){
         ${sh?`<figure class="qimg shared"><figcaption class="eyebrow">texto para as questões ${sh[0].replace('-',' a ')}</figcaption><img src="provas/${id}/${sh[1].f}" alt="Texto-base compartilhado" width="${sh[1].w}" height="${sh[1].h}"></figure>`:''}
         ${qimgHTML(id,n,`Questão ${n} do ${e.title}`,'id="qimg"',false)}
         ${key==null?'<p class="pill warn" style="display:inline-block;color:var(--ink)">Questão anulada pela banca: ponto para todos.</p>':''}
-        <div class="bubbles" role="group" aria-label="Escolha a alternativa">${'ABCDE'.split('').map(L=>{ const cut=(run.cut[n]||[]).includes(L); let cls=picked===L?'on':''; if(study&&picked&&key!=null){ if(L===key) cls+=' right'; else if(L===picked) cls+=' wrong'; }
+        <div class="bubbles" role="group" aria-label="Escolha a alternativa">${LETS().split('').map(L=>{ const cut=(run.cut[n]||[]).includes(L); let cls=picked===L?'on':''; if(study&&picked&&key!=null){ if(L===key) cls+=' right'; else if(L===picked) cls+=' wrong'; }
           return `<div class="bub ${cut?'cut':''}"><button class="bL ${cls}" data-L="${L}" ${study&&picked?'disabled':''} aria-pressed="${picked===L}">${L}</button><button class="bx" data-x="${L}" aria-label="Eliminar ${L}" title="Eliminar alternativa">×</button></div>`}).join('')}</div>
         <div class="row" style="justify-content:space-between;margin-top:12px">
           <button class="btn" id="pvprev" ${run.cur?'':'disabled'}>← anterior</button>
@@ -2073,7 +2079,7 @@ function finishRun(id,ri){ clearInterval(pvTimer); const run=pvState(id).runs[ri
 
 /* ---------- correção ---------- */
 function vProvaRes(){
-  const id=param.id, e=EX[id]; if(!e){ go('provas'); return; } const runs=allRuns(id).filter(r=>r.done);
+  const id=param.id, e=EX[id]; if(!e){ go('provas'); return; } useExam(id); const runs=allRuns(id).filter(r=>r.done);
   if(!runs.length){ go('provas'); return; }
   let run; if(param.run==='papel') run=runs.find(r=>r.id==='papel'); else if(param.run!=null && pvState(id).runs[param.run] && pvState(id).runs[param.run].done) run=pvState(id).runs[param.run]; if(!run) run=runs[runs.length-1];
   const sc=scoreRun(id,run), cut=cutRun(sc); const filt=param.f||'erradas'; const st=pvState(id);
@@ -2083,16 +2089,16 @@ function vProvaRes(){
   <div class="pagehead"><div><div class="eyebrow">correção pelo gabarito oficial · ${runLabel(run)}</div><h1>${e.title}</h1></div>
     ${run.id!=='papel'?`<button class="btn ghost" id="delrun">Apagar esta tentativa</button>`:''}${runs.length>1?`<select id="runsel" aria-label="Escolher tentativa">${runs.map((r,i)=>`<option value="${i}" ${r===run?'selected':''}>${runLabel(r)}</option>`).join('')}</select>`:''}</div>
   <div class="resgrid">
-    ${cut.blocks.map(b=>`<div class="panel kpi" data-bloco="${b.k}"><span class="lbl">${b.name}</span><span class="big3">${b.ok}<small>/${b.n} pontos</small></span><div class="bar2 ${b.pass?'ok':'no'}" role="img" aria-label="${pct(b.ok,b.n)}% dos pontos; o corte é 50%"><i style="width:${pct(b.ok,b.n)}%"></i><span class="cut"></span></div><span class="mono muted" style="font-size:12px">${pct(b.ok,b.n)}% · corte: ${b.n/2} (50%) · ${b.pass?(b.ok*2===b.n?'no corte (50% passa)':'acima do corte'):'abaixo do corte'}</span></div>`).join('')}
-    ${Object.entries(sc.areas).filter(([a])=>a!=='E'||!cut.blocks.length).map(([a,v])=>`<div class="panel kpi" data-area="${a}"><span class="lbl">${AREAS[a].name}</span><span class="big3">${v.ok}<small>/${v.n}</small></span><span class="mono muted" style="font-size:12px">${pct(v.ok,v.n)}% · ${v.blank} em branco${v.ok===0&&a!=='E'?' · zero elimina':''}</span></div>`).join('')}
+    ${cut.blocks.map(b=>`<div class="panel kpi" data-bloco="${b.k}"><span class="lbl">${b.name}</span><span class="big3">${b.ok}<small>/${b.n} pontos</small></span><div class="bar2 ${b.pass?'ok':'no'}" role="img" aria-label="${pct(b.ok,b.n)}% dos pontos; o corte é ${b.cut}"><i style="width:${pct(b.ok,b.n)}%"></i><span class="cut"></span></div><span class="mono muted" style="font-size:12px">${pct(b.ok,b.n)}% · corte: ${b.cut} (30%) · ${b.pass?'no corte ou acima':'abaixo do corte'}</span></div>`).join('')}
+    ${Object.entries(sc.areas).map(([a,v])=>`<div class="panel kpi" data-area="${a}"><span class="lbl">${AREAS[a].name}</span><span class="big3">${v.ok}<small>/${v.n}</small></span><span class="mono muted" style="font-size:12px">${pct(v.ok,v.n)}% · ${v.blank} em branco${v.n&&v.ok===0&&a!=='A'?' · zero elimina':''}</span></div>`).join('')}
     <div class="panel kpi"><span class="lbl">tempo usado</span><span class="big3">${run.time?Math.round(run.time/60000)+'<small> min</small>':'—'}</span><span class="mono muted" style="font-size:12px">${run.time?`${(run.time/60000/Math.max(1,Object.keys(run.ans).length)).toLocaleString('pt-BR',{minimumFractionDigits:1,maximumFractionDigits:1})} min por questão respondida`:'feita no papel'}</span></div>
   </div>
-  <div class="panel verdict ${cut.elim?'no':''}" id="verdict" style="margin-top:14px"><b>${cut.elim?'Eliminado pelo corte':'Passou do corte'}${cut.full?'':' nos blocos feitos'}.</b> <span>${cut.elim?cut.why.join('; ')+'.':'50% ou mais em cada bloco e nenhum zero em Português ou Matemática.'} Regra do edital de 2026 (7.1.4.3).${sc.anul?` ${sc.anul===1?'A questão anulada entrou':`As ${sc.anul} questões anuladas entraram`} como certa${sc.anul===1?'':'s'}: ponto para todos (9.1.4).`:''}</span></div>
+  <div class="panel verdict ${cut.elim?'no':''}" id="verdict" style="margin-top:14px"><b>${cut.elim?'Abaixo do critério do edital':'Dentro do critério do edital'}${cut.full?'':' nos blocos feitos'}.</b> <span>${cut.elim?cut.why.join('; ')+'.':'30% dos pontos no total e ao menos 1 ponto em cada disciplina.'} Critério do edital 03/2026 (item 11.1: 18 de 60), aplicado em proporção ao tamanho desta prova.${sc.anul?` ${sc.anul===1?'A questão anulada entrou':`As ${sc.anul} questões anuladas entraram`} como certa${sc.anul===1?'':'s'}: ponto para todos (9.1.4).`:''}</span></div>
   <div class="grid2" style="margin-top:14px">
     <div class="panel"><div class="eyebrow">ritmo dentro de cada área</div><p class="muted" style="font-size:13.5px">Acerto no primeiro, no segundo e no último terço das questões. Queda forte no fim indica cansaço ou falta de tempo.</p>
       <div class="bars">${['início','meio','fim'].map((l,i)=>`<div class="brow"><span>${l}</span><span class="track2"><i style="width:${th[i]}%"></i></span><span class="mono">${th[i]}%</span></div>`).join('')}</div></div>
     <div class="panel"><div class="eyebrow">certeza × acerto</div>${Object.keys(run.flag||{}).length?`<p style="font-family:var(--read);margin:8px 0 0">Das questões que você marcou como dúvida, acertou <b>${sc.flagOk}</b> e errou <b>${sc.flagWrong}</b>. Os outros <b>${sc.wrong.length-sc.flagWrong}</b> erros foram em questões que você achou que sabia: são os mais perigosos, porque você não volta nelas.</p>`:`<p class="muted" style="margin:8px 0 0">Na próxima prova, marque as questões de dúvida: a correção vai mostrar se as suas certezas estão certas.</p>`}
-      <p class="muted" style="font-size:12.5px;margin-bottom:0">${sc.anul?`${sc.anul===1?'1 questão anulada':`${sc.anul} questões anuladas`} (ponto para todos). `:''}Corte: 50% em cada bloco.</p></div>
+      <p class="muted" style="font-size:12.5px;margin-bottom:0">${sc.anul?`${sc.anul===1?'1 questão anulada':`${sc.anul} questões anuladas`} (ponto para todos). `:''}Critério: 30% no total e ao menos 1 ponto por disciplina.</p></div>
   </div>
   <div class="sec-title"><h2>Cartão corrigido</h2><span class="eyebrow">toque para ver a questão</span></div>
   <div class="panel">${cardGrid(id,run,areaNums(run.areas)).replace('cartão-resposta','')}</div>
@@ -2113,7 +2119,7 @@ function vProvaRes(){
     box.appendChild(d);
     d.addEventListener('toggle',()=>{ if(!d.open||d.dataset.ok) return; d.dataset.ok=1; const sh=Object.entries(e.shared||{}).find(([kk])=>{ const [a,b]=kk.split('-').map(Number); return n>=a&&n<=b; });
       d.querySelector('.inner').innerHTML=`${sh?`<figure class="qimg shared"><img loading="lazy" src="provas/${id}/${sh[1].f}" alt="Texto-base" width="${sh[1].w}" height="${sh[1].h}"></figure>`:''}${qimgHTML(id,n,`Questão ${n}`,'loading="lazy"',true)}
-        <div class="bubbles small">${'ABCDE'.split('').map(L=>`<div class="bub"><span class="bL ${k!=null&&L===k?'right':''} ${k!=null&&L===g&&g!==k?'wrong':''} ${k==null&&L===g?'on':''}">${L}</span></div>`).join('')}</div>
+        <div class="bubbles small">${LETS().split('').map(L=>`<div class="bub"><span class="bL ${k!=null&&L===k?'right':''} ${k!=null&&L===g&&g!==k?'wrong':''} ${k==null&&L===g?'on':''}">${L}</span></div>`).join('')}</div>
         ${e.notas&&e.notas[n]?`<p class="pvnote">${e.notas[n]}</p>`:''}${provaStBtn(n)?`<div style="margin-top:8px">${provaStBtn(n)}</div>`:''}
         <div class="row tutor-only" style="margin-top:10px"><button class="btn gold xp">Explicar com o tutor</button></div><div class="xo"></div>
         <label class="eyebrow" for="pn-${id}-${n}" style="display:block;margin-top:12px">a regra que teria evitado este erro</label><textarea id="pn-${id}-${n}" placeholder="Ex.: em proporção, conferir as unidades antes de multiplicar.">${esc(st.notes[n]||'')}</textarea>`;

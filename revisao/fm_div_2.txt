@@ -1,0 +1,213 @@
+conteudo/extra/MT4.extra.json ['qs', 11, 'ex', 'C'] 
+  A: Correta: perímetro = 2 × (comprimento + 200) = 1.000, logo comprimento = 300 m; área = 300 × 200 = 60.000 m²; metade é 30.000 m² = 3 ha. 
+  B: Correta: perímetro = ⟦2 \times (\text{comprimento} + 200) = 1.000⟧, logo comprimento = 300 m; área = ⟦300 \times 200 = 60.000\text{ m}^2⟧; metade é ⟦30.000\text{ m}^2 = 3\text{ ha}⟧.
+conteudo/extra/MT4.extra.json ['cartoes', 3, 'a'] 
+  A: Área da base × altura (π × raio² × altura). 
+  B: ⟦\text{área da base} \times \text{altura}⟧ (⟦\pi \times \text{raio}^2 \times \text{altura}⟧).
+conteudo/extra/MT4.extra.json ['vf', 1, 'why'] 
+  A: A área é base × altura = 8 × 5 = 40 m². 13 é a soma. 
+  B: A área é ⟦\text{base} \times \text{altura} = 8 \times 5 = 40\text{ m}^2⟧. 13 é a soma.
+conteudo/extra/MT4.extra.json ['vf', 3, 'why'] 
+  A: Volume = área da base × altura = 12 × 2 = 24 m³. 
+  B: Volume = ⟦\text{área da base} \times \text{altura}⟧ = ⟦12 \times 2 = 24\text{ m}^3⟧.
+conteudo/extra/MT4.extra.json ['vf', 5, 'why'] 
+  A: Raio = 1 m; área = 3 × 1² = 3 m². 
+  B: Raio = 1 m; área = ⟦3 \times 1^2 = 3\text{ m}^2⟧.
+conteudo/extra/MT5.dificil.extra.json ['qs', 2, 'ex', 'C'] 
+  A: Correto: 2 cm × 25.000 = 500 m e 3 cm × 25.000 = 750 m; 500 × 750 = 375.000 m² = 37,5 ha. 
+  B: Correto: ⟦2\text{ cm} \times 25.000 = 500\text{ m}⟧ e ⟦3\text{ cm} \times 25.000 = 750\text{ m}⟧; ⟦500 \times 750 = 375.000\text{ m}^2 = 37{,}5\text{ ha}⟧.
+conteudo/extra/MT5.dificil.extra.json ['qs', 2, 'ex', 'E'] 
+  A: 375 ha usa 1 hectare = 1.000 m², relação que não corresponde ao hectare. 
+  B: 375 ha usa ⟦1\text{ hectare} = 1.000\text{ m}^2⟧, relação que não corresponde ao hectare.
+conteudo/extra/MT6.dificil.extra.json ['qs', 0, 'ex', 'A'] 
+  A: 1h30min são 90 minutos: dividiu os 1.500 litros por 15 e leu 100 minutos como 1h30, como se 1 hora tivesse 100 minutos. 
+  B: 1h30min são 90 minutos: dividiu os 1.500 litros por 15 (⟦1.500 \div 15 = 100⟧) e leu 100 minutos como 1h30, como se 1 hora tivesse 100 minutos.
+conteudo/extra/MT6.dificil.extra.json ['qs', 0, 'ex', 'B'] 
+  A: 1h20min são 80 minutos, ou 1.200 litros: a conta subtrai 600 litros do volume total, em vez dos 300 que já estavam no tanque. 
+  B: 1h20min são 80 minutos, ou 1.200 litros: a conta faz ⟦1.800 - 600 = 1.200⟧ litros, subtraindo 600 do volume total em vez dos 300 que já estavam no tanque.
+conteudo/extra/MT6.dificil.extra.json ['qs', 0, 'ex', 'D'] 
+  A: 2h é o tempo para encher o tanque vazio, esquecendo os 300 litros que já estavam nele. 
+  B: 2h é o tempo para encher o tanque vazio (⟦1.800 \div 15 = 120⟧ min), esquecendo os 300 litros que já estavam nele.
+conteudo/extra/MT6.dificil.extra.json ['qs', 0, 'ex', 'E'] 
+  A: 2h10min equivale a 130 minutos, ou 1.950 litros, mais que os 1.500 que faltam. 
+  B: 2h10min equivale a 130 minutos, ou ⟦130 \times 15 = 1.950⟧ litros, mais que os 1.500 que faltam.
+conteudo/extra/MT6.dificil.extra.json ['qs', 1, 'ex', 'A'] 
+  A: 180 sai de tomar um quinto do setor (240) e depois três quartos: a fração de apartamentos foi lida como um quinto. 
+  B: 180 sai de tomar um quinto do setor (⟦\frac{1}{5} \times 1.200 = 240⟧) e depois três quartos: a fração de apartamentos foi lida como um quinto.
+conteudo/extra/MT6.dificil.extra.json ['qs', 1, 'ex', 'B'] 
+  A: 300 é um quarto do setor (1.200 ÷ 4), fração que o enunciado não usa. 
+  B: 300 é um quarto do setor (⟦1.200 \div 4 = 300⟧), fração que o enunciado não usa.
+conteudo/extra/MT6.dificil.extra.json ['qs', 2, 'ex', 'A'] 
+  A: Correto: 12 m 50 cm = 1.250 cm; 1.250 ÷ 5 = 250 cm; 250 ÷ 2 = 125 cm = 1 m 25 cm. 
+  B: Correto: ⟦12\text{ m }50\text{ cm} = 1.250\text{ cm}⟧; ⟦1.250 \div 5 = 250⟧ cm; ⟦250 \div 2 = 125⟧ cm = 1 m 25 cm.
+conteudo/extra/MT6.dificil.extra.json ['qs', 2, 'ex', 'D'] 
+  A: 6 m 25 cm é a metade de 12 m 50 cm, feita sem a divisão em 5 partes. 
+  B: ⟦\frac{1}{2} \times 1.250 = 625⟧ cm, ou 6 m 25 cm, é a metade de 12 m 50 cm, feita sem a divisão em 5 partes.
+conteudo/extra/MT6.dificil.extra.json ['qs', 3, 'ex', 'B'] 
+  A: 4 é o número de pacotes de canetas por kit (48 ÷ 12), e não o de caixas. 
+  B: 4 é o número de pacotes de canetas por kit (⟦48 \div 12 = 4⟧), e não o de caixas.
+conteudo/extra/MT6.dificil.extra.json ['qs', 3, 'ex', 'C'] 
+  A: 6 caixas por kit corresponde a 6 kits (com 8 pacotes cada). 6 é um divisor comum, mas não o maior; o MDC é 12. 
+  B: 6 caixas por kit corresponde a 6 kits (com ⟦48 \div 6 = 8⟧ pacotes cada). 6 é um divisor comum, mas não o maior; o MDC é 12.
+conteudo/extra/MT6.dificil.extra.json ['qs', 3, 'ex', 'D'] 
+  A: 9 caixas por kit resultaria de montar 4 kits (36 ÷ 4), um divisor comum que não é o maior. 
+  B: 9 caixas por kit resultaria de montar 4 kits (⟦36 \div 4 = 9⟧), um divisor comum que não é o maior.
+conteudo/extra/MT6.dificil.extra.json ['qs', 4, 'ex', 'A'] 
+  A: 7h40 soma 10 minutos, que é o MDC de 80 e 90, e não o MMC. 
+  B: 7h40 soma 10 minutos, que é ⟦\text{MDC}(80, 90) = 10⟧, e não o MMC.
+conteudo/extra/MT6.dificil.extra.json ['qs', 4, 'ex', 'D'] 
+  A: Correto: 1h20min = 80 min e 1h30min = 90 min; MMC(80, 90) = 720 min = 12 h; 7h30 + 12 h = 19h30. 
+  B: Correto: ⟦1\text{h}20\text{min} = 80\text{ min}⟧ e ⟦1\text{h}30\text{min} = 90\text{ min}⟧; ⟦\text{MMC}(80, 90) = 720\text{ min} = 12\text{ h}⟧; ⟦7\text{h}30 + 12\text{ h} = 19\text{h}30⟧.
+conteudo/extra/MT6.dificil.extra.json ['qs', 4, 'ex', 'E'] 
+  A: 21h30 soma 14 horas (840 min), que não é múltiplo comum de 80 e 90; o MMC é 720 min = 12 h. 
+  B: 21h30 soma 14 horas (⟦14 \times 60 = 840⟧ min), que não é múltiplo comum de 80 e 90; o MMC é 720 min = 12 h.
+conteudo/extra/MT6.dificil.extra.json ['qs', 5, 'ex', 'B'] 
+  A: R$ 12,70 resulta de um erro de soma: o total correto é R$ 51,00, e não R$ 50,80. 
+  B: R$ 12,70 resulta de um erro de soma: o total correto é ⟦12{,}50 + 15{,}00 + 9{,}80 + 13{,}70 = 51{,}00⟧, e não R$ 50,80.
+conteudo/extra/MT6.dificil.extra.json ['qs', 6, 'ex', 'B'] 
+  A: Correto: dois quintos de 450 min = 180 min (3 h) para a coleta; 450 − 180 = 270 min = 4 h 30 min. 
+  B: Correto: ⟦\frac{2}{5} \times 450 = 180⟧ min (3 h) para a coleta; ⟦450 - 180 = 270⟧ min = 4 h 30 min.
+conteudo/extra/MT6.dificil.extra.json ['qs', 6, 'ex', 'C'] 
+  A: 4h50min resulta de subtrair 160 min, um erro na conversão de dois quintos da jornada. 
+  B: 4h50min resulta de ⟦450 - 160 = 290⟧ min, um erro na conversão de dois quintos da jornada.
+conteudo/extra/MT6.dificil.extra.json ['qs', 7, 'ex', 'A'] 
+  A: R$ 9,80 subtrai 20,20 de 30,00, e 20,20 usa 5,20 para os sucos, valor que não é o do enunciado. 
+  B: R$ 9,80 faz ⟦30{,}00 - 20{,}20 = 9{,}80⟧, e 20,20 usa 5,20 para os sucos, valor que não é o do enunciado.
+conteudo/extra/MT6.dificil.extra.json ['qs', 7, 'ex', 'B'] 
+  A: Correto: 4 × 3,75 = 15,00; 2 × 2,40 = 4,80; total de 19,80; 30,00 − 19,80 = 10,20. 
+  B: Correto: ⟦4 \times 3{,}75 = 15{,}00⟧; ⟦2 \times 2{,}40 = 4{,}80⟧; total de ⟦15{,}00 + 4{,}80 = 19{,}80⟧; ⟦30{,}00 - 19{,}80 = 10{,}20⟧.
+conteudo/extra/MT6.dificil.extra.json ['qs', 8, 'ex', 'D'] 
+  A: 10 m divide 60, mas 84 ÷ 10 não é exato; o lote não cabe sem sobra no lado de 84 m. 
+  B: 10 m divide 60, mas ⟦84 \div 10 = 8{,}4⟧ não é exato; o lote não cabe sem sobra no lado de 84 m.
+conteudo/extra/MT6.dificil.extra.json ['qs', 9, 'ex', 'A'] 
+  A: R$ 540,00 é a parte da equipe de 3, e não da equipe de 7. 
+  B: ⟦\frac{3}{10} \times \text{R\$ }1.800 = \text{R\$ }540⟧ é a parte da equipe de 3, e não da equipe de 7.
+conteudo/extra/MT6.dificil.extra.json ['qs', 9, 'ex', 'B'] 
+  A: R$ 900,00 é metade da verba, uma divisão igual que ignora as proporções. 
+  B: ⟦\frac{1}{2} \times \text{R\$ }1.800 = \text{R\$ }900⟧ é metade da verba, uma divisão igual que ignora as proporções.
+conteudo/extra/MT6.dificil.extra.json ['qs', 9, 'ex', 'C'] 
+  A: R$ 1.080,00 usa 6 partes, número que o enunciado não traz. 
+  B: ⟦6 \times \text{R\$ }180 = \text{R\$ }1.080⟧ usa 6 partes, número que o enunciado não traz.
+conteudo/extra/MT6.dificil.extra.json ['qs', 9, 'ex', 'E'] 
+  A: R$ 1.620,00 usa 9 partes, somando 7 com 2, valor que não aparece no enunciado. 
+  B: ⟦9 \times \text{R\$ }180 = \text{R\$ }1.620⟧ usa 9 partes, somando 7 com 2, valor que não aparece no enunciado.
+conteudo/MT1.json ['html'] 
+  A: <section class="block"><h2>Números naturais, inteiros e racionais</h2><p>Esta estação reúne a base das contas que aparecem em quase toda questão de Matemática da prova: contar, dividir, somar saldos e 
+  B: <section class="block"><h2>Números naturais, inteiros e racionais</h2><p>Esta estação reúne a base das contas que aparecem em quase toda questão de Matemática da prova: contar, dividir, somar saldos e
+conteudo/MT1.json ['qs', 2, 'ex', 'C'] 
+  A: Correto: −860 + 1 240 = 380, e 380 − 530 = −150. O saldo termina negativo. 
+  B: Correto: ⟦-860 + 1\,240 = 380⟧, e ⟦380 - 530 = -150⟧. O saldo termina negativo.
+conteudo/MT1.json ['qs', 2, 'ex', 'E'] 
+  A: 710 é 1 240 − 530 e esquece o saldo negativo de janeiro. 
+  B: 710 é ⟦1\,240 - 530⟧ e esquece o saldo negativo de janeiro.
+conteudo/MT1.json ['qs', 3, 'ex', 'B'] 
+  A: 800 é 1/3 de 2 400 aplicado ao total, e não ao que restou depois do plantio. 
+  B: 800 é ⟦\frac{1}{3} \text{ de } 2\,400⟧ aplicado ao total, e não ao que restou depois do plantio.
+conteudo/MT1.json ['qs', 3, 'ex', 'D'] 
+  A: Correto: 3/8 de 2 400 = 900 plantados e restam 1 500. 1/3 de 1 500 = 500 reservados; livres ficam 1 500 − 500 = 1 000 m². 
+  B: Correto: ⟦\frac{3}{8} \text{ de } 2\,400 = 900⟧ plantados e restam 1 500. ⟦\frac{1}{3} \text{ de } 1\,500 = 500⟧ reservados; livres ficam ⟦1\,500 - 500 = 1\,000⟧ m².
+conteudo/MT1.json ['qs', 5, 'ex', 'A'] 
+  A: Correto: 3 840 ÷ 4 = 960 por equipe, e 960 ÷ 6 = 160 por dia. Conferindo: 160 × 6 × 4 = 3 840. 
+  B: Correto: ⟦3\,840 \div 4 = 960⟧ por equipe, e ⟦960 \div 6 = 160⟧ por dia. Conferindo: ⟦160 \times 6 \times 4 = 3\,840⟧.
+conteudo/MT1.json ['qs', 5, 'ex', 'E'] 
+  A: 1 920 é 3 840 ÷ 2: divide pela metade, sem usar o número de equipes nem o de dias. 
+  B: 1 920 é ⟦3\,840 \div 2⟧: divide pela metade, sem usar o número de equipes nem o de dias.
+conteudo/MT1.json ['qs', 12, 'ex', 'B'] 
+  A: Correto: 4 320 ÷ 12 = 360 cartelas; 360 ÷ 3 = 120 caixas completas, sem sobra. 
+  B: Correto: ⟦4\,320 \div 12 = 360⟧ cartelas; ⟦360 \div 3 = 120⟧ caixas completas, sem sobra.
+conteudo/MT1.json ['qs', 12, 'ex', 'D'] 
+  A: 1 440 é 4 320 ÷ 3: esquece de dividir pelos 12 ovos de cada cartela. 
+  B: 1 440 é ⟦4\,320 \div 3⟧: esquece de dividir pelos 12 ovos de cada cartela.
+conteudo/MT2.json ['html'] 
+  A: <section class="block"><h2>Proporção, regra de três e porcentagem</h2><p>Esta estação trata das comparações entre grandezas: quantas sacas rende cada hectare, quanto cada recenseador recebe em uma div 
+  B: <section class="block"><h2>Proporção, regra de três e porcentagem</h2><p>Esta estação trata das comparações entre grandezas: quantas sacas rende cada hectare, quanto cada recenseador recebe em uma div
+conteudo/MT2.json ['resumo', 0, 1] 
+  A: <span>Comparação por divisão: a/b, com b diferente de zero. A ordem importa.</span> 
+  B: <span>Comparação por divisão: ⟦\frac{a}{b}⟧, com ⟦b \neq 0⟧. A ordem importa.</span>
+conteudo/MT2.json ['resumo', 1, 1] 
+  A: <span>Uma grandeza multiplica, a outra também. 1 ha com 12 sacas: 35 ha dão 420 sacas.</span> 
+  B: <span>Uma grandeza multiplica, a outra também. 1 ha com 12 sacas: 35 ha dão ⟦35 \times 12 = 420⟧ sacas.</span>
+conteudo/MT2.json ['cartoes', 6, 'a'] 
+  A: Divide-se o total pelo número de partes (5) e multiplica-se por cada parte: 20 e 80. 
+  B: Divide-se o total pelo número de partes (5) e multiplica-se por cada parte: ⟦1 \times 20 = 20⟧ e ⟦4 \times 20 = 80⟧.
+conteudo/MT2.json ['vf', 0, 'why'] 
+  A: A razão de a para b é a/b, com b diferente de zero. 
+  B: A razão de a para b é ⟦\frac{a}{b}⟧, com ⟦b \neq 0⟧.
+conteudo/MT2.json ['vf', 7, 'why'] 
+  A: São 5 partes no total, então cada parte vale 20. Logo, 20 e 80. 
+  B: São 5 partes no total, então cada parte vale ⟦100 \div 5 = 20⟧. Logo, 20 e 80.
+conteudo/MT2.json ['vf', 8, 'why'] 
+  A: A relação é inversa: 10 × 6 = 60, então 5 recenseadores precisam de 12 dias. 
+  B: A relação é inversa: ⟦10 \times 6 = 60⟧, então 5 recenseadores precisam de ⟦60 \div 5 = 12⟧ dias.
+conteudo/MT2.json ['vf', 9, 'why'] 
+  A: A soma é 90%, e não 100%. Para fechar 100%, a terceira parte deveria ser 50%. 
+  B: A soma é ⟦25\% + 25\% + 40\% = 90\%⟧, e não 100%. Para fechar 100%, a terceira parte deveria ser 50%.
+conteudo/MT2.json ['qs', 0, 'ex', 'B'] 
+  A: Correto: 3/8 de 1 920 são 720 fechados; restam 1 200 atendidos; 1 200 ÷ 8 = 150 domicílios por recenseador. 
+  B: Correto: ⟦\frac{3}{8} \text{ de } 1\,920 = 720⟧ fechados; restam 1 200 atendidos; ⟦1\,200 \div 8 = 150⟧ domicílios por recenseador.
+conteudo/MT2.json ['qs', 1, 'ex', 'B'] 
+  A: Correto: 1/4 de 1 000 = 250 de reserva; restam 750; 2 + 3 = 5 partes de 150; quem tem 3 partes recebe 450. 
+  B: Correto: ⟦\frac{1}{4} \text{ de } 1\,000 = 250⟧ de reserva; restam 750; 2 + 3 = 5 partes de 150; quem tem 3 partes recebe 450.
+conteudo/MT2.json ['qs', 1, 'ex', 'C'] 
+  A: 500 é 1 000 ÷ 2: esquece a reserva e também a proporção entre as associações. 
+  B: 500 é ⟦1\,000 \div 2⟧: esquece a reserva e também a proporção entre as associações.
+conteudo/MT2.json ['qs', 2, 'ex', 'A'] 
+  A: Correto: 2/3 de 1 620 = 1 080 sacas; 1 080 ÷ 45 = 24 viagens. 
+  B: Correto: ⟦\frac{2}{3} \text{ de } 1\,620 = 1\,080⟧ sacas; ⟦1\,080 \div 45 = 24⟧ viagens.
+conteudo/MT2.json ['qs', 4, 'ex', 'D'] 
+  A: Correto: 20% de 1 800 = 360 vazios; ocupados = 1 440; 1/3 deles, 480, recusou; aceitaram 960. 
+  B: Correto: ⟦20\% \text{ de } 1\,800 = 360⟧ vazios; ⟦\text{ocupados} = 1\,440⟧; ⟦\frac{1}{3}⟧ deles, 480, recusou; aceitaram 960.
+conteudo/MT2.json ['qs', 11, 'ex', 'B'] 
+  A: 33,3% inverte a razão: 1 250 ocupados ÷ 3 750 desocupados. 
+  B: 33,3% inverte a razão: ⟦\text{1 250 ocupados} \div \text{3 750 desocupados}⟧.
+conteudo/MT2.json ['qs', 11, 'ex', 'E'] 
+  A: Correto: 1/4 de 5 000 = 1 250 ocupados; desocupados = 3 750; 3 750 ÷ 5 000 = 75%. 
+  B: Correto: ⟦\frac{1}{4} \text{ de } 5\,000 = 1\,250⟧ ocupados; desocupados = 3 750; ⟦3\,750 \div 5\,000 = 75\%⟧.
+conteudo/MT3.json ['html'] 
+  A: <section class="block"><h2>Equações do 1º grau e medidas</h2><p>Esta estação reúne dois assuntos que se encontram no campo: resolver equações do 1º grau em problemas simples e converter medidas de com 
+  B: <section class="block"><h2>Equações do 1º grau e medidas</h2><p>Esta estação reúne dois assuntos que se encontram no campo: resolver equações do 1º grau em problemas simples e converter medidas de com
+conteudo/MT3.json ['resumo', 4, 1] 
+  A: <span>1 ha = 10.000 m²; 1 km² = 100 ha.</span> 
+  B: <span>⟦1\text{ ha} = 10.000\text{ m}^2⟧; ⟦1\text{ km}^2 = 100\text{ ha}⟧.</span>
+conteudo/MT3.json ['resumo', 5, 1] 
+  A: <span>1 m³ = 1.000 litros; 1 tonelada = 1.000 kg; 1 arroba = 15 kg.</span> 
+  B: <span>⟦1\text{ m}^3 = 1.000\text{ litros}⟧; ⟦1\text{ tonelada} = 1.000\text{ kg}⟧; ⟦1\text{ arroba} = 15\text{ kg}⟧.</span>
+conteudo/MT3.json ['resumo', 6, 1] 
+  A: <span>1 h = 60 min; 2 h 30 min = 150 min, e não 230.</span> 
+  B: <span>⟦1\text{ h} = 60\text{ min}⟧; ⟦2\text{ h }30\text{ min} = 150\text{ min}⟧, e não 230.</span>
+conteudo/MT3.json ['qs', 2, 'ex', 'C'] 
+  A: Correta: x (x − 3) = x² − 3x = 0 tem x com expoente 2. Por isso é do 2º grau, e é a resposta pedida. 
+  B: Correta: ⟦x (x - 3) = x^2 - 3x = 0⟧ tem x com expoente 2. Por isso é do 2º grau, e é a resposta pedida.
+conteudo/MT3.json ['qs', 2, 'ex', 'E'] 
+  A: 2 (x + 1) − x = 7 fica x + 2 = 7 depois de simplificar. O x² não aparece; é do 1º grau. 
+  B: ⟦2 (x + 1) - x = 7⟧ fica ⟦x + 2 = 7⟧ depois de simplificar. O ⟦x^2⟧ não aparece; é do 1º grau.
+conteudo/MT3.json ['qs', 3, 'ex', 'B'] 
+  A: 2.435 m divide 850 por 10 antes de somar: 2.350 m + 85 m. 
+  B: 2.435 m divide ⟦850 \div 10⟧ antes de somar: ⟦2.350 + 85 = 2.435⟧ m.
+conteudo/MT3.json ['qs', 3, 'ex', 'C'] 
+  A: 2.850 m trata 2,35 km como 2 km, perdendo a parte decimal, e soma 850 m: 2.000 + 850. 
+  B: 2.850 m trata 2,35 km como 2 km, perdendo a parte decimal, e soma 850 m: ⟦2.000 + 850 = 2.850⟧.
+conteudo/MT3.json ['qs', 4, 'ex', 'D'] 
+  A: Correta: 1 hectare = 10.000 m², então 1,25 ha = 12.500 m²; 12.500 + 3.750 = 16.250 m². 
+  B: Correta: ⟦1\text{ hectare} = 10.000\text{ m}^2⟧, então ⟦1{,}25\text{ ha} = 12.500\text{ m}^2⟧; ⟦12.500 + 3.750 = 16.250⟧ m².
+conteudo/MT3.json ['qs', 6, 'ex', 'A'] 
+  A: 0,9 L converte o tanque para m³ (1.500 L = 1,5 m³) e faz 2,4 − 1,5 = 0,9. Mas esse 0,9 está em m³ e foi marcado como litros: 0,9 m³ = 900 L. 
+  B: 0,9 L converte o tanque para m³ (⟦1.500\text{ L} = 1{,}5\text{ m}^3⟧) e faz ⟦2{,}4 − 1{,}5 = 0{,}9⟧. Mas esse 0,9 está em m³ e foi marcado como litros: ⟦0{,}9\text{ m}^3 = 900\text{ L}⟧.
+conteudo/MT3.json ['qs', 6, 'ex', 'B'] 
+  A: Correta: 1 m³ = 1.000 L, então 2,4 m³ = 2.400 L; 2.400 − 1.500 = 900 L. 
+  B: Correta: ⟦1\text{ m}^3 = 1.000\text{ L}⟧, então ⟦2{,}4\text{ m}^3 = 2.400\text{ L}⟧; ⟦2.400 − 1.500 = 900\text{ L}⟧.
+conteudo/MT3.json ['qs', 8, 'ex', 'C'] 
+  A: Correta: 1 h 25 min = 85 min e 2 h 50 min = 170 min; 85 + 170 = 255 min. Outra conta: 4 h 15 min = 4 × 60 + 15 = 255. 
+  B: Correta: ⟦1\text{ h }25\text{ min} = 85\text{ min}⟧ e ⟦2\text{ h }50\text{ min} = 170\text{ min}⟧; ⟦85 + 170 = 255⟧ min. Outra conta: ⟦4\text{ h }15\text{ min} = 4 \times 60 + 15 = 255⟧.
+conteudo/MT4.json ['html'] 
+  A: <section class="block"><h2>Áreas, perímetros e volumes</h2><p>Esta estação trata das figuras que aparecem no trabalho de campo: terrenos, lotes, caixas-d'água e cercas. O recenseador precisa diferenci 
+  B: <section class="block"><h2>Áreas, perímetros e volumes</h2><p>Esta estação trata das figuras que aparecem no trabalho de campo: terrenos, lotes, caixas-d'água e cercas. O recenseador precisa diferenci
+conteudo/MT4.json ['resumo', 2, 1] 
+  A: <span>1 ha = 10.000 m²; 1 km² = 100 ha.</span> 
+  B: <span>⟦1\text{ ha} = 10.000\text{ m}^2⟧; ⟦1\text{ km}^2 = 100\text{ ha}⟧.</span>
+conteudo/MT4.json ['resumo', 3, 1] 
+  A: <span>π × raio²; com π = 3, é 3 × raio².</span> 
+  B: <span>⟦\pi \times \text{raio}^2⟧; com ⟦\pi = 3⟧, é ⟦3 \times \text{raio}^2⟧.</span>
+conteudo/MT4.json ['resumo', 4, 1] 
+  A: <span>Espaço ocupado, medido em m³; 1 m³ = 1.000 litros.</span> 
+  B: <span>Espaço ocupado, medido em m³; ⟦1\text{ m}^3 = 1.000\text{ litros}⟧.</span>
