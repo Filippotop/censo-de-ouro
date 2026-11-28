@@ -146,3 +146,12 @@
 .fm-b{display:block;margin:12px 0;max-width:100%;font-size:1.4em}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .fm{filter:invert(1)}}
 :root[data-theme="dark"] .fm{filter:invert(1)}
+
+/* Verso do cartão-resumo: fundo --ink (escuro no claro, claro no escuro), então a imagem inverte ao contrário do resto da página. */
+.flip .fa2 .fm{filter:invert(1)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .flip .fa2 .fm{filter:none}}
+:root[data-theme="dark"] .flip .fa2 .fm{filter:none}
+
+/* Cartão-resumo cresce com a fórmula: as duas faces ficam empilhadas na mesma célula e a altura é a da maior (antes era fixa e cortava o texto). */
+.flip .in{display:grid;height:auto}
+.flip .fa1,.flip .fa2{position:relative;inset:auto;grid-area:1/1;height:auto}
