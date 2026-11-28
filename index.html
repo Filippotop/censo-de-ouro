@@ -886,7 +886,7 @@ function vLinhas(){
       </div>
       <div class="panel atalhos"><div class="eyebrow">atalhos</div>
         <button class="at" data-at="aq">${atIc('aq')}Aquecimento de 10 questões</button><button class="at" data-at="sim">${atIc('sim')}Simulado</button><button class="at" data-at="err">${atIc('err')}Caderno de erros</button>
-        <button class="at" data-at="car">${atIc('car')}Cartões de véspera</button><button class="at" data-at="ct">${atIc('ct')}Contas passo a passo${window.CONTAS&&CONTAS.devidas().length?' ('+CONTAS.devidas().length+' para revisar)':''}</button><button class="at" data-at="bib">${atIc('bib')}Biblioteca</button></div>
+        <button class="at" data-at="car">${atIc('car')}Cartões de véspera</button><button class="at" data-at="bib">${atIc('bib')}Biblioteca</button></div>
     </aside>
   </section>
   <div class="sec-title"><h2>O mapa das linhas</h2><span class="eyebrow">${open.length} ${open.length===1?'estação':'estações'} · ${plural(DATA.questions.length,'questão','questões')} · ${plural(DATA.vf.length,'afirmação','afirmações')} V ou F</span></div>
@@ -1488,6 +1488,12 @@ function fItem(f,k){ return typeof f==='string'?f:`<p><b>${f.titulo||f.nome||k||
 function bForm(so){
   const mods=DATA.modules.filter(m=>!m.emBreve&&Array.isArray(m.formulas)&&m.formulas.length&&(!so||m.id===so));
   const gerais=so?[]:Object.entries(DATA.formulas||{});
+  const BF=(DATA.bib&&DATA.bib.formulas||[]).filter(f=>!so||f.mod===so);
+  if(!gerais.length&&!mods.length&&BF.length){
+    const ids=[...new Set(BF.map(f=>f.mod))]; const tit=id=>{const m=DATA.modules.find(x=>x.id===id); return m?`${id} · ${esc(m.title)}`:id;};
+    host().innerHTML=`<div style="display:grid;gap:14px">${ids.map(id=>`<div class="panel"><div class="row" style="justify-content:space-between"><h3 style="font-size:19px;font-weight:800">${tit(id)}</h3><span>${stationBtn(id)}</span></div>${BF.filter(f=>f.mod===id).map(f=>`<div style="margin-top:12px;padding-top:12px;border-top:1px solid var(--line,#3333)"><p><b>${f.nome}</b></p><p class="mono" style="font-size:1.15em;margin:6px 0">${f.f}</p><table class="tbl" style="width:100%;font-size:.92em"><tbody>${(f.sim||[]).map(r=>`<tr><td class="mono">${r[0]}</td><td>${r[1]}</td><td class="muted">${r[2]}</td></tr>`).join('')}</tbody></table><details style="margin-top:6px"><summary class="muted">erros comuns</summary>${(f.erros||[]).map(e=>`<p style="margin:6px 0"><span class="mono">${e[0]}</span><br><span class="muted">${e[1]}</span></p>`).join('')}</details></div>`).join('')}</div>`).join('')}</div>`;
+    bindStations(host()); return;
+  }
   host().innerHTML=gerais.length||mods.length?`<div style="display:grid;gap:14px">${gerais.length?`<div class="panel"><h3 style="font-size:19px;font-weight:800">Fórmulas gerais</h3><div class="prose" style="max-width:none">${gerais.map(([k,f])=>fItem(f,k)).join('')}</div></div>`:''}${mods.map(m=>`<div class="panel lc-${m.line}"><div class="row" style="justify-content:space-between"><h3 style="font-size:19px;font-weight:800">${m.id} · ${esc(m.title)}</h3><span>${ctBtn(m.id)}${stationBtn(m.id)}</span></div><div class="prose estacao eq-grid" style="max-width:none">${m.formulas.map(f=>fItem(f)).join('')}</div></div>`).join('')}</div>`
     :'<p class="empty">O formulário geral chega junto com as estações: cada fórmula com o nome e a unidade de cada símbolo.</p>';
   bindStations(host());
@@ -1943,7 +1949,7 @@ function vProvas(){
       <p class="fonte">${e.fonte}</p></article>`};
   const ids=Object.keys(EX);
   app.innerHTML=`<div class="pagehead"><div><div class="eyebrow">provas anteriores da Cesgranrio</div><h1>Provas</h1><p class="lede">A prova de verdade, questão por questão, com cartão-resposta, cronômetro (4 h para 60 questões) e correção pelo gabarito oficial. As imagens são recortes do caderno original.</p></div></div>
-  ${ids.length?`<div class="exgrid">${ids.map(card).join('')}</div>`:'<p class="empty">O app não tem provas anteriores. A Cesgranrio divulga o caderno e o gabarito preliminar depois da prova de 31/01/2027.</p>'}
+  ${ids.length?`<div class="exgrid">${ids.map(card).join('')}</div>`:'<div class="panel"><p class="empty">O app não tem a prova do Recenseador Agropecuário. A Cesgranrio divulga o caderno e o gabarito preliminar depois da prova de 31/01/2027.</p><h3 style="font-size:17px;font-weight:800;margin-top:12px">Para treinar no papel (outros censos)</h3><p class="muted">Servem de estilo e de nível, não de conteúdo: o edital de 2027 é o que vale.</p><ul style="margin:8px 0 0 18px;line-height:1.9"><li>Censo Demográfico 2010, Cesgranrio (50 questões, 4 alternativas): <a href="fontes/provas/2010-cesgranrio-recenseador-prova-branca.pdf" target="_blank" rel="noopener">prova</a> · <a href="fontes/provas/2010-cesgranrio-gabarito-prova-branca.pdf" target="_blank" rel="noopener">gabarito</a></li><li>Censo Agropecuário 2017, FGV (40 questões, 5 alternativas): <a href="fontes/provas/2017-fgv-recenseador-tipo1-branca.pdf" target="_blank" rel="noopener">prova</a> · <a href="fontes/provas/2017-fgv-gabaritos-definitivos.pdf" target="_blank" rel="noopener">gabarito</a></li></ul></div>'}
   <div class="panel" style="margin-top:18px"><b>Sobre o resultado.</b> <span class="muted">Cada questão vale 1,0 ponto: 15 de Português, 15 de Matemática e 30 de Conhecimentos Técnicos. Pelo edital 03/2026 (item 11.1), é aprovado quem fizer ao menos 18 pontos no total e ao menos 1 ponto em cada disciplina. Questão anulada vale ponto para todos (item 10.39.8). A correção mostra os pontos de cada bloco contra o corte, o ritmo até o fim da prova e quantas certezas estavam erradas.</span></div>`;
   app.querySelectorAll('[data-start]').forEach(b=>b.onclick=()=>{ const [id,areas,mode]=b.dataset.start.split('|');
     if(EX[id].status==='guardada' && mode==='estudo' && !b.dataset.ok){ b.dataset.ok=1; b.textContent='Tem certeza? Toque de novo'; toast('No modo estudo o gabarito aparece na hora: a prova deixa de servir como simulado.'); return; }
