@@ -33,6 +33,7 @@ const T = (k, a, t) => (t ? { k, a, t } : { k, a });
 const O = t => ({ k: 'out', t });
 const leve = d => ['2026-12-24', '2026-12-25', '2026-12-31', '2027-01-01'].includes(iso(d));
 
+const provasReais = [['p17:PME', 'Recenseador 2017 (FGV, 40 questões)'], ['p10:PMAE', 'Recenseador 2010 (Cesgranrio, 50 questões)']];
 const plano = [];
 const n1 = fase1.length;
 let seg = 0, jogos = 0;
@@ -62,7 +63,8 @@ dias.forEach((d, idx) => {
   } else if (!fim) {
     fase = 'fase 3 · simulados completos';
     const dow = d.getUTCDay();
-    if (dow === 0 || dow === 3) { foco = 'Simulado completo (60 questões, 4 horas)'; tasks = [T('sim', 'tudo', 'Simulado completo: 60 questões, 4 horas, sem pausa'), T('erros', null, 'Caderno de erros do simulado'), T('refazer', null, 'Refazer os erros')]; }
+    if (dow === 0 && provasReais.length) { const pr = provasReais.shift(); foco = `Prova real: ${pr[1]}`; tasks = [T('prova', pr[0], `Prova real de ${pr[1]}: inteira, cronometrada, sem consulta`), T('erros', null, 'Caderno de erros da prova'), T('refazer', null, 'Refazer os erros')]; }
+    else if (dow === 0 || dow === 3) { foco = 'Simulado completo (60 questões, 4 horas)'; tasks = [T('sim', 'tudo', 'Simulado completo: 60 questões, 4 horas, sem pausa'), T('erros', null, 'Caderno de erros do simulado'), T('refazer', null, 'Refazer os erros')]; }
     else { const id = porPeso[seg++ % porPeso.length]; foco = `Pontos fracos e ${id}`; tasks = [T('sim', 'fracos', 'Meus pontos fracos: 20 questões'), R(id, `Revisar ${id}`), T('game', ['cards', 'vf', 'traps'][seg % 3], 'Arena: cartões ou V/F')]; }
   } else if (di < '2027-01-30') {
     fase = 'fase 4 · véspera';

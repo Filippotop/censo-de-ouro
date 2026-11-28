@@ -1,0 +1,1 @@
+html = html.replace(/<!-- geradores:inicio -->[\s\S]*?<!-- geradores:fim -->\n/, () => '<!-- geradores:inicio -->\n' + gerArqs.map(g => `<script src="${g}"></script>`).join('\n') + '\n<!-- geradores:fim -->\n');
