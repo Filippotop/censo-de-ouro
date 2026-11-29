@@ -141,7 +141,22 @@
 .qfig figure{margin:12px 0 14px;max-width:600px}
 
 /* Fórmulas e contas em imagem (img/fm, gerado por tools/fm.mjs). As imagens são pretas: no tema escuro invertem. */
-.fm{display:inline-block;max-width:100%;vertical-align:middle}
-.fm-b{display:block;margin:10px 0;max-width:100%}
+/* Tamanho: o width/height vêm em ex (unidade do próprio <img>), então font-size aumenta a fórmula inteira; a altura segue a largura. */
+.fm{display:inline-block;max-width:100%;vertical-align:middle;font-size:max(1.22em,20px);height:auto!important}
+.fm-b{display:block;margin:12px 0;max-width:100%;font-size:max(1.4em,23px)}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .fm{filter:invert(1)}}
 :root[data-theme="dark"] .fm{filter:invert(1)}
+
+/* Verso do cartão-resumo: fundo --ink (escuro no claro, claro no escuro), então a imagem inverte ao contrário do resto da página. */
+.flip .fa2 .fm{filter:invert(1)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .flip .fa2 .fm{filter:none}}
+:root[data-theme="dark"] .flip .fa2 .fm{filter:none}
+
+/* Cartão-resumo cresce com a fórmula: as duas faces ficam empilhadas na mesma célula e a altura é a da maior (antes era fixa e cortava o texto). */
+.flip .in{display:grid;height:auto}
+.flip .fa1,.flip .fa2{position:relative;inset:auto;grid-area:1/1;height:auto}
+
+/* fórmula em célula de tabela: o max-width:100% encolhia a imagem junto com a célula (ficava com 6 px) */
+td img.fm,th img.fm{max-width:none}
+td.mono{white-space:nowrap}
+td img.fm{font-size:20px}
