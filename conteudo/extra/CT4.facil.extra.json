@@ -1,0 +1,112 @@
+{
+ "qs": [
+  {
+   "tag": "Sede do Governo Federal",
+   "dif": "fácil",
+   "src": "apostila p. 32",
+   "cmd": "Em qual unidade da Federação, segundo a apostila, fica a sede do Governo Federal?",
+   "alts": [
+    "Um município, unidade federativa autônoma de caráter local, criada por lei estadual.",
+    "Um estado, unidade federativa autônoma de maior abrangência territorial do País.",
+    "Um distrito, área criada por legislação municipal e sem autonomia administrativa.",
+    "Um subdistrito, área estabelecida nas grandes cidades para subdividir distritos populosos.",
+    "O Distrito Federal, a unidade federativa onde se localiza a sede do Governo Federal."
+   ],
+   "ans": "E",
+   "ex": {
+    "A": "Município é autônomo e de caráter local, mas não é a UF onde fica a sede do Governo Federal (p. 32).",
+    "B": "Estado é a unidade de maior abrangência territorial, mas a sede federal fica no Distrito Federal, e não em um estado (p. 32).",
+    "C": "Distrito é criado por legislação municipal e não tem autonomia, por isso não é a unidade da sede federal (p. 32).",
+    "D": "Subdistrito é uma subdivisão de distrito, geralmente estabelecida nas grandes cidades, e não uma UF (p. 33).",
+    "E": "Correta: o Distrito Federal é a UF brasileira onde se localiza a sede do Governo Federal (p. 32)."
+   },
+   "traps": {
+    "A": "conteudo",
+    "B": "conteudo",
+    "C": "conteudo",
+    "D": "conteudo"
+   }
+  },
+  {
+   "tag": "Conceito de PCT",
+   "dif": "fácil",
+   "src": "apostila p. 39",
+   "cmd": "Segundo a apostila, como se definem os Povos e Comunidades Tradicionais?",
+   "alts": [
+    "Grupos culturalmente diferenciados que se reconhecem como tais e usam territórios e recursos naturais para sua reprodução.",
+    "Pessoas que vivem da agricultura comercial em grandes propriedades, sem formas próprias de organização social.",
+    "Órgãos públicos que coletam dados sobre recursos naturais e terras no país.",
+    "Grupos que não se reconhecem como tais, mas são identificados pelo IBGE.",
+    "Coletivos organizacionais especializados em mineração industrial, sem vínculo algum com o território ocupado."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correta: são grupos culturalmente diferenciados que se reconhecem como tais e usam territórios e recursos naturais para sua reprodução cultural (p. 39).",
+    "B": "Agricultura comercial não define os PCTs, que têm formas próprias de organização social (p. 39).",
+    "C": "Órgãos públicos que coletam dados não são PCTs. A definição trata de grupos culturalmente diferenciados (p. 39).",
+    "D": "Oposto: PCTs são grupos que se reconhecem como tais, e não grupos que não se reconhecem (p. 39).",
+    "E": "Coletivos de mineração não são a definição de PCT. A apostila define os grupos pela cultura e pelo uso do território (p. 39)."
+   },
+   "traps": {
+    "B": "conteudo",
+    "C": "conteudo",
+    "D": "oposto",
+    "E": "conteudo"
+   }
+  },
+  {
+   "tag": "Extrativistas",
+   "dif": "fácil",
+   "src": "apostila p. 39 e p. 40",
+   "cmd": "Segundo a apostila, em qual grupo estão as Quebradeiras de coco-babaçu?",
+   "alts": [
+    "Indígenas, povo tradicional citado na lista da apostila.",
+    "Extrativistas, categoria de povos e comunidades tradicionais citada na apostila.",
+    "Quilombolas, povo tradicional citado na lista da apostila.",
+    "Pescadores artesanais, povo tradicional citado na lista da apostila.",
+    "Caiçaras, povo tradicional citado na lista da apostila."
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "Indígenas são um PCT à parte. As quebradeiras de coco-babaçu estão na lista dos extrativistas (p. 39).",
+    "B": "Correta: as quebradeiras de coco-babaçu aparecem na lista de extrativistas, categoria de povos e comunidades tradicionais que usam recursos naturais (p. 39 e 40).",
+    "C": "Quilombolas são um PCT à parte, e as quebradeiras não estão nessa lista (p. 39).",
+    "D": "Pescadores artesanais são um PCT à parte, e não integram a lista de extrativistas (p. 39).",
+    "E": "Caiçaras são um PCT listado à parte, e não aparecem na lista de extrativistas (p. 40)."
+   },
+   "traps": {
+    "A": "conteudo",
+    "C": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   }
+  },
+  {
+   "tag": "Setor não especial",
+   "dif": "fácil",
+   "src": "apostila p. 37",
+   "cmd": "Qual tipo de setor censitário não se enquadra em nenhuma outra classificação de tipo?",
+   "alts": [
+    "Agrovila, setor com mais de 50 domicílios associados a Projetos de Assentamento.",
+    "Alojamento, domicílio coletivo vinculado a uma instituição, destinado à moradia temporária.",
+    "Quartel e base militar, instalação administrada por um comando das Forças Armadas.",
+    "Agrupamento indígena, com 15 ou mais indivíduos residindo em moradias contíguas.",
+    "Não especial, o setor censitário que não se encaixa em outro tipo de classificação."
+   ],
+   "ans": "E",
+   "ex": {
+    "A": "Agrovila é um tipo especial, com mais de 50 domicílios em Projetos de Assentamento, e não o setor sem tipo (p. 38).",
+    "B": "Alojamento é um tipo especial de domicílio coletivo, e não o setor sem classificação de tipo (p. 37).",
+    "C": "Quartel e base militar é um tipo especial, com critério de 50 habitantes permanentes (p. 37).",
+    "D": "Agrupamento indígena é um tipo especial, com 15 ou mais indivíduos, e não o setor sem tipo (p. 37).",
+    "E": "Correta: o setor não especial é o setor censitário que não se enquadra em nenhuma outra classificação em tipo (p. 37)."
+   },
+   "traps": {
+    "A": "conteudo",
+    "B": "conteudo",
+    "C": "conteudo",
+    "D": "conteudo"
+   }
+  }
+ ]
+}

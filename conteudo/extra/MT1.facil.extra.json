@@ -1,0 +1,116 @@
+{
+ "qs": [
+  {
+   "tag": "Multiplicação em quadras",
+   "cmd": "Um setor tem 24 quadras, e cada quadra tem 15 domicílios. Quantos domicílios há no setor?",
+   "alts": [
+    "360",
+    "384",
+    "420",
+    "450",
+    "3 600"
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "360 é a certa: ⟦24 \\times 15 = 360⟧ domicílios no setor.",
+    "B": "384 é ⟦24 \\times 16 = 384⟧: usa 16 domicílios por quadra, número que não está no enunciado.",
+    "C": "420 é ⟦28 \\times 15 = 420⟧: lê 28 quadras no lugar de 24.",
+    "D": "450 é ⟦30 \\times 15 = 450⟧: lê 30 quadras no lugar de 24.",
+    "E": "3 600 é ⟦24 \\times 150 = 3\\,600⟧: acrescenta um zero ao número de domicílios por quadra."
+   },
+   "traps": {
+    "B": "formula",
+    "C": "detalhe",
+    "D": "detalhe",
+    "E": "unidade"
+   },
+   "src": "Anexo III do edital, Matemática I (operações com naturais)",
+   "dif": "fácil",
+   "ordem": true
+  },
+  {
+   "tag": "Quociente com resto",
+   "cmd": "Uma caixa comporta 25 formulários. Foram impressos 387 formulários. Quantas caixas completas é possível encher?",
+   "alts": [
+    "9",
+    "12",
+    "14",
+    "15",
+    "16"
+   ],
+   "ans": "D",
+   "ex": {
+    "A": "9 é o quociente de ⟦387 \\div 40⟧: usa 40 formulários por caixa, valor que não está no enunciado.",
+    "B": "12 é o resto de ⟦387 \\div 25⟧, pois ⟦387 - 375 = 12⟧: confunde o resto com a quantidade de caixas.",
+    "C": "14 conta só as caixas que somam 350 formulários (⟦25 \\times 14 = 350⟧) e para antes da hora; ainda cabe mais uma, pois ⟦25 \\times 15 = 375 \\le 387⟧.",
+    "D": "15 é a certa: ⟦387 \\div 25 = 15⟧ com resto 12, pois ⟦25 \\times 16 = 400 > 387⟧.",
+    "E": "16 arredonda ⟦387 \\div 25 = 15{,}48⟧ para cima, mas a 16ª caixa não fica completa (⟦25 \\times 16 = 400 > 387⟧)."
+   },
+   "traps": {
+    "A": "formula",
+    "B": "conteudo",
+    "C": "detalhe",
+    "E": "detalhe"
+   },
+   "src": "Anexo III do edital, Matemática I (divisão com resto)",
+   "dif": "fácil",
+   "ordem": true
+  },
+  {
+   "tag": "Decimal vezes inteiro",
+   "cmd": "Cada quarteirão de um bairro mede 0,35 km. Um recenseador percorreu 12 quarteirões seguidos. Quantos quilômetros ele percorreu?",
+   "alts": [
+    "0,42 km",
+    "4,2 km",
+    "4,8 km",
+    "12,35 km",
+    "42 km"
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "0,42 km desloca a vírgula uma casa para a esquerda: é um décimo do valor certo.",
+    "B": "4,2 km é a certa: ⟦0{,}35 \\times 12 = 4{,}2⟧ km.",
+    "C": "4,8 km arredonda 0,35 km para 0,4 km antes de multiplicar: ⟦0{,}4 \\times 12 = 4{,}8⟧.",
+    "D": "12,35 km soma em vez de multiplicar: ⟦0{,}35 + 12 = 12{,}35⟧.",
+    "E": "42 km desloca a vírgula uma casa para a direita: é dez vezes o valor certo."
+   },
+   "traps": {
+    "A": "unidade",
+    "C": "detalhe",
+    "D": "formula",
+    "E": "unidade"
+   },
+   "src": "Anexo III do edital, Matemática II (números racionais e decimais)",
+   "dif": "fácil",
+   "ordem": true
+  },
+  {
+   "tag": "Visitas em dois momentos",
+   "cmd": "Em um dia, um recenseador visitou 3 ruas com 12 domicílios cada e, depois, mais 14 domicílios avulsos. Quantos domicílios ele visitou no dia?",
+   "alts": [
+    "26",
+    "36",
+    "42",
+    "50",
+    "78"
+   ],
+   "ans": "D",
+   "ex": {
+    "A": "26 é ⟦12 + 14 = 26⟧: soma os 12 domicílios uma vez só, sem multiplicar por 3.",
+    "B": "36 é ⟦3 \\times 12 = 36⟧: esquece os 14 domicílios avulsos.",
+    "C": "42 é ⟦3 \\times 14 = 42⟧: multiplica o número avulso por 3 e esquece os 12 domicílios de cada rua.",
+    "D": "50 é a certa: ⟦3 \\times 12 + 14 = 36 + 14 = 50⟧.",
+    "E": "78 é ⟦3 \\times (12 + 14) = 3 \\times 26 = 78⟧: soma antes de multiplicar, ignorando a ordem das operações."
+   },
+   "traps": {
+    "A": "formula",
+    "B": "detalhe",
+    "C": "formula",
+    "E": "formula"
+   },
+   "src": "Anexo III do edital, Matemática I (prioridade das operações)",
+   "dif": "fácil",
+   "ordem": true
+  }
+ ]
+}

@@ -3,13 +3,13 @@
   {
    "tag": "forma verbal e hipótese",
    "dif": "difícil",
-   "cmd": "O que as formas verbais “tivesse ouvido” e “teria vindo” revelam sobre a visita?",
+   "cmd": "No trecho em que aparecem “tivesse ouvido” e “teria vindo”, o que essas formas verbais revelam sobre a visita?",
    "base": [
     "Quando chegou à fazenda, o recenseador encontrou a porteira trancada com um cadeado novo. Ele bateu palmas por bastante tempo, mas ninguém apareceu. Se o morador tivesse ouvido o carro, teria vindo atendê-lo. Como não veio, o recenseador anotou o endereço e marcou um novo horário para a semana seguinte."
    ],
    "alts": [
     "O morador ouviu o carro e saiu para atender o recenseador logo em seguida, sem demora.",
-    "O morador certamente chegaria à porteira assim que ouvisse o carro, sem nenhuma dúvida sobre a visita.",
+    "O morador certamente chegaria à porteira assim que ouvisse o carro, sem dúvida sobre a visita.",
     "A visita não se realizou, porque a condição de o morador ter ouvido o carro não se cumpriu.",
     "O recenseador deveria ter batido palmas antes de chegar à porteira, para que o morador ouvisse.",
     "O morador já tinha marcado o horário da visita com o recenseador antes de a porteira ser fechada."
@@ -39,7 +39,7 @@
    "alts": [
     "Modo: o recenseador anotou o endereço do jeito que o morador indicou ao chegar à porteira trancada.",
     "Causa: o recenseador anotou o endereço porque o morador não veio ao encontro dele na porteira.",
-    "Comparação: o recenseador anotou o endereço do mesmo modo que faria em qualquer outra visita ao campo.",
+    "Comparação: o recenseador anotou o endereço do mesmo modo que faria em outra visita ao campo.",
     "Tempo: o recenseador anotou o endereço no momento em que já não havia mais ninguém na fazenda.",
     "Concessão: o recenseador anotou o endereço, embora o morador tenha vindo ao encontro dele na porteira."
    ],
@@ -95,8 +95,8 @@
     "O recenseador precisa de semanas para visitar todas as propriedades de um município, embora a equipe seja grande. Além disso, antes da coleta, o IBGE treina os profissionais em cada região, a fim de que as respostas sigam o mesmo padrão. Assim, os resultados podem ser comparados entre estados, e a leitura dos dados fica mais segura."
    ],
    "alts": [
-    "Causa: as respostas seguem um mesmo padrão porque o treinamento terminou em todas as regiões do País.",
-    "Finalidade: o treinamento acontece para que as respostas sigam um mesmo padrão em todas as regiões.",
+    "Causa: as respostas seguem um mesmo padrão porque o treinamento terminou em algumas regiões do País.",
+    "Finalidade: o treinamento acontece para que as respostas sigam um mesmo padrão em todas as regiões do País.",
     "Concessão: o padrão das respostas é mantido, apesar de os profissionais não terem recebido treinamento.",
     "Consequência: as respostas seguem um mesmo padrão, e por isso a coleta nas propriedades fica mais lenta.",
     "Tempo: o treinamento acontece antes da coleta, enquanto as respostas dos moradores ainda não foram dadas."
@@ -126,9 +126,9 @@
    "alts": [
     "Causa: a equipe é grande, e por isso o município inteiro é visitado em poucos dias, sem demora.",
     "Concessão: a equipe é grande, mas isso não elimina a demora para visitar todas as propriedades.",
-    "Consequência: a equipe é grande, de modo que o trabalho de semanas passa a ser feito por qualquer grupo.",
+    "Consequência: a equipe é grande, de modo que o trabalho de semanas passa a ser feito por outro grupo.",
     "Finalidade: a equipe é grande para que o município inteiro seja visitado em menos tempo do que o previsto.",
-    "Condição: a equipe é grande, então o trabalho só começa quando todos os profissionais estiverem presentes."
+    "Condição: a equipe é grande, então o trabalho só começa quando os profissionais estiverem presentes."
    ],
    "ans": "B",
    "ex": {
@@ -178,9 +178,6 @@
    "tag": "regência com “que” precedido de preposição",
    "dif": "difícil",
    "cmd": "Assinale a frase em que a regência do verbo está de acordo com a norma:",
-   "base": [
-    "Antes de sair, o recenseador precisa certificar-se de que o endereço está correto. Os formulários foram entregues ontem à noite, e a lista de moradores já foi conferida pela equipe. Se houver dúvida, o questionário não pode ser preenchido sem a confirmação do responsável pelo domicílio."
-   ],
    "alts": [
     "O recenseador se certificou que o endereço do domicílio estava correto antes de iniciar a visita.",
     "O recenseador se certificou de que o endereço do domicílio estava correto antes de iniciar a visita.",
@@ -190,7 +187,7 @@
    ],
    "ans": "B",
    "ex": {
-    "A": "Está errado: “certificar-se” pede a preposição “de” antes da oração com “que”; sem ela, a regência fica incorreta.",
+    "A": "Está errado pela norma-padrão cobrada em prova: “certificar-se” pede “de” antes da oração com “que”; a omissão é comum na fala, mas evitada no registro formal.",
     "B": "Está certo: “certificar-se” rege a preposição “de”, e a oração introduzida por “que” completa essa regência.",
     "C": "Está errado: “por que” introduz pergunta ou causa, e não completa o verbo “certificar-se”, que exige “de”.",
     "D": "Está errado: “com” não é a preposição regida por “certificar-se”; o verbo pede “de”, e não “com”, antes da oração.",
@@ -207,15 +204,12 @@
    "tag": "voz verbal",
    "dif": "difícil",
    "cmd": "Assinale a frase em que o verbo está em voz diferente da voz das demais:",
-   "base": [
-    "Antes de sair, o recenseador precisa certificar-se de que o endereço está correto. Os formulários foram entregues ontem à noite, e a lista de moradores já foi conferida pela equipe. Se houver dúvida, o questionário não pode ser preenchido sem a confirmação do responsável pelo domicílio."
-   ],
    "alts": [
     "A equipe confere a lista de moradores antes de sair para o campo com os formulários.",
     "O recenseador confirma o endereço antes de bater à porta do domicílio sem demora.",
     "A unidade local entregou os formulários ao recenseador na véspera da coleta do bairro.",
     "Os formulários são entregues pela unidade local aos recenseadores antes da coleta.",
-    "O morador responde às perguntas com calma durante a entrevista feita pelo recenseador."
+    "O morador responde às perguntas com calma durante a entrevista."
    ],
    "ans": "D",
    "ex": {
@@ -236,9 +230,6 @@
    "tag": "concordância verbal e nominal",
    "dif": "difícil",
    "cmd": "Assinale a frase em que a concordância está de acordo com a norma-padrão:",
-   "base": [
-    "Antes de sair, o recenseador precisa certificar-se de que o endereço está correto. Os formulários foram entregues ontem à noite, e a lista de moradores já foi conferida pela equipe. Se houver dúvida, o questionário não pode ser preenchido sem a confirmação do responsável pelo domicílio."
-   ],
    "alts": [
     "Houve muitas dúvidas sobre o endereço, e o recenseador voltou ao local para confirmar.",
     "Houveram muitas dúvidas sobre o endereço, e o recenseador voltou ao local para confirmar.",
@@ -251,7 +242,7 @@
     "A": "Está certo: “haver” no sentido de existir é impessoal e fica no singular, como em “houve muitas dúvidas”.",
     "B": "Está errado: “haver” com sentido de existir é impessoal e não vai para o plural, mesmo com “muitas dúvidas”.",
     "C": "Está errado: o sujeito “dois formulários” é plural, e o verbo “faltar” deveria concordar com ele.",
-    "D": "Fazer, indicando tempo decorrido, é impessoal; o correto é \"faz\" ou \"fez dois anos\".",
+    "D": "Está errado: “fazer”, indicando tempo decorrido, é impessoal; a forma correta é “faz dois anos”, sem plural.",
     "E": "Está errado: “haver” no sentido de existir é impessoal; o correto é “havia duas casas”, sem plural."
    },
    "traps": {
@@ -265,9 +256,6 @@
    "tag": "pontuação: oração explicativa",
    "dif": "difícil",
    "cmd": "Qual frase usa a vírgula para mostrar que a oração é explicativa, ou seja, que a informação vale para todo o grupo de moradores?",
-   "base": [
-    "O recenseador chegou cedo à comunidade. Ele, que já conhecia a região, sabia que o morador costuma trabalhar no campo até as dez. Por isso, ao final da manhã, voltou com a lista atualizada. A família, que tem crianças pequenas, recebeu bem a equipe e respondeu às perguntas com calma."
-   ],
    "alts": [
     "Os moradores, que trabalham no campo, saem cedo e só voltam ao anoitecer para casa.",
     "Os moradores que trabalham no campo saem cedo e só voltam ao anoitecer para casa.",
@@ -291,12 +279,9 @@
    }
   },
   {
-   "tag": "grafia pelo Acordo de 2009",
+   "tag": "grafia pelo Acordo Ortográfico de 1990 (em vigor desde 2009)",
    "dif": "difícil",
-   "cmd": "Assinale a frase em que a grafia está de acordo com o Acordo Ortográfico de 2009:",
-   "base": [
-    "O recenseador chegou cedo à comunidade. Ele, que já conhecia a região, sabia que o morador costuma trabalhar no campo até as dez. Por isso, ao final da manhã, voltou com a lista atualizada. A família, que tem crianças pequenas, recebeu bem a equipe e respondeu às perguntas com calma."
-   ],
+   "cmd": "Assinale a frase em que a grafia está de acordo com o Acordo Ortográfico de 1990 (em vigor desde 2009):",
    "alts": [
     "Na reunião, a equipe discutiu a frequência das visitas e a linguagem usada nos formulários.",
     "Na reunião, a equipe discutiu a freqüência das visitas e a linguagem usada nos formulários.",
@@ -306,10 +291,10 @@
    ],
    "ans": "A",
    "ex": {
-    "A": "\"Frequência\" mantém o acento circunflexo, o trema caiu com o acordo, e \"linguagem\" não tem acento nem trema.",
-    "B": "Está errado: o trema foi eliminado pelo Acordo de 2009; a forma correta é “frequência”, sem trema.",
-    "C": "\"Frequência\" tem acento circunflexo no \"ê\", e a grafia sem acento está incorreta.",
-    "D": "Está errado: o trema caiu em todas as palavras com esse sinal; “linguagem” também não leva trema.",
+    "A": "\"Frequência\" mantém o acento circunflexo, o trema de \"freqüência\" caiu com o Acordo, e \"linguagem\" não tem acento nem trema.",
+    "B": "Está errado: o trema foi eliminado pelo Acordo Ortográfico de 1990 (em vigor desde 2009); a forma correta é “frequência”, sem trema.",
+    "C": "“frequencia”, sem acento circunflexo no “ê”, está errado; a forma correta é “frequência”.",
+    "D": "Está errado: “linguagem” nunca teve trema, que só se usava em gue/gui/que/qui com u pronunciado e foi abolido pelo Acordo; a grafia é “linguagem”.",
     "E": "\"Formulários\" leva só o acento em \"á\" (paroxítona terminada em ditongo); não existe acento no \"ú\"."
    },
    "traps": {
@@ -327,11 +312,11 @@
     "O recenseador chegou cedo à comunidade. Ele, que já conhecia a região, sabia que o morador costuma trabalhar no campo até as dez. Por isso, ao final da manhã, voltou com a lista atualizada. A família, que tem crianças pequenas, recebeu bem a equipe e respondeu às perguntas com calma."
    ],
    "alts": [
-    "Anterioridade: o recenseador conhecia a região antes do momento da visita que o texto narra.",
+    "Anterioridade: o recenseador conhecia a região antes do momento da visita que o texto narra, em tempo anterior à cena.",
     "Oposição: o recenseador conhecia a região, mas não sabia o horário em que o morador trabalhava.",
     "Intensidade: o recenseador conhecia a região muito bem, mais do que a maioria dos profissionais.",
     "Dúvida: o recenseador tinha dúvidas sobre o conhecimento da região, o que o fazia pedir ajuda.",
-    "Quantidade: o recenseador conhecia a região em todas as suas partes, sem deixar nenhum lugar de fora."
+    "Quantidade: o recenseador conhecia a região em grande parte da área, mas não o município inteiro."
    ],
    "ans": "A",
    "ex": {
@@ -339,7 +324,7 @@
     "B": "Está errado: o texto não traz oposição; “já” não contrasta, e a informação sobre o horário não está no trecho.",
     "C": "Está errado: “já” não intensifica nem compara; o texto não diz que ele conhecia a região mais que os colegas.",
     "D": "Está errado: o trecho não expressa dúvida; “já” mostra conhecimento anterior, e não a dificuldade de conhecer.",
-    "E": "Está errado: “já” não quantifica; o texto não diz que o recenseador conhecia todas as partes da região."
+    "E": "Está errado: “já” não quantifica; o texto não diz que ele conhecia grande parte da região."
    },
    "traps": {
     "B": "conteudo",

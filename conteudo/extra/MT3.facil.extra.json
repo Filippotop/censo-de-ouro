@@ -1,0 +1,116 @@
+{
+ "qs": [
+  {
+   "tag": "horas em minutos",
+   "dif": "fácil",
+   "cmd": "Uma equipe fez visitas a domicílios durante 2 horas e 45 minutos em uma tarde. Quantos minutos durou esse trabalho?",
+   "alts": [
+    "165 min",
+    "180 min",
+    "210 min",
+    "245 min",
+    "285 min"
+   ],
+   "ans": "A",
+   "ordem": true,
+   "ex": {
+    "A": "165 min: correta. ⟦2\\text{ h} = 120\\text{ min}⟧ e ⟦120 + 45 = 165⟧ min.",
+    "B": "180 min: arredonda os 45 minutos para uma hora inteira, ⟦2 + 1 = 3⟧ h, ou seja 180 min.",
+    "C": "210 min: ⟦2 \\times 60 + 45 + 45 = 210⟧, pois soma os 45 minutos duas vezes.",
+    "D": "245 min: lê 2 h 45 min como 245 minutos, sem converter a hora em minutos.",
+    "E": "285 min: ⟦4 \\times 60 + 45 = 285⟧ min, lê 2 h como 4 h."
+   },
+   "traps": {
+    "B": "formula",
+    "C": "formula",
+    "D": "unidade",
+    "E": "formula"
+   },
+   "src": "Anexo III do edital, Matemática V (sistema métrico decimal e tempo) (item de tempo)"
+  },
+  {
+   "tag": "quilogramas em toneladas",
+   "dif": "fácil",
+   "cmd": "Uma cooperativa registrou um carregamento de 4.500 quilogramas de sementes. Para o formulário, a massa deve ser informada em toneladas. Qual é a massa do carregamento?",
+   "alts": [
+    "0,045 t",
+    "0,45 t",
+    "3,5 t",
+    "4,05 t",
+    "4,5 t"
+   ],
+   "ans": "E",
+   "ordem": true,
+   "ex": {
+    "A": "0,045 t: ⟦4.500 \\div 100.000 = 0{,}045⟧: divide por 100.000 em vez de 1.000.",
+    "B": "0,45 t: ⟦4.500 \\div 10.000 = 0{,}45⟧: divide por 10.000 em vez de 1.000.",
+    "C": "3,5 t: ⟦4.500 − 1.000 = 3.500⟧: subtrai 1.000 kg em vez de dividir por 1.000.",
+    "D": "4,05 t: ao dividir ⟦4.500 \\div 1.000⟧, separa 4 e 500 e escreve 4,05, como se os 500 kg fossem 0,05 t. Na verdade ⟦500\\text{ kg} = 0{,}5\\text{ t}⟧.",
+    "E": "4,5 t: correta. ⟦1\\text{ t} = 1.000\\text{ kg}⟧, logo ⟦4.500 \\div 1.000 = 4{,}5⟧ t. Confere: ⟦4{,}5 \\times 1.000 = 4.500⟧ kg."
+   },
+   "traps": {
+    "A": "unidade",
+    "B": "unidade",
+    "C": "formula",
+    "D": "formula"
+   },
+   "src": "Anexo III do edital, Matemática V (sistema métrico decimal e tempo) (item de massa)"
+  },
+  {
+   "tag": "metros em quilômetros",
+   "dif": "fácil",
+   "cmd": "Um recenseador percorreu 7.800 metros de estrada até o primeiro setor. No formulário, o trajeto deve ser informado em quilômetros. Quantos quilômetros ele percorreu?",
+   "alts": [
+    "0,78 km",
+    "7,8 km",
+    "78 km",
+    "780 km",
+    "7.800 km"
+   ],
+   "ans": "B",
+   "ordem": true,
+   "ex": {
+    "A": "0,78 km: ⟦7.800 \\div 10.000 = 0{,}78⟧: usa 10.000 no lugar de 1.000 ao converter metros em quilômetros.",
+    "B": "7,8 km: correta. ⟦1\\text{ km} = 1.000\\text{ m}⟧, então ⟦7.800 \\div 1.000 = 7{,}8⟧ km. Confere: ⟦7{,}8 \\times 1.000 = 7.800⟧ m.",
+    "C": "78 km: ⟦7.800 \\div 100 = 78⟧: divide por 100, fator entre metro e centímetro, em vez de 1.000.",
+    "D": "780 km: ⟦7.800 \\div 10 = 780⟧: divide por 10, e não por 1.000, que é o fator entre metro e quilômetro.",
+    "E": "7.800 km: copia o número de metros e só troca o nome da unidade, sem converter."
+   },
+   "traps": {
+    "A": "unidade",
+    "C": "unidade",
+    "D": "formula",
+    "E": "unidade"
+   },
+   "src": "Anexo III do edital, Matemática V (sistema métrico decimal e tempo) (item de comprimento)"
+  },
+  {
+   "tag": "equação de uma etapa",
+   "dif": "fácil",
+   "cmd": "Um setor tem duas ruas. Na segunda rua há 18 domicílios, e as duas ruas juntas somam 70 domicílios. Quantos domicílios há na primeira rua?",
+   "alts": [
+    "34 domicílios",
+    "35 domicílios",
+    "52 domicílios",
+    "70 domicílios",
+    "88 domicílios"
+   ],
+   "ans": "C",
+   "ordem": true,
+   "ex": {
+    "A": "34 domicílios: ⟦x = 70 − 18 − 18 = 34⟧: subtrai os 18 domicílios duas vezes, em vez de uma.",
+    "B": "35 domicílios: ⟦70 \\div 2 = 35⟧: divide o total pela quantidade de ruas, sem montar a equação.",
+    "C": "52 domicílios: correta. ⟦x + 18 = 70⟧, logo ⟦x = 70 − 18 = 52⟧. Confere: ⟦52 + 18 = 70⟧.",
+    "D": "70 domicílios: é o total das duas ruas, e não o da primeira, que a pergunta pede.",
+    "E": "88 domicílios: ⟦x = 70 + 18 = 88⟧: soma os 18 domicílios quando deveria subtrair."
+   },
+   "traps": {
+    "A": "formula",
+    "B": "formula",
+    "D": "detalhe",
+    "E": "formula"
+   },
+   "src": "Anexo III do edital, Matemática IV (equações do 1º grau)"
+  }
+ ]
+}

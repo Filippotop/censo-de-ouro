@@ -63,7 +63,7 @@
     "Na Sede do IBGE, onde estão as diretorias e as coordenações-gerais que organizam a operação censitária.",
     "No Centro Nacional de Qualidade (CNQ), que monitora a qualidade dos dados coletados no Censo Agropecuário em nível nacional.",
     "Em sua própria residência, com acesso ao DMC para registrar as entrevistas feitas na rota diária de coleta.",
-    "No Posto censitário, local físico sob responsabilidade do IBGE, criado temporariamente para dar suporte à operação censitária.",
+    "No Posto censitário, local físico sob responsabilidade do IBGE, criado temporariamente para o censo.",
     "Na Superintendência Estadual, que funciona como sede física de cada posto e de sua equipe de recenseadores."
    ],
    "ans": "D",
@@ -88,8 +88,8 @@
    "cmd": "Ao final de uma semana de coleta, um recenseador tem em mãos fotos, parcelas, coordenadas e questionários respondidos de vários estabelecimentos agropecuários. Ele quer saber, segundo a apostila, qual é a sua atribuição em relação a esses dados levantados durante a coleta. Qual é essa atribuição?",
    "alts": [
     "Guardá-los em caderno próprio e transmiti-los só ao fim do censo, quando o posto encerrar a operação.",
-    "Registrar e transmitir os dados levantados durante a coleta, incluindo fotos, parcelas, coordenadas e questionários respondidos.",
-    "Repassá-los a qualquer órgão público que os solicitar, para integrar as bases de dados administrativos do governo.",
+    "Registrar e transmitir os dados da coleta: fotos, parcelas, coordenadas e questionários respondidos.",
+    "Repassá-los a órgãos públicos que os solicitarem, para integrar as bases de dados administrativas do governo.",
     "Substituir o DMC por caderno de anotações quando o tablet apresentar falha, e transmiti-los depois ao posto.",
     "Divulgá-los ao informante logo após cada entrevista, para que ele confira as respostas que foram registradas."
    ],
@@ -97,13 +97,13 @@
    "ex": {
     "A": "A apostila manda registrar e transmitir os dados levantados durante a coleta, e não guardá-los até o fim (p. 18).",
     "B": "Correto: registrar e transmitir fotos, parcelas, coordenadas e questionários é atribuição do recenseador (p. 18).",
-    "C": "O recenseador zela pela confidencialidade das informações. Repassá-las a qualquer órgão contraria essa atribuição (p. 18).",
+    "C": "O recenseador zela pela confidencialidade das informações coletadas. Repassá-las a órgãos públicos contraria essa atribuição (p. 18).",
     "D": "A apostila manda zelar pela integridade do DMC, e não substituí-lo por caderno (p. 18).",
     "E": "O recenseador zela pela confidencialidade das informações coletadas. Divulgá-las ao informante não é atribuição (p. 18)."
    },
    "traps": {
     "A": "conteudo",
-    "C": "exagero",
+    "C": "conteudo",
     "D": "oposto",
     "E": "conteudo"
    },
@@ -199,8 +199,8 @@
    "alts": [
     "Do Analista Censitário Nacional, lotado no CNQ e responsável pela supervisão da qualidade dos dados em nível nacional.",
     "Do Presidente do IBGE, com o apoio do posto censitário e das Superintendências Estaduais na coleta de cada setor.",
-    "Do Recenseador, com a ajuda do seu Agente Censitário Supervisor, para que o setor seja totalmente percorrido e seus limites observados.",
-    "Do Assistente Operacional Regional, que deve percorrer sozinho todos os setores do município antes do início da coleta.",
+    "Do Recenseador, com a ajuda do ACS, para que o setor seja totalmente percorrido e seus limites respeitados.",
+    "Do Assistente Operacional Regional, que deve percorrer os setores do município antes do início da coleta.",
     "Do Agente Censitário de Informática, que confere os limites do setor pelo DMC sem sair do posto censitário."
    ],
    "ans": "C",
@@ -208,7 +208,7 @@
     "A": "O analista nacional coordena a qualidade no país, e não cuida do percurso do setor (p. 14).",
     "B": "A apostila não atribui ao presidente essa tarefa. O posto dá suporte, mas a responsabilidade é do recenseador (p. 11 e 20).",
     "C": "Correto: observar os limites e garantir que o setor seja totalmente percorrido cabe ao recenseador, com a ajuda do ACS (p. 20).",
-    "D": "O AOR gere o posto. A apostila não atribui a ele percorrer o setor sozinho (p. 15 e 20).",
+    "D": "O AOR gere o posto. A apostila não atribui a ele percorrer os setores do município antes da coleta (p. 15 e 20).",
     "E": "O ACI apoia questões de TI do AOR. A apostila não dá a ele essa tarefa (p. 15 e 20)."
    },
    "traps": {
@@ -312,7 +312,7 @@
     "Recenseador e Agente Censitário Administrativo, que fazem a coleta presencial e apoiam as tarefas administrativas do posto censitário.",
     "Agente Censitário de Qualidade Nacional e Agente Censitário de Qualidade Estadual, que supervisionam a qualidade dos dados em campo.",
     "Analista Censitário Nacional e Analista Censitário Estadual, que supervisionam a qualidade dos dados e coordenam os ACQ.",
-    "Todos os agentes temporários do posto censitário, sem exceção, por determinação do IBGE para a operação do censo."
+    "Os agentes temporários do posto censitário, como o AOR e o ACA, que devem ter nível superior."
    ],
    "ans": "D",
    "ex": {
@@ -320,13 +320,13 @@
     "B": "Recenseador e ACA não são descritos com nível superior. O texto só descreve os analistas assim (p. 14 e 15).",
     "C": "A apostila fala em ACQ nacional e ACQ, mas não em ACQ estadual, e não diz que eles têm nível superior (p. 14 e 15).",
     "D": "Correto: os dois analistas são servidores com nível superior, que supervisionam a qualidade e coordenam os ACQ (p. 14 e 15).",
-    "E": "A apostila não diz que todos os agentes têm nível superior. Ela descreve só os analistas assim (p. 14 e 15)."
+    "E": "A apostila não diz que o AOR e o ACA têm nível superior. Ela descreve só os analistas assim (p. 14 e 15)."
    },
    "traps": {
     "A": "conteudo",
     "B": "conteudo",
     "C": "conteudo",
-    "E": "exagero"
+    "E": "conteudo"
    },
    "src": "apostila p. 14 e 15"
   }

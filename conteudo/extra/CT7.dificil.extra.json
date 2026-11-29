@@ -33,10 +33,10 @@
    "dif": "difícil",
    "cmd": "Uma indústria cuja atividade principal é industrial mantém uma unidade de confinamento de gado com 200 cabeças próprias. Segundo a apostila, o que o Censo Agropecuário investiga nessa unidade?",
    "alts": [
-    "Os 200 animais próprios e a parte ligada à atividade agropecuária, mas não as vendas e os salários da indústria.",
+    "Os 200 animais próprios e a parte agropecuária da unidade, mas não as vendas e os salários da indústria.",
     "Toda a produção industrial, incluindo vendas e salários, porque a unidade de confinamento faz parte da indústria.",
-    "Nada, porque a unidade fica excluída do censo sempre que estiver ligada a uma indústria.",
-    "Somente os salários dos trabalhadores do confinamento, que são dados da atividade agropecuária investigada.",
+    "Nada, porque a unidade fica excluída do censo quando está ligada a uma indústria, mesmo com animais próprios.",
+    "Os salários dos trabalhadores do confinamento, que são dados da atividade agropecuária investigada.",
     "Os 200 animais próprios e também os animais de terceiros que o confinamento guarda, para completar o levantamento."
    ],
    "ans": "A",
@@ -44,7 +44,7 @@
     "A": "Correta: a unidade é estabelecimento por ter animais próprios, e a investigação fica na parte agropecuária, sem os dados industriais (p. 59).",
     "B": "Ideia contrária: dados industriais como vendas e salários são coletados por outras pesquisas do IBGE (p. 59).",
     "C": "Não há exclusão total. A parte ligada à atividade agropecuária continua sendo investigada (p. 59).",
-    "D": "Errado pelo 'somente': o censo investiga toda a parte ligada à atividade agropecuária, incluindo os 200 animais; só os dados da atividade industrial ficam para outras pesquisas (p. 59).",
+    "D": "Errado: salários são dado industrial, coletado por outras pesquisas do IBGE, e não da parte agropecuária (p. 59).",
     "E": "Animais de terceiros não entram nessa unidade: são contados nos estabelecimentos dos proprietários (p. 59)."
    },
    "traps": {
@@ -60,9 +60,9 @@
    "dif": "difícil",
    "cmd": "Um estabelecimento está em partilha e há consenso entre os herdeiros. Ele tem duas áreas contínuas no mesmo setor: uma de 15 ha e outra de 9 ha. Quem presta as informações e qual área total deve ser informada?",
    "alts": [
-    "O inventariante, o representante legal ou o condômino responsável, informando 24 ha em um único estabelecimento.",
+    "O inventariante, o representante legal ou o condômino, informando 24 ha em um único estabelecimento.",
     "Cada herdeiro, em questionário separado, informando 15 ha e 9 ha, sem somar as duas áreas do estabelecimento.",
-    "O inventariante, informando apenas 15 ha, porque a segunda área pertence a outra parte que não está no consenso.",
+    "O inventariante, informando 15 ha, porque a segunda área pertence a outra parte que não está no consenso.",
     "O inventariante, informando 24 ha, mas com um questionário para cada herdeiro, por causa da partilha.",
     "O supervisor do IBGE, informando 33 ha, pois a área de 9 ha foi somada duas vezes na conta."
    ],
@@ -87,11 +87,11 @@
    "dif": "difícil",
    "cmd": "Com data de referência em 31/12/2025 e período de referência de 01/01/2025 a 31/12/2025, dois estabelecimentos são encontrados: um iniciou a exploração em junho de 2025, sem produção até o fim do período; outro iniciou a exploração em março de 2026. Qual deve ser recenseado e onde fica registrado o motivo da ausência de produção?",
    "alts": [
-    "Apenas o de junho de 2025, e o motivo da ausência de produção vai ao campo Observações do DMC.",
-    "Nenhum dos dois, porque só entram no censo os estabelecimentos que tiveram produção no período de referência.",
-    "Os dois, porque qualquer estabelecimento com pés novos entra no censo, mesmo que tenha começado depois da data de referência.",
+    "O de junho de 2025, e o motivo da ausência de produção vai ao campo Observações do DMC.",
+    "Ambos ficam fora, porque só entram no censo os estabelecimentos que tiveram produção no período.",
+    "Os dois, porque estabelecimento com pés novos entra no censo, mesmo que tenha começado depois da data.",
     "Os dois, mas o motivo da ausência de produção só é anotado quando o estabelecimento começou antes do período de referência.",
-    "Apenas o de junho, e o motivo vai ao supervisor por escrito, sem registro no DMC."
+    "O de junho de 2025, e o motivo vai ao supervisor por escrito, sem registro no DMC."
    ],
    "ans": "A",
    "ex": {
@@ -114,7 +114,7 @@
    "dif": "difícil",
    "cmd": "Um produtor tem duas áreas não contínuas no município X, de 20 ha e 15 ha, que atendem juntas às quatro condições. Tem também uma área de 30 ha no município Y. Qual área total deve ser informada para o estabelecimento de X e o que acontece com a área de Y?",
    "alts": [
-    "35 ha, e a área de Y é outro estabelecimento, com contato ao supervisor.",
+    "35 ha, e a área de Y é outro estabelecimento, com contato ao supervisor sobre ela.",
     "65 ha, porque a área de Y entra no total, já que é explorada pelo mesmo produtor.",
     "35 ha, e a área de Y é somada ao mesmo registro, sem contato ao supervisor.",
     "20 ha, pois a área de 15 ha, mesmo no mesmo município, precisa ser recenseada à parte.",
@@ -252,7 +252,7 @@
    "dif": "difícil",
    "cmd": "Um estabelecimento de área contínua tem 30 ha no setor 1, onde fica a sede, e 12 ha no setor 2, no mesmo município. Em qual setor deve ser recenseado e qual área total deve informar?",
    "alts": [
-    "No setor 1, informando 42 ha, porque a sede define o setor e as áreas contínuas do mesmo estabelecimento são somadas.",
+    "No setor 1, informando 42 ha, pois a sede define o setor e as áreas do mesmo estabelecimento se somam.",
     "No setor 1, informando 30 ha, porque a área do setor 2 é recenseada à parte, como outro estabelecimento.",
     "No setor 2, informando 12 ha, porque o estabelecimento deve ser recenseado onde estiver a menor parte das terras.",
     "Nos dois setores, com dois questionários, um de 30 ha e outro de 12 ha, sem somar as áreas.",

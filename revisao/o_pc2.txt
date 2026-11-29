@@ -1,0 +1,42 @@
+Os 4 revisores (CT5 a CT8) estão rodando. Assim que todos terminarem, junto os resultados no formato pedido.
+
+CT8 terminou com 2 ajustes. Ainda faltam CT5, CT6 e CT7, que continuam rodando.
+
+A alternativa certa continua sendo a única correta em todas as questões alteradas e nas fáceis novas, menos uma. Achei 1 erro em CT7 e 21 ajustes nas quatro estações. O erro conferi eu mesmo na apostila (nota 3 da p. 66).
+
+**CT5**
+CT5 | conteudo/CT5.json | 1 | AJUSTE | alt D: "Registrá-la como modificador, já que o modificador é alfanumérico e serve para diferenciar posições de mesma numeração no logradouro." Quem diferencia unidades é o complemento (p. 46).
+CT5 | conteudo/CT5.json | 2 | AJUSTE | alt E: trocar "precedido de posição relativa" por "normalmente precedido de expressão de posição relativa". ex E: "Correto: ponto de referência é ponto fixo e estável, normalmente precedido de expressão de posição relativa (p. 46), e é obrigatório quando o endereço não tem número ou complemento que o localize (p. 47)."
+CT5 | conteudo/CT5.json | 9 | AJUSTE | ex B: trocar "(p. 46)" por "(p. 46 e 47)". A proibição de identificar pessoas está na p. 47.
+CT5 | conteudo/extra/CT5.dificil.extra.json | 2 | AJUSTE | alt D, concordância: "Adequada, pois a apostila admite as referências locais como substitutas das coordenadas geográficas no registro do endereço."
+CT5 | conteudo/extra/CT5.dificil.extra.json | 3 | AJUSTE | alt C: "Ao sul de Q, a leste, pois a longitude -42.669 indica leste do meridiano de Greenwich, e não oeste." Na alt D, trocar "na mesma linha horizontal" por "na mesma linha vertical" (longitudes iguais ficam na mesma vertical, p. 48).
+CT5 | conteudo/extra/CT5.dificil.extra.json | 4 | AJUSTE | alt E: "Logradouro “Estrada Buriti”, sem abreviações, e ponto de referência “primeira casa após a ponte do Rio Pedra Linda”, obrigatório pela falta de número." No enunciado, trocar "A casa fica é a primeira depois da ponte" por "A casa é a primeira depois da ponte".
+CT5 | conteudo/extra/CT5.facil.extra.json | 3 | AJUSTE | alt C se desmente ("…e não unidades"). Texto novo: "Logradouros, localidades e CEPs registrados no município."
+
+**CT6**
+CT6 | conteudo/CT6.json | 8 | AJUSTE | A apostila diz "criação e engorda"; "recriação" é de outro item. alt: "Nele há criação e engorda de peixes, e não só a compra de peixes já criados por outros." ex: "Correto: o pesque-pague é estabelecimento quando nele há criação e engorda de peixes, e não só compra de peixes criados (p. 56)."
+CT6 | conteudo/CT6.json | 9 | AJUSTE | alt: "Café, laranja e uva, plantados uma vez no solo e produzindo frutos por muitos anos, sem replantio a cada ano."
+CT6 | conteudo/extra/CT6.extra.json | 2 | AJUSTE | alt E inventa "replantio de mudas a cada vinte anos". Texto novo: "Produção de café e laranja em lavoura permanente, plantada uma vez no solo e colhida por muitos anos, sem replantio anual."
+CT6 | conteudo/extra/CT6.extra.json | 3 | AJUSTE | alt B: "É atividade agropecuária desde que os animais sejam de médio porte, como coelhos criados em gaiolas para os laboratórios."
+CT6 | conteudo/extra/CT6.extra.json | 9 | AJUSTE | alt certa B: "A quantidade, a qualidade ou a diversidade dos alimentos da família dependa, totalmente ou em sua maior parte, da atividade agropecuária, mesmo que parte seja vendida ou trocada." alt D se contradiz ("pouco uso" e "toda a produção exportada"). Texto novo: "A venda seja feita para o mercado externo, em grande volume, sem nenhum uso na alimentação da casa e com toda a produção exportada." ex D: "Venda em grande volume ao mercado externo, sem uso na alimentação da casa, não é subsistência (p. 53)."
+CT6 | conteudo/extra/CT6.dificil.extra.json | 4 | AJUSTE | ex D: "Correto: criação de animais de pequeno porte é atividade agropecuária (p. 56), o estabelecimento produz para venda ou subsistência (p. 55), e cães e lojas ficam de fora (p. 51 e 54)."
+CT6 | conteudo/extra/CT6.dificil.extra.json | 5 | AJUSTE | alt certa B: trocar "têm em conta" por "levam em conta".
+CT6 | conteudo/extra/CT6.facil.extra.json | 1 | AJUSTE | cmd: "Segundo a apostila, qual das atividades abaixo é aquicultura?"
+
+**CT7**
+CT7 | conteudo/extra/CT7.facil.extra.json | 3 | ERRO | A definição usada na alt D é a nota 3 da p. 66, e essa nota define reservas indígenas, não terras indígenas. cmd: "Segundo a apostila, o que são reservas indígenas?" ex D: "Correto: reservas indígenas são áreas tradicionalmente ocupadas por povos indígenas, usadas de forma permanente para suas atividades produtivas e modo de vida (p. 66, nota 3)."
+CT7 | conteudo/extra/CT7.extra.json | 0 | AJUSTE | alt D: "Nenhum, pois a partilha suspende a coleta até a divisão legal da terra, feita em cartório." ("Ninguém" não responde a "quantos".)
+CT7 | conteudo/extra/CT7.extra.json | 1 | AJUSTE | alt B: "Nenhum, porque a área é de uso coletivo e fica fora da coleta do censo agropecuário."
+CT7 | conteudo/CT7.json | 9 | AJUSTE | O comodato está só na p. 60. ex C: "Correto: a área contínua com diferentes formas de posse é um só estabelecimento, e a área total é a soma das partes, 20,5 ha; o comodato é uma forma de acesso à terra (p. 60 e 63)." src: "apostila p. 60, 62 e 63".
+CT7 | conteudo/extra/CT7.facil.extra.json | 0 | AJUSTE | Parceria não é arrendamento. ex E: "Errado: aluguel e parceria são formas de acesso à terra citadas na apostila, e não definem sucessão (p. 60)."
+CT7 | conteudo/extra/CT7.facil.extra.json | 1 | AJUSTE | As alternativas começam com "Ela". cmd: "Segundo a apostila, qual é a posição desta apostila na trilha de capacitações?"
+
+**CT8**
+CT8 | conteudo/extra/CT8.dificil.extra.json | 4 | AJUSTE | Sem o "somente" que caiu, a alt D fica defensável ao lado da A. alt D: "Perguntar ao morador e recensear somente se a venda for mensal, regular e destinada ao comércio da região."
+CT8 | conteudo/extra/CT8.dificil.extra.json | 5 | AJUSTE | O ex B rebate "todo animal", trecho que saiu da alternativa. ex B: "Criar animais nem sempre caracteriza atividade agropecuária (pássaros, cães e gatos não entram), e a produção só para lazer não é recenseada (p. 52 e 54)."
+
+ESTAÇÕES SEM PROBLEMA: nenhuma (CT5, CT6 e CT8 têm só ajustes; CT7 tem um erro).
+
+NÃO CONFERI: html, resumo, cartões e vf das quatro estações; questões que não mudaram em relação ao HEAD; traps das fáceis novas; a página exata de cada src quando a marca de página cai no meio da seção (por exemplo, logradouro na p. 43 ou 44); `CT8.extra.json`, que não existe. Questão antiga que vale revisar: em CT5.dificil.extra.json, posição 8, a alt A ("modificador diferencia unidades sob a mesma numeração") pode ficar defensável junto com a D.
+
+Dividi a conferência entre 4 revisores, um por estação. Dos achados deles, só o erro da CT7 eu reconferi na apostila; os ajustes estão como eles relataram.

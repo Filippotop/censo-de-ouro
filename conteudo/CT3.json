@@ -174,8 +174,8 @@
    "cmd": "Um recenseador vai a pé até uma propriedade em setor rural. No mapa, na escala ⟦1{:}50.000⟧, a distância entre o ponto de saída e a propriedade mede 2 cm, medida com régua. Antes de sair, ele quer estimar a distância real a percorrer no terreno. Qual é o valor aproximado?",
    "alts": [
     "Cem metros, pois os 2 cm devem ser multiplicados por 50.000 e o resultado dividido por 1.000, o que dá um trecho curto.",
-    "Quinhentos metros, valor que corresponde à distância de 1 cm no mapa, sem qualquer ajuste para os 2 cm medidos na régua.",
-    "Mil metros, ou um quilômetro, pois ⟦2\\text{ cm} \\times 50.000 = 100.000\\text{ cm}⟧, equivalentes a 1.000 m no terreno.",
+    "Quinhentos metros, pois essa é a distância de 1 cm no mapa, sem considerar a medida de 2 cm feita com a régua.",
+    "Mil metros, ou um quilômetro, pois ⟦2\\text{ cm} \\times 50.000 = 100.000\\text{ cm}⟧, que divididos por 100 equivalem a 1.000 m no terreno.",
     "Dois quilômetros, pois os 2 cm devem ser multiplicados por 100.000, como se a escala fosse ⟦1{:}100.000⟧.",
     "Dez mil metros, pois os 100.000 cm do cálculo devem ser divididos por 10, e não por 100, para virar metros."
    ],
@@ -200,11 +200,11 @@
    "dif": "média",
    "cmd": "Um recenseador recebe um mapa de setor rural em que 1 cm no papel representa 500 m no terreno. Ao conferir a escala do mapa, ele precisa identificar a relação numérica que expressa essa proporção. Qual escala corresponde ao mapa?",
    "alts": [
-    "⟦1{:}5.000⟧, pois 1 cm no mapa equivale a 5.000 cm no terreno, que corresponde a 50 m, e não a 500 m.",
-    "⟦1{:}50.000⟧, pois 1 cm no mapa equivale a 50.000 cm no terreno, o que dá 500 m, conforme a relação da apostila.",
-    "⟦1{:}500⟧, pois 1 cm no mapa equivale a 500 cm no terreno, o que dá 5 m, e não os 500 m indicados pelo mapa.",
+    "⟦1{:}5.000⟧, pois 1 cm no mapa equivale a 5.000 cm no terreno, que corresponde a 50 m, e não aos 500 m indicados pelo mapa do setor.",
+    "⟦1{:}50.000⟧, pois 1 cm no mapa equivale a 50.000 cm no terreno, o que dá 500 m, como pede o enunciado; assim, 3 cm no mapa correspondem a 1.500 m.",
+    "⟦1{:}500⟧, pois 1 cm no mapa equivale a 500 cm no terreno, o que dá 5 m, e não os 500 m indicados pela escala do mapa do setor.",
     "⟦1{:}500.000⟧, pois 1 cm no mapa equivale a 500.000 cm no terreno, o que dá 5 km, e não os 500 m do enunciado.",
-    "⟦1{:}50⟧, pois 1 cm no mapa equivale a 50 cm no terreno, o que dá meio metro, e não a distância de 500 m."
+    "⟦1{:}50⟧, pois 1 cm no mapa equivale a 50 cm no terreno, o que dá meio metro, e não a distância de 500 m indicada no mapa do setor."
    ],
    "ans": "B",
    "ex": {
@@ -312,9 +312,9 @@
    "cmd": "Um recenseador mede com régua 4 cm no mapa entre a sede de um estabelecimento rural e a estrada principal. O mapa está na escala ⟦1{:}50.000⟧. Antes de decidir se vai a pé ou de carro, ele quer saber a distância real aproximada que deve percorrer até a estrada no terreno. Qual é essa distância?",
    "alts": [
     "Duzentos metros, pois ⟦4 \\times 50.000 = 200.000\\text{ cm}⟧, e a conversão final deveria dividir por 1.000 em vez de dividir por 100.",
-    "Dois quilômetros, pois ⟦4 \\times 50.000 = 200.000\\text{ cm}⟧, o que equivale a 2.000 m, ou seja, 2 km no terreno.",
+    "Dois quilômetros, pois ⟦4 \\times 50.000 = 200.000\\text{ cm}⟧, que divididos por 100 dão 2.000 m, ou seja, 2 km no terreno.",
     "Vinte quilômetros, pois o resultado em centímetros precisa ser multiplicado por dez para virar quilômetros no terreno.",
-    "Quatro quilômetros, pois a medida em centímetros coincide com a distância real em quilômetros, sem qualquer conversão.",
+    "Quatro quilômetros, pois a medida em centímetros coincide com a distância real em quilômetros, sem que haja conversão de unidade.",
     "Dois metros, pois 4 cm no mapa equivalem a 2 m no terreno, quando a escala é aplicada diretamente à unidade de metros."
    ],
    "ans": "B",
@@ -393,16 +393,16 @@
    "dif": "média",
    "cmd": "Ao chegar ao setor rural, você verifica que o ponto inicial indicado no descritivo é de difícil acesso. Um colega sugere iniciar pela estrada principal sem avisar ninguém, para o trabalho render mais. Qual é a conduta indicada pela apostila?",
    "alts": [
-    "Iniciar o trabalho mesmo assim, sem comunicar nada, pois o ponto inicial tem a mesma função em qualquer lugar do setor.",
-    "Iniciar em outro ponto de fácil acesso, comunicando o Supervisor, para que ele avalie as mudanças e oriente o percurso.",
-    "Ampliar o perímetro do setor para incluir o ponto de acesso, pois o limite do setor pode ser ajustado durante a coleta.",
-    "Encerrar o trabalho e aguardar a próxima semana, pois a apostila não permite iniciar o percurso sem ponto de fácil acesso.",
-    "Deixar o setor sem coleta até que o ponto inicial seja liberado, sem qualquer outro procedimento previsto na apostila."
+    "Iniciar o trabalho mesmo assim, sem comunicar a supervisão, porque o ponto inicial serve da mesma forma em outros trechos do setor.",
+    "Iniciar em outro ponto de fácil acesso, comunicando o Supervisor, que avalia a mudança e orienta o percurso a seguir.",
+    "Ampliar o perímetro do setor para incluir o ponto de acesso, com ajuste do limite durante a coleta.",
+    "Encerrar o trabalho e aguardar a próxima semana, sem iniciar o percurso enquanto não houver ponto de fácil acesso.",
+    "Deixar o setor sem coleta até que o ponto inicial seja liberado, sem outro procedimento previsto na apostila."
    ],
    "ans": "B",
    "ex": {
     "A": "Errado: iniciar sem comunicar contraria a orientação de avisar o Supervisor quando o ponto inicial muda (p. 28).",
-    "B": "Correta: a apostila permite outro ponto de fácil acesso e pede que o Supervisor seja comunicado (p. 28).",
+    "B": "Correta: a apostila permite outro ponto de fácil acesso e pede que o Supervisor seja comunicado, para que avalie a mudança e oriente o percurso (p. 28).",
     "C": "O recenseador não pode alterar o perímetro do setor em hipótese alguma (p. 30).",
     "D": "A apostila não prevê paralisar o trabalho por causa do ponto inicial. O procedimento é adotar outro ponto e comunicar (p. 28).",
     "E": "A apostila não prevê deixar o setor sem coleta. Ela orienta a adotar outro ponto de acesso mais fácil e comunicar a supervisão (p. 28)."
@@ -476,18 +476,18 @@
    "dif": "difícil",
    "cmd": "Dentro do seu setor rural há um aglomerado pequeno, sem a quantidade mínima de domicílios para ser setor próprio. Além disso, o acesso até ele é difícil, e a abordagem das pessoas exige cuidado. Como esse aglomerado deve ser tratado, segundo a apostila?",
    "alts": [
-    "Não deve ser recenseado, por não formar setor próprio, e o recenseador deve registrá-lo no descritivo, sem visita.",
+    "Não deve ser recenseado, por não formar setor próprio, e deve ser registrado no descritivo, sem visita ao local.",
     "Deve ser recenseado normalmente dentro do setor, com atenção especial quanto ao acesso e à abordagem, como determina a apostila.",
-    "Deve ser transformado em setor separado pelo próprio recenseador, que define o novo perímetro e o número de domicílios.",
-    "Deve ser recenseado sem atenção especial, da mesma forma que qualquer domicílio, pois o acesso não muda a coleta de dados.",
-    "Deve ser excluído do mapa e tratado como setor excluído, sem coleta, por ser um aglomerado fora do perímetro do setor."
+    "Deve ser transformado em setor separado pelo próprio recenseador, que define o novo perímetro e o número de domicílios, conforme o descritivo.",
+    "Deve ser recenseado sem atenção especial quanto ao acesso, da mesma forma que um domicílio comum da área, como manda o descritivo.",
+    "Deve ser excluído do mapa e tratado como setor excluído, sem coleta, por ficar fora do perímetro do setor, como determina a apostila."
    ],
    "ans": "B",
    "ex": {
     "A": "Não formar setor próprio não significa deixar de ser recenseado. O aglomerado é coletado dentro do setor (p. 31).",
     "B": "Correta: a apostila diz que esses aglomerados são recenseados normalmente no setor, com atenção especial ao acesso e à abordagem (p. 31).",
     "C": "O recenseador não cria setores. Esses aglomerados são tratados dentro do setor censitário (p. 31).",
-    "D": "Exagero: a apostila pede atenção especial quanto ao acesso e à abordagem, e não tratamento igual ao de qualquer domicílio (p. 31).",
+    "D": "Exagero: a apostila pede atenção especial quanto ao acesso e à abordagem, e não tratamento igual ao de um domicílio comum (p. 31).",
     "E": "Excluir do mapa não é orientação da apostila. Os aglomerados devem ser recenseados dentro do setor (p. 31)."
    },
    "traps": {
@@ -503,11 +503,11 @@
    "dif": "difícil",
    "cmd": "No descritivo do seu setor, no item Acessibilidade e Observações, você lê a restrição ‘ACESSO FLUVIAL A PARTIR DO POLO BASE DO BAIXO CATRIMANI’. Antes de sair, você precisa entender o que essa informação implica para o deslocamento até o setor. Qual é a interpretação correta?",
    "alts": [
-    "O acesso ao setor é feito por rodovia pavimentada, e o deslocamento pode ser planejado com veículos comuns, sem embarcação.",
-    "O acesso ao setor é proibido para recenseadores, por isso a coleta deve ser feita exclusivamente pela supervisão.",
+    "O acesso ao setor é feito por rodovia pavimentada, o que dispensa embarcação e permite usar veículos comuns, sem exigir planejamento junto à supervisão.",
+    "O acesso ao setor é proibido aos recenseadores, por isso a coleta deve ser feita pela supervisão, sem participação do recenseador no campo.",
     "O acesso ao setor é feito por rio, o que pode exigir embarcação e aumenta o tempo de deslocamento, exigindo planejamento junto à supervisão.",
-    "Não há necessidade de planejamento, pois o acesso é simples e o tempo de deslocamento tende a ser menor do que o usual.",
-    "O acesso ao setor é feito por via aérea, e o recenseador deve aguardar transporte em helicóptero fornecido pela FUNAI."
+    "Não há necessidade de planejamento, o acesso é simples e o tempo de deslocamento tende a ser menor do que o usual, mesmo em trechos sem estrada.",
+    "O acesso ao setor é feito por via aérea, e o recenseador deve aguardar transporte em helicóptero fornecido pela FUNAI, sem embarcação ou planejamento."
    ],
    "ans": "C",
    "ex": {
@@ -530,11 +530,11 @@
    "dif": "média",
    "cmd": "Durante a coleta em um setor rural, você identifica uma construção que não está na lista de endereços, mas aparece na imagem de satélite e também é visível no campo. Você pensa em ignorá-la, já que ela não consta na sua lista de trabalho. Qual é a conduta indicada pela apostila?",
    "alts": [
-    "Ignorá-la, pois só se coleta o que está na lista de endereços fornecida pela supervisão, sem exceções previstas no trabalho.",
-    "Registrá-la em um caderno pessoal, sem visitá-la, para que a informação seja conferida depois pela supervisão no escritório.",
-    "Visitá-la e registrá-la no DMC, pois a unidade identificada na imagem ou no campo deve ser devidamente visitada e registrada.",
-    "Aguardar a próxima atualização do mapa para só então visitá-la e registrá-la, evitando qualquer risco de duplicidade.",
-    "Visitá-la, mas não registrá-la, para evitar duplicidade com o endereço que já consta no sistema de coleta do setor."
+    "Ignorá-la, pois a coleta fica restrita à lista de endereços fornecida pela supervisão, que não inclui unidades encontradas em campo ou na imagem.",
+    "Registrá-la em um caderno pessoal, sem visitá-la, pois a informação será conferida depois pelo supervisor no escritório, ao final da semana.",
+    "Visitá-la e registrá-la no DMC, pois a unidade identificada na imagem ou no campo deve ser visitada e registrada, mesmo que não conste na lista.",
+    "Aguardar a próxima atualização do mapa para só então visitá-la e registrá-la, pois assim se evita o risco de duplicidade com a lista entregue.",
+    "Visitá-la, mas não registrá-la no DMC, pois assim se evita duplicidade com o endereço que já consta no sistema de coleta do setor."
    ],
    "ans": "C",
    "ex": {

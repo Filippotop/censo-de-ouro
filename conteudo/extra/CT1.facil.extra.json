@@ -1,0 +1,112 @@
+{
+ "qs": [
+  {
+   "tag": "Sigla do IBGE",
+   "dif": "fácil",
+   "cmd": "Segundo a apostila, qual é o nome completo da sigla IBGE?",
+   "alts": [
+    "Instituto Brasileiro de Geologia e Estatística, que produz informações sobre o subsolo do País.",
+    "Instituto Brasileiro de Geografia e Economia, que produz informações estatísticas e geográficas.",
+    "Instituto Brasileiro de Geografia e Estatística, que produz informações estatísticas e geográficas do País.",
+    "Instituto Nacional de Geografia e Estatística, que produz informações estatísticas e geográficas do País.",
+    "Instituto Brasileiro de Geografia e Estatística Social, que produz informações sobre a população."
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "Geologia não é o nome da sigla. O IBGE produz informações estatísticas e geográficas, e não sobre o subsolo (p. 4).",
+    "B": "Economia não aparece no nome. A sigla IBGE vem de Geografia e Estatística, e o Instituto não é de Economia (p. 4).",
+    "C": "Correto: IBGE é a sigla de Instituto Brasileiro de Geografia e Estatística, órgão que produz informações estatísticas e geográficas (p. 4).",
+    "D": "Nacional não é o nome. A sigla traz Brasileiro, e o Instituto produz informações estatísticas e geográficas (p. 4).",
+    "E": "Estatística Social não é o nome. A sigla traz só Estatística, e o IBGE não se limita à população (p. 4)."
+   },
+   "traps": {
+    "A": "conteudo",
+    "B": "conteudo",
+    "D": "conteudo",
+    "E": "exagero"
+   },
+   "src": "apostila p. 4"
+  },
+  {
+   "tag": "Importância do censo",
+   "dif": "fácil",
+   "cmd": "Segundo a apostila, qual expressão caracteriza o Censo Agropecuário, Florestal e Aquícola entre as investigações estatísticas do País?",
+   "alts": [
+    "A principal investigação de preços sobre a comercialização agropecuária do País.",
+    "Uma investigação estatística sobre a estrutura urbana das cidades e dos bairros do País.",
+    "A principal e mais completa investigação estatística sobre a estrutura e a produção agropecuária do País.",
+    "A investigação estatística mais antiga sobre a estrutura do setor de serviços do País.",
+    "A principal investigação estatística sobre a produção industrial e o comércio exterior do País."
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "A apostila não fala em preços nem em comercialização como foco do censo. O objetivo é a estrutura e a produção agropecuária (p. 6).",
+    "B": "A apostila não trata de estrutura urbana. O censo agropecuário cobre estabelecimentos agropecuários, florestais e aquícolas (p. 6).",
+    "C": "Correto: o Censo Agropecuário, Florestal e Aquícola é a principal e mais completa investigação estatística sobre a estrutura e a produção agropecuária do País, realizada em todos os estabelecimentos situados no território nacional (p. 6).",
+    "D": "A apostila não diz que é a mais antiga, nem compara o censo com pesquisas de serviços. O foco é o setor agropecuário (p. 6).",
+    "E": "Produção industrial e comércio exterior não são o foco do censo, que trata da produção agropecuária, florestal e aquícola (p. 6)."
+   },
+   "traps": {
+    "A": "conteudo",
+    "B": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 6"
+  },
+  {
+   "tag": "Questionário de 2017",
+   "dif": "fácil",
+   "cmd": "Segundo a apostila, como foi preenchido o questionário do Censo Agropecuário de 2017?",
+   "alts": [
+    "Em papel, preenchido à mão para cada estabelecimento agropecuário visitado pelo recenseador da área.",
+    "Eletrônico, preenchido para cada um dos mais de 5 milhões de estabelecimentos visitados.",
+    "Em planilha, preenchido para cada município visitado pelo supervisor da coordenação regional.",
+    "Eletrônico, preenchido para um único estabelecimento de cada unidade da federação, como amostra.",
+    "Em caderno impresso, preenchido após a coleta, pelas agências municipais do País."
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "Papel e preenchimento à mão não são o formato citado. O questionário de 2017 foi eletrônico (p. 8).",
+    "B": "Correto: o questionário eletrônico foi preenchido para cada um dos mais de 5 milhões de estabelecimentos visitados (p. 8 e 9).",
+    "C": "Planilha e supervisor não são citados. O preenchimento era por estabelecimento visitado, e não por município (p. 8).",
+    "D": "O formato é eletrônico, mas não houve amostra: o questionário foi preenchido para cada estabelecimento visitado, e não para um por unidade (p. 8 e 9).",
+    "E": "Caderno impresso e coleta pelas agências não são citados. A apostila fala em questionário eletrônico (p. 8)."
+   },
+   "traps": {
+    "A": "oposto",
+    "C": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 8 e 9"
+  },
+  {
+   "tag": "Memória do IBGE",
+   "dif": "fácil",
+   "cmd": "Segundo a apostila, em qual portal se pode ampliar o conhecimento sobre a história do IBGE?",
+   "alts": [
+    "No portal do Censo Agropecuário 2017, que reúne a história dos censos do País.",
+    "Na Rede Nacional de Pesquisa e Disseminação, que guarda a memória das agências municipais.",
+    "No Programa Mundial de Censos Agropecuários da FAO, que trata da história do IBGE.",
+    "Na Biblioteca Digital de Censos do IBGE, com acervo sobre a história do Instituto.",
+    "No Núcleo Virtual da Rede de Memória do IBGE, portal de história do Instituto."
+   ],
+   "ans": "E",
+   "ex": {
+    "A": "O portal do censo de 2017 traz os resultados daquele levantamento, e não a história do IBGE (p. 7).",
+    "B": "A Rede Nacional de Pesquisa e Disseminação é a rede de unidades do IBGE, sem função de memória (p. 5).",
+    "C": "O Programa Mundial de Censos Agropecuários da FAO é uma referência para os censos, e não um portal de história do IBGE (p. 10).",
+    "D": "Biblioteca Digital não é citada na apostila. A indicação é o Núcleo Virtual da Rede de Memória (p. 5).",
+    "E": "Correto: a apostila indica o portal do Núcleo Virtual da Rede de Memória do IBGE para ampliar o conhecimento sobre a história do Instituto (p. 5)."
+   },
+   "traps": {
+    "A": "conteudo",
+    "B": "conteudo",
+    "C": "conteudo",
+    "D": "conteudo"
+   },
+   "src": "apostila p. 5"
+  }
+ ]
+}

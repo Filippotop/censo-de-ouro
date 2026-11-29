@@ -1,0 +1,112 @@
+{
+ "qs": [
+  {
+   "tag": "Agente de qualidade (ACQ)",
+   "cmd": "Qual agente supervisiona a qualidade dos dados coletados em campo e orienta ACS e recenseadores na correção de erros?",
+   "alts": [
+    "O Assistente Operacional Regional, que gere o posto censitário e garante as instruções operacionais.",
+    "O Agente Censitário Administrativo, que apoia as tarefas administrativas executadas pelo AOR.",
+    "O Agente Censitário de Qualidade, que orienta ACS e recenseadores na correção de erros.",
+    "O ACI, que presta apoio em tecnologia da informação ao Assistente Operacional Regional.",
+    "O Recenseador, que coleta dados e orienta os ACQ na correção de erros."
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "O AOR gere o posto e garante as instruções, mas não supervisiona a qualidade dos dados em campo (p. 15).",
+    "B": "O ACA apoia as atividades administrativas do AOR. Não cuida da qualidade dos dados coletados (p. 15).",
+    "C": "Correto: o ACQ supervisiona a qualidade dos dados coletados em campo e orienta ACS e recenseadores na correção de erros (p. 15).",
+    "D": "O ACI presta apoio de tecnologia da informação ao AOR, e não supervisiona a qualidade dos dados (p. 15).",
+    "E": "O recenseador se reporta ao ACS. Ele não orienta o ACQ: é o ACQ que orienta recenseadores (p. 15 e 18)."
+   },
+   "traps": {
+    "A": "conteudo",
+    "B": "conteudo",
+    "D": "conteudo",
+    "E": "oposto"
+   },
+   "src": "apostila p. 15 e 18",
+   "dif": "fácil"
+  },
+  {
+   "tag": "Estrutura permanente",
+   "cmd": "Além da Sede, qual unidade da estrutura permanente do IBGE é ligada diretamente à presidência?",
+   "alts": [
+    "Os Centros Estaduais de Qualidade (CEQ), que são vinculados às SES.",
+    "Os postos censitários, que são criados temporariamente pelo IBGE para a operação.",
+    "As Superintendências Estaduais (SES), da estrutura permanente, que são 27 no País.",
+    "O CNQ, que é vinculado à Sede, mas faz parte da estrutura temporária.",
+    "O Assistente Operacional Regional, que gere o posto censitário e garante as instruções."
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "Os CEQ são vinculados às SES, mas não são ligados diretamente à presidência. São temporários (p. 13).",
+    "B": "O posto é temporário e vinculado às SES e às Agências, mas não é ligado à presidência (p. 13).",
+    "C": "Correto: as SES fazem parte da estrutura permanente e são ligadas diretamente à presidência, como a Sede. São 27 no País (p. 5 e 12).",
+    "D": "O CNQ faz parte da estrutura temporária, mesmo estando vinculado à Sede. Não é ligado diretamente à presidência (p. 12).",
+    "E": "O AOR gere o posto, que é temporário, e não é unidade ligada à presidência do IBGE (p. 13 e 15)."
+   },
+   "traps": {
+    "A": "conteudo",
+    "B": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 12 e 13",
+   "dif": "fácil"
+  },
+  {
+   "tag": "Conceito de censo",
+   "cmd": "Segundo a apostila, o que é um censo?",
+   "alts": [
+    "Uma pesquisa de opinião feita por amostra, em poucos municípios do País.",
+    "Um tablet usado para registrar e armazenar as informações coletadas em campo.",
+    "Uma grande operação estatística, que vai do planejamento até a divulgação dos resultados.",
+    "Uma lista de endereços de estabelecimentos do setor, trabalhada em pesquisas anteriores.",
+    "A estrutura permanente do IBGE, que funciona na Sede e nas Superintendências Estaduais."
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "Pesquisa de opinião por amostra não é o censo. A apostila define o censo como grande operação estatística (p. 11).",
+    "B": "O DMC é o tablet de coleta, um instrumento do censo, e não a operação em si (p. 21).",
+    "C": "Correto: um censo é uma grande operação estatística, que mobiliza pessoas do planejamento à divulgação dos resultados (p. 11).",
+    "D": "A lista de endereços é um instrumento de coleta do setor. Não é o que define um censo (p. 21).",
+    "E": "A estrutura permanente é parte da organização do IBGE, e não o que é um censo (p. 11 e 12)."
+   },
+   "traps": {
+    "A": "conteudo",
+    "B": "conteudo",
+    "D": "conteudo",
+    "E": "detalhe"
+   },
+   "src": "apostila p. 11, 12 e 21",
+   "dif": "fácil"
+  },
+  {
+   "tag": "Área atendida pelo posto",
+   "cmd": "Segundo a apostila, a qual área o posto censitário presta atendimento?",
+   "alts": [
+    "A um setor censitário, que é a menor área geográfica definida pelo IBGE.",
+    "A uma Unidade da Federação inteira, por meio da sua Superintendência Estadual.",
+    "A um município ou a um conjunto de municípios, como base operacional da equipe.",
+    "A cada rota diária percorrida pelo recenseador, dentro do setor de coleta.",
+    "A toda a população do País, reunida na Sede do IBGE, sem divisão territorial."
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "O setor é a área percorrida pelo recenseador, e não a área que o posto atende (p. 13 e 20).",
+    "B": "A apostila liga o posto às SES e às Agências, mas não diz que ele atende a uma UF inteira (p. 13).",
+    "C": "Correto: o posto atende a um município ou a um conjunto de municípios, e é vinculado às SES e às Agências (p. 13).",
+    "D": "A rota é percorrida pelo recenseador dentro do setor. Ela não é a área atendida pelo posto (p. 18 e 19).",
+    "E": "A apostila não fala em área única do País. O posto atende a municípios, em divisão territorial (p. 13)."
+   },
+   "traps": {
+    "A": "conteudo",
+    "B": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 13, 18, 19 e 20",
+   "dif": "fácil"
+  }
+ ]
+}

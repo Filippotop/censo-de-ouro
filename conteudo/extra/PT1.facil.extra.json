@@ -1,0 +1,115 @@
+{
+ "qs": [
+  {
+   "tag": "vocabulário: sinônimo",
+   "cmd": "Em qual frase a palavra que substitui 'iniciar' mantém o sentido de 'O recenseador vai iniciar a coleta amanhã'?",
+   "alts": [
+    "O recenseador vai encerrar a coleta amanhã.",
+    "O recenseador vai adiar a coleta para depois de amanhã.",
+    "O recenseador vai começar a coleta amanhã.",
+    "O recenseador vai interromper a coleta por causa da chuva.",
+    "O recenseador vai concluir a coleta de cada domicílio."
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "Encerrar é o oposto de iniciar: marca o fim da coleta, e não o começo.",
+    "B": "Adiar significa deixar para depois. Empurra o começo para mais tarde, mas não tem o sentido de iniciar.",
+    "C": "Começar tem o mesmo sentido de iniciar: marca o ponto de partida da coleta.",
+    "D": "Interromper é parar algo que já estava em andamento; não tem o sentido de iniciar.",
+    "E": "Concluir indica o fim do trabalho, e não o começo."
+   },
+   "traps": {
+    "A": "oposto",
+    "B": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "Anexo III do edital, Língua Portuguesa",
+   "dif": "fácil"
+  },
+  {
+   "tag": "vocabulário: antônimo",
+   "cmd": "Qual alternativa usa uma palavra de sentido oposto ao de 'aberta' na frase 'A porta ficou aberta durante a visita'?",
+   "alts": [
+    "A porta ficou escura durante a visita.",
+    "A porta ficou fechada durante a visita.",
+    "A porta ficou pintada durante a visita.",
+    "A porta ficou larga durante a visita.",
+    "A porta ficou gasta durante a visita."
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "Escura fala de luz ou cor, e não de passagem livre; não é o oposto de aberta.",
+    "B": "Fechada é o oposto de aberta: a porta deixa de estar livre para a passagem.",
+    "C": "Pintada descreve a aparência da porta; não é o contrário de aberta.",
+    "D": "Larga fala de largura. Pode ser verdadeira em outro contexto, mas não é o oposto de aberta.",
+    "E": "Gasta fala do estado de uso da porta, e não de abrir ou fechar; não é o oposto de aberta."
+   },
+   "traps": {
+    "A": "conteudo",
+    "C": "conteudo",
+    "D": "detalhe",
+    "E": "conteudo"
+   },
+   "src": "Anexo III do edital, Língua Portuguesa",
+   "dif": "fácil"
+  },
+  {
+   "tag": "homônimos e parônimos",
+   "cmd": "Assinale a alternativa que traz um par de parônimos: palavras de grafia e som parecidos, com sentidos diferentes.",
+   "alts": [
+    "O técnico fez o conserto do aparelho e depois foi ao concerto da praça.",
+    "O morador sentia sede, e a sede da prefeitura fica longe do bairro.",
+    "O mergulhador vai imergir na água e depois emergir na superfície.",
+    "Na feira, ele comprou manga madura e vestiu uma blusa de manga comprida.",
+    "O rio estava cheio, e eu rio da piada do colega."
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "Conserto e concerto têm o mesmo som e grafias diferentes: são homófonos, e não parônimos.",
+    "B": "Sede tem a mesma grafia, mas a pronúncia muda: é homógrafo, e não parônimo.",
+    "C": "Imergir é mergulhar e emergir é vir à superfície: grafia e som parecidos, sentidos diferentes. São parônimos.",
+    "D": "Manga da fruta e manga da roupa têm a mesma grafia e o mesmo som: são homônimos perfeitos, e não parônimos.",
+    "E": "Rio (curso d'água) e rio (verbo rir) têm mesma grafia e mesmo som: são homônimos perfeitos, e não homófonos/parônimos."
+   },
+   "traps": {
+    "A": "conteudo",
+    "B": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "Anexo III do edital, Língua Portuguesa",
+   "dif": "fácil"
+  },
+  {
+   "tag": "ideia central",
+   "cmd": "Qual alternativa expressa a ideia central do texto?",
+   "base": [
+    "O recenseador precisa chegar ao domicílio com o cadastro atualizado. Quando o endereço muda, ele anota a alteração antes da entrevista, para que nenhuma casa seja contada duas vezes."
+   ],
+   "alts": [
+    "O recenseador deve chegar cedo ao domicílio.",
+    "Anotar a mudança de endereço evita contar uma casa duas vezes.",
+    "Cada morador é obrigado a atualizar o cadastro do IBGE.",
+    "O cadastro da cidade é mais antigo que o da zona rural.",
+    "A entrevista deve começar antes de a alteração ser anotada."
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "O texto não fala em chegar cedo; trata da alteração do endereço.",
+    "B": "O texto diz que anotar a alteração antes da entrevista evita contar uma casa duas vezes: essa é a ideia central.",
+    "C": "O texto não diz que o morador é obrigado a atualizar o cadastro; quem anota a alteração é o recenseador.",
+    "D": "O texto não compara cadastros de cidade e zona rural; a alternativa inventa uma comparação.",
+    "E": "O texto diz o contrário: a alteração é anotada antes da entrevista, e não depois de começá-la."
+   },
+   "traps": {
+    "A": "conteudo",
+    "C": "conteudo",
+    "D": "conteudo",
+    "E": "oposto"
+   },
+   "src": "Anexo III do edital, Língua Portuguesa",
+   "dif": "fácil"
+  }
+ ]
+}

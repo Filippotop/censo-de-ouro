@@ -7,15 +7,15 @@
     "A escola rural, por estar em área rural e atender moradores do campo próximo à propriedade.",
     "A loja de produtos agrícolas, por comercializar a produção de cereais que chega da zona rural.",
     "A casa com quintal, pela presença de horta e de animais domésticos que aparecem no terreno.",
-    "A horta usada para venda de verduras, que é unidade de produção dedicada à atividade agropecuária.",
-    "A horta de lazer, que produz verduras para o consumo do morador, sem nenhuma exploração agropecuária."
+    "A horta usada para venda de verduras, que é unidade de produção dedicada à atividade agropecuária, independentemente do tamanho da área.",
+    "A horta de lazer, que produz verduras para o consumo do morador, sem exploração agropecuária e sem registro de venda."
    ],
    "ans": "D",
    "ex": {
     "A": "Escolas não fazem parte da coleta do Censo Agropecuário, mesmo em área rural (p. 51).",
     "B": "Lojas também não são recenseadas; comercializar produto de terceiros não é produção agropecuária (p. 51).",
     "C": "Animais domésticos e horta doméstica sem exploração não tornam a casa recenseável (p. 52).",
-    "D": "Correto: a horta para venda é produção dedicada à atividade agropecuária, e portanto é unidade recenseável (p. 51 e 56).",
+    "D": "Correto: a horta para venda é produção dedicada à atividade agropecuária, vale independentemente do tamanho da área (p. 51, 55 e 56).",
     "E": "Horta só para lazer não é recenseável, pois não há exploração agropecuária (p. 52)."
    },
    "traps": {
@@ -59,15 +59,15 @@
    "tag": "Exploração florestal",
    "cmd": "Uma cooperativa coleta frutos em matas nativas e planta árvores em outra área, com a intenção de vender a madeira para a indústria de celulose. Segundo a apostila, qual das atividades abaixo corresponde à exploração de matas e florestas, nativas ou plantadas?",
    "alts": [
-    "Coleta de frutos de matas nativas, como babaçu, açaí e buriti, ou plantio de árvores para venda de celulose.",
-    "Criação de bois, porcos e galinhas, de grande, médio e pequeno porte, em áreas de pastagem.",
-    "Cultivo de cogumelos e plantas medicinais em estufa, com manejo de canteiros e irrigação.",
-    "Criação de rãs e jacarés em tanques, com alimentação controlada e engorda para venda.",
-    "Produção de café e laranja em lavoura permanente, plantada uma vez e colhida por muitos anos."
+    "Coleta de frutos de matas nativas, como babaçu, açaí e buriti, ou plantio de árvores para celulose, com vistas à venda ou subsistência.",
+    "Criação de bois, porcos e galinhas, de grande, médio e pequeno porte, em áreas de pastagem e em instalações próprias para a engorda.",
+    "Cultivo de cogumelos e plantas medicinais em estufa, com manejo de canteiros, irrigação e colheita feita semanalmente para a feira local.",
+    "Criação de rãs e jacarés em tanques, com alimentação controlada, engorda e recriação, e venda feita a restaurantes da região.",
+    "Produção de café e laranja em lavoura permanente, plantada uma vez no solo e colhida por muitos anos, sem replantio anual."
    ],
    "ans": "A",
    "ex": {
-    "A": "Correto: coleta de frutos de matas e plantio de árvores para celulose são exploração de matas e florestas (p. 56).",
+    "A": "Correto: coleta de frutos de matas e plantio de árvores para celulose são exploração de matas e florestas, com vistas à venda ou subsistência (p. 55 e 56).",
     "B": "Criação de bois, porcos e galinhas é criação de animais, e não exploração florestal (p. 56).",
     "C": "Cultivo de cogumelos e plantas medicinais é horticultura, e não exploração florestal (p. 56).",
     "D": "Criação de rãs e jacarés é aquicultura, e não exploração florestal (p. 56).",
@@ -86,11 +86,11 @@
    "tag": "Criação de animais não recenseável",
    "cmd": "Um criador mantém, em sua propriedade, coelhos e camundongos vendidos a laboratórios de pesquisa, e também bois e porcos. O recenseador precisa separar as criações que entram na coleta do Censo Agropecuário. Segundo a apostila, a criação de animais destinados a experiências de laboratório, a soros e vacinas:",
    "alts": [
-    "É atividade agropecuária, porque toda criação de animais é atividade agropecuária, florestal ou aquícola.",
-    "É atividade agropecuária desde que os animais sejam de médio porte, como coelhos criados em gaiolas.",
+    "É atividade agropecuária, porque toda criação de animais é atividade agropecuária, florestal ou aquícola, mesmo quando os animais são vendidos a laboratórios.",
+    "É atividade agropecuária desde que os animais sejam de médio porte, como coelhos criados em gaiolas para os laboratórios.",
     "Não é considerada atividade agropecuária, florestal ou aquícola, por ser criação voltada a laboratórios, soros e vacinas.",
-    "É atividade agropecuária, porque o laboratório fica em área urbana e a localização define o estabelecimento.",
-    "É atividade agropecuária se o criador vender os animais diretamente ao consumidor final, no mercado."
+    "É atividade agropecuária, porque o laboratório fica em área urbana e a localização define o estabelecimento, que deve ser registrado.",
+    "É atividade agropecuária se o criador vender os animais diretamente ao consumidor final, no mercado municipal, toda semana do ano."
    ],
    "ans": "C",
    "ex": {
@@ -113,16 +113,16 @@
    "tag": "Extrativista",
    "cmd": "Um extrativista coleta castanha-do-brasil e lenha em matas da região, usando recursos naturais. Ele não tem terra própria nem local fixo de trabalho. Ao preencher o questionário, o recenseador precisa definir como esse caso entra no Censo Agropecuário. Segundo a apostila, ele deve ser tratado como:",
    "alts": [
-    "Unidade não recenseável, por não ter área própria e não ser um estabelecimento de área delimitada.",
-    "Produtor sem área, com a atividade registrada e o questionário aplicado, por ser atividade eventual.",
-    "Lavoura permanente, pois a coleta é feita no mesmo lugar, em plantações que dão frutos por anos.",
-    "Estabelecimento urbano, por causa do local de moradia do extrativista, que fica na cidade.",
-    "Horticultor, pois coleta produtos vegetais, como legumes e verduras, para venda em feira local."
+    "Unidade não recenseável, por não ter área própria, não ser estabelecimento de área delimitada e não estar em local fixo de trabalho.",
+    "Produtor sem área, com a atividade registrada e o questionário aplicado, por ser atividade eventual, que depende da melhor época do ano.",
+    "Lavoura permanente, pois a coleta é feita no mesmo lugar, em plantações que dão frutos por anos e não precisam de replantio.",
+    "Estabelecimento urbano, por causa do local de moradia do extrativista, que fica na cidade, com atividade registrada como unidade de produção.",
+    "Horticultor, pois coleta produtos vegetais, como legumes e verduras, para venda em feira local, com cultivo de canteiros na beira da mata."
    ],
    "ans": "B",
    "ex": {
     "A": "Sem área própria, o produtor não é excluído: a apostila o classifica como produtor sem área (p. 57).",
-    "B": "Correto: a coleta de produtos de matas é atividade do produtor sem área, com registro e questionário (p. 56 e 57).",
+    "B": "Correto: a coleta de produtos de matas é atividade do produtor sem área, eventual e dependente da melhor época, com registro e questionário (p. 56 e 57).",
     "C": "Coleta em matas não é lavoura permanente, que é plantação de frutos por anos (p. 55 e 56).",
     "D": "O local de moradia não define o estabelecimento, que independe de localização (p. 55).",
     "E": "Legumes e verduras são horticultura; a coleta de castanha e lenha é exploração de matas (p. 56)."
@@ -140,11 +140,11 @@
    "tag": "Atividades eventuais",
    "cmd": "Um recenseador reúne exemplos de produtores sem área da região: um criador às margens de uma estrada, um produtor de vazante e um extrativista de castanha. Ao explicar o termo ao supervisor, ele precisa justificar por que essas atividades são chamadas de eventuais. Segundo a apostila, o motivo é:",
    "alts": [
-    "Porque não precisam de questionário, pois são registradas por outra pesquisa do IBGE.",
-    "Porque dependem da melhor época para ocorrer, de acordo com o período em que cada atividade acontece.",
-    "Porque só acontecem em áreas urbanas, nas quais o produtor não precisa de espaço delimitado.",
-    "Porque não usam recursos naturais, já que a produção ocorre em estufas e galpões fechados.",
-    "Porque não podem ser coletadas, por se tratar de produção sem registro formal no estabelecimento."
+    "Porque não precisam de questionário, pois são registradas por outra pesquisa do IBGE, feita em anos anteriores ao censo agropecuário.",
+    "Porque dependem da melhor época para ocorrer, de acordo com o período em que cada atividade acontece, como a vazante e a beira de estradas.",
+    "Porque só acontecem em áreas urbanas, nas quais o produtor não precisa de espaço delimitado, e ao lado de postos de coleta do censo.",
+    "Porque não usam recursos naturais, já que a produção ocorre em estufas e galpões fechados, com registro próprio em cada unidade de produção.",
+    "Porque não podem ser coletadas, por se tratar de produção sem registro formal no estabelecimento, que só existe após o fim do censo."
    ],
    "ans": "B",
    "ex": {
@@ -251,16 +251,16 @@
    "tag": "Produção de subsistência: condição",
    "cmd": "Em uma propriedade, uma família produz feijão e mandioca. Parte da colheita vai para a mesa e parte é trocada com um vizinho por carne, sem que a família deixe de depender da lavoura para se alimentar. Ao preencher o questionário, o recenseador precisa verificar se essa produção é de subsistência, e ele quer conferir o critério exato na apostila antes de anotar. Segundo a apostila, para que essa produção seja considerada de subsistência, é preciso que:",
    "alts": [
-    "A família não consuma nada do que produz, e tudo seja vendido ao comprador da cidade.",
-    "A quantidade, a qualidade ou a diversidade dos alimentos da família dependa, total ou em sua maior parte, da atividade agropecuária.",
-    "A produção seja feita em área urbana, como passatempo dos moradores que cultivam a própria horta.",
-    "A venda seja feita para o mercado externo, em grande volume, sem nenhum uso na alimentação da casa.",
-    "O produtor não tenha nenhuma relação com a alimentação da família, e a produção seja trocada com vizinhos."
+    "A família não consuma nada do que produz, e tudo seja vendido ao comprador da cidade, sem troca de parte da colheita com vizinhos ou parentes.",
+    "A quantidade, a qualidade ou a diversidade dos alimentos da família dependa, totalmente ou em sua maior parte, da atividade agropecuária, mesmo que parte seja vendida ou trocada.",
+    "A produção seja feita em área urbana, como passatempo dos moradores que cultivam a própria horta no quintal, sem depender da alimentação.",
+    "A venda seja feita para o mercado externo, em grande volume, sem uso na alimentação da casa e com toda a produção exportada.",
+    "O produtor não tenha relação com a alimentação da família, e a produção seja trocada com vizinhos ou vendida ao comércio local."
    ],
    "ans": "B",
    "ex": {
     "A": "Se a família não consome nada, a produção não é de subsistência, mas a apostila exige ligação com a alimentação (p. 53).",
-    "B": "Correto: a apostila diz que a quantidade, qualidade ou diversidade dos alimentos depende da atividade agropecuária (p. 52 e 53).",
+    "B": "Correto: a quantidade, qualidade ou diversidade dos alimentos depende da atividade agropecuária, mesmo que parte seja vendida ou trocada (p. 52 e 53).",
     "C": "Horta de passatempo na área urbana não é subsistência, pois não é atividade agropecuária investigada (p. 52 e 53).",
     "D": "Venda em grande volume ao mercado externo, sem uso na alimentação da casa, não é subsistência (p. 53).",
     "E": "Sem relação com a alimentação da família, a produção não é subsistência, e a troca não a define (p. 53)."
@@ -278,11 +278,11 @@
    "tag": "Visita e classificação",
    "cmd": "Um recenseador visita um sítio. O morador diz que ali só há quintal e horta de lazer, mas, da cerca, o recenseador vê uma plantação grande de milho. Ele não sabe se deve registrar a propriedade e como proceder. Segundo a apostila, o que deve ser feito?",
    "alts": [
-    "Encerrar a visita sem perguntar, pois a cerca mostra que a propriedade não é recenseável, sem atividade a coletar.",
+    "Encerrar a visita sem perguntar, pois a cerca mostra que a propriedade não é recenseável, sem atividade a coletar, e sem precisar voltar ao local.",
     "Registrar a propriedade como estabelecimento agropecuário pela plantação de milho vista da cerca, sem outra conferência.",
     "Aplicar o questionário de abordagem inicial ao morador, pois a classificação é feita por ele, e não por decisão direta do recenseador.",
-    "Decidir a classificação pelo tamanho da plantação, já que uma área grande define o estabelecimento.",
-    "Pedir ao Posto Censitário que classifique a propriedade pelo mapa do setor, sem visitar o morador."
+    "Decidir a classificação pelo tamanho da plantação de milho vista da cerca, já que uma área grande define o estabelecimento.",
+    "Pedir ao Posto Censitário que classifique a propriedade pelo mapa do setor, sem visitar o morador, já que o Posto conhece as propriedades do setor."
    ],
    "ans": "C",
    "ex": {

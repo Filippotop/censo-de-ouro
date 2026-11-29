@@ -1,0 +1,112 @@
+{
+ "qs": [
+  {
+   "tag": "DMC",
+   "dif": "fácil",
+   "src": "apostila p. 20 e 21",
+   "cmd": "Segundo a apostila, o que é o Dispositivo Móvel de Coleta (DMC)?",
+   "alts": [
+    "Caderno de papel onde o recenseador anota a lista de endereços do setor.",
+    "Tablet usado para registrar e guardar as informações coletadas em campo.",
+    "Relatório mensal de coleta, enviado pelo correio ao supervisor do posto censitário.",
+    "Ficha com nome e documentos do morador, preenchida para o registro do endereço.",
+    "Mapa municipal fixado no posto, usado para mostrar as vias de acesso ao município."
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "Caderno de papel não é o DMC: a lista de endereços fica no tablet, que é o DMC (p. 21).",
+    "B": "Correta: o DMC é um tablet usado para registro e armazenamento das informações coletadas em campo (p. 21).",
+    "C": "Relatório enviado pelo correio não é o DMC, que é um tablet de registro em campo (p. 21).",
+    "D": "Identificar pessoas não é permitido nos componentes do endereço, e a ficha não é o DMC (p. 21 e 47).",
+    "E": "O mapa fixado no posto é o Mapa Municipal Estatístico, e não o DMC (p. 20 e 21)."
+   },
+   "traps": {
+    "A": "conteudo",
+    "C": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   }
+  },
+  {
+   "tag": "Latitude",
+   "dif": "fácil",
+   "src": "apostila p. 48",
+   "cmd": "Segundo a apostila, qual é a faixa de valores da latitude de um ponto?",
+   "alts": [
+    "De 0° a 180°, para Leste ou Oeste, como a longitude.",
+    "De 0° a 90°, para Leste ou Oeste, contados do meridiano de Greenwich.",
+    "De 0° a 90°, para o Norte ou o Sul, contados do Equador.",
+    "De 0° a 180°, para o Norte ou o Sul, contados do Equador.",
+    "De 0° a 360°, para o Norte ou o Sul, contados de Greenwich."
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "Esses limites são da longitude, que vai de 0° a 180° e é Leste ou Oeste, e não da latitude (p. 48).",
+    "B": "Leste ou Oeste é da longitude, e o meridiano de Greenwich é a referência dela, não da latitude (p. 48).",
+    "C": "Correta: a latitude vai de 0° a 90°, Norte ou Sul, e é medida a partir da linha do Equador (p. 48).",
+    "D": "O limite de 180° é o da longitude; a latitude vai de 0° a 90°, e a referência é o Equador (p. 48).",
+    "E": "A latitude não chega a 360°, e a referência não é o meridiano de Greenwich, mas o Equador (p. 48)."
+   },
+   "traps": {
+    "A": "conteudo",
+    "B": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   }
+  },
+  {
+   "tag": "Logradouro",
+   "dif": "fácil",
+   "src": "apostila p. 44",
+   "cmd": "Segundo a apostila, o que é o logradouro, primeiro componente do endereço?",
+   "alts": [
+    "Nome do povoado, assentamento ou comunidade onde o endereço está situado.",
+    "Área pública de passagem, reconhecida pela comunidade, como estrada ou acesso.",
+    "Número e modificador que localizam a unidade no trecho de uma rua.",
+    "Informação descritiva de um ponto fixo, precedida de expressões como ao lado do.",
+    "Nome do morador da unidade, registrado para facilitar a visita do recenseador."
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "Esse é o componente localidade, que indica o povoado ou a comunidade, e não o logradouro (p. 44).",
+    "B": "Correta: o logradouro é a área pública de circulação, como estrada, rodovia, travessa ou acesso (p. 44).",
+    "C": "Número e modificador localizam a unidade, mas são outro componente, e não o logradouro (p. 44 a 47).",
+    "D": "Ponto de referência é outro componente, precedido de expressões como ao lado do, e não o logradouro (p. 46).",
+    "E": "Identificar pessoas não é permitido nos componentes do endereço, por isso o nome do morador não entra (p. 47)."
+   },
+   "traps": {
+    "A": "conteudo",
+    "C": "detalhe",
+    "D": "detalhe",
+    "E": "conteudo"
+   }
+  },
+  {
+   "tag": "CEP",
+   "dif": "fácil",
+   "src": "apostila p. 45",
+   "cmd": "Segundo a apostila, quantos dígitos tem o Código de Endereçamento Postal (CEP)?",
+   "alts": [
+    "Cinco dígitos, atribuídos a cada domicílio da área de endereçamento.",
+    "Oito dígitos, atribuídos a uma área de endereçamento postal.",
+    "Seis dígitos, mantidos pelo IBGE para cada setor censitário do município.",
+    "Dez dígitos, incluindo o código do município e o número do domicílio.",
+    "Quatro dígitos, atribuídos ao logradouro, sem relação com a localidade."
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "Cinco não é a quantidade: o CEP é um conjunto numérico de oito dígitos, atribuído a uma área (p. 45).",
+    "B": "Correta: o CEP é um conjunto numérico de oito dígitos, atribuído a uma área de endereçamento (p. 45).",
+    "C": "O CEP é mantido pela Empresa Brasileira de Correios e Telégrafos (ECT), não pelo IBGE, e tem oito dígitos (p. 45).",
+    "D": "Dez não é a quantidade: o CEP tem oito dígitos e é atribuído a uma área de endereçamento (p. 45).",
+    "E": "Quatro não é a quantidade, e o CEP pode estar associado à localidade, a um trecho ou a uma edificação (p. 45)."
+   },
+   "traps": {
+    "A": "unidade",
+    "C": "conteudo",
+    "D": "unidade",
+    "E": "conteudo"
+   }
+  }
+ ]
+}

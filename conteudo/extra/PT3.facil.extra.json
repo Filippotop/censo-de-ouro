@@ -1,0 +1,128 @@
+{
+ "qs": [
+  {
+   "tag": "classes de palavras",
+   "dif": "fácil",
+   "src": "Anexo III do edital, Língua Portuguesa",
+   "cmd": "Na frase “Ele trabalhou com atenção na área rural”, a palavra “com” é:",
+   "alts": [
+    "advérbio, pois modifica o verbo “trabalhou”.",
+    "preposição, pois liga “atenção” ao verbo.",
+    "conjunção, pois liga duas orações do período.",
+    "pronome, pois substitui um nome citado antes.",
+    "adjetivo, pois qualifica o substantivo “atenção”."
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "Modificar o verbo é função de advérbio, mas com não modifica trabalhou.",
+    "B": "Com é preposição invariável: liga “atenção” ao verbo e indica o modo de trabalhar.",
+    "C": "Conjunção liga orações; aqui há só uma oração, e com liga termos.",
+    "D": "Pronome substitui nome; com não substitui nada e é palavra invariável de ligação.",
+    "E": "Adjetivo qualifica substantivo com gênero e número; com não qualifica atenção."
+   },
+   "traps": {
+    "A": "conteudo",
+    "C": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "base": [
+    "Na vida no interior, o dia começa cedo. Ele trabalhou com atenção na área rural e voltou para casa ao entardecer, com os sapatos cheios de barro.",
+    "Os vizinhos disseram que eles chegaram mais cedo que os outros à roça, porque conhecem bem o caminho. Ao fim da semana, foram enviados os questionários à cidade."
+   ]
+  },
+  {
+   "tag": "concordância nominal",
+   "dif": "fácil",
+   "src": "Anexo III do edital, Língua Portuguesa",
+   "cmd": "No texto, lemos que “a safra de milho foi boa”. Assinale a frase em que o adjetivo concorda corretamente com o substantivo.",
+   "alts": [
+    "As fichas da área estavam completas.",
+    "As fichas da área estavam completos.",
+    "As fichas da área estavam completa.",
+    "Os mapas da área estavam completas.",
+    "Os mapas da área estavam completo."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Fichas é feminino plural; completas concorda com ele.",
+    "B": "Completos é masculino; fichas é feminino, então o adjetivo não concorda.",
+    "C": "Completa está no singular; fichas pede o plural.",
+    "D": "Mapas é masculino; completas está no feminino, por isso não concorda.",
+    "E": "Mapas é masculino plural; completo está no singular e não concorda."
+   },
+   "traps": {
+    "B": "formula",
+    "C": "formula",
+    "D": "conteudo",
+    "E": "formula"
+   },
+   "base": [
+    "Em março, a chuva chegou tarde à região, e os produtores temiam perder parte da safra. Ainda assim, a safra de milho foi boa, segundo os técnicos que visitaram os sítios.",
+    "Na mesma semana, a supervisora recebeu as fichas da equipe. As informações das casas visitadas chegaram ao escritório no fim do dia, e a supervisora conferiu cada uma delas."
+   ]
+  },
+  {
+   "tag": "concordância verbal",
+   "dif": "fácil",
+   "src": "Anexo III do edital, Língua Portuguesa",
+   "cmd": "No texto, lemos que “a equipe anotou cada pedido com cuidado”. Assinale a frase em que o verbo concorda corretamente com o sujeito.",
+   "alts": [
+    "Os recenseadores chegaram cedo à fazenda.",
+    "Os recenseadores chegou cedo à fazenda.",
+    "A supervisora chegaram cedo à fazenda.",
+    "O recenseador chegaram cedo à fazenda.",
+    "Os formulários chegou cedo à fazenda."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Recenseadores é plural e chegaram concorda com ele.",
+    "B": "Recenseadores é plural; chegou está no singular e não concorda.",
+    "C": "Supervisora é singular; chegaram está no plural e não concorda.",
+    "D": "Recenseador é singular; chegaram está no plural e não concorda.",
+    "E": "Formulários é plural; chegou está no singular e não concorda."
+   },
+   "traps": {
+    "B": "formula",
+    "C": "conteudo",
+    "D": "formula",
+    "E": "formula"
+   },
+   "base": [
+    "A região passou pelo último censo há dez anos, e muitos moradores ainda se lembram da visita. Hoje a prefeitura quer atualizar os dados dos postos de saúde da área rural.",
+    "Os recenseadores e a supervisora passaram pelo posto antes da abertura das portas, e a equipe anotou cada pedido com cuidado."
+   ]
+  },
+  {
+   "tag": "concordância nominal",
+   "dif": "fácil",
+   "src": "Anexo III do edital, Língua Portuguesa",
+   "cmd": "No texto, lemos que “a recenseadora estava cansada”. Assinale a frase em que a palavra “meio” está de acordo com a norma.",
+   "alts": [
+    "Ela chegou meia cansada à fazenda.",
+    "Ela chegou meio cansada à fazenda.",
+    "Ela chegou meio cansado à fazenda.",
+    "Ela chegou meio cansadas à fazenda.",
+    "Ela chegou meios cansada à fazenda."
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "Meia é adjetivo feminino; como advérbio antes de adjetivo, meio fica invariável.",
+    "B": "Meio, como advérbio, é invariável; cansada concorda com a recenseadora.",
+    "C": "Cansado está no masculino; a recenseadora é mulher, por isso não concorda.",
+    "D": "Cansadas está no plural, mas a recenseadora é uma só, no singular.",
+    "E": "Meios é plural masculino, e meio, como advérbio, não varia."
+   },
+   "traps": {
+    "A": "formula",
+    "C": "formula",
+    "D": "formula",
+    "E": "conteudo"
+   },
+   "base": [
+    "Depois de muitas visitas, a recenseadora estava cansada e pediu água no posto de saúde. A equipe trabalhou sem pressa, para não errar nenhuma resposta do questionário.",
+    "A recenseadora visitou as casas com cuidado, e os moradores falaram sobre a compra de remédios e de alimentos no mercado da região. Anotar cada resposta é importante, pois as informações sobre consumo ajudam o planejamento do município."
+   ]
+  }
+ ]
+}

@@ -8,7 +8,7 @@
     "concessão: o percurso é feito mesmo havendo um obstáculo, que é o cronograma apertado, sem que ele impeça a realização.",
     "finalidade: o cronograma apertado é apresentado como objetivo que o percurso de reconhecimento pretende alcançar.",
     "consequência: o percurso de reconhecimento é o resultado de um cronograma apertado que já havia sido definido pelo supervisor.",
-    "condição: o percurso só deve ser feito se o cronograma estiver apertado, e nunca em situações de prazo folgado."
+    "condição: o percurso deve ser feito se o cronograma estiver apertado, e não em situações de prazo folgado."
    ],
    "ans": "B",
    "ex": {
@@ -16,7 +16,7 @@
     "B": "Correto: a oração admite um obstáculo, o prazo curto, e mesmo assim o percurso é feito. Essa é a relação de concessão.",
     "C": "Finalidade pede um objetivo a ser alcançado com o percurso. Aqui o prazo não é objetivo de nada, e sim um obstáculo.",
     "D": "Consequência apresentaria o percurso como resultado do cronograma; a oração não traz um efeito, e sim um obstáculo que não impede o percurso.",
-    "E": "Condição diria que o percurso depende do prazo. O texto diz o contrário, pois o percurso é feito mesmo com prazo apertado; 'nunca' é exagero."
+    "E": "A oração de condição exige a condição; aqui o percurso acontece mesmo sem ela. A alternativa inverte esse sentido."
    },
    "traps": {
     "A": "conteudo",
@@ -24,10 +24,7 @@
     "D": "oposto",
     "E": "exagero"
    },
-   "dif": "difícil",
-   "base": [
-    "Antes de sair para o campo, o recenseador confere o mapa do setor e separa o material de trabalho. Essa preparação não é um detalhe: uma área mal conhecida leva a visitas repetidas e a domicílios deixados de fora. Por isso, muitos profissionais fazem um percurso de reconhecimento antes da coleta, ainda que o cronograma seja apertado. Quando encontram uma rua sem nome no mapa, anotam a referência mais próxima e informam o supervisor, que corrige a base. Assim, o trabalho avança com menos retrabalho."
-   ]
+   "dif": "difícil"
   },
   {
    "tag": "pronome: referente de 'Essa'",
@@ -66,7 +63,7 @@
     "aumentar o número de visitas, já que cada rua sem nome exige uma nova passagem pelo mesmo ponto da área.",
     "reduzir visitas repetidas e domicílios deixados de fora, porque a área fica melhor conhecida antes da coleta.",
     "substituir a conferência do mapa pela anotação da referência mais próxima em cada domicílio visitado no setor.",
-    "adiar a coleta até que o cronograma esteja folgado, evitando qualquer atraso no percurso de campo."
+    "adiar a coleta até que o cronograma esteja folgado, evitando atrasos no percurso de campo."
    ],
    "ans": "C",
    "ex": {
@@ -89,11 +86,11 @@
   },
   {
    "tag": "sentido: antônimo",
-   "cmd": "No texto, a palavra 'desconfiança' tem sentido oposto ao de:",
+   "cmd": "No trecho “Dona Lúcia abriu a porta com desconfiança”, a palavra “desconfiança” tem sentido oposto ao de:",
    "alts": [
     "confiança: crença firme na honestidade e na boa intenção de quem está diante da pessoa, sem receio de engano.",
     "receio: temor antecipado de que algo ruim aconteça durante a visita ao domicílio.",
-    "suspeita: juízo desfavorável formado sobre alguém antes mesmo de qualquer contato direto com essa pessoa.",
+    "suspeita: juízo desfavorável formado sobre alguém antes mesmo de um contato direto com essa pessoa.",
     "cautela: atitude de quem age com prudência e evita se expor a riscos desnecessários diante de estranhos.",
     "dúvida: incerteza sobre a verdade de uma informação, que ainda não foi confirmada pelos fatos apresentados."
    ],
@@ -113,7 +110,7 @@
    },
    "dif": "média",
    "base": [
-    "Dona Lúcia abriu a porta com desconfiança, mas aceitou responder às perguntas depois que o recenseador lhe mostrou o crachá. A entrevista durou pouco, porque ela já tinha anotado os dados da família em um caderno. Ao final, perguntou se os questionários seriam recolhidos em outro dia. O recenseador explicou que não e agradeceu a paciência da moradora."
+    "Dona Lúcia abriu a porta com desconfiança, mas aceitou responder às perguntas depois que o recenseador lhe mostrou o crachá. A entrevista durou pouco, porque ela já tinha anotado os dados da família em um caderno. Ao final, perguntou se os questionários seriam recolhidos em outro dia. O recenseador explicou que não e agradeceu a paciência da moradora. Ela também pediu o nome do supervisor da equipe, caso precisasse confirmar a visita."
    ]
   },
   {
@@ -140,16 +137,13 @@
     "C": "formula",
     "D": "conteudo"
    },
-   "dif": "difícil",
-   "base": [
-    "Dona Lúcia abriu a porta com desconfiança, mas aceitou responder às perguntas depois que o recenseador lhe mostrou o crachá. A entrevista durou pouco, porque ela já tinha anotado os dados da família em um caderno. Ao final, perguntou se os questionários seriam recolhidos em outro dia. O recenseador explicou que não e agradeceu a paciência da moradora."
-   ]
+   "dif": "difícil"
   },
   {
    "tag": "conectivo: depois que (tempo)",
    "cmd": "No trecho 'mas aceitou responder às perguntas depois que o recenseador lhe mostrou o crachá', a oração iniciada por 'depois que' indica:",
    "alts": [
-    "causa: a moradora aceitou responder por causa do crachá, sem que houvesse qualquer outro motivo para isso.",
+    "causa: a moradora aceitou responder por causa do crachá, sem que houvesse outro motivo para isso.",
     "oposição: a moradora aceitou a entrevista apesar da apresentação do crachá, que ela não reconheceu como válido.",
     "tempo: a aceitação aconteceu após a apresentação do crachá, como etapa seguinte do contato inicial feito pelo recenseador.",
     "finalidade: o recenseador mostrou o crachá para que a moradora aceitasse responder às perguntas da pesquisa.",
@@ -169,10 +163,7 @@
     "D": "conteudo",
     "E": "conteudo"
    },
-   "dif": "difícil",
-   "base": [
-    "Dona Lúcia abriu a porta com desconfiança, mas aceitou responder às perguntas depois que o recenseador lhe mostrou o crachá. A entrevista durou pouco, porque ela já tinha anotado os dados da família em um caderno. Ao final, perguntou se os questionários seriam recolhidos em outro dia. O recenseador explicou que não e agradeceu a paciência da moradora."
-   ]
+   "dif": "difícil"
   },
   {
    "tag": "sentido: 'ponto' em contexto",
@@ -198,10 +189,7 @@
     "D": "conteudo",
     "E": "conteudo"
    },
-   "dif": "média",
-   "base": [
-    "Em uma manhã de agosto, a equipe chegou ao ponto de coleta antes do horário marcado. O trabalho de campo é exaustivo, e por isso o supervisor distribuiu a rota com cuidado. Cada recenseador recebeu um mapa do setor, pois os dados precisam ser registrados de modo inequívoco. O supervisor pediu que a data de cada visita fosse anotada na ficha, para evitar repetições."
-   ]
+   "dif": "média"
   },
   {
    "tag": "sinônimo em contexto",
@@ -227,10 +215,7 @@
     "C": "conteudo",
     "E": "conteudo"
    },
-   "dif": "média",
-   "base": [
-    "Em uma manhã de agosto, a equipe chegou ao ponto de coleta antes do horário marcado. O trabalho de campo é exaustivo, e por isso o supervisor distribuiu a rota com cuidado. Cada recenseador recebeu um mapa do setor, pois os dados precisam ser registrados de modo inequívoco. O supervisor pediu que a data de cada visita fosse anotada na ficha, para evitar repetições."
-   ]
+   "dif": "média"
   },
   {
    "tag": "sinônimo: 'inequívoco'",
@@ -240,7 +225,7 @@
     "lento: que demora para ser registrado e exige mais tempo do que o previsto no cronograma da coleta.",
     "claro: que não admite mais de uma interpretação possível no momento do registro, dispensando outras leituras.",
     "duvidoso: que suscita mais de uma interpretação e exige conferência posterior feita pelo supervisor da equipe.",
-    "provisório: que vale até nova ordem e pode ser alterado a qualquer momento pela coordenação do setor."
+    "provisório: que vale até nova ordem e pode ser alterado pela coordenação do setor."
    ],
    "ans": "C",
    "ex": {
@@ -256,10 +241,7 @@
     "D": "oposto",
     "E": "conteudo"
    },
-   "dif": "difícil",
-   "base": [
-    "Em uma manhã de agosto, a equipe chegou ao ponto de coleta antes do horário marcado. O trabalho de campo é exaustivo, e por isso o supervisor distribuiu a rota com cuidado. Cada recenseador recebeu um mapa do setor, pois os dados precisam ser registrados de modo inequívoco. O supervisor pediu que a data de cada visita fosse anotada na ficha, para evitar repetições."
-   ]
+   "dif": "difícil"
   },
   {
    "tag": "par que muda de sentido",
@@ -267,7 +249,7 @@
    "alts": [
     "lindo dia / dia lindo: as duas formas dizem a mesma coisa, sem mudança relevante de significado.",
     "boa pessoa / pessoa boa: a inversão não altera o sentido, pois ambas descrevem alguém de bom caráter.",
-    "alta montanha / montanha alta: a inversão não altera o sentido, pois ambas designam o mesmo tipo de relevo.",
+    "noite fria / fria noite: a inversão não altera o sentido, pois ambas indicam uma noite de temperatura baixa.",
     "única saída / saída única: a inversão não altera o sentido, pois ambas indicam que só há uma possibilidade.",
     "certo dia / dia certo: a inversão altera o sentido, pois um indica dia indefinido e o outro, dia marcado."
    ],
@@ -275,7 +257,7 @@
    "ex": {
     "A": "Nesse par, a inversão não muda o significado: lindo dia e dia lindo designam a mesma coisa.",
     "B": "Nesse par, boa pessoa e pessoa boa têm o mesmo sentido, sem mudança com a inversão.",
-    "C": "Nesse par, alta montanha e montanha alta referem-se ao mesmo tipo de elevação, sem mudança de sentido.",
+    "C": "Fria noite e noite fria dizem a mesma coisa; a anteposição só dá tom mais expressivo.",
     "D": "Nesse par, única saída e saída única significam a mesma coisa, sem mudança com a inversão.",
     "E": "Correto: em certo dia, o adjetivo indica dia indeterminado; em dia certo, indica o dia marcado. A inversão muda o sentido."
    },
@@ -285,10 +267,7 @@
     "C": "conteudo",
     "D": "conteudo"
    },
-   "dif": "difícil",
-   "base": [
-    "Em uma manhã de agosto, a equipe chegou ao ponto de coleta antes do horário marcado. O trabalho de campo é exaustivo, e por isso o supervisor distribuiu a rota com cuidado. Cada recenseador recebeu um mapa do setor, pois os dados precisam ser registrados de modo inequívoco. O supervisor pediu que a data de cada visita fosse anotada na ficha, para evitar repetições."
-   ]
+   "dif": "difícil"
   }
  ]
 }

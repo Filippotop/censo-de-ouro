@@ -4,16 +4,16 @@
    "tag": "regência verbal",
    "dif": "média",
    "base": [
-    "Os recenseadores assistiram à palestra sobre o censo na sede da prefeitura. Eles preferem o trabalho de campo ao de escritório, porque conversam com as famílias.",
-    "Antes de sair, cada um deve obedecer às normas do IBGE e conferir a área. O sucesso da pesquisa depende de dados confiáveis, por isso a conferência é diária."
+    "Assistimos à palestra sobre o censo na sede da prefeitura, com atenção. Os recenseadores devem obedecer às normas do IBGE em cada área de coleta. Foi uma manhã longa e cheia de dúvidas.",
+    "Prefiro o trabalho de campo ao de escritório, porque converso com as famílias. Nessa função, a paciência vale mais que a pressa, e cada resposta conta para o resultado final."
    ],
-   "cmd": "No texto, “assistiram à palestra” tem o sentido de ver. Assinale a alternativa em que a regência de assistir, no mesmo sentido, está correta.",
+   "cmd": "No texto, a palestra aconteceu “na sede da prefeitura”. Assinale a alternativa em que a regência de assistir, no sentido de ver, está correta.",
    "alts": [
-    "Assistimos à palestra sobre o censo na sede da prefeitura, com atenção.",
-    "Assistimos a palestra sobre o censo na sede da prefeitura, com atenção.",
-    "Assistimos palestra sobre o censo na sede da prefeitura, com atenção.",
-    "Assistimos da palestra sobre o censo na sede da prefeitura, com atenção.",
-    "Assistimos pela palestra sobre o censo na sede da prefeitura, com atenção."
+    "Assistimos à palestra sobre o censo na sede, com atenção.",
+    "Assistimos a palestra sobre o censo na sede, com atenção.",
+    "Assistimos palestra sobre o censo na sede, com atenção.",
+    "Assistimos da palestra sobre o censo na sede, com atenção.",
+    "Assistimos pela palestra sobre o censo na sede, com atenção."
    ],
    "ans": "A",
    "ex": {
@@ -35,16 +35,16 @@
    "tag": "regência verbal",
    "dif": "difícil",
    "base": [
-    "Os recenseadores assistiram à palestra sobre o censo na sede da prefeitura. Eles preferem o trabalho de campo ao de escritório, porque conversam com as famílias.",
-    "Antes de sair, cada um deve obedecer às normas do IBGE e conferir a área. O sucesso da pesquisa depende de dados confiáveis, por isso a conferência é diária."
+    "Assistimos à palestra sobre o censo na sede da prefeitura, com atenção. Os recenseadores devem obedecer às normas do IBGE em cada área de coleta. Foi uma manhã longa e cheia de dúvidas.",
+    "Prefiro o trabalho de campo ao de escritório, porque converso com as famílias. Nessa função, a paciência vale mais que a pressa, e cada resposta conta para o resultado final."
    ],
-   "cmd": "No texto, o verbo preferir compara dois termos. Assinale a alternativa em que a regência de preferir está correta.",
+   "cmd": "No trecho “Prefiro o trabalho de campo ao de escritório”, o verbo preferir compara dois termos. Assinale a alternativa em que a regência de preferir, na comparação, está correta.",
    "alts": [
-    "Prefiro o trabalho de campo ao de escritório, porque converso com as famílias.",
-    "Prefiro o trabalho de campo com o de escritório, porque converso com as famílias.",
-    "Prefiro o trabalho de campo em o de escritório, porque converso com as famílias.",
-    "Prefiro o trabalho de campo de o de escritório, porque converso com as famílias.",
-    "Prefiro o trabalho de campo pelo de escritório, porque converso com as famílias."
+    "Prefiro as entrevistas ao trabalho de escritório.",
+    "Prefiro as entrevistas com o trabalho de escritório.",
+    "Prefiro as entrevistas em o trabalho de escritório.",
+    "Prefiro as entrevistas de o trabalho de escritório.",
+    "Prefiro as entrevistas pelo trabalho de escritório."
    ],
    "ans": "A",
    "ex": {
@@ -65,11 +65,7 @@
   {
    "tag": "regência verbal",
    "dif": "difícil",
-   "base": [
-    "Os recenseadores assistiram à palestra sobre o censo na sede da prefeitura. Eles preferem o trabalho de campo ao de escritório, porque conversam com as famílias.",
-    "Antes de sair, cada um deve obedecer às normas do IBGE e conferir a área. O sucesso da pesquisa depende de dados confiáveis, por isso a conferência é diária."
-   ],
-   "cmd": "No texto, o sucesso da pesquisa depende de dados confiáveis. Assinale a alternativa em que o verbo depender está com a preposição exigida pela norma.",
+   "cmd": "Assinale a alternativa em que o verbo depender está com a preposição exigida pela norma.",
    "alts": [
     "O sucesso da pesquisa depende de dados confiáveis e completos, coletados com cuidado.",
     "O sucesso da pesquisa depende a dados confiáveis e completos, coletados com cuidado.",
@@ -97,20 +93,20 @@
    "tag": "regência verbal",
    "dif": "difícil",
    "base": [
-    "Os recenseadores assistiram à palestra sobre o censo na sede da prefeitura. Eles preferem o trabalho de campo ao de escritório, porque conversam com as famílias.",
-    "Antes de sair, cada um deve obedecer às normas do IBGE e conferir a área. O sucesso da pesquisa depende de dados confiáveis, por isso a conferência é diária."
+    "Assistimos à palestra sobre o censo na sede da prefeitura, com atenção. Os recenseadores devem obedecer às normas do IBGE em cada área de coleta. Foi uma manhã longa e cheia de dúvidas.",
+    "Prefiro o trabalho de campo ao de escritório, porque converso com as famílias. Nessa função, a paciência vale mais que a pressa, e cada resposta conta para o resultado final."
    ],
-   "cmd": "No texto, obedecer é usado com normas. Assinale a alternativa em que a regência de obedecer está correta.",
+   "cmd": "No texto, os recenseadores atuam “em cada área de coleta”. Assinale a alternativa em que a regência de obedecer está correta.",
    "alts": [
-    "Os recenseadores devem obedecer às normas do IBGE em todas as áreas de coleta.",
-    "Os recenseadores devem obedecer as normas do IBGE em todas as áreas de coleta.",
-    "Os recenseadores devem obedecer de as normas do IBGE em todas as áreas de coleta.",
-    "Os recenseadores devem obedecer com as normas do IBGE em todas as áreas de coleta.",
-    "Os recenseadores devem obedecer nas normas do IBGE em todas as áreas de coleta."
+    "Os agentes devem obedecer às ordens da chefia em cada área.",
+    "Os agentes devem obedecer as ordens da chefia em cada área.",
+    "Os agentes devem obedecer de as ordens da chefia em cada área.",
+    "Os agentes devem obedecer com as ordens da chefia em cada área.",
+    "Os agentes devem obedecer nas ordens da chefia em cada área."
    ],
    "ans": "A",
    "ex": {
-    "A": "Obedecer pede a: obedece a normas; a + as forma às.",
+    "A": "Obedecer pede a: obedece a ordens; a + as forma às.",
     "B": "Falta a preposição a, que obedecer exige.",
     "C": "De não é a preposição regida por obedecer.",
     "D": "Com não é a preposição de obedecer.",
@@ -127,11 +123,7 @@
   {
    "tag": "regência nominal",
    "dif": "difícil",
-   "base": [
-    "Para o recenseador, a ética é a base do trabalho. Ele deve ser fiel aos princípios da pesquisa e manter sigilo sobre as informações dos moradores.",
-    "Os novos agentes vêm de várias cidades para o treinamento. Em sua fala, o supervisor referiu-se ao censo agropecuário como a base do planejamento da região."
-   ],
-   "cmd": "No texto, o recenseador deve ser fiel aos princípios da pesquisa. Assinale a alternativa em que a regência nominal de fiel está correta.",
+   "cmd": "Assinale a alternativa em que a regência nominal de fiel está correta.",
    "alts": [
     "O recenseador é fiel aos princípios da pesquisa, mesmo sob pressão.",
     "O recenseador é fiel dos princípios da pesquisa, mesmo sob pressão.",
@@ -158,11 +150,7 @@
   {
    "tag": "conjugação",
    "dif": "média",
-   "base": [
-    "Para o recenseador, a ética é a base do trabalho. Ele deve ser fiel aos princípios da pesquisa e manter sigilo sobre as informações dos moradores.",
-    "Os novos agentes vêm de várias cidades para o treinamento. Em sua fala, o supervisor referiu-se ao censo agropecuário como a base do planejamento da região."
-   ],
-   "cmd": "No texto, a forma “vêm” está no presente do indicativo com eles. Assinale a alternativa em que o verbo vir está corretamente conjugado no presente do indicativo.",
+   "cmd": "Assinale a alternativa em que o verbo vir está corretamente conjugado no presente do indicativo, com eles.",
    "alts": [
     "Eles vêm cedo para a reunião de treinamento, com os documentos.",
     "Eles vem cedo para a reunião de treinamento, com os documentos.",
@@ -189,44 +177,44 @@
   {
    "tag": "crase",
    "dif": "difícil",
-   "base": [
-    "Para o recenseador, a ética é a base do trabalho. Ele deve ser fiel aos princípios da pesquisa e manter sigilo sobre as informações dos moradores.",
-    "Os novos agentes vêm de várias cidades para o treinamento. Em sua fala, o supervisor referiu-se ao censo agropecuário como a base do planejamento da região."
-   ],
-   "cmd": "No texto, o verbo referir-se pede a preposição a. Assinale a alternativa em que a combinação da preposição com o artigo está correta.",
+   "cmd": "Assinale a alternativa em que o verbo referir-se está com a preposição e a contração corretas.",
    "alts": [
     "Ele se referiu ao censo agropecuário como base do planejamento da região.",
     "Ele se referiu a o censo agropecuário como base do planejamento da região.",
     "Ele se referiu à censo agropecuário como base do planejamento da região.",
-    "Ele se referiu a censo agropecuário como base do planejamento da região.",
-    "Ele se referiu aos censo agropecuário como base do planejamento da região."
+    "Ele se referiu aos censo agropecuário como base do planejamento da região.",
+    "Ele se referiu com o censo agropecuário como base do planejamento da região."
    ],
    "ans": "A",
    "ex": {
     "A": "Referir-se pede a; a + o forma ao, sem crase, porque censo é masculino.",
     "B": "Falta a contração: a preposição a se funde com o artigo o, e a forma certa é ao.",
     "C": "Crase não se usa diante de palavra masculina: o certo é ao censo.",
-    "D": "Falta o artigo o, que se funde com a preposição a: o certo é ao censo.",
-    "E": "Aos é plural, e censo é singular: o certo é ao censo."
+    "D": "Aos é plural, e censo é singular: o certo é ao censo.",
+    "E": "Referir-se pede a, e não com: a preposição certa forma ao censo."
    },
    "traps": {
     "B": "formula",
     "C": "formula",
     "D": "formula",
-    "E": "formula"
+    "E": "conteudo"
    },
    "src": ""
   },
   {
    "tag": "verbo irregular",
    "dif": "difícil",
-   "cmd": "Assinale a alternativa em que o verbo pôr está corretamente flexionado no pretérito perfeito do indicativo, com ela.",
+   "base": [
+    "Eu fiz a visita ao domicílio logo cedo, antes que a família saísse para o trabalho. Minha colega pôs o crachá sobre a mesa antes de sair para o campo, e nós conferimos as listas juntos.",
+    "Os recenseadores obtiveram os dados de cada área em duas semanas de trabalho. Depois, trouxeram os formulários preenchidos para a sede do censo, onde foram revisados por toda a equipe."
+   ],
+   "cmd": "No texto, a colega agiu com o crachá “antes de sair para o campo”. Assinale a alternativa em que pôr está corretamente flexionado com ela, no pretérito perfeito do indicativo.",
    "alts": [
-    "Ela pôs o crachá sobre a mesa antes de sair para o campo.",
-    "Ela põe o crachá sobre a mesa antes de sair para o campo.",
-    "Ela pós o crachá sobre a mesa antes de sair para o campo.",
-    "Ela puseram o crachá sobre a mesa antes de sair para o campo.",
-    "Ela ponhou o crachá sobre a mesa antes de sair para o campo."
+    "Ela pôs o caderno sobre a mesa antes de sair para o campo.",
+    "Ela põe o caderno sobre a mesa antes de sair para o campo.",
+    "Ela pós o caderno sobre a mesa antes de sair para o campo.",
+    "Ela puseram o caderno sobre a mesa antes de sair para o campo.",
+    "Ela ponhou o caderno sobre a mesa antes de sair para o campo."
    ],
    "ans": "A",
    "ex": {
@@ -276,11 +264,11 @@
    "dif": "média",
    "cmd": "Assinale a alternativa em que o verbo dizer está corretamente flexionado no pretérito perfeito do indicativo, com eu.",
    "alts": [
-    "Eu disse a verdade ao morador, sem omitir nenhuma informação.",
-    "Eu dissi a verdade ao morador, sem omitir nenhuma informação.",
-    "Eu dizi a verdade ao morador, sem omitir nenhuma informação.",
-    "Eu disseram a verdade ao morador, sem omitir nenhuma informação.",
-    "Eu digo a verdade ao morador, sem omitir nenhuma informação."
+    "Eu disse a verdade ao morador, sem omitir informações.",
+    "Eu dissi a verdade ao morador, sem omitir informações.",
+    "Eu dizi a verdade ao morador, sem omitir informações.",
+    "Eu disseram a verdade ao morador, sem omitir informações.",
+    "Eu digo a verdade ao morador, sem omitir informações."
    ],
    "ans": "A",
    "ex": {

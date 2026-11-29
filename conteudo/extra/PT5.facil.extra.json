@@ -1,0 +1,122 @@
+{
+ "qs": [
+  {
+   "tag": "conectivo: causa",
+   "dif": "fácil",
+   "cmd": "Na frase “Ele não saiu de casa, pois chovia forte”, o termo “pois” indica:",
+   "alts": [
+    "Concessão: ele saiu de casa, apesar da chuva forte que estava caindo.",
+    "Causa: a chuva forte é o motivo de ele não ter saído.",
+    "Finalidade: ele ficou em casa para que a chuva passasse logo.",
+    "Tempo: ele ficou em casa enquanto a chuva forte estava caindo.",
+    "Condição: ele sairia de casa se a chuva parasse de cair."
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "Erro: a chuva aparece como motivo, e não como obstáculo vencido; a palavra “apesar” não está no trecho.",
+    "B": "Correto: “pois”, no início da segunda oração, introduz o motivo; a chuva explica por que ele não saiu.",
+    "C": "Erro: não há objetivo no trecho; a chuva é a razão de ele ficar, e não o que se busca.",
+    "D": "Erro: o trecho não marca o momento da ação; “pois” introduz um motivo.",
+    "E": "Erro: o texto afirma que ele não saiu, e não diz que a saída dependeria da chuva."
+   },
+   "traps": {
+    "A": "conteudo",
+    "C": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "Anexo III do edital, Língua Portuguesa"
+  },
+  {
+   "tag": "ideia central",
+   "dif": "fácil",
+   "cmd": "Segundo o texto, qual é a ideia central?",
+   "base": [
+    "Muitas vezes, o recenseador precisa voltar à mesma casa, porque o morador não está presente no primeiro horário. Por isso, ele anota o endereço e marca uma nova visita. Esse cuidado impede que uma casa fique de fora do censo."
+   ],
+   "alts": [
+    "O recenseador deve esperar o morador na mesma casa até ele chegar.",
+    "Voltar e marcar nova visita evita que a casa fique sem registro.",
+    "O morador é obrigado a esperar o recenseador em casa no primeiro horário.",
+    "O endereço deve ser anotado antes de o recenseador sair da cidade.",
+    "As casas sem registro são as mais distantes da unidade local do IBGE."
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "Erro: o texto diz que o recenseador volta, e não que espera o morador na mesma casa.",
+    "B": "Correto: o texto explica que voltar e marcar outra visita impede que uma casa fique de fora do censo.",
+    "C": "Erro: o texto não diz que o morador é obrigado a esperar; ele apenas não está presente no primeiro horário.",
+    "D": "Erro: o texto não fala em sair da cidade; ele diz que o endereço é anotado quando o morador não está.",
+    "E": "Erro: o texto não fala de distância até a unidade local; a ideia é o registro da casa."
+   },
+   "traps": {
+    "A": "conteudo",
+    "C": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "Anexo III do edital, Língua Portuguesa"
+  },
+  {
+   "tag": "informação explícita",
+   "dif": "fácil",
+   "cmd": "Segundo o texto, quando o recenseador passará na casa do morador?",
+   "base": [
+    "Aviso aos moradores: nos próximos dias, o recenseador do IBGE fará a visita de atualização do cadastro do seu domicílio. A visita será feita na próxima terça-feira, entre 8h e 17h, e o morador deve estar presente nesse período.",
+    "Se não puder estar em casa, o morador deve deixar um contato com a unidade local do IBGE. Em caso de dúvida, procure a unidade local do IBGE. Os profissionais estarão identificados com crachá."
+   ],
+   "alts": [
+    "Na terça-feira seguinte, no período das 8h às 17h.",
+    "Na segunda-feira seguinte, logo cedo, pela manhã.",
+    "Na quarta-feira seguinte, depois das 17h, sem aviso prévio.",
+    "Na terça-feira seguinte, caso o morador tenha ligado antes.",
+    "No período das 8h às 17h, em data escolhida pelo morador."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: o texto marca a visita para a próxima terça-feira, entre 8h e 17h, e pede a presença do morador nesse período.",
+    "B": "Erro: o texto marca a visita para terça-feira, e não para segunda-feira nem para cedo pela manhã.",
+    "C": "Erro: o texto não fala em visita depois das 17h nem em ausência de aviso prévio.",
+    "D": "Erro: o texto não diz que a visita depende de o morador ter ligado antes; ele pede presença ou contato.",
+    "E": "Erro: a data não é escolhida pelo morador; o texto fixa a próxima terça-feira."
+   },
+   "traps": {
+    "B": "conteudo",
+    "C": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "Anexo III do edital, Língua Portuguesa"
+  },
+  {
+   "tag": "inferência",
+   "dif": "fácil",
+   "cmd": "Pelo texto, é possível concluir que Dona Lúcia:",
+   "base": [
+    "Dona Lúcia recebeu o recenseador com um copo de água. Ela disse que tinha acabado de voltar do mercado, e as sacolas ainda estavam na cozinha."
+   ],
+   "alts": [
+    "havia chegado da rua pouco antes de receber o recenseador.",
+    "saiu de casa com o recenseador para ir ao mercado da cidade.",
+    "não recebeu o recenseador, porque estava ocupada na cozinha.",
+    "trabalha como recenseadora e foi ao mercado buscar materiais.",
+    "pediu ao recenseador que voltasse no dia seguinte para a entrevista."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: ela disse que acabou de voltar do mercado, o que permite concluir que havia chegado há pouco.",
+    "B": "Erro: o texto diz que ela voltou do mercado, e não que saiu com o recenseador.",
+    "C": "Erro: o texto diz que ela recebeu o recenseador com um copo de água, o contrário do que a alternativa afirma.",
+    "D": "Erro: o texto não fala de trabalho de recenseadora; ela só recebeu o visitante.",
+    "E": "Erro: o texto não diz que o recenseador deve voltar; essa informação é inventada."
+   },
+   "traps": {
+    "B": "conteudo",
+    "C": "oposto",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "Anexo III do edital, Língua Portuguesa"
+  }
+ ]
+}

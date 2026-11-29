@@ -1,0 +1,116 @@
+{
+ "qs": [
+  {
+   "tag": "Preço por unidade",
+   "cmd": "Uma caixa com 20 sacos de sementes custa R$ 160,00, com o mesmo preço por saco. Quanto custam 5 sacos?",
+   "alts": [
+    "R$ 40,00",
+    "R$ 80,00",
+    "R$ 160,00",
+    "R$ 200,00",
+    "R$ 400,00"
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "R$ 40,00 está correto: ⟦160 \\div 20 = 8⟧ reais por saco; ⟦8 \\times 5 = 40⟧ reais para 5 sacos.",
+    "B": "R$ 80,00 usa 10 sacos em vez de 5: ⟦160 \\div 20 \\times 10 = 80⟧.",
+    "C": "R$ 160,00 é o preço da caixa inteira, com 20 sacos; não calcula o preço de 5 sacos.",
+    "D": "R$ 200,00 soma ⟦160 + 40 = 200⟧, misturando o preço da caixa com o valor de 5 sacos, em vez de dividir e multiplicar.",
+    "E": "R$ 400,00 divide 160 por 2 em vez de 20 e depois multiplica por 5: ⟦160 \\div 2 \\times 5 = 400⟧."
+   },
+   "traps": {
+    "B": "formula",
+    "C": "detalhe",
+    "D": "formula",
+    "E": "formula"
+   },
+   "src": "Anexo III do edital, Matemática III (razão e proporção)",
+   "dif": "fácil",
+   "ordem": true
+  },
+  {
+   "tag": "Velocidade média",
+   "cmd": "Um recenseador percorre 60 km em 2 horas, em velocidade constante. Quantos quilômetros ele percorre em 5 horas?",
+   "alts": [
+    "30 km",
+    "60 km",
+    "100 km",
+    "120 km",
+    "150 km"
+   ],
+   "ans": "E",
+   "ex": {
+    "A": "30 km é ⟦60 \\div 2 = 30⟧, a distância de 1 hora, e não a de 5 horas.",
+    "B": "60 km é o percurso das 2 horas iniciais, que não é o que se pede.",
+    "C": "100 km usa 3 horas no lugar de 2: ⟦60 \\div 3 \\times 5 = 100⟧.",
+    "D": "120 km usa o tempo de 2 horas como fator, ⟦60 \\times 2 = 120⟧, em vez de considerar as 5 horas.",
+    "E": "150 km está correto: ⟦60 \\div 2 = 30⟧ km/h; ⟦30 \\times 5 = 150⟧ km em 5 horas."
+   },
+   "traps": {
+    "A": "detalhe",
+    "B": "detalhe",
+    "C": "formula",
+    "D": "formula"
+   },
+   "src": "Anexo III do edital, Matemática III (razão e proporção)",
+   "dif": "fácil",
+   "ordem": true
+  },
+  {
+   "tag": "Desconto simples",
+   "cmd": "Um equipamento custa R$ 250,00. Com desconto de 10% sobre o preço, quanto se paga por ele?",
+   "alts": [
+    "R$ 25,00",
+    "R$ 200,00",
+    "R$ 225,00",
+    "R$ 240,00",
+    "R$ 275,00"
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "R$ 25,00 é só o valor do desconto, ⟦250 \\times 0{,}10 = 25⟧, e não o preço pago.",
+    "B": "R$ 200,00 usa 20% de desconto em vez de 10%: ⟦250 \\times 0{,}80 = 200⟧.",
+    "C": "R$ 225,00 está correto: ⟦250 \\times 0{,}90 = 225⟧, que é o preço com 10% de desconto.",
+    "D": "R$ 240,00 subtrai 10 reais em vez de 10%: ⟦250 - 10 = 240⟧.",
+    "E": "R$ 275,00 soma 10% em vez de subtrair: ⟦250 \\times 1{,}10 = 275⟧."
+   },
+   "traps": {
+    "A": "detalhe",
+    "B": "formula",
+    "D": "unidade",
+    "E": "oposto"
+   },
+   "src": "Anexo III do edital, Matemática III (razão e proporção)",
+   "dif": "fácil",
+   "ordem": true
+  },
+  {
+   "tag": "Vazão",
+   "cmd": "Uma torneira enche um balde de 20 litros em 4 minutos, em ritmo constante. Quantos litros ela despeja em 10 minutos?",
+   "alts": [
+    "2 litros",
+    "30 litros",
+    "40 litros",
+    "50 litros",
+    "80 litros"
+   ],
+   "ans": "D",
+   "ex": {
+    "A": "2 litros divide o volume pelo tempo, ⟦20 \\div 10 = 2⟧, invertendo a operação.",
+    "B": "30 litros soma ⟦20 + 10 = 30⟧, somando volume e tempo.",
+    "C": "40 litros multiplica os dois tempos, ⟦4 \\times 10 = 40⟧, e esquece o volume do balde.",
+    "D": "50 litros está correto: ⟦20 \\div 4 = 5⟧ litros por minuto; ⟦5 \\times 10 = 50⟧ litros em 10 minutos.",
+    "E": "80 litros multiplica o volume pelo tempo de 4 minutos, ⟦20 \\times 4 = 80⟧, em vez de usar a vazão."
+   },
+   "traps": {
+    "A": "formula",
+    "B": "formula",
+    "C": "formula",
+    "E": "formula"
+   },
+   "src": "Anexo III do edital, Matemática III (razão e proporção)",
+   "dif": "fácil",
+   "ordem": true
+  }
+ ]
+}

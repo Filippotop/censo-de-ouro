@@ -141,11 +141,11 @@
    "dif": "difícil",
    "cmd": "Ao estudar a história do IBGE, uma aluna percebe que a instituição e o primeiro Censo Agropecuário do País têm datas diferentes. Ela quer saber quando cada um começou e o que a instituição passou a fazer depois de fundada. Segundo a apostila, qual afirmação está correta?",
    "alts": [
-    "O IBGE foi fundado em 1920, mesmo ano do primeiro Censo Agropecuário, que por isso ficou sob sua responsabilidade desde o início.",
+    "O IBGE foi fundado em 1920, mesmo ano do primeiro Censo Agropecuário, que por isso ficou sob sua responsabilidade desde o início dos levantamentos do País.",
     "O primeiro Censo Agropecuário ocorreu em 1920, e o IBGE, fundado em 1936, passou a ser o responsável pela realização dos censos do País.",
-    "O primeiro Censo Agropecuário ocorreu em 1936, ano em que o IBGE foi fundado e começou a realizar os censos do País.",
-    "Desde a fundação do IBGE, em 1936, os censos agropecuários passaram a ser feitos a cada cinco anos, sem nenhuma interrupção na série.",
-    "O IBGE foi fundado em 1996, ano em que se realizou o primeiro Censo Agropecuário do País, depois da pausa ocorrida em 1990."
+    "O primeiro Censo Agropecuário ocorreu em 1936, ano em que o IBGE foi fundado e passou a coordenar os censos agropecuários de todo o País.",
+    "Desde a fundação do IBGE, em 1936, os censos agropecuários passaram a ser feitos a cada cinco anos, sem que houvesse interrupção na série seguinte.",
+    "O IBGE foi fundado em 1996, ano em que se realizou o primeiro Censo Agropecuário do País, depois da pausa de 1990, quando o levantamento não ocorreu."
    ],
    "ans": "B",
    "ex": {
@@ -196,11 +196,11 @@
    "dif": "média",
    "cmd": "Uma produtora cria tilápias em tanques de uma represa e cultiva eucaliptos em outra parte da propriedade. Ao preencher o questionário do censo, ela quer entender como classificar a criação de peixes em tanques e represas. Segundo a apostila, qual definição se aplica à criação de tilápias?",
    "alts": [
-    "Relativo ao cultivo e manejo de florestas e matas, nativas ou plantadas, bem como o extrativismo florestal.",
-    "Relativo à produção vegetal e à criação de animais em terra firme, sem qualquer contato com o meio aquático.",
+    "Relativo ao cultivo, manejo ou exploração de florestas e matas, nativas ou plantadas, bem como o extrativismo florestal, realizado em áreas de mata.",
+    "Relativo à produção vegetal e à criação de animais em terra firme, sem contato com o meio aquático, em propriedades dedicadas à agricultura e à pecuária.",
     "Relativo à criação e à multiplicação de plantas e animais cujo ciclo de vida, em condições naturais, se dá total ou parcialmente em meio aquático.",
-    "Relativo às atividades de cultivo de lavouras e de criação de gado em pastagens, sem relação com o meio aquático.",
-    "Relativo ao extrativismo de recursos naturais em matas nativas, sem qualquer criação ou multiplicação de animais em ambiente aquático."
+    "Relativo às atividades de cultivo de lavouras e de criação de gado em pastagens, sem relação com o meio aquático, em propriedades rurais comuns.",
+    "Relativo ao extrativismo de recursos naturais em matas nativas, sem criação ou multiplicação de animais em ambiente aquático, em áreas de floresta."
    ],
    "ans": "C",
    "ex": {
@@ -223,11 +223,11 @@
    "dif": "difícil",
    "cmd": "Um recenseador chega a um município com muitas propriedades afastadas das estradas e não conhece os caminhos internos. Ele precisa percorrer toda a área de coleta sem deixar de visitar as unidades de interesse, e pergunta à coordenação qual recurso o censo usa para isso. Segundo a apostila, qual é a resposta correta?",
    "alts": [
-    "Formulário impresso em papel, preenchido à mão, com a lista de endereços anotada no escritório antes da visita.",
+    "Formulário impresso em papel, preenchido à mão, com a lista de endereços anotada no escritório antes de cada visita ao município da coleta.",
     "Dispositivos Móveis de Coleta (DMCs), com mapas digitais e imagens de satélite para auxiliar o percurso e a localização das unidades.",
-    "Planilhas de produção de censos anteriores, consultadas no escritório, sem recursos de mapeamento para localizar as propriedades.",
-    "Relatórios de preços agrícolas de anos anteriores, usados para estimar a localização das propriedades antes de cada visita.",
-    "Aparelho de GPS isolado, sem mapas digitais nem imagens, que indica a posição do recenseador, mas não as unidades."
+    "Planilhas de produção de censos anteriores, consultadas no escritório antes da visita, sem recursos de mapeamento para localizar as propriedades da área.",
+    "Relatórios de preços agrícolas de anos anteriores, usados para estimar a localização das propriedades antes de cada visita à área de coleta designada.",
+    "Aparelho de GPS isolado, sem mapas digitais nem imagens, que indica a posição do recenseador, mas não as unidades de interesse do censo."
    ],
    "ans": "B",
    "ex": {
@@ -306,7 +306,7 @@
    "dif": "difícil",
    "cmd": "Uma empresa de insumos agrícolas quer usar os dados do censo para planejar sua atuação em todo o País. Antes de contratar a pesquisa, o gerente pergunta qual é o objetivo do 12º Censo e que tipo de informação ele deve produzir. Segundo a apostila, qual é o objetivo do Censo Agropecuário, Florestal e Aquícola?",
    "alts": [
-    "Levantar informações sobre todos os estabelecimentos agropecuários situados no território nacional, para conhecer a estrutura e a produção do setor.",
+    "Levantar informações sobre os estabelecimentos agropecuários situados no território nacional, para conhecer a estrutura e a produção do setor.",
     "Levantar informações sobre os estabelecimentos de agricultura familiar, deixando de lado os demais segmentos da produção agropecuária do País.",
     "Fiscalizar o cumprimento de normas ambientais pelos produtores rurais, com aplicação de multas em caso de descumprimento das regras.",
     "Cadastrar os estabelecimentos de grande porte do País, para definir quais deles recebem os financiamentos do Pronaf em cada região.",
@@ -361,11 +361,11 @@
    "dif": "difícil",
    "cmd": "Uma gestora de uma secretaria estadual de agricultura quer saber se o Pronaf está chegando aos agricultores familiares de sua região. Ela pergunta quais usos as informações do censo permitem para avaliar esse tipo de política pública. Segundo a apostila, qual é a resposta correta?",
    "alts": [
-    "Permitem avaliar políticas públicas, como o Pronaf, com base em informações estatísticas sobre o universo agropecuário e seus estabelecimentos.",
-    "Servem para cobrar dívidas de agricultores que contrataram financiamento do Pronaf, identificando os inadimplentes em cada município.",
-    "Criam o Pronaf, definindo as linhas de crédito e o público de cada região do País, a partir dos resultados do levantamento.",
-    "Substituem o Pronaf por programas de reforma agrária, redistribuindo terras públicas entre famílias sem acesso à propriedade rural.",
-    "Determinam automaticamente o valor do crédito que cada agricultor familiar receberá do programa, sem qualquer análise técnica dos dados."
+    "Permitem avaliar políticas públicas, como o Pronaf, com base em dados estatísticos sobre o universo agropecuário e seus estabelecimentos.",
+    "Servem para cobrar dívidas de agricultores que contrataram financiamento do Pronaf, identificando os inadimplentes em cada município do País, com base em registros.",
+    "Criam o Pronaf, definindo as linhas de crédito e o público de cada região do País, a partir dos resultados do levantamento e de decisões do governo federal.",
+    "Substituem o Pronaf por programas de reforma agrária, redistribuindo terras públicas entre famílias sem acesso à propriedade rural, em várias regiões do País.",
+    "Determinam automaticamente o valor do crédito que cada agricultor familiar receberá do programa, sem análise técnica dos dados."
    ],
    "ans": "A",
    "ex": {
@@ -388,10 +388,10 @@
    "dif": "média",
    "cmd": "Um recenseador ouve um agricultor citar o Pronaf durante uma visita e quer anotar corretamente o nome completo da sigla. Ele lembra de programas com nomes parecidos e precisa escolher a versão exata que aparece na apostila. Segundo a apostila, qual é o nome completo da sigla Pronaf?",
    "alts": [
-    "Programa Nacional de Fortalecimento da Agricultura Familiar, voltado à agricultura familiar e ao desenvolvimento sustentável do meio rural.",
-    "Programa Nacional de Fomento à Agricultura Patronal, voltado aos grandes produtores rurais e às exportações do agronegócio brasileiro.",
-    "Programa Nacional de Floresta e Aquicultura, voltado à exploração florestal e à criação de peixes em tanques e represas.",
-    "Plano Nacional de Financiamento Agropecuário, voltado ao crédito para todos os segmentos da produção rural e para o comércio de insumos.",
+    "Programa Nacional de Fortalecimento da Agricultura Familiar, voltado ao desenvolvimento sustentável e à qualidade de vida no meio rural.",
+    "Programa Nacional de Fomento à Agricultura Patronal, voltado aos grandes produtores rurais e às exportações do agronegócio brasileiro, com linhas de crédito próprias.",
+    "Programa Nacional de Floresta e Aquicultura, voltado à exploração florestal e à criação de peixes em tanques e represas, com foco nas áreas de mata do País.",
+    "Plano Nacional de Financiamento Agropecuário, voltado ao crédito para os segmentos da produção rural e para o comércio de insumos agrícolas do País.",
     "Programa Nacional de Fortalecimento da Agropecuária Familiar, voltado à produção vegetal e à criação de animais do meio rural."
    ],
    "ans": "A",
@@ -442,16 +442,16 @@
    "dif": "difícil",
    "cmd": "Um servidor novo do IBGE precisa informar a um visitante quantas Superintendências Estaduais compõem a rede de pesquisa e disseminação do Instituto, onde elas estão e quantas agências municipais existem. Segundo a apostila, qual é a resposta correta?",
    "alts": [
-    "27 SES, sendo 26 nas capitais e 1 no Distrito Federal, além de 566 agências municipais.",
-    "26 SES, todas nas capitais dos estados, sem nenhuma unidade no Distrito Federal, além de 566 agências municipais, uma por capital.",
+    "27 SES, sendo 26 nas capitais e 1 no Distrito Federal, além de 566 agências municipais, vinculadas à Presidência do Instituto.",
+    "26 SES, sendo 25 nas capitais e 1 no Distrito Federal, além de 566 agências municipais espalhadas pelo País.",
     "566 SES, uma em cada município, sem agências municipais, por serem as unidades que executam o planejamento do Instituto.",
-    "27 SES, sendo 25 nas capitais e 2 no Distrito Federal, além de 566 agências municipais.",
-    "28 SES, sendo 27 nas capitais e 1 no Distrito Federal, além de 566 agências municipais."
+    "27 SES, sendo 25 nas capitais e 2 no Distrito Federal, além de 566 agências municipais espalhadas pelo País.",
+    "28 SES, sendo 27 nas capitais e 1 no Distrito Federal, além de 566 agências municipais espalhadas pelo País."
    ],
    "ans": "A",
    "ex": {
-    "A": "Correto: são 27 SES, 26 nas capitais e 1 no Distrito Federal, além de 566 agências municipais (p. 5).",
-    "B": "O número de SES e a localização estão errados. Há uma SES no Distrito Federal, e as agências não são uma por capital (p. 5).",
+    "A": "Correto: são 27 SES, 26 nas capitais e 1 no Distrito Federal, além de 566 agências municipais. Essas unidades são vinculadas à Presidência do Instituto e encarregadas do planejamento, da coordenação, da execução e do monitoramento das atividades técnicas e administrativas (p. 5).",
+    "B": "O total de SES é 27, e não 26. São 26 nas capitais, e não 25 (p. 5).",
     "C": "Agências municipais existem, mas as SES não são 566. Esse número é o de agências (p. 5).",
     "D": "A distribuição está errada: são 26 nas capitais e 1 no Distrito Federal, e não 25 e 2 (p. 5).",
     "E": "O total de SES é 27, e não 28. Há 26 nas capitais e 1 no Distrito Federal (p. 5)."
@@ -469,8 +469,8 @@
    "dif": "média",
    "cmd": "Um estudante pergunta o que fazem as unidades da rede do IBGE vinculadas à Presidência do Instituto. Ele ouviu que elas cuidam da coleta de campo e da definição de políticas, e quer saber a função real dessas unidades. Segundo a apostila, qual é a função dessas unidades?",
    "alts": [
-    "Planejar, coordenar, executar e monitorar as atividades técnicas e administrativas do Instituto, dentro da rede nacional de pesquisa.",
-    "Executar a coleta de campo dos censos, sem participar do planejamento técnico nem do monitoramento das atividades do Instituto.",
+    "Planejar, coordenar, executar e monitorar as atividades técnicas e administrativas do Instituto na rede nacional.",
+    "Executar a coleta de campo dos censos, sem participar do planejamento técnico nem do monitoramento das atividades do Instituto, que ficam com outras unidades.",
     "Definir a política fiscal do governo federal, orientando a arrecadação e os gastos de cada estado e município brasileiro.",
     "Aprovar o questionário do censo agropecuário em cada estado, antes de a coleta começar nas unidades da federação.",
     "Fiscalizar as agências municipais e cobrar a entrega de relatórios de produção dos estabelecimentos rurais do País."

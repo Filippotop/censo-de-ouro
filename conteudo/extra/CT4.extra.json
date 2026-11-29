@@ -4,11 +4,11 @@
    "tag": "Sigla IACA",
    "cmd": "Um recenseador lê um documento sobre acolhimento de crianças e adolescentes, em que o termo orfanato foi substituído por uma sigla oficial. Ele precisa saber qual sigla adotada pelas políticas públicas substitui esse termo. Segundo a apostila, qual é ela?",
    "alts": [
-    "ILPI, Instituição de Longa Permanência para Idosos, que substitui o termo asilo nas políticas públicas.",
+    "ILPI, Instituição de Longa Permanência para Idosos, que substitui o termo asilo nas políticas públicas e na linguagem das instituições.",
     "IACA, Instituição de Acolhimento de Crianças e Adolescentes, que substitui o termo orfanato nas políticas públicas.",
-    "SESAI, Secretaria Especial de Saúde Indígena, que substitui o termo orfanato nos serviços de saúde.",
-    "FUNAI, Fundação Nacional dos Povos Indígenas, que substitui o termo orfanato nas ações de proteção.",
-    "OIT, Organização Internacional do Trabalho, que substitui o termo orfanato nas convenções de direitos."
+    "SESAI, Secretaria Especial de Saúde Indígena, que substitui o termo orfanato nos serviços de saúde voltados às comunidades indígenas.",
+    "FUNAI, Fundação Nacional dos Povos Indígenas, que substitui o termo orfanato nas ações de proteção aos povos indígenas e às terras.",
+    "OIT, Organização Internacional do Trabalho, que substitui o termo orfanato nas convenções internacionais sobre direitos humanos."
    ],
    "ans": "B",
    "ex": {
@@ -87,7 +87,7 @@
    "alts": [
     "Agrovila, setor com mais de 50 domicílios associados a Projetos de Assentamento e produção agrícola.",
     "Alojamento, domicílio coletivo vinculado a uma instituição e destinado à moradia temporária.",
-    "Setor com baixo patamar domiciliar, que abrange baixa quantidade de domicílios ou nenhum identificado.",
+    "Setor com baixo patamar domiciliar, que abrange baixa quantidade de domicílios ou onde não foi identificada a presença deles.",
     "Quartel e base militar, instalação administrada por comando das Forças Armadas com habitantes permanentes.",
     "Agrupamento quilombola, com 15 ou mais indivíduos autodeclarados em moradias contíguas e vínculos."
    ],
@@ -95,7 +95,7 @@
    "ex": {
     "A": "Agrovila tem mais de 50 domicílios associados a Projetos de Assentamento. É o oposto de baixa quantidade (p. 38).",
     "B": "Alojamento é domicílio coletivo ligado a instituição, para moradia temporária, e não um setor sem domicílios (p. 37).",
-    "C": "Correta: é a definição de setor com baixo patamar domiciliar (p. 37).",
+    "C": "Correta: é a definição de setor com baixo patamar domiciliar, que abrange baixa quantidade de domicílios ou onde não foi identificada a presença deles (p. 37).",
     "D": "Quartel e base militar é uma instalação administrada por comando das Forças Armadas, com critério de habitantes permanentes (p. 37).",
     "E": "Agrupamento quilombola é definido por 15 ou mais indivíduos autodeclarados, e não pelo número de domicílios (p. 38)."
    },
@@ -196,16 +196,16 @@
    "tag": "AIO - efeito no mapa",
    "cmd": "Um recenseador percebe que parte de um setor pertence a uma Área de Interesse Operacional de povo tradicional. Ele quer saber o que muda no trabalho de campo e pergunta ao supervisor. Segundo a apostila, o que acontece nessa situação?",
    "alts": [
-    "O setor sai da coleta e passa para outro recenseador, que fica responsável pela área inteira.",
-    "A área é carregada automaticamente no mapa digital do setor, e as entrevistas trazem perguntas específicas no DMC.",
-    "O recenseador deve ampliar o perímetro do setor para incluir toda a AIO, por decisão própria de campo.",
-    "Nada muda, pois a AIO não aparece no mapa digital e a coleta segue o setor sem alterações.",
-    "A entrevista precisa esperar a autorização da FUNAI, que vale para qualquer área de povos tradicionais."
+    "O setor sai da coleta e passa para outro recenseador, que fica responsável pela área inteira, conforme a organização do trabalho de campo.",
+    "A área é carregada automaticamente no mapa digital do setor censitário, e as entrevistas apresentam perguntas específicas no DMC.",
+    "O recenseador deve ampliar o perímetro do setor para incluir toda a AIO, por decisão própria de campo, sem aviso ao supervisor.",
+    "Nada muda, pois a AIO não aparece no mapa digital e a coleta segue o setor sem alterações nas perguntas da entrevista do DMC.",
+    "A entrevista precisa esperar a autorização da FUNAI, que vale para a área e para os demais povos tradicionais da região."
    ],
    "ans": "B",
    "ex": {
     "A": "A apostila não manda retirar o setor da coleta. Ela prevê carregar a área e apresentar perguntas específicas (p. 41).",
-    "B": "Correta: a área é carregada automaticamente no mapa digital, e as perguntas específicas aparecem no DMC (p. 41).",
+    "B": "Correta: a área é carregada automaticamente no mapa digital do setor, e as perguntas específicas são apresentadas no DMC (p. 41).",
     "C": "A apostila não prevê que o recenseador amplie o setor por conta própria (p. 41).",
     "D": "Oposto: a AIO aparece no mapa digital do setor, justamente por ser carregada automaticamente (p. 41).",
     "E": "A apostila não condiciona a entrevista a essa autorização. Ela fala em negociar as condições de acesso com lideranças e órgãos parceiros (p. 41)."
@@ -251,15 +251,15 @@
    "tag": "Acampamento x alojamento",
    "cmd": "Em uma fazenda, há duas instalações feitas com barracas e tendas. Na primeira, 50 pessoas moram há mais de um ano no local. Na segunda, 42 pessoas vivem nas mesmas condições. O recenseador precisa classificar cada instalação. Segundo a apostila, qual afirmação sobre essas instalações é correta?",
    "alts": [
-    "Só a de 50 atinge o mínimo para formar um setor do tipo acampamento, pois a de 42 fica abaixo do mínimo.",
+    "Só a de 50 atinge o mínimo para formar um setor do tipo acampamento, pois a de 42 fica abaixo do mínimo exigido.",
     "As duas são acampamentos, pois são feitas de barracas, independentemente do número de habitantes residentes.",
-    "Nenhuma é acampamento, pois o mínimo para acampamento é de 100 habitantes residindo há mais de um ano.",
+    "Ambas não são acampamentos, pois o mínimo para acampamento é de 100 habitantes residindo há mais de um ano no local.",
     "As duas são alojamentos, pois são instalações improvisadas com barracas e tendas, para moradia temporária.",
-    "Nenhuma delas se classifica como setor, pois só instituições e presídios entram na lista de tipos de setor."
+    "Ambas não formam setor, pois a lista de tipos de setor inclui instituições e presídios, mas não acampamentos."
    ],
    "ans": "A",
    "ex": {
-    "A": "Correta: o acampamento deve ter no mínimo 50 habitantes residindo há mais de um ano, e a instalação de 42 não atinge o mínimo (p. 37).",
+    "A": "Correta: o acampamento deve ter no mínimo 50 habitantes residindo há mais de um ano, e a instalação de 42 não atinge o mínimo exigido (p. 37).",
     "B": "Barracas são típicas do acampamento, mas o critério de 50 habitantes há mais de um ano também vale. A de 42 não atinge o mínimo (p. 37).",
     "C": "Cem não é o mínimo. O critério da apostila é de 50 habitantes residindo há mais de um ano (p. 37).",
     "D": "Alojamento é domicílio coletivo vinculado a instituição, para moradia temporária. Instalação improvisada com barracas não é alojamento (p. 37).",
@@ -278,15 +278,15 @@
    "tag": "Unidade prisional",
    "cmd": "Um recenseador visita um presídio onde vivem presos em caráter permanente, e há também guarda armada no local. Para decidir se a unidade forma setor censitário destacado, ele consulta a apostila. Segundo a apostila, quando uma unidade prisional forma esse setor?",
    "alts": [
-    "Quando abriga mais de 50 presos permanentes, conforme o critério da apostila para unidades prisionais.",
+    "Quando abriga mais de 50 presos permanentes, sendo um dos tipos especiais de setor censitário.",
     "Quando abriga 15 ou mais presos, mesmo que sejam temporários, conforme o critério dos agrupamentos.",
     "Quando abriga 50 presos ou menos, desde que a unidade seja administrada pelo Estado.",
-    "Quando tem qualquer número de presos e guarda armada, independentemente da quantidade de presos permanentes.",
+    "Quando tem certo número de presos e guarda armada, independentemente da quantidade de presos permanentes, conforme a rotina local.",
     "Quando é administrada pela FUNAI, órgão que atua em terras indígenas e na indicação de guias."
    ],
    "ans": "A",
    "ex": {
-    "A": "Correta: a apostila define o setor de unidade prisional pelo número de presos permanentes, com mais de 50 (p. 37 e 38).",
+    "A": "Correta: a unidade prisional forma setor quando abriga mais de 50 presos permanentes, sendo um dos tipos especiais de setor censitário (p. 37 e 38).",
     "B": "O critério de 15 ou mais é dos agrupamentos indígena e quilombola. Para unidade prisional, o que vale é mais de 50 presos permanentes (p. 37).",
     "C": "Oposto: o critério é mais de 50 presos permanentes, e não 50 ou menos (p. 37).",
     "D": "A apostila não cita guarda armada como critério. O que vale é a quantidade de presos permanentes (p. 37).",

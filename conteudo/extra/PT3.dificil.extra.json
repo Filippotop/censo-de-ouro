@@ -3,40 +3,36 @@
   {
    "tag": "classes de palavras",
    "dif": "difícil",
-   "base": [
-    "A recenseadora chegou à zona rural às oito horas. Havia, naquela manhã, três casas sem moradores, e ela precisou voltar à tarde. Mesmo assim, ao fim do dia, quase todos os questionários estavam preenchidos.",
-    "Ela sabia que a pesquisa só teria valor se cada informação fosse registrada com cuidado, pois os dados de uma casa podem alterar o total de uma região inteira. Por isso, conferiu duas vezes cada formulário antes de sair da fazenda."
-   ],
    "cmd": "No trecho “ao fim do dia, quase todos os questionários estavam preenchidos”, a palavra “quase” é classificada como:",
    "alts": [
-    "advérbio, que modifica o pronome indefinido “todos” e não varia em gênero ou número.",
-    "adjetivo, que qualifica o substantivo “questionários” e concorda com ele em gênero e número.",
-    "pronome indefinido, que acompanha o substantivo “questionários” e indica uma quantidade aproximada.",
-    "substantivo, que nomeia uma quantidade aproximada de questionários que foram preenchidos no dia.",
-    "conjunção, que liga a oração anterior à oração que descreve o resultado final do trabalho do dia."
+    "advérbio, que intensifica o pronome indefinido seguinte e não varia.",
+    "adjetivo, que qualifica o substantivo “questionários” e concorda com ele.",
+    "pronome indefinido, que acompanha o substantivo “questionários” e indica quantidade.",
+    "substantivo, que nomeia uma quantidade aproximada de questionários preenchidos.",
+    "conjunção, que liga a oração anterior à oração que descreve o resultado."
    ],
    "ans": "A",
    "ex": {
-    "A": "Quase modifica o pronome todos e indica aproximação: é advérbio, classe que não varia.",
-    "B": "Questionários é o substantivo; quase não o qualifica, porque advérbio não concorda com substantivo.",
-    "C": "Acompanhar um substantivo não basta para ser pronome: quase modifica um pronome, e não acompanha nome algum.",
-    "D": "Substantivo nomeia seres, coisas ou quantidades como objetos; quase não nomeia nada e não tem plural.",
-    "E": "Conjunção liga orações; quase fica dentro de uma oração e não liga oração alguma."
+    "A": "Quase modifica o pronome todos, indicando intensidade; é advérbio invariável.",
+    "B": "Qualificar substantivo é papel do adjetivo; quase não varia e não qualifica questionários.",
+    "C": "Pronome acompanha substantivo; quase modifica um pronome e não acompanha questionários.",
+    "D": "Substantivo nomeia coisa ou ser; quase não nomeia nada e não vem com artigo.",
+    "E": "Conjunção liga orações ou termos; quase não liga nada, apenas modifica o pronome todos."
    },
    "traps": {
     "B": "conteudo",
     "C": "conteudo",
     "D": "conteudo",
     "E": "conteudo"
-   }
+   },
+   "base": [
+    "Para chegar às casas afastadas, a equipe pegou a estrada da região logo cedo. Ao fim do dia, quase todos os questionários estavam preenchidos, e ninguém reclamou do atraso no ônibus.",
+    "A recenseadora chegou cansada ao ponto de ônibus, mas sorriu ao ver a supervisora. Os moradores dizem que o transporte precisa melhorar, pois a viagem é longa e cansativa."
+   ]
   },
   {
    "tag": "classes de palavras",
    "dif": "difícil",
-   "base": [
-    "A recenseadora chegou à zona rural às oito horas. Havia, naquela manhã, três casas sem moradores, e ela precisou voltar à tarde. Mesmo assim, ao fim do dia, quase todos os questionários estavam preenchidos.",
-    "Ela sabia que a pesquisa só teria valor se cada informação fosse registrada com cuidado, pois os dados de uma casa podem alterar o total de uma região inteira. Por isso, conferiu duas vezes cada formulário antes de sair da fazenda."
-   ],
    "cmd": "No trecho “a pesquisa só teria valor se cada informação fosse registrada com cuidado”, a palavra “se” é:",
    "alts": [
     "conjunção subordinativa condicional, que introduz a condição necessária para a pesquisa ter valor.",
@@ -51,29 +47,28 @@
     "B": "Reflexivo mostraria que a informação registra a si mesma; esse não é o sentido do trecho.",
     "C": "Apassivadora vem antes de verbo transitivo direto, como em vendem-se casas; aqui o se é outra palavra.",
     "D": "Integrante introduz oração que completa um verbo de dizer ou de saber; a oração aqui é condicional.",
-    "E": "Indeterminação aparece sem sujeito expresso; o trecho tem sujeito, a pesquisa, e por isso o se não é esse."
+    "E": "O se de indeterminação aparece sem sujeito expresso; a oração do se tem sujeito, cada informação, e por isso o se não é esse."
    },
    "traps": {
     "B": "conteudo",
     "C": "conteudo",
     "D": "conteudo",
     "E": "conteudo"
-   }
+   },
+   "base": [
+    "A recenseadora conferiu os formulários duas vezes antes de sair da fazenda. Para ela, a pesquisa só teria valor se cada informação fosse registrada com cuidado, pois os dados de uma casa podem alterar o total de uma região inteira."
+   ]
   },
   {
    "tag": "conjunções",
    "dif": "difícil",
-   "base": [
-    "A recenseadora chegou à zona rural às oito horas. Havia, naquela manhã, três casas sem moradores, e ela precisou voltar à tarde. Mesmo assim, ao fim do dia, quase todos os questionários estavam preenchidos.",
-    "Ela sabia que a pesquisa só teria valor se cada informação fosse registrada com cuidado, pois os dados de uma casa podem alterar o total de uma região inteira. Por isso, conferiu duas vezes cada formulário antes de sair da fazenda."
-   ],
    "cmd": "No trecho “pois os dados de uma casa podem alterar o total de uma região inteira”, a conjunção “pois” indica uma relação de:",
    "alts": [
     "causa, pois justifica o motivo pelo qual cada informação precisa ser registrada com cuidado.",
     "concessão, pois admite um fato contrário ao que se afirma, sem impedir a exigência de cuidado.",
     "finalidade, pois indica o objetivo da conferência feita pela recenseadora antes de sair da fazenda.",
     "consequência, pois mostra o resultado de a recenseadora ter conferido os formulários duas vezes.",
-    "oposição, pois contrapõe a ideia de cuidado à ideia de pressa que o texto atribui ao trabalho do dia."
+    "oposição, pois contrapõe a ideia de cuidado à ideia de pressa no trabalho do dia."
    ],
    "ans": "A",
    "ex": {
@@ -88,15 +83,14 @@
     "C": "conteudo",
     "D": "conteudo",
     "E": "conteudo"
-   }
+   },
+   "base": [
+    "A recenseadora conferiu os formulários duas vezes antes de sair da fazenda. Para ela, a pesquisa só teria valor se cada informação fosse registrada com cuidado, pois os dados de uma casa podem alterar o total de uma região inteira."
+   ]
   },
   {
    "tag": "conjunções",
    "dif": "difícil",
-   "base": [
-    "Em muitas cidades pequenas, o posto de saúde funciona apenas nas manhãs de terça e de quinta. Quem mora longe precisa de transporte próprio, e nem sempre há ônibus disponível.",
-    "Os moradores mais velhos, porém, conhecem bem cada caminho e costumam indicar atalhos ao recenseador. Ouvir essas pessoas é parte do trabalho, pois elas sabem quais famílias estão de mudança e quais casas foram construídas recentemente."
-   ],
    "cmd": "No trecho “Os moradores mais velhos, porém, conhecem bem cada caminho”, a palavra “porém” introduz uma relação de:",
    "alts": [
     "oposição, pois contrasta a falta de transporte com o conhecimento que os moradores têm dos caminhos.",
@@ -118,7 +112,11 @@
     "C": "conteudo",
     "D": "conteudo",
     "E": "conteudo"
-   }
+   },
+   "base": [
+    "Em muitas cidades pequenas, o posto de saúde funciona apenas nas manhãs de terça e de quinta. Quem mora longe precisa de transporte próprio, e nem sempre há ônibus disponível.",
+    "Os moradores mais velhos, porém, conhecem bem cada caminho e costumam indicar atalhos ao recenseador. Ouvir essas pessoas é parte do trabalho, pois elas sabem quais famílias estão de mudança e quais casas foram construídas recentemente."
+   ]
   },
   {
    "tag": "pronomes",
@@ -129,34 +127,30 @@
    ],
    "cmd": "No trecho “pois elas sabem quais famílias estão de mudança”, o pronome “elas” se refere a:",
    "alts": [
-    "as pessoas ouvidas pelo recenseador, isto é, os moradores mais velhos da região que conhecem os caminhos.",
-    "o posto de saúde, que funciona apenas nas manhãs de terça e de quinta da semana.",
-    "os caminhos da região, que os moradores conhecem bem e costumam indicar ao recenseador.",
-    "as famílias que estão de mudança, sobre as quais o recenseador ainda não sabe nada.",
-    "as casas construídas recentemente, que o recenseador visita logo na primeira manhã de trabalho."
+    "os moradores mais velhos, que conhecem cada caminho e indicam atalhos ao recenseador.",
+    "o posto de saúde da cidade, que funciona nas manhãs de terça e de quinta.",
+    "os recenseadores da equipe, que visitam as casas e preenchem os formulários.",
+    "as famílias que estão de mudança, que ainda não foram localizadas pela equipe.",
+    "as casas construídas recentemente, que o recenseador visita logo na primeira manhã."
    ],
    "ans": "A",
    "ex": {
-    "A": "O pronome elas retoma essas pessoas, ou seja, os moradores mais velhos ouvidos pelo recenseador.",
-    "B": "Posto é singular e masculino; elas é plural e feminino, e o posto não sabe nada sobre mudanças.",
-    "C": "Caminhos é masculino; elas, feminino plural, não pode retomar caminhos, e quem sabe é uma pessoa.",
-    "D": "Famílias são o que se sabe, não quem sabe; elas retoma quem sabe, e não o objeto do saber.",
-    "E": "Casas, mesmo femininas, não sabem nada; o sentido pede as pessoas que sabem, e não as construções."
+    "A": "Está correta: “elas” retoma “essas pessoas”, isto é, os moradores mais velhos, que conhecem os caminhos e sabem das mudanças.",
+    "B": "O posto de saúde não sabe quais famílias estão de mudança; o texto o cita só como serviço da cidade.",
+    "C": "Os recenseadores são quem visita; o texto não diz que eles conhecem os caminhos da região.",
+    "D": "As famílias são o que se sabe, e não quem sabe: o pronome refere-se a quem conhece as mudanças.",
+    "E": "Casas não sabem nada; o pronome “elas” precisa se referir a pessoas, e não a objetos."
    },
    "traps": {
-    "B": "formula",
-    "C": "formula",
-    "D": "conteudo",
+    "B": "conteudo",
+    "C": "conteudo",
+    "D": "detalhe",
     "E": "conteudo"
    }
   },
   {
    "tag": "sujeito da oração",
    "dif": "difícil",
-   "base": [
-    "Em muitas cidades pequenas, o posto de saúde funciona apenas nas manhãs de terça e de quinta. Quem mora longe precisa de transporte próprio, e nem sempre há ônibus disponível.",
-    "Os moradores mais velhos, porém, conhecem bem cada caminho e costumam indicar atalhos ao recenseador. Ouvir essas pessoas é parte do trabalho, pois elas sabem quais famílias estão de mudança e quais casas foram construídas recentemente."
-   ],
    "cmd": "No trecho “Ouvir essas pessoas é parte do trabalho”, a oração “Ouvir essas pessoas” exerce a função de:",
    "alts": [
     "sujeito do verbo “é”, sendo uma oração subordinada substantiva subjetiva dentro do período.",
@@ -186,7 +180,7 @@
    "cmd": "Assinale a alternativa em que o verbo consistir está corretamente regido pela preposição que antecede o pronome relativo “que”.",
    "alts": [
     "A tarefa em que consiste o recenseamento exige atenção constante do recenseador em cada área.",
-    "A tarefa de que consiste o recenseamento exige atenção constante do recenseador em cada área.",
+    "A tarefa que consiste o recenseamento exige atenção constante do recenseador em cada área.",
     "A tarefa a que consiste o recenseamento exige atenção constante do recenseador em cada área.",
     "A tarefa com que consiste o recenseamento exige atenção constante do recenseador em cada área.",
     "A tarefa para que consiste o recenseamento exige atenção constante do recenseador em cada área."
@@ -194,7 +188,7 @@
    "ans": "A",
    "ex": {
     "A": "Consistir pede em: consiste em alguma coisa, e a frase fica correta com em que.",
-    "B": "De não é a preposição de consistir: a expressão é consistir em, e não consistir de.",
+    "B": "Sem preposição, falta o em que consistir exige.",
     "C": "A não serve, porque consistir não pede a; esse verbo exige em, no sentido de compor-se de algo.",
     "D": "Com não é regido por consistir, que pede em, e não com, nesse sentido de compor-se de algo.",
     "E": "Para não é a preposição de consistir: o verbo pede em, e não para, que indica finalidade."
@@ -235,28 +229,32 @@
   {
    "tag": "concordância nominal",
    "dif": "média",
-   "cmd": "Assinale a alternativa em que a palavra “meio” está empregada de acordo com a norma.",
+   "cmd": "No texto, lemos que “a recenseadora chegou cansada ao ponto de ônibus”. Assinale a alternativa em que a palavra “meio” está empregada de acordo com a norma.",
    "alts": [
-    "Ela chegou meio cansada, mas terminou o trabalho da área rural no mesmo dia.",
-    "Ela chegou meia cansada, mas terminou o trabalho da área rural no mesmo dia.",
-    "Ela chegou meios cansada, mas terminou o trabalho da área rural no mesmo dia.",
-    "Ela chegou meio cansadas, mas terminou o trabalho da área rural no mesmo dia.",
-    "Ela chegou meias cansada, mas terminou o trabalho da área rural no mesmo dia."
+    "Ela chegou meio cansada, mas terminou o trabalho no mesmo dia.",
+    "Ela chegou meia cansada, mas terminou o trabalho no mesmo dia.",
+    "Ela chegou meios cansada, mas terminou o trabalho no mesmo dia.",
+    "Ela chegou meio cansadas, mas terminou o trabalho no mesmo dia.",
+    "Ela chegou meias cansada, mas terminou o trabalho no mesmo dia."
    ],
    "ans": "A",
    "ex": {
-    "A": "Meio, como advérbio antes de adjetivo, fica invariável; cansada concorda com ela, no feminino singular.",
-    "B": "Meia concordaria com cansada, mas meio aqui é advérbio, e advérbio não varia de gênero.",
-    "C": "Meios é plural, e a frase fala de uma só pessoa; meio é advérbio, que não concorda com nada.",
-    "D": "Cansadas está no plural, mas a frase fala de uma só pessoa; o certo é cansada, no feminino singular.",
-    "E": "Meias sugere plural e não se liga a substantivo algum; meio é advérbio, que não concorda."
+    "A": "Meio, como advérbio antes de adjetivo, fica invariável; cansada concorda com ela.",
+    "B": "Meia é adjetivo feminino e não acompanha outro adjetivo como advérbio.",
+    "C": "Meios é plural masculino e não combina com cansada no singular.",
+    "D": "Cansadas está no plural, mas a pessoa é uma só, no singular.",
+    "E": "Meias não é usado como advérbio, e cansada está no singular."
    },
    "traps": {
     "B": "formula",
     "C": "formula",
     "D": "formula",
     "E": "formula"
-   }
+   },
+   "base": [
+    "Para chegar às casas afastadas, a equipe pegou a estrada da região logo cedo. Ao fim do dia, quase todos os questionários estavam preenchidos, e ninguém reclamou do atraso no ônibus.",
+    "A recenseadora chegou cansada ao ponto de ônibus, mas sorriu ao ver a supervisora. Os moradores dizem que o transporte precisa melhorar, pois a viagem é longa e cansativa."
+   ]
   },
   {
    "tag": "classes de palavras",

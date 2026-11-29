@@ -1,0 +1,33 @@
+# Briefing de subagente: PT2, aplicar a revisão do Opus
+PROJETO: app de estudos para a prova de Recenseador do IBGE (Cesgranrio, Edital 03/2026, nível fundamental). Pasta: C:/Users/User/censo-de-ouro (git-bash no Windows).
+CONTEXTO: o revisor forte (Opus) leu a estação PT2 depois de uma rodada de correções e achou os problemas abaixo. VOCÊ NÃO DEVE CONFIAR CEGAMENTE: o revisor também erra. Para CADA item: (1) vá ao arquivo e à posição indicados (posição 0-based dentro de "qs" do arquivo; a questão é identificada também pela descrição); (2) confira a alegação na fonte (gramática normativa de consenso (Cegalla, Bechara, Houaiss/VOLP, Acordo de 1990); conteudo/PT2.json) ou refazendo a conta em Python; (3) se confirmada, aplique a correção sugerida (pode melhorar a redação, mas mantenha o sentido e os fatos); se não confirmada, NÃO aplique e explique no relatório.
+COMO EDITAR: script Python (grave com a ferramenta de escrever arquivo; rode com C:/Users/User/AppData/Local/Programs/Python/Python314/python.exe); carregue o JSON, altere só o necessário (alts, ex, traps, cmd, src, base conforme o item), grave com ensure_ascii=False, indent=1; preserve o fim de linha do arquivo (CRLF se já for). Não rode git (exceto git show de leitura), npm, registra-estacoes, fm.mjs. Só arquivos da sua estação (PT2).
+REGRAS QUE CONTINUAM VALENDO: uma só alternativa correta de fato; erradas plausíveis e com a mesma estrutura da certa, sem "sempre/nunca/somente/apenas/todos/nenhum/qualquer/exclusivamente/necessariamente/obrigatoriamente" como pista; ex de cada alternativa diz a verdade e descreve a conta ou o erro que leva a ela, sem citar letras; traps coerentes (oposto, unidade, formula, detalhe, exagero, conteudo: "exagero" é só para afirmações absolutas). Português correto.
+Gramática: use só regra de consenso (Cegalla, Bechara, Houaiss/VOLP, Acordo Ortográfico de 1990). Se um item do revisor for controverso, prefira simplificar o caso a insistir. Teoria (html, resumo, cartoes, vf) e questões: corrija o texto exato indicado. ATENÇÃO AO TEXTO-BASE: o banco de PT precisa manter pelo menos 50% das questões ancoradas em texto (a prova real tem quase 100%); por isso, quando o revisor disser que a pergunta não depende do texto ou que o enunciado entrega a resposta, NÃO resolva apagando o campo base: reescreva a pergunta para depender de um trecho real do texto (citado entre aspas, copiado literalmente) sem que o trecho traga a forma certa pedida, ou ajuste o texto-base. Apague o base só se for impossível, e diga qual questão foi. Quando o revisor pedir para mudar um texto-base compartilhado por várias questões, mude o MESMO texto em todas as questões que o repetem (procure o parágrafo nas questões da estação, inclusive nos arquivos extra). Depois da correção, ao rodar o teste de vícios, nenhuma linha da sua estação pode aparecer em texto-base decorativo. REGRA EXTRA DESTA RODADA: quando o texto-base trouxer a frase da alternativa certa (o texto entrega a resposta), mude o TEXTO-BASE ou a alternativa certa de modo que a certa NÃO seja cópia do texto, mantendo a pergunta ancorada num trecho do texto. Se o mesmo texto-base é repetido em várias questões, altere todas as cópias iguais.
+ITENS DO OPUS PARA PT2:
+PT2 | vf 10 | AJUSTE | O "why" diz que "por quê" não se usa no meio da frase, mas ele aparece no meio quando vem antes de pausa forte ("Saiu sem dizer por quê, e ninguém perguntou"). Afirmação nova: "Por quê deve ser usado no meio da frase, sem pausa depois dele, como em “Não sei por quê ela saiu”." (v: false). Why novo: "Por quê só se usa no fim da frase ou antes de pausa forte; sem pausa, usa-se por que."
+
+PT2 | qs[0], alternativa D | AJUSTE | A vírgula antes de "e" com sujeitos diferentes é recomendada por várias gramáticas, então D pode ser vista como uma segunda INCORRETA. Alternativa nova: "O morador respondeu às perguntas, e o recenseador anotou tudo com cuidado." Ex novo: "Está correta: a vírgula antes de “e” é aceita porque as orações têm sujeitos diferentes."
+
+PT2 | qs[0], cmd | AJUSTE | O trecho citado é a frase sem vírgula e entrega o erro de A. Texto novo: "No texto, o supervisor orienta a equipe antes da coleta. Assinale a alternativa em que a pontuação está INCORRETA."
+
+PT2 | qs[0], base, 1º parágrafo | AJUSTE | Mistura de tempos ("recebem … e cada um recebeu"). Texto novo: "Os recenseadores que trabalham no campo recebem treinamento antes da coleta. Naquele dia, cada um recebeu três itens: …"
+
+PT2 | qs[2], cmd | AJUSTE | O trecho citado repete a alternativa correta C quase palavra por palavra. Texto novo: "No texto, o supervisor distribui o material da coleta. Assinale a alternativa em que os dois-pontos estão usados corretamente."
+
+PT2 | qs[1], cmd | AJUSTE | Citar o aviso já pontuado ("Pessoal, a coleta…") elimina C e E de graça. Texto novo: "No texto, o supervisor começa a reunião com um aviso à equipe. Assinale a alternativa em que a pontuação do aviso está correta."
+
+PT2 | qs[4], alternativa E | AJUSTE | Só a alternativa correta termina com "de manhã", o que denuncia o gabarito. Alternativa nova: "Ninguém sabia por que a supervisora marcou a reunião tão cedo naquela quinta-feira."
+
+PT2 | qs[6], ex B | AJUSTE | "Vem de excetuar" é etimologia imprecisa. Texto novo: "Está correta: exceção se escreve com xc e ç, como exceto e excetuar, da mesma família; ss é a grafia de excesso."
+
+PT2 | qs[7] e qs[8], base | AJUSTE | Dois problemas no texto-base:
+- O "portanto" não tem premissa, e "a tarefa" não tem referente.
+- Há troca de tempo verbal ("confere… compra" no presente, entre frases no passado).
+
+Texto novo: "Lá, o recenseador conferiu o crachá e comprou uma lâmpada nova para o posto de apoio, além de café e pão. O lojista recebeu bem a equipe e mostrou os produtos com paciência, sem pressa para fechar a venda." Ajustar o cmd de qs[7] para citar "conferiu o crachá" e o de qs[8] para citar "comprou uma lâmpada nova".
+
+PT2 | qs[9], base, 4º parágrafo | AJUSTE | As frases embaralhadas começam com "Por fim, entrega…" sem sujeito: o referente "o recenseador" só aparece na última frase. A pergunta também não depende do texto, porque o cmd já lista as frases. Remover o 4º parágrafo do texto-base e deixar as frases só no cmd.
+
+VALIDAR: node tools/build-conteudo.mjs PT2  ("conteúdo OK", máx. 3 tentativas). Depois node tests/vies.test.mjs --relatorio e olhe as linhas da sua estação (PT2): a certa mais longa e mais curta cada uma entre 10% e 30% e nenhuma linha PT2 em "TAMANHO FORA DA FAIXA" (certa entre 0,65x e 1,4x do tamanho médio das erradas).
+RELATÓRIO FINAL (curto): saída real do validador e do teste; itens aplicados e itens recusados (com o motivo e a prova); qualquer gabarito que ache errado (relate).

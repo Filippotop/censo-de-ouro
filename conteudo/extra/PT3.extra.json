@@ -3,10 +3,6 @@
   {
    "tag": "numeral",
    "dif": "difícil",
-   "base": [
-    "Na sede, a recenseadora pegou o material da semana e um crachá. Pela manhã, chegou cedo à fazenda, pois a gente da região costuma sair para o trabalho antes das sete.",
-    "Ela trouxe os formulários e pediu ao morador que anotasse os dados da família, com calma."
-   ],
    "cmd": "Em qual alternativa a palavra destacada entre aspas é numeral?",
    "alts": [
     "Ela recebeu “dez” formulários para a área rural, um para cada família cadastrada no setor.",
@@ -34,25 +30,21 @@
   {
    "tag": "concordância verbal",
    "dif": "difícil",
-   "base": [
-    "Na sede, a recenseadora pegou o material da semana e um crachá. Pela manhã, chegou cedo à fazenda, pois a gente da região costuma sair para o trabalho antes das sete.",
-    "Ela trouxe os formulários e pediu ao morador que anotasse os dados da família, com calma."
-   ],
-   "cmd": "Assinale a alternativa em que a forma verbal concorda com o sujeito de acordo com a norma.",
+   "cmd": "No texto, a equipe “conferiu o horário que o morador tinha marcado para a próxima visita”. Assinale a alternativa em que a forma verbal concorda com o sujeito de acordo com a norma.",
    "alts": [
-    "A gente chegaram cedo à fazenda, antes do horário que o morador tinha marcado para a visita.",
-    "A gente chegou cedo à fazenda, antes do horário que o morador tinha marcado para a visita.",
-    "Eles chegou cedo à fazenda, antes do horário que o morador tinha marcado para a visita.",
-    "Vossa Senhoria chegaram cedo à fazenda, antes do horário que o morador tinha marcado para a visita.",
-    "Faltou dois formulários no envelope que a recenseadora levou para a área rural ontem."
+    "A gente chegaram cedo à fazenda, antes do horário marcado pelo morador.",
+    "A gente chegou cedo à fazenda, antes do horário marcado pelo morador.",
+    "Eles chegou cedo à fazenda, antes do horário marcado pelo morador.",
+    "Vossa Senhoria chegaram cedo à fazenda, antes do horário marcado pelo morador.",
+    "Faltou dois formulários no envelope que a recenseadora levou para a área."
    ],
    "ans": "B",
    "ex": {
-    "A": "Com a gente, o verbo fica no singular: chegou, não chegaram.",
-    "B": "A gente leva o verbo à terceira pessoa do singular: chegou.",
-    "C": "Eles é plural: o verbo deveria ser chegaram.",
-    "D": "Vossa Senhoria pede verbo no singular: chegou.",
-    "E": "Dois formulários é sujeito plural: o verbo deveria ser faltaram."
+    "A": "A gente é sujeito de terceira pessoa singular; chegaram está no plural e não concorda.",
+    "B": "A gente leva verbo no singular: chegou concorda com ela.",
+    "C": "Eles é plural; chegou está no singular e não concorda.",
+    "D": "Vossa Senhoria pede verbo na terceira pessoa do singular: chegou, não chegaram.",
+    "E": "Dois formulários é sujeito plural; faltou está no singular e não concorda."
    },
    "traps": {
     "A": "formula",
@@ -60,15 +52,15 @@
     "D": "formula",
     "E": "formula"
    },
-   "src": ""
+   "src": "",
+   "base": [
+    "Ao chegar ao sítio, a equipe leu o aviso que estava na porteira. Depois do almoço, a supervisora levou à fazenda os questionários e as plantas do setor.",
+    "A recenseadora agradeceu ao morador ao final da visita, pois ele respondeu a todas as perguntas. Antes de sair, a equipe conferiu o horário que o morador tinha marcado para a próxima visita."
+   ]
   },
   {
    "tag": "classes de palavras",
    "dif": "difícil",
-   "base": [
-    "O recenseador saiu cedo da cidade e foi até a fazenda de um morador conhecido. A visita foi rápida, mas os formulários exigiram revisão, porque algumas respostas estavam incompletas.",
-    "Ao final, ele registrou no caderno o horário de cada etapa do trabalho."
-   ],
    "cmd": "No trecho “A visita foi rápida, mas os formulários exigiram revisão”, a palavra “mas” é classificada como:",
    "alts": [
     "conjunção aditiva, que soma a necessidade de revisão à rapidez da visita, sem contraste.",
@@ -91,16 +83,15 @@
     "D": "conteudo",
     "E": "conteudo"
    },
-   "src": ""
+   "src": "",
+   "base": [
+    "Na semana da pesquisa, a recenseadora visitou a área rural com a equipe. A visita foi rápida, mas os formulários exigiram revisão antes do envio à supervisora."
+   ]
   },
   {
    "tag": "concordância verbal",
    "dif": "difícil",
-   "base": [
-    "O recenseador saiu cedo da cidade e foi até a fazenda de um morador conhecido. A visita foi rápida, mas os formulários exigiram revisão, porque algumas respostas estavam incompletas.",
-    "Ao final, ele registrou no caderno o horário de cada etapa do trabalho."
-   ],
-   "cmd": "Assinale a alternativa em que a concordância com as horas está de acordo com a norma.",
+   "cmd": "No texto, o recenseador chegou à fazenda “às duas horas”. Assinale a alternativa em que a concordância com as horas está de acordo com a norma.",
    "alts": [
     "Era duas horas quando o recenseador chegou à fazenda, e o morador já tinha saído.",
     "Foi duas horas quando o recenseador chegou à fazenda, e o morador já tinha saído.",
@@ -112,7 +103,7 @@
    "ex": {
     "A": "Era fica no singular, mas com duas horas o verbo vai ao plural.",
     "B": "Foi é singular e não concorda com duas horas, que pede o plural: eram.",
-    "C": "Uma hora é singular: o verbo deveria ser é, não são.",
+    "C": "Uma hora é singular, e a frase está no passado: o verbo deveria ser era, não são.",
     "D": "Duas horas é plural: o verbo ser vai ao plural, eram.",
     "E": "Uma hora pede verbo no singular: era, não eram."
    },
@@ -122,16 +113,15 @@
     "C": "formula",
     "E": "formula"
    },
-   "src": ""
+   "src": "",
+   "base": [
+    "O recenseador combinou com o morador uma visita para a tarde. Ele chegou à fazenda às duas horas, mas o morador já tinha saído para o trabalho."
+   ]
   },
   {
    "tag": "concordância nominal",
    "dif": "média",
-   "base": [
-    "A recenseadora terminou a visita ao fim da tarde e agradeceu ao morador pela colaboração. Antes de se despedir, revisou as respostas e percebeu que alguns dados precisavam de nova conferência.",
-    "Ela marcou a volta para a manhã seguinte, antes de enviar o material à supervisora."
-   ],
-   "cmd": "A recenseadora agradeceu ao morador ao final da visita. Assinale a fala dela que está de acordo com a norma.",
+   "cmd": "No texto, lemos que “a recenseadora agradeceu ao morador”. Assinale a fala dela que está de acordo com a norma.",
    "alts": [
     "Ela disse ao morador: “Obrigado pela atenção que o senhor deu à pesquisa.”",
     "Ela disse ao morador: “Obrigadas pela atenção que o senhor deu à pesquisa.”",
@@ -141,11 +131,11 @@
    ],
    "ans": "E",
    "ex": {
-    "A": "Obrigado é masculino; quem fala é uma mulher, por isso o adjetivo vai ao feminino.",
-    "B": "Obrigadas é plural; a fala é de uma pessoa só, no singular.",
-    "C": "Obrigados é masculino plural e não se refere à recenseadora.",
-    "D": "Pela atenções mistura singular e plural: com atenções, o certo seria pelas.",
-    "E": "Obrigada concorda com a recenseadora, mulher, no feminino singular."
+    "A": "Obrigado está no masculino; a recenseadora é mulher, então deveria ser obrigada.",
+    "B": "Obrigadas está no plural; a fala é de uma só pessoa, no singular.",
+    "C": "Obrigados está no masculino plural; não concorda com a recenseadora.",
+    "D": "Atenções está no plural, mas a palavra correta é atenção, no singular.",
+    "E": "Obrigada está no feminino singular e concorda com a recenseadora que fala."
    },
    "traps": {
     "A": "formula",
@@ -153,15 +143,15 @@
     "C": "formula",
     "D": "formula"
    },
-   "src": ""
+   "src": "",
+   "base": [
+    "Ao chegar ao sítio, a equipe leu o aviso que estava na porteira. Depois do almoço, a supervisora levou à fazenda os questionários e as plantas do setor.",
+    "A recenseadora agradeceu ao morador ao final da visita, pois ele respondeu a todas as perguntas. Antes de sair, a equipe conferiu o horário que o morador tinha marcado para a próxima visita."
+   ]
   },
   {
    "tag": "concordância nominal",
    "dif": "difícil",
-   "base": [
-    "A recenseadora terminou a visita ao fim da tarde e agradeceu ao morador pela colaboração. Antes de se despedir, revisou as respostas e percebeu que alguns dados precisavam de nova conferência.",
-    "Ela marcou a volta para a manhã seguinte, antes de enviar o material à supervisora."
-   ],
    "cmd": "Assinale a alternativa em que a expressão “é necessário” está de acordo com a norma.",
    "alts": [
     "É necessário conferir os dados antes do envio, pois um erro pode alterar o total da região.",
@@ -189,10 +179,6 @@
   {
    "tag": "pronome de tratamento",
    "dif": "média",
-   "base": [
-    "Na carta, o instituto tratou o coordenador da área por Vossa Senhoria e pediu a lista dos formulários enviados.",
-    "Segundo um morador, os recenseadores teriam visitado as casas da área rural na semana passada; o relatório ainda não confirma a data, e a informação precisa ser verificada."
-   ],
    "cmd": "Assinale a alternativa em que a concordância verbal está de acordo com a norma.",
    "alts": [
     "Vossa Senhoria receberam o crachá e o mapa da área, conforme o aviso enviado pelo instituto.",
@@ -226,19 +212,19 @@
    ],
    "cmd": "Ao usar a forma verbal “teriam visitado”, o texto apresenta a visita como:",
    "alts": [
-    "um fato confirmado pelo relatório, sem qualquer dúvida sobre a data em que aconteceu.",
-    "uma ordem dada aos recenseadores para que visitem as casas na próxima semana, com data certa.",
+    "um fato confirmado pelo relatório, pois a data da visita já consta nele.",
+    "uma ordem dada aos recenseadores, pois a visita ainda deve ocorrer na próxima semana.",
     "uma possibilidade ainda sem confirmação, pois a informação vem de um morador e não do relatório.",
-    "uma tarefa que terminou por completo na semana passada, com todas as casas já registradas.",
-    "uma visita marcada para o futuro, com data certa e responsável já escolhido pela supervisora."
+    "uma tarefa concluída na semana passada, pois as casas da área já estão registradas.",
+    "uma visita marcada para o futuro, pois a supervisora já escolheu a data e o responsável."
    ],
    "ans": "C",
    "ex": {
-    "A": "Ao contrário do que diz o texto, o relatório ainda não confirma a visita nem a data.",
-    "B": "O futuro do pretérito condicional não dá ordem; o trecho relata uma informação de morador.",
-    "C": "Teriam indica fato não confirmado, relatado por outra pessoa: é uma possibilidade.",
-    "D": "Teriam visitado não diz que a tarefa terminou; o texto não fala de registro completo.",
-    "E": "Não há data marcada nem responsável no trecho; a informação não tem futuro certo."
+    "A": "Ela faz o oposto: o texto diz que o relatório ainda não confirma a data.",
+    "B": "O texto não fala de ordem nem de próxima semana; a forma “teriam visitado” relata uma visita.",
+    "C": "Está correta: “teriam” indica possibilidade, e o texto deixa claro que a informação não foi confirmada.",
+    "D": "Exagero: o texto não diz que a tarefa terminou; diz apenas que a data não foi confirmada.",
+    "E": "O texto não fala de visita futura com data certa; a forma verbal indica possibilidade passada."
    },
    "traps": {
     "A": "oposto",
@@ -251,25 +237,21 @@
   {
    "tag": "classes de palavras",
    "dif": "média",
-   "base": [
-    "A casa que o recenseador visitou fica perto da escola, e a família respondeu com paciência a todas as perguntas.",
-    "Eles chegaram mais cedo que os outros recenseadores da equipe, por isso conseguiram terminar a área antes do almoço. Na volta, o supervisor pediu um relatório curto sobre o trabalho do dia."
-   ],
    "cmd": "Na frase “Eles chegaram mais cedo que os outros”, a palavra “mais” é classificada como:",
    "alts": [
-    "pronome indefinido, que acompanha um substantivo e indica uma quantidade maior de algo.",
-    "adjetivo, que qualifica um substantivo e concorda com ele em gênero e número.",
-    "conjunção, que liga duas orações e indica uma comparação entre a chegada e o trabalho.",
-    "advérbio, que modifica o advérbio “cedo” e indica em que grau a chegada foi antecipada.",
-    "substantivo, que nomeia uma quantidade maior de tempo gasto no início do trabalho."
+    "pronome indefinido, que acompanha um substantivo e indica uma quantidade maior.",
+    "adjetivo, que qualifica um substantivo e concorda com ele em número.",
+    "conjunção, que liga duas orações e indica uma comparação entre elas.",
+    "advérbio, que modifica o advérbio “cedo” e indica o grau da chegada.",
+    "substantivo, que nomeia uma quantidade maior de tempo gasto no início."
    ],
    "ans": "D",
    "ex": {
-    "A": "Pronome indefinido acompanha um nome; mais aqui modifica cedo, e não há nome.",
-    "B": "Adjetivo qualifica substantivo; mais não qualifica nenhum nome na frase.",
-    "C": "Conjunção liga orações; mais fica dentro de uma oração e não as liga.",
-    "D": "Mais modifica cedo, um advérbio, e indica grau: é advérbio de intensidade.",
-    "E": "Substantivo nomeia coisa ou ser; mais não nomeia tempo nem quantidade."
+    "A": "Pronome indefinido acompanha substantivo; mais aqui modifica cedo, não nome.",
+    "B": "Adjetivo qualifica substantivo; mais não qualifica substantivo algum na frase.",
+    "C": "Conjunção liga orações; mais aqui não liga orações, e a comparação é feita por que.",
+    "D": "Mais intensifica o advérbio cedo, por isso é advérbio.",
+    "E": "Substantivo nomeia coisas; mais não nomeia quantidade nem vem com artigo."
    },
    "traps": {
     "A": "conteudo",
@@ -277,15 +259,15 @@
     "C": "conteudo",
     "E": "conteudo"
    },
-   "src": ""
+   "src": "",
+   "base": [
+    "Na vida no interior, o dia começa cedo. Ele trabalhou com atenção na área rural e voltou para casa ao entardecer, com os sapatos cheios de barro.",
+    "Os vizinhos disseram que eles chegaram mais cedo que os outros à roça, porque conhecem bem o caminho. Ao fim da semana, foram enviados os questionários à cidade."
+   ]
   },
   {
    "tag": "classes de palavras",
    "dif": "difícil",
-   "base": [
-    "A casa que o recenseador visitou fica perto da escola, e a família respondeu com paciência a todas as perguntas.",
-    "Eles chegaram mais cedo que os outros recenseadores da equipe, por isso conseguiram terminar a área antes do almoço. Na volta, o supervisor pediu um relatório curto sobre o trabalho do dia."
-   ],
    "cmd": "Na frase “A casa que o recenseador visitou fica perto da escola”, a palavra “que” é classificada como:",
    "alts": [
     "conjunção integrante, que introduz uma oração completiva ligada ao verbo “visitou” na frase.",
@@ -313,10 +295,6 @@
   {
    "tag": "particípio",
    "dif": "difícil",
-   "base": [
-    "Na última semana, a equipe organizou os envelopes da área rural e conferiu cada formulário. Antes do prazo, o material seguiu para a sede, e a supervisora guardou uma cópia do relatório.",
-    "Os mapas da área ficaram com o coordenador, que os usou no planejamento da pesquisa seguinte."
-   ],
    "cmd": "Assinale a alternativa em que a forma verbal está de acordo com a norma.",
    "alts": [
     "Os recenseadores tinham enviado os formulários à supervisora antes do prazo final da pesquisa.",
@@ -344,25 +322,21 @@
   {
    "tag": "adjetivo anexo",
    "dif": "média",
-   "base": [
-    "Na última semana, a equipe organizou os envelopes da área rural e conferiu cada formulário. Antes do prazo, o material seguiu para a sede, e a supervisora guardou uma cópia do relatório.",
-    "Os mapas da área ficaram com o coordenador, que os usou no planejamento da pesquisa seguinte."
-   ],
-   "cmd": "Assinale a alternativa em que o adjetivo anexo está de acordo com a norma.",
+   "cmd": "No texto, lemos que “foram enviados os questionários”. Assinale a alternativa em que o adjetivo anexo está de acordo com a norma.",
    "alts": [
-    "Segue anexos os mapas da área rural, que foram conferidos pela supervisora na última semana.",
-    "Seguem anexos os mapas da área rural, que foram conferidos pela supervisora na última semana.",
-    "Seguem anexo os mapas da área rural, que foram conferidos pela supervisora na última semana.",
-    "Seguem anexa os mapas da área rural, que foram conferidos pela supervisora na última semana.",
-    "Seguem anexar os mapas da área rural, que foram conferidos pela supervisora na última semana."
+    "Segue anexos os mapas da área rural, que foram conferidos pela supervisora.",
+    "Seguem anexos os mapas da área rural, que foram conferidos pela supervisora.",
+    "Seguem anexo os mapas da área rural, que foram conferidos pela supervisora.",
+    "Seguem anexa os mapas da área rural, que foram conferidos pela supervisora.",
+    "Seguem anexar os mapas da área rural, que foram conferidos pela supervisora."
    ],
    "ans": "B",
    "ex": {
-    "A": "Segue está no singular, e o sujeito mapas é plural: o verbo deveria ser seguem.",
-    "B": "Seguem concorda com mapas, plural; anexos concorda com mapas, masculino plural.",
-    "C": "Anexo está no singular, e mapas é plural: o adjetivo deveria ser anexos.",
-    "D": "Anexa é feminina, e mapas é masculino: o adjetivo deveria ser anexos.",
-    "E": "Anexar é infinitivo, que não concorda com mapas; o adjetivo é anexos."
+    "A": "Segue é singular, mas mapas é plural: seguem é a forma que concorda com os mapas.",
+    "B": "Anexo concorda com mapas, que é masculino plural: seguem anexos.",
+    "C": "Anexo fica no singular, mas mapas é plural: anexos deveria concordar.",
+    "D": "Anexa é feminina; mapas é masculino, então anexo deveria ser masculino.",
+    "E": "Anexar é verbo no infinitivo; anexo é adjetivo e não aparece como verbo."
    },
    "traps": {
     "A": "formula",
@@ -370,7 +344,11 @@
     "D": "formula",
     "E": "conteudo"
    },
-   "src": ""
+   "src": "",
+   "base": [
+    "Na vida no interior, o dia começa cedo. Ele trabalhou com atenção na área rural e voltou para casa ao entardecer, com os sapatos cheios de barro.",
+    "Os vizinhos disseram que eles chegaram mais cedo que os outros à roça, porque conhecem bem o caminho. Ao fim da semana, foram enviados os questionários à cidade."
+   ]
   }
  ],
  "cartoes": [

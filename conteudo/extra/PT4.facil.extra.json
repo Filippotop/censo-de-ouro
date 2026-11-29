@@ -1,0 +1,112 @@
+{
+ "qs": [
+  {
+   "tag": "crase",
+   "dif": "fácil",
+   "src": "Anexo III do edital, Língua Portuguesa",
+   "cmd": "Assinale a frase em que o uso da crase está correto.",
+   "alts": [
+    "Ele foi à feira com a esposa.",
+    "Ele foi a feira com a esposa.",
+    "Ele foi à mercado com a esposa.",
+    "Ele foi às feira com a esposa.",
+    "Ele foi aos feira com a esposa."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Ir pede a; a + a feira, palavra feminina, forma à.",
+    "B": "Falta a crase: a preposição a se junta ao a feminino de feira.",
+    "C": "Mercado é masculino: diante dele, a preposição forma ao, sem crase.",
+    "D": "Às é plural; feira está no singular, e a forma é à.",
+    "E": "Aos é masculino plural; feira é feminina singular, e a forma é à."
+   },
+   "traps": {
+    "B": "formula",
+    "C": "conteudo",
+    "D": "formula",
+    "E": "formula"
+   }
+  },
+  {
+   "tag": "regência verbal",
+   "dif": "fácil",
+   "src": "Anexo III do edital, Língua Portuguesa",
+   "cmd": "Assinale a frase em que o verbo chegar está com a preposição correta.",
+   "alts": [
+    "Chegamos à cidade ao meio-dia.",
+    "Chegamos na cidade ao meio-dia.",
+    "Chegamos a a cidade ao meio-dia.",
+    "Chegamos às cidade ao meio-dia.",
+    "Chegamos com a cidade ao meio-dia."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Chegar pede a; a + a cidade forma à cidade, com crase.",
+    "B": "Na é em + a, construção coloquial de chegar em; a norma culta usa chegar a.",
+    "C": "A + a se contrai em à; a forma a a não está de acordo com a norma.",
+    "D": "Às é plural; cidade é singular, e a forma é à.",
+    "E": "Com não é a preposição que chegar rege."
+   },
+   "traps": {
+    "B": "conteudo",
+    "C": "formula",
+    "D": "formula",
+    "E": "conteudo"
+   }
+  },
+  {
+   "tag": "pronomes",
+   "dif": "fácil",
+   "src": "Anexo III do edital, Língua Portuguesa",
+   "cmd": "Assinale a frase em que o pronome depois da preposição entre está de acordo com a norma.",
+   "alts": [
+    "Não há segredo entre mim e ti.",
+    "Não há segredo entre eu e ti.",
+    "Não há segredo entre me e ti.",
+    "Não há segredo entre mim e tu.",
+    "Não há segredo entre eu e tu."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Depois de entre, usam-se os tônicos mim e ti.",
+    "B": "Eu é pronome reto e não aparece depois de preposição: o certo é mim.",
+    "C": "Me é oblíquo átono e não se usa depois de preposição: o certo é mim.",
+    "D": "Tu é pronome reto e não se usa depois de preposição: o certo é ti.",
+    "E": "Eu e tu são pronomes retos; depois de entre, a forma é mim e ti."
+   },
+   "traps": {
+    "B": "conteudo",
+    "C": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   }
+  },
+  {
+   "tag": "voz verbal",
+   "dif": "fácil",
+   "src": "Anexo III do edital, Língua Portuguesa",
+   "cmd": "Assinale a frase em que o verbo está na voz passiva.",
+   "alts": [
+    "O recenseador visitou a casa no domingo.",
+    "A casa foi visitada pelo recenseador no domingo.",
+    "O recenseador se apresentou à família no domingo.",
+    "A casa existe desde o último censo.",
+    "O recenseador visita a casa no domingo."
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "Voz ativa: o recenseador pratica a ação sobre a casa.",
+    "B": "Ser e particípio: a casa sofre a ação, e o verbo está na voz passiva analítica.",
+    "C": "Verbo com se: o sujeito pratica a ação sobre si mesmo; não é passiva.",
+    "D": "Existir é intransitivo e não tem voz passiva.",
+    "E": "Voz ativa: o recenseador pratica a ação, no presente."
+   },
+   "traps": {
+    "A": "oposto",
+    "C": "conteudo",
+    "D": "conteudo",
+    "E": "oposto"
+   }
+  }
+ ]
+}

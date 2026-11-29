@@ -6,9 +6,9 @@
    "cmd": "Um recenseador está caminhando em direção a uma propriedade rural e quer estimar, sem fazer conta, a distância entre dois pontos do mapa do setor. Que recurso a apostila sugere para essa estimativa rápida?",
    "alts": [
     "Medir com o polegar e o indicador diretamente na escala gráfica e transferir essa medida para o trecho que se deseja medir.",
-    "Medir com um barbante e multiplicar o comprimento obtido pelo número de quadras do mapa, conforme a apostila recomenda.",
-    "Consultar o descritivo do setor, que traz em quilômetros a distância entre cada par de pontos localizados no mapa.",
-    "Usar a imagem de satélite, que mostra a distância exata entre os pontos, sem necessidade de nenhuma medição no mapa.",
+    "Medir com um barbante e multiplicar o comprimento obtido pelo número de quadras do mapa, conforme a apostila recomenda ao planejar o deslocamento.",
+    "Consultar o descritivo do setor, que traz em quilômetros a distância entre cada par de pontos localizados no mapa e na imagem de satélite.",
+    "Usar a imagem de satélite, que mostra a distância exata entre os pontos do setor, sem precisar medir nada no mapa impresso.",
     "Contar os símbolos da legenda e somar cem metros a cada um deles, para obter uma estimativa do percurso até o destino."
    ],
    "ans": "A",
@@ -142,7 +142,7 @@
    "cmd": "Ao planejar o acesso a um setor rural, você consulta a apostila sobre caminhos, ramais e acessos secundários. Segundo a apostila, qual afirmação sobre esses caminhos está INCORRETA?",
    "alts": [
     "São geralmente menores que as rodovias e estradas principais, por serem acessos de menor porte dentro do setor.",
-    "Tendem a não possuir nenhum tipo de pavimentação, o que pode exigir mais cuidado no deslocamento em certos trechos.",
+    "Tendem a não ser pavimentados, o que pode exigir mais cuidado no deslocamento em certos trechos.",
     "Às vezes exigem veículos tracionados ou motocicletas para serem percorridos, conforme as condições de tráfego do momento.",
     "São proibidos como delimitadores de setores, por serem vias informais que não podem ser usadas nessa função.",
     "Permitem fácil identificação em campo, o que facilita a distinção entre diferentes setores censitários vizinhos."
@@ -169,10 +169,10 @@
    "cmd": "Ao analisar uma imagem de satélite do seu setor, você percebe que uma estrada acompanha um rio e outra liga duas propriedades. Você quer entender qual critério de interpretação da imagem está sendo usado, pois a relação entre os elementos é o que chama atenção. Qual critério é esse?",
    "alts": [
     "Localização, pois a relação entre os elementos, como estradas que acompanham rios ou ligam propriedades, orienta a interpretação.",
-    "Tamanho, pois a comparação entre as dimensões de construções, como galpões e casas, orienta a leitura da imagem de satélite.",
-    "Forma, pois os contornos característicos dos elementos, como o círculo das rotatórias, orientam a identificação na imagem.",
-    "Escala do mapa, pois a relação entre a distância do mapa e a distância do terreno define a posição de cada elemento.",
-    "Cores, pois a identificação de pastagens e telhados por tons específicos orienta a leitura de todos os elementos da imagem."
+    "Tamanho, pois a comparação entre as dimensões de construções, como galpões e casas, orienta a leitura da imagem de satélite e a visita a campo.",
+    "Forma, pois os contornos característicos dos elementos, como o círculo das rotatórias, orientam a identificação na imagem de satélite, antes da visita.",
+    "Escala do mapa, pois a relação entre a distância do mapa e a distância do terreno define a posição de cada elemento na imagem e no mapa impresso.",
+    "Cores, pois a identificação de pastagens e telhados por tons específicos ajuda a reconhecer elementos do terreno na imagem de satélite e a diferenciar pastagens de telhados."
    ],
    "ans": "A",
    "ex": {
@@ -195,15 +195,15 @@
    "dif": "difícil",
    "cmd": "Você recebe o descritivo do seu setor e percebe que há vários itens, entre eles o de Acessibilidade e Observações, que você ainda não entendeu. Antes de planejar o trajeto, precisa saber qual é a finalidade desse item. Qual é a resposta correta, segundo a apostila?",
    "alts": [
-    "Registrar informações sobre o acesso e o percurso do setor, como restrições de acesso que exigem planejamento logístico prévio.",
-    "Listar os setores vizinhos que fazem divisa com o seu setor, para facilitar a coordenação entre os recenseadores.",
-    "Definir o ponto inicial e o ponto final do percurso, indicando a referência usada para começar e encerrar a coleta.",
-    "Indicar os setores que devem ser excluídos da coleta, por estarem contidos dentro do perímetro do seu setor.",
-    "Autorizar a ampliação do perímetro do setor quando o acesso for difícil, desde que o Supervisor seja avisado antes."
+    "Registrar informações sobre o acesso e o percurso do setor, como restrições de acesso que exigem planejamento logístico prévio junto à supervisão.",
+    "Listar os setores vizinhos que fazem divisa com o seu setor, para facilitar a coordenação entre os recenseadores e a supervisão no campo.",
+    "Definir o ponto inicial e o ponto final do percurso, indicando a referência usada para começar e encerrar a coleta de informações no setor.",
+    "Indicar os setores que devem ser excluídos da coleta, por estarem contidos dentro do perímetro do seu setor e não fazerem parte da sua responsabilidade.",
+    "Autorizar a ampliação do perímetro do setor quando o acesso for difícil, desde que o Supervisor seja avisado antes e concorde com a mudança."
    ],
    "ans": "A",
    "ex": {
-    "A": "Correta: este item registra informações sobre o acesso e o percurso, como restrições de acesso (p. 31).",
+    "A": "Correta: este item registra informações sobre o acesso e o percurso, como restrições de acesso que exigem planejamento logístico prévio junto à supervisão (p. 31).",
     "B": "O descritivo não lista setores vizinhos. Essa não é a finalidade do item (p. 28 a 31).",
     "C": "Essa é a função do item Ponto inicial e ponto final, que é outro item do descritivo (p. 28).",
     "D": "Setores a serem excluídos é outro item do descritivo, com função própria (p. 30).",
@@ -279,9 +279,9 @@
    "alts": [
     "Meio centímetro, pois 2,5 km equivalem a 250.000 cm, que devem ser divididos por 500.000 para obter a medida no mapa.",
     "Dois centímetros e meio, pois 2,5 é o valor em quilômetros, e a medida no mapa corresponde a esse mesmo número.",
-    "Cinco centímetros, pois 2,5 km equivalem a 250.000 cm, e ⟦250.000 \\div 50.000 = 5\\text{ cm}⟧ no mapa.",
+    "Cinco centímetros, pois 2,5 km equivalem a 250.000 cm, e ⟦250.000 \\div 50.000 = 5\\text{ cm}⟧ no mapa, com a escala.",
     "Cinquenta centímetros, pois 250.000 cm devem ser divididos por 5.000, em vez de 50.000, para obter a medida no mapa.",
-    "Um centímetro, pois 1 cm no mapa representa 2,5 km no terreno, qualquer que seja a escala utilizada no mapa do setor."
+    "Um centímetro, pois 1 cm no mapa representa 2,5 km no terreno, independentemente da escala usada no mapa do setor."
    ],
    "ans": "C",
    "ex": {
@@ -305,10 +305,10 @@
    "cmd": "Um trecho do limite do seu setor é uma linha seca: parte de um rio e segue 10 km ao norte, sem cerca nem muro. Ao chegar ao local, você precisa conferir esse limite antes de começar a coleta. Como esse limite deve ser conferido em campo, segundo a apostila?",
    "alts": [
     "Confirmando-o no mapa e no descritivo, a partir do elemento visível de referência, já que a linha não está materializada no terreno.",
-    "Procurando uma cerca ou um muro que marque o limite no terreno, pois limites sem materialização não são reconhecidos pela apostila.",
-    "Escolhendo o traçado mais provável, que parece natural na paisagem, para não perder tempo com a conferência do limite.",
-    "Considerando que não existe limite, pois os limites sem materialização não têm validade para a coleta de informações.",
-    "Ampliando o perímetro do setor até o próximo rio visível, para cobrir toda a área sob sua responsabilidade com segurança."
+    "Procurando uma cerca ou um muro que marque o limite no terreno, já que a apostila não reconhece limites sem materialização visível no campo.",
+    "Escolhendo o traçado mais provável, que parece natural na paisagem e que economiza tempo, já que a conferência do limite atrasa o trabalho.",
+    "Considerando que não existe limite, já que os limites sem materialização não têm validade para a coleta de informações no setor.",
+    "Ampliando o perímetro do setor até o próximo rio visível, para cobrir toda a área sob sua responsabilidade com segurança e sem consultar a supervisão."
    ],
    "ans": "A",
    "ex": {

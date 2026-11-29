@@ -147,7 +147,7 @@
    "alts": [
     "Posto censitário, local de trabalho criado temporariamente pelo IBGE para dar suporte à operação e reunir a equipe de uma área.",
     "Município inteiro, que o recenseador percorre do início ao fim com a ajuda do supervisor e do Mapa Municipal Estatístico.",
-    "Setor censitário, a menor área geográfica definida pelo IBGE e unidade territorial de coleta do Censo Agropecuário, prioritariamente rural.",
+    "Setor censitário, a menor área geográfica definida pelo IBGE, usada como unidade de coleta e prioritariamente rural.",
     "Unidade da Federação, dividida pelo IBGE em áreas de coleta de acordo com a população de cada estado e de cada região do País.",
     "Superintendência Estadual (SES), que coordena a coleta de cada área a partir da sua sede na capital do estado e da sua estrutura."
    ],
@@ -175,7 +175,7 @@
     "Agente Censitário Supervisor (ACS), que supervisiona o trabalho dos recenseadores e ministra a eles o treinamento necessário.",
     "Recenseador, responsável pela coleta presencial das informações pesquisadas pelo censo, em rotas diárias determinadas pelo IBGE.",
     "Agente Censitário Administrativo (ACA), que apoia as atividades administrativas executadas pelo Assistente Operacional Regional no posto.",
-    "Analista Censitário Nacional, servidor com nível superior lotado no CNQ, responsável pela supervisão da qualidade em âmbito nacional.",
+    "Analista Censitário Nacional, servidor com nível superior lotado no CNQ, responsável pela supervisão da qualidade em âmbito nacional e pela coordenação dos ACQ do CNQ.",
     "Agente Censitário de Informática (ACI), que presta apoio em questões de tecnologia da informação ao Assistente Operacional Regional."
    ],
    "ans": "D",
@@ -183,7 +183,7 @@
     "A": "O ACS integra a equipe do posto e supervisiona os recenseadores. Por isso não é o cargo procurado (p. 13 e 17).",
     "B": "O recenseador é quem faz a coleta presencial e também integra a equipe do posto (p. 13 e 17).",
     "C": "O ACA faz parte da equipe do posto e apoia o AOR nas tarefas administrativas (p. 13 e 15).",
-    "D": "Correto: o analista nacional é lotado no CNQ, vinculado à Sede, e não compõe a equipe do posto (p. 12, 13 e 15).",
+    "D": "Correto: o analista nacional é lotado no CNQ, vinculado à Sede, supervisiona a qualidade e coordena os ACQ, e não compõe a equipe do posto (p. 12, 13, 14 e 15).",
     "E": "O ACI é membro da equipe do posto e presta apoio de tecnologia da informação ao AOR (p. 13 e 15)."
    },
    "traps": {
@@ -255,7 +255,7 @@
    "cmd": "No meio de uma entrevista, um recenseador percebe que não sabe como preencher um quesito do questionário, e o informante aguarda a resposta. Ele quer seguir a orientação da apostila sobre a quem deve recorrer nessa situação de campo. Segundo a apostila, a quem o recenseador deve se reportar?",
    "alts": [
     "Ao Presidente do IBGE, diretamente, por meio do DMC, assim que surgir uma dúvida técnica ou operacional em campo.",
-    "Ao ACS, que lhe presta orientação técnica e assistência permanente durante o período de realização da coleta de dados.",
+    "Ao ACS, que lhe presta orientação técnica e assistência permanente durante o período de realização da coleta de dados e lhe entrega o material necessário.",
     "Ao próprio informante, para que ele decida a resposta do quesito antes de a entrevista seguir adiante com o recenseador.",
     "Ao Analista Censitário Nacional do CNQ, que responde individualmente a cada recenseador que estiver em campo.",
     "Ao ACA, responsável pelas atividades administrativas do posto, que orienta a parte técnica do questionário preenchido."
@@ -263,7 +263,7 @@
    "ans": "B",
    "ex": {
     "A": "A apostila não manda o recenseador se reportar ao Presidente do IBGE em campo (p. 11 e 18).",
-    "B": "Correto: é ao ACS que o recenseador deve se reportar em caso de dúvida, pois ele presta orientação técnica e assistência (p. 18).",
+    "B": "Correto: é ao ACS que o recenseador deve se reportar em caso de dúvida, pois ele presta orientação técnica e assistência e entrega o material necessário (p. 18).",
     "C": "O informante fornece as respostas, mas a dúvida técnica do recenseador é levada ao ACS (p. 18).",
     "D": "O analista nacional coordena os ACQ do CNQ. Não é a quem o recenseador se reporta em campo (p. 14 e 18).",
     "E": "O ACA apoia as atividades administrativas do AOR. A orientação técnica cabe ao ACS (p. 15 e 18)."
@@ -310,7 +310,7 @@
    "cmd": "Um recenseador chega a um setor em que a lista prévia do DMC traz os endereços de pesquisas anteriores. Em campo, ele encontra também estabelecimentos agropecuários que não aparecem nessa lista. Ele precisa decidir o que fazer com cada um deles e quer seguir o que a apostila diz sobre a visita aos endereços do setor. Segundo a apostila, o que ele deve fazer?",
    "alts": [
     "Visitar só os endereços que já constam da lista prévia, deixando os novos para outra rodada de coleta.",
-    "Visitar todos os endereços de estabelecimentos do setor, mesmo os que não estão na lista, e atualizar a lista no DMC.",
+    "Visitar todos os endereços de estabelecimentos do setor, mesmo os que não estão na lista, e atualizar a lista no DMC, incluindo os novos encontrados.",
     "Deixar de visitar os endereços novos, pois eles não constam da lista prévia e, por isso, não integram a pesquisa.",
     "Considerar a lista prévia definitiva, sem alterá-la, e registrar no DMC só os endereços já conhecidos de pesquisas anteriores.",
     "Visitar os estabelecimentos de grande porte e deixar os demais endereços para a supervisão do ACS decidir depois."
@@ -318,7 +318,7 @@
    "ans": "B",
    "ex": {
     "A": "Diz o contrário: o recenseador deve visitar todos os endereços do setor, inclusive os que não estão na lista (p. 21).",
-    "B": "Correto: o recenseador visita todos os endereços do setor e atualiza a lista prévia com os novos encontrados (p. 21).",
+    "B": "Correto: o recenseador visita todos os endereços do setor e atualiza a lista prévia no DMC, incluindo os novos encontrados (p. 21).",
     "C": "A lista prévia não limita a coleta: os endereços novos devem ser visitados e incluídos na relação (p. 21).",
     "D": "A lista prévia é atualizada em campo: a apostila manda incluir novos endereços e excluir os não encontrados (p. 21).",
     "E": "A apostila não usa porte para escolher quais endereços visitar: todos os do setor devem ser visitados (p. 21)."
@@ -337,7 +337,7 @@
    "cmd": "Um recenseador, ao atualizar a lista prévia de endereços no DMC, procura um estabelecimento que consta da lista e não o encontra em campo, pois o local deixou de existir. Ele pergunta ao ACS o que fazer com esse endereço. Segundo a apostila, qual é a orientação?",
    "alts": [
     "Manter o endereço na lista, sem nova verificação, para preservar o histórico da pesquisa anterior no DMC.",
-    "Excluir o endereço da lista prévia, já que ele não foi encontrado em campo durante a atualização da lista.",
+    "Excluir o endereço da lista prévia, já que ele não foi encontrado em campo, e atualizar a relação de endereços do setor registrada no DMC.",
     "Suspender a coleta do setor inteiro até que o Presidente do IBGE decida sobre o endereço que não foi localizado.",
     "Confirmar o endereço na lista sem sair a campo, pois a lista prévia já foi validada pelos registros administrativos.",
     "Transferir o endereço para o Manual do Recenseador, que passa a guardar os endereços que não existem mais."
@@ -345,7 +345,7 @@
    "ans": "B",
    "ex": {
     "A": "Manter o endereço não encontrado contraria a regra de excluir os endereços não encontrados em campo (p. 21).",
-    "B": "Correto: os endereços que não são encontrados em campo devem ser excluídos da lista prévia (p. 21).",
+    "B": "Correto: os endereços que não são encontrados em campo devem ser excluídos da lista prévia, e a relação registrada no DMC é atualizada (p. 21).",
     "C": "A apostila não prevê suspensão da coleta por endereço não encontrado. O caso é resolvido na lista prévia (p. 21).",
     "D": "Confirmar sem verificar contraria a regra: só se confirma o endereço que continua presente após verificação (p. 21).",
     "E": "O Manual do Recenseador reúne orientações de conceitos e procedimentos, e não é depósito de endereços (p. 22)."
@@ -501,10 +501,10 @@
    "dif": "média",
    "cmd": "Um supervisor revisa com um recenseador o que deve constar do questionário preenchido para cada estabelecimento agropecuário. Ao comparar a lista de temas com o que a apostila traz sobre os quesitos, o recenseador precisa identificar qual item não aparece nela. Segundo a apostila, qual item NÃO é citado entre os quesitos do questionário?",
    "alts": [
-    "Área do estabelecimento agropecuário, um dos quesitos citados para o questionário do censo.",
+    "Área do estabelecimento agropecuário, um dos quesitos citados para o questionário do censo, que o recenseador preenche.",
     "Distribuição do uso das terras no estabelecimento, que também aparece entre os quesitos do questionário censitário.",
     "Identificação e características da produção do estabelecimento, um dos quesitos que o recenseador registra no questionário.",
-    "Opinião política do produtor sobre o governo federal e as políticas agrícolas do país, registrada no questionário censitário.",
+    "Opinião política do produtor sobre o governo federal e as políticas agrícolas, registrada no questionário censitário.",
     "Identificação e características do produtor ou administradora do estabelecimento agropecuário, citadas no questionário."
    ],
    "ans": "D",

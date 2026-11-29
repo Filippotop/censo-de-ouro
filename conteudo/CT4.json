@@ -144,11 +144,11 @@
    "tag": "Unidades territoriais",
    "cmd": "Um recenseador conversa com a prefeitura e aprende que, em um município, há uma área menor criada por legislação municipal para organizar a administração e o planejamento do território. Essa área não tem autonomia administrativa e está subordinada ao governo municipal. Qual unidade territorial é essa?",
    "alts": [
-    "Estado, a unidade federativa autônoma de maior abrangência territorial na organização do País.",
-    "Município, a unidade federativa autônoma de caráter local, criada ou desmembrada por lei estadual.",
-    "Distrito, área em que se divide o município, criada por legislação municipal e sem autonomia administrativa.",
-    "Setor censitário, subdivisão para fins estatísticos feita pelo IBGE para estudos e coleta de dados.",
-    "Unidade da Federação, que reúne os 26 estados, o Distrito Federal e os próprios municípios brasileiros."
+    "Estado, a unidade federativa autônoma de maior abrangência territorial do País, que é integralmente dividida em municípios.",
+    "Município, a unidade federativa autônoma de caráter local, criada, incorporada ou desmembrada por lei estadual, que divide os estados em áreas menores.",
+    "Distrito, área em que se divide o município, criada por legislação municipal, sem autonomia administrativa e subordinada ao governo municipal.",
+    "Setor censitário, subdivisão para fins estatísticos feita pelo IBGE, cujos limites definem a área de coleta do recenseador designado.",
+    "Unidade da Federação, que reúne os 26 estados, o Distrito Federal e os próprios municípios brasileiros, na divisão político-administrativa do País."
    ],
    "ans": "C",
    "ex": {
@@ -256,10 +256,10 @@
    "cmd": "Um supervisor pede que o recenseador confira, no Descritivo do Setor, o código que identifica de forma única o setor censitário designado. O recenseador sabe que esse código reúne a UF, o município, o distrito, o subdistrito e o número do setor. Qual é esse código?",
    "alts": [
     "O geocódigo do setor, que reúne a UF, o município, o distrito, o subdistrito e o número do setor.",
-    "A soma dos estabelecimentos agropecuários existentes no setor, que indica a carga de trabalho.",
-    "O nome do recenseador designado para a área, que acompanha o setor durante toda a coleta.",
-    "O número de habitantes do setor, que muda a cada coleta e por isso serve de identificação.",
-    "A UF e o município, sem o número do setor, pois o número do setor não compõe o código."
+    "A soma dos estabelecimentos agropecuários existentes no setor, que indica a carga de trabalho do recenseador na coleta de campo.",
+    "O nome do recenseador designado para a área, que o identifica como responsável pela coleta no setor.",
+    "O número de habitantes do setor, que muda a cada coleta e por isso serve de identificação, conforme a organização da pesquisa.",
+    "A UF e o município, sem o número do setor, pois esses dois dados formam sozinhos o código de identificação do setor."
    ],
    "ans": "A",
    "ex": {
@@ -282,17 +282,17 @@
    "tag": "Situação de campo",
    "cmd": "O recenseador Paulo chega a um setor da zona rural do município. Ele percorre longos trechos de estrada e encontra casas separadas por grandes distâncias, sem aglomeração, com plantações e criações ao redor. Pelas regras da apostila, qual classificação melhor descreve esse setor?",
    "alts": [
-    "Núcleo urbano, aglomeração separada das cidades por menos de 1 km, com características urbanas.",
-    "Massa d'água, grande porção de água interior ou costeira que não é área de coleta.",
-    "Área rural de ocupação dispersa, marcada pela dispersão de domicílios e pela presença usual de estabelecimentos agropecuários.",
-    "Alojamento, domicílio coletivo ligado a uma instituição, destinado à moradia temporária.",
-    "Área urbana de alta densidade de edificações, com grande concentração de domicílios vizinhos."
+    "Núcleo urbano, aglomeração separada das cidades e vilas por menos de 1 km, com características urbanas como loteamentos e condomínios.",
+    "Massa d'água, grande porção de água interior ou costeira que não é área de coleta, mas pode interferir na operação do recenseador.",
+    "Área rural de ocupação dispersa, caracterizada pela dispersão dos domicílios e pela presença típica de estabelecimentos agropecuários.",
+    "Alojamento, domicílio coletivo ligado a uma instituição, como universidade ou empresa, destinado à moradia temporária de seus ocupantes.",
+    "Área urbana de alta densidade de edificações, com grande concentração de domicílios vizinhos, em uma ocupação compacta do território."
    ],
    "ans": "C",
    "ex": {
     "A": "Núcleo urbano é aglomeração separada das cidades e vilas por menos de 1 km, e não área rural de casas dispersas (p. 36).",
     "B": "Massa d'água é grande porção de água, que não é área de coleta, e não área de ocupação (p. 36).",
-    "C": "Correta: áreas rurais de ocupação dispersa têm casas espalhadas e presença usual de estabelecimentos agropecuários (p. 35 e 36).",
+    "C": "Correta: área rural de ocupação dispersa, caracterizada pela dispersão dos domicílios e pela presença típica de estabelecimentos agropecuários (p. 35 e 36).",
     "D": "Alojamento é domicílio coletivo ligado a instituição, para moradia temporária, e não área de casas dispersas (p. 37).",
     "E": "Alta densidade de edificações é o oposto de casas dispersas, por isso não descreve a área rural (p. 36)."
    },
@@ -337,11 +337,11 @@
    "tag": "Agrupamento indígena",
    "cmd": "Em uma aldeia, um recenseador conta 22 indígenas que vivem em casas vizinhas, em moradias contíguas e com vínculos familiares. Outro grupo de 9 indígenas mora em uma casa isolada e distante. Para classificar esses grupos, o recenseador precisa lembrar o critério do agrupamento indígena. Qual é esse critério, segundo a apostila?",
    "alts": [
-    "Menos de 15 indivíduos indígenas, desde que as moradias sejam contíguas.",
+    "Menos de 15 indivíduos indígenas, desde que as moradias sejam contíguas e os vínculos sejam familiares ou comunitários.",
     "15 ou mais indivíduos indígenas em uma ou mais moradias contíguas, com vínculos familiares ou comunitários.",
-    "Mais de 50 indivíduos indígenas, residentes há mais de um ano no local.",
-    "Exatamente 50 indivíduos indígenas, todos em uma única moradia coletiva.",
-    "1 ou mais indivíduos indígenas, desde que a área seja uma terra indígena oficialmente delimitada."
+    "Mais de 50 indivíduos indígenas, residentes há mais de um ano no local, critério usado para outros tipos de setor com domicílios coletivos.",
+    "Exatamente 50 indivíduos indígenas, reunidos em uma única moradia coletiva, com vínculos familiares ou comunitários entre eles.",
+    "1 ou mais indivíduos indígenas, desde que a área seja uma terra indígena oficialmente delimitada pelo Estado brasileiro."
    ],
    "ans": "B",
    "ex": {
@@ -367,7 +367,7 @@
     "Pelo menos 15 habitantes residindo no local há mais de um ano, critério dos agrupamentos indígenas e quilombolas.",
     "Pelo menos 30 habitantes residindo no local há mais de um ano, com a instalação improvisada por barracas.",
     "Pelo menos 40 habitantes residindo no local há mais de um ano, número que a apostila usa para alojamentos.",
-    "Pelo menos 50 habitantes residindo no local há mais de um ano, com a instalação improvisada por barracas ou tendas.",
+    "Pelo menos 50 habitantes residindo no local há mais de um ano, em instalação improvisada por barracas, tendas ou outras estruturas rústicas.",
     "Pelo menos 60 habitantes residindo no local há mais de um ano, número mínimo informado na apostila para acampamentos."
    ],
    "ans": "D",
@@ -375,7 +375,7 @@
     "A": "15 é o critério dos agrupamentos indígenas e quilombolas, e não do acampamento (p. 37 e 38).",
     "B": "30 não aparece como critério do acampamento na apostila (p. 37).",
     "C": "40 não é critério do acampamento nem do alojamento na apostila. O mínimo informado é de 50 habitantes (p. 37).",
-    "D": "Correta: o acampamento deve ter no mínimo 50 habitantes residindo há mais de um ano no local (p. 37).",
+    "D": "Correta: o acampamento é instalação improvisada por barracas, tendas ou outras estruturas rústicas, e deve ter no mínimo 50 habitantes residindo há mais de um ano no local (p. 37).",
     "E": "60 não é o número da apostila. O critério do acampamento é de no mínimo 50 habitantes (p. 37)."
    },
    "traps": {
@@ -393,10 +393,10 @@
    "cmd": "Durante uma entrevista em área de povos e comunidades tradicionais, o morador diz que se reconhece como pertencente a duas comunidades tradicionais diferentes. O recenseador acha a dupla declaração estranha e pensa em pedir um documento ou corrigir a resposta. Como o recenseador deve proceder, segundo a apostila?",
    "alts": [
     "Registrar a identificação conforme a declaração do informante, sem questionamentos, julgamentos ou tentativas de correção.",
-    "Registrar uma das identidades, a que parecer mais formal, para evitar confusão nos dados do setor.",
-    "Pedir documento que comprove a identidade antes de registrar qualquer pertencimento a comunidade tradicional.",
-    "Corrigir a declaração, pois cada pessoa pode pertencer a uma única comunidade tradicional, segundo a regra do setor.",
-    "Deixar o campo em branco, por se tratar de dupla identificação que não é prevista no registro do setor."
+    "Registrar só uma delas, a que pareça mais formal, para evitar confusão nos dados do setor e facilitar a tabulação posterior.",
+    "Pedir documento que comprove a identidade antes de registrar o pertencimento declarado pelo informante, para confirmar os dados do setor.",
+    "Corrigir a declaração para o registro, pois cada pessoa pertence a uma única comunidade tradicional, segundo a regra geral do setor.",
+    "Deixar o campo em branco, por se tratar de dupla identificação que não é prevista no registro do setor e pode gerar erro na coleta."
    ],
    "ans": "A",
    "ex": {
@@ -419,18 +419,18 @@
    "tag": "Acesso aos setores de PCTs",
    "cmd": "Um recenseador vai trabalhar em um setor de povos e comunidades tradicionais. Ao chegar, o coordenador local explica que o planejamento do trabalho de campo depende de acordos prévios com a comunidade. Segundo a apostila, como são definidas as condições de acesso e de deslocamento nesses setores?",
    "alts": [
-    "Definidas unilateralmente pelo IBGE, que comunica as regras aos recenseadores depois de encerrada a coleta.",
-    "Definidas pelo recenseador no dia da visita, conforme a sua conveniência e o tempo disponível para o trabalho.",
-    "Dispensadas, pois os setores de povos e comunidades tradicionais têm acesso livre a qualquer pessoa.",
-    "Negociadas previamente com as lideranças comunitárias, as associações e os órgãos que atuam em parceria com o IBGE.",
-    "Definidas pela FUNAI, e aplicadas nas terras indígenas, sem consulta às demais comunidades tradicionais."
+    "Definidas unilateralmente pelo IBGE, que comunica as regras aos recenseadores depois de encerrada a coleta, sem consulta prévia às comunidades.",
+    "Definidas pelo recenseador no dia da visita, conforme a sua conveniência e o tempo disponível para o trabalho de campo na área.",
+    "Dispensadas, pois os setores de povos e comunidades tradicionais têm acesso livre a quem quiser entrar para a coleta do Censo.",
+    "Negociadas previamente com as lideranças comunitárias, as associações e os órgãos que atuam em parceria com o IBGE na coleta do Censo.",
+    "Definidas pela FUNAI, e aplicadas nas terras indígenas, sem consulta às demais comunidades tradicionais que vivem na mesma região."
    ],
    "ans": "D",
    "ex": {
     "A": "A apostila diz que as condições são previamente negociadas, e não definidas unilateralmente pelo IBGE (p. 41).",
     "B": "A conveniência do recenseador não é critério. As condições são negociadas antes da coleta (p. 41).",
     "C": "A apostila diz que o acesso é negociado, e não há acesso livre (p. 41).",
-    "D": "Correta: as condições de acesso e deslocamento são negociadas previamente com lideranças comunitárias, associações e órgãos parceiros (p. 41).",
+    "D": "Correta: as condições de acesso e deslocamento são negociadas previamente com lideranças comunitárias, associações e órgãos parceiros, na coleta do Censo (p. 41).",
     "E": "A FUNAI participa da indicação de guias em terras indígenas, mas não define sozinha as condições de acesso aos setores de PCTs (p. 42)."
    },
    "traps": {
@@ -446,7 +446,7 @@
    "tag": "Terras indígenas",
    "cmd": "Um recenseador vai realizar a coleta em uma terra indígena, onde a comunicação em português nem sempre é fácil dentro dos domicílios. Ele se pergunta quem deve acompanhá-lo, pois a apostila diz que a coleta nessas áreas exige apoio. Segundo a apostila, quem costuma acompanhar o recenseador nessas situações?",
    "alts": [
-    "Um policial militar, em todos os casos, para garantir a segurança da equipe durante a coleta.",
+    "Um policial militar, em algumas situações, para garantir a segurança da equipe durante a coleta nas aldeias.",
     "Um agente de saúde municipal, de forma automática, para mediar a entrevista com as famílias da aldeia.",
     "Um guia institucional e/ou guia-intérprete, muitas vezes necessário para a coleta nessas áreas.",
     "Um agente de crédito do Pronaf, que apresenta a equipe e acompanha o recenseador em todo o trajeto.",

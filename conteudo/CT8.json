@@ -283,11 +283,11 @@
    "dif": "difícil",
    "cmd": "Um setor censitário está total ou parcialmente dentro de uma Área de Interesse Operacional (AIO) de um povo tradicional. Antes da coleta, o recenseador quer saber como essa AIO aparece no mapa e no questionário, e como se negocia o acesso ao setor. Segundo a apostila, o que acontece nesse caso?",
    "alts": [
-    "A AIO é ignorada na coleta, pois só os setores censitários são recenseados e o mapa do setor não a mostra.",
-    "A AIO tem o mesmo tamanho do setor censitário, por isso o acesso do recenseador dispensa qualquer negociação.",
+    "A AIO é ignorada na coleta, porque a coleta segue a setorização tradicional, e o mapa digital do setor não a mostra.",
+    "A AIO tem o mesmo tamanho do setor censitário, por isso o acesso do recenseador dispensa negociação prévia com lideranças.",
     "O recenseador negocia sozinho o acesso no dia da coleta, sem consultar lideranças, para ganhar tempo no trajeto.",
     "O recenseador confirma o pertencimento étnico de cada morador antes de registrar a resposta, junto com a liderança.",
-    "A área é carregada no mapa digital do setor, perguntas específicas aparecem no DMC, e o acesso é negociado previamente com as lideranças."
+    "A área entra no mapa digital do setor, com perguntas específicas no DMC, e o acesso é negociado antes com lideranças, pois a AIO não segue a setorização do IBGE."
    ],
    "ans": "E",
    "ex": {
@@ -295,7 +295,7 @@
     "B": "As AIOs não seguem a setorização do IBGE: podem ser menores ou maiores que um setor, e a negociação de acesso continua valendo (p. 41 e 42).",
     "C": "A negociação é prévia e feita com lideranças comunitárias, associações e órgãos parceiros, e não no dia da coleta (p. 41 e 42).",
     "D": "O pertencimento é autodeclaratório: registra-se a declaração do informante, sem confirmação ou correção pelo recenseador (p. 40).",
-    "E": "Correta: a AIO é carregada no mapa do setor digital, com perguntas próprias no DMC, e o acesso é negociado previamente com lideranças e órgãos parceiros (p. 41 e 42)."
+    "E": "Correta: a AIO é carregada no mapa do setor digital, com perguntas próprias no DMC, e o acesso é negociado previamente com lideranças e órgãos parceiros, já que a AIO não segue a setorização do IBGE (p. 41 e 42)."
    },
    "traps": {
     "A": "oposto",
@@ -338,10 +338,10 @@
    "dif": "média",
    "cmd": "Uma família produz hortaliças, milho e frutas para comer, e às vezes vende parte da colheita ou troca alimentos com vizinhos. Segundo a apostila, como essa produção deve ser considerada pelo recenseador?",
    "alts": [
-    "Como lazer, pois o consumo próprio da família não é atividade recenseável, mesmo quando há alguma venda.",
-    "Como produção de subsistência, que é investigada, pois parte dela pode ser vendida ou trocada para atender às necessidades da família.",
+    "Como lazer, pois o consumo próprio da família não é atividade recenseável, mesmo quando há alguma venda eventual na vizinhança.",
+    "Como produção de subsistência, que é investigada, pois parte dela pode ser vendida ou trocada para o sustento da família.",
     "Como produção não recenseável, porque a venda eventual descaracteriza a produção de subsistência da família.",
-    "Como produção recenseável só se houver venda regular, todo mês, com destino ao comércio da região.",
+    "Como produção recenseável, desde que haja venda regular, mensal e destinada ao comércio da região, sem considerar a troca.",
     "Como atividade que o Censo Agropecuário não investiga, por ser produção de uma família e não de um estabelecimento."
    ],
    "ans": "B",
@@ -365,18 +365,18 @@
    "dif": "difícil",
    "cmd": "Um estabelecimento existia na data de referência e, no período de referência, teve perda de produção por razões climáticas. Outro estabelecimento é novo, tem pés em idade não produtiva e não produziu no período. Segundo a apostila, o que o recenseador deve fazer com os dois casos?",
    "alts": [
-    "Não recensear nenhum, porque nenhum dos dois teve produção registrada no período de referência.",
-    "Recensear só o novo, pois o outro teve produção antes da perda climática e já foi coletado.",
-    "Excluir os dois, mas informar o motivo ao supervisor, sem nenhum registro no DMC.",
-    "Recensear os dois, registrando no campo Observações do DMC o motivo da ausência de produção de cada um.",
-    "Recensear só o que teve perda, e deixar o estabelecimento novo para uma próxima coleta do censo."
+    "Não recensear os dois, porque ambos ficaram sem produção registrada no período de referência, e isso basta para excluí-los da coleta.",
+    "Recensear o novo, mas não o outro, pois esse teve produção antes da perda climática e já foi coletado em outra etapa.",
+    "Excluir os dois, mas informar o motivo ao supervisor, sem registro algum no DMC, para não atrasar a coleta.",
+    "Recensear os dois, por existirem na data de referência, e registrar no campo Observações do DMC o motivo da ausência de produção.",
+    "Recensear o que teve perda climática, e deixar o estabelecimento novo para uma próxima coleta do censo, por ainda não produzir."
    ],
    "ans": "D",
    "ex": {
     "A": "Ter ou não produção no período não é o critério. Basta existir na data de referência (p. 65).",
     "B": "Esse não é o critério: o estabelecimento com perda climática também deve ser recenseado, pois existia na data de referência (p. 65).",
     "C": "Não há exclusão, e o motivo é registrado no DMC, no campo Observações, e não só informado ao supervisor (p. 66).",
-    "D": "Correta: estabelecimento existente na data de referência entra mesmo sem produção, e o motivo da ausência vai ao campo Observações do DMC (p. 65 e 66).",
+    "D": "Correta: os dois existiam na data de referência, então entram mesmo sem produção, e o motivo da ausência vai ao campo Observações do DMC (p. 65 e 66).",
     "E": "A apostila não manda deixar para outra coleta. Os dois entram nesta coleta, por existirem na data de referência (p. 65 e 66)."
    },
    "traps": {
@@ -421,9 +421,9 @@
    "cmd": "Um recenseador encontra um estabelecimento pertencente a uma indústria, cuja atividade principal é a própria indústria, mas que tem também uma parte dedicada à produção agropecuária. Que dados ele deve investigar e qual é o seu dever em relação às informações coletadas?",
    "alts": [
     "A produção industrial inteira, com vendas e salários, e o dever de guardar esses dados em sigilo próprio.",
-    "A parte industrial, para compor o censo agropecuário, e nenhuma regra de sigilo sobre as informações.",
+    "A parte industrial, para compor o censo agropecuário, e uma regra de sigilo que não se aplica às informações coletadas.",
     "A parte agropecuária, florestal e aquícola, e o dever de zelar pela confidencialidade das informações coletadas.",
-    "A folha de salários, que fica sob guarda do recenseador, e nenhum dever de sigilo sobre os dados.",
+    "A folha de salários, que fica sob guarda do recenseador, e um dever de sigilo que não se aplica aos dados do censo.",
     "Tudo o que houver na indústria, sem limite algum, e o dever de comunicar os dados a outras pesquisas."
    ],
    "ans": "C",
@@ -449,7 +449,7 @@
    "alts": [
     "Ao ACS, a quem se reporta quando tem dúvida; um só questionário, porque a produção é coletiva e dividida.",
     "Ao posto censitário, por escrito; um questionário para cada família, porque cada família trabalha por conta própria.",
-    "Ao inventariante; nenhum questionário, por se tratar de área de uso coletivo e não de estabelecimento.",
+    "Ao inventariante; sem questionário algum, por se tratar de área de uso coletivo e não de estabelecimento.",
     "Ao supervisor de outro estado; um questionário para cada hectare, conforme o tamanho da área explorada.",
     "Ao próprio produtor, que decide quantos questionários preencher conforme a forma de posse da terra."
    ],
@@ -474,10 +474,10 @@
    "dif": "média",
    "cmd": "Um recenseador novo precisa saber onde fica o local onde ele é lotado durante a coleta e qual área ele deve percorrer. Ele ouve colegas falando em posto e em setor e quer entender a diferença entre os dois termos. Qual das afirmações está correta, segundo a apostila?",
    "alts": [
-    "O setor é o local de lotação, e o posto é a área que o recenseador percorre a pé durante a coleta diária.",
-    "O posto censitário é o local de lotação e apoio; o setor censitário é a área de trabalho que o recenseador percorre.",
+    "O setor é o local de lotação durante a coleta, e o posto é a área que o recenseador percorre diariamente nos dias de trabalho.",
+    "O posto censitário é o local de lotação e apoio; o setor censitário é a área de trabalho percorrida pelo recenseador.",
     "O posto e o setor são a mesma coisa, pois ambos designam a área de coleta sob responsabilidade de um recenseador.",
-    "O posto é o mapa municipal que fica fixado, e o setor é a lista de endereços que o recenseador consulta no DMC.",
+    "O posto é o mapa municipal que fica fixado, e o setor é a lista de endereços que o recenseador consulta no DMC durante a coleta.",
     "O posto é a sede do estabelecimento agropecuário, e o setor é a área de produção que o recenseador visita."
    ],
    "ans": "B",
@@ -501,11 +501,11 @@
    "dif": "média",
    "cmd": "No descritivo do seu setor, o item Setores a serem excluídos indica um setor urbano localizado dentro da área rural do seu setor de trabalho. Ao percorrer a área, o recenseador chega a esse setor excluído. O que ele deve fazer nele?",
    "alts": [
-    "Realiza a coleta normalmente, porque o setor fica dentro do perímetro do seu setor de trabalho.",
+    "Realiza a coleta normalmente, porque o setor fica dentro do perímetro do seu setor de trabalho, sem necessidade de registro.",
     "Altera o perímetro do seu setor para incluí-lo no próprio trabalho, de modo a cobrir toda a área.",
     "Faz a coleta só se o ACS autorizar por escrito, em formulário próprio para setores urbanos.",
     "Recenseia os domicílios desse setor com outro questionário, sem registrar nada no DMC, pois é área vizinha.",
-    "Não realiza a coleta nele, pois outro recenseador é o responsável por esse setor, mesmo estando dentro do perímetro."
+    "Não coleta nele, pois outro recenseador é o responsável por esse setor, mesmo estando dentro do perímetro."
    ],
    "ans": "E",
    "ex": {

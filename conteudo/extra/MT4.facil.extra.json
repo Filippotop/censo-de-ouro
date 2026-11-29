@@ -1,0 +1,116 @@
+{
+ "qs": [
+  {
+   "tag": "escala de mapa",
+   "cmd": "Em um mapa de escala 1:500, uma rua aparece com 6 cm de comprimento. Qual é o comprimento real da rua, em metros?",
+   "alts": [
+    "30 metros",
+    "60 metros",
+    "300 metros",
+    "3.000 metros",
+    "6.000 metros"
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "30 metros. Correta: ⟦6 \\times 500 = 3.000\\text{ cm}⟧, e cada 100 cm equivale a 1 m: ⟦3.000\\text{ cm} = 30\\text{ m}⟧.",
+    "B": "60 metros. Usa a escala 1:1.000: ⟦6 \\times 1.000 = 6.000\\text{ cm} = 60\\text{ m}⟧. A escala do mapa é 1:500.",
+    "C": "300 metros. São ⟦3.000\\text{ cm}⟧ lidos como 300 m, com a conversão errada em dez vezes. A conta certa dá 30 m.",
+    "D": "3.000 metros. Usa 3.000 cm como se fossem 3.000 m: esquece de converter centímetros em metros.",
+    "E": "6.000 metros. Usa ⟦6 \\times 1.000⟧ e não converte centímetros em metros: a escala e a unidade estão erradas."
+   },
+   "traps": {
+    "B": "formula",
+    "C": "unidade",
+    "D": "unidade",
+    "E": "formula"
+   },
+   "src": "Anexo III do edital, Matemática VI (áreas, perímetros e volumes) (escala)",
+   "dif": "fácil",
+   "ordem": true
+  },
+  {
+   "tag": "km² em hectares",
+   "cmd": "Um município tem 5 km² de área. Sabendo que 1 km² equivale a 100 hectares, quantos hectares tem esse município?",
+   "alts": [
+    "0,5 ha",
+    "5 ha",
+    "50 ha",
+    "250 ha",
+    "500 ha"
+   ],
+   "ans": "E",
+   "ex": {
+    "A": "0,5 ha. Vem de tratar 5 km² como 5.000 m² e dividir por 10.000: ⟦5.000\\text{ m}^2 \\div 10.000 = 0{,}5\\text{ ha}⟧. A conversão de km² está errada.",
+    "B": "5 ha. É o número de km² sem converter: esquece o fator de 100 hectares por km².",
+    "C": "50 ha. Usa 1 km² = 10 ha, fator dez vezes menor que o correto: ⟦5 \\times 10 = 50⟧.",
+    "D": "250 ha. Usa 1 km² = 50 ha: ⟦5 \\times 50 = 250⟧. O fator de conversão está errado.",
+    "E": "500 ha. Correta: 1 km² = 100 ha, logo ⟦5 \\times 100 = 500\\text{ ha}⟧."
+   },
+   "traps": {
+    "A": "unidade",
+    "B": "unidade",
+    "C": "unidade",
+    "D": "formula"
+   },
+   "src": "Anexo III do edital, Matemática VI (áreas, perímetros e volumes) (hectare)",
+   "dif": "fácil",
+   "ordem": true
+  },
+  {
+   "tag": "volume de galpão",
+   "cmd": "Um galpão tem forma de caixa retangular, com 10 m de comprimento, 6 m de largura e 4 m de altura. Qual é o seu volume, em metros cúbicos?",
+   "alts": [
+    "40 m³",
+    "60 m³",
+    "240 m³",
+    "480 m³",
+    "1.440 m³"
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "40 m³. É ⟦10 \\times 4⟧: esquece a largura de 6 m na conta.",
+    "B": "60 m³. É ⟦10 \\times 6⟧: esquece a altura de 4 m na conta.",
+    "C": "240 m³. Correta: ⟦10 \\times 6 \\times 4 = 240\\text{ m}^3⟧, o produto das três dimensões.",
+    "D": "480 m³. Usa altura de 8 m: ⟦10 \\times 6 \\times 8 = 480⟧, o dobro da altura real.",
+    "E": "1.440 m³. Multiplica a largura duas vezes: ⟦10 \\times 6 \\times 4 \\times 6 = 1.440⟧. Volume tem só três dimensões."
+   },
+   "traps": {
+    "A": "formula",
+    "B": "formula",
+    "D": "formula",
+    "E": "formula"
+   },
+   "src": "Anexo III do edital, Matemática VI (áreas, perímetros e volumes) (volume)",
+   "dif": "fácil",
+   "ordem": true
+  },
+  {
+   "tag": "fundo do terreno pela área",
+   "cmd": "Um terreno retangular tem 360 m² de área e 12 m de frente. Qual é o comprimento do fundo, em metros?",
+   "alts": [
+    "12 m",
+    "18 m",
+    "24 m",
+    "30 m",
+    "372 m"
+   ],
+   "ans": "D",
+   "ex": {
+    "A": "12 m. Repete a frente, sem fazer a conta: a área não foi usada.",
+    "B": "18 m. É ⟦360 \\div 12 - 12 = 18⟧: subtrai a frente do resultado, quando a conta deveria só dividir.",
+    "C": "24 m. É ⟦2 \\times 12⟧: dobra a frente, em vez de dividir a área por ela.",
+    "D": "30 m. Correta: área = frente × fundo, logo ⟦360 \\div 12 = 30\\text{ m}⟧.",
+    "E": "372 m. Soma a área com a frente: ⟦360 + 12⟧. A área é um produto, não uma soma."
+   },
+   "traps": {
+    "A": "detalhe",
+    "B": "formula",
+    "C": "formula",
+    "E": "formula"
+   },
+   "src": "Anexo III do edital, Matemática VI (áreas, perímetros e volumes) (área de retângulo)",
+   "dif": "fácil",
+   "ordem": true
+  }
+ ]
+}

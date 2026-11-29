@@ -5,7 +5,7 @@
    "dif": "difícil",
    "cmd": "Um técnico do IBGE explica a um grupo de recenseadores que o 12º Censo não trabalha com sorteio de parte das unidades. Um participante pergunta o que caracteriza uma pesquisa censitária, para diferenciá-la de uma pesquisa por amostra. Segundo a apostila, qual é a resposta correta?",
    "alts": [
-    "É o levantamento que coleta dados de toda a população de um universo determinado que se quer investigar, sem sorteio de parte dele.",
+    "É o levantamento que coleta dados de toda a população do universo investigado, que no Censo Agropecuário são os estabelecimentos agropecuários.",
     "É o levantamento que coleta dados de uma amostra sorteada do universo investigado, para estimar o total das unidades pesquisadas.",
     "É o levantamento que coleta dados dos estabelecimentos de grande porte, por serem os mais representativos da produção agropecuária do País.",
     "É a lista de endereços enriquecida com registros administrativos, usada na coleta de campo para localizar as unidades investigadas.",
@@ -13,7 +13,7 @@
    ],
    "ans": "A",
    "ex": {
-    "A": "Correto: pesquisa censitária coleta dados de toda a população de um universo determinado (p. 6).",
+    "A": "Correto: pesquisa censitária coleta dados de toda a população de um universo determinado. No Censo Agropecuário, Florestal e Aquícola, esse universo são os estabelecimentos agropecuários (p. 6).",
     "B": "Descreve a pesquisa por amostra. A pesquisa censitária não trabalha com amostra (p. 6).",
     "C": "A pesquisa censitária cobre o universo inteiro, de qualquer tamanho. Restringir a grandes estabelecimentos contraria o conceito (p. 6).",
     "D": "Recurso de apoio à coleta (p. 21), e não a definição de pesquisa censitária (p. 6).",
@@ -88,11 +88,11 @@
    "dif": "difícil",
    "cmd": "Um pesquisador da área ambiental quer incluir no 12º Censo perguntas sobre os impactos da produção rural. Ele questiona se o censo busca conhecer essas ações e quais aspectos da atividade serão investigados. Segundo a apostila, qual dos aspectos abaixo o censo busca conhecer?",
    "alts": [
-    "O valor de mercado de cada terra agrícola do País, avaliado pelos preços praticados em leilões regionais de imóveis rurais.",
+    "O valor de mercado de cada terra agrícola do País, avaliado pelos preços praticados em leilões regionais de imóveis rurais, em todo o território.",
     "As ações decorrentes da atividade agropecuária sobre o meio ambiente, junto com a estrutura, a dinâmica e o tipo de produção do setor.",
     "A renda pessoal de cada produtor e de sua família, levantada individualmente para cálculo dos tributos devidos por cada um deles.",
     "Os empregos formais gerados por cada programa de crédito rural, registrados nos cadastros trabalhistas de cada município do País.",
-    "Todos os dados de consumo das famílias brasileiras, com foco nos alimentos comprados em supermercados de cada região do País."
+    "Os dados de consumo das famílias brasileiras, com foco nos alimentos comprados em supermercados de cada região do País."
    ],
    "ans": "B",
    "ex": {
@@ -169,11 +169,11 @@
    "dif": "difícil",
    "cmd": "Um professor de Economia quer que seus alunos entendam por que os resultados do 12º Censo serão confrontados com os de censos anteriores, como os de 2007 e 2017. Ele pede que os alunos expliquem a finalidade dessa comparação. Segundo a apostila, qual é a finalidade da comparação dos resultados do 12º Censo com os censos anteriores?",
    "alts": [
-    "Identificar as transformações ao longo do tempo na produção agropecuária, por meio da comparação com os censos agropecuários anteriores.",
-    "Substituir a coleta de campo por dados de satélite, reduzindo o custo das visitas aos estabelecimentos agropecuários do País.",
-    "Cobrar multas dos produtores que mudaram de atividade entre um censo e outro, com base nos registros de cada estabelecimento.",
-    "Reduzir o número de estabelecimentos do universo pesquisado, excluindo as unidades que não apresentaram mudanças de produção.",
-    "Comprovar que a produção agropecuária caiu em todo o País, na comparação com o levantamento feito na década anterior."
+    "Identificar as transformações ao longo do tempo na produção agropecuária, pela comparação com os censos agropecuários anteriores.",
+    "Substituir a coleta de campo por dados de satélite, reduzindo o custo das visitas aos estabelecimentos agropecuários de cada região do País.",
+    "Cobrar multas dos produtores que mudaram de atividade entre um censo e outro, com base nos registros de cada estabelecimento agropecuário do País.",
+    "Reduzir o número de estabelecimentos do universo pesquisado, excluindo as unidades que não apresentaram mudanças de produção no período.",
+    "Comprovar que a produção agropecuária caiu em todo o País, na comparação com o levantamento feito na década anterior, como resultado final."
    ],
    "ans": "A",
    "ex": {
@@ -251,10 +251,10 @@
    "dif": "média",
    "cmd": "Um colega afirma: “as 27 Superintendências Estaduais ficam todas nas capitais, e as agências municipais são subordinadas às SES”. Você quer conferir a afirmação com a apostila antes de corrigi-lo. Segundo a apostila, o que está correto?",
    "alts": [
-    "Há 566 Superintendências Estaduais, uma em cada agência municipal, todas vinculadas diretamente aos municípios onde estão instaladas.",
+    "Há 566 Superintendências Estaduais, uma para cada agência municipal, cada qual vinculada diretamente ao município onde está instalada.",
     "Há 26 SES nas capitais e 1 no Distrito Federal, e as SES e as agências municipais são vinculadas à Presidência do Instituto.",
-    "Há 27 agências municipais, uma por unidade da federação, todas vinculadas às capitais dos estados e ao Distrito Federal.",
-    "Há 26 SES, todas nas capitais, e nenhuma no Distrito Federal, com as agências municipais subordinadas às superintendências.",
+    "Há 27 agências municipais, uma por unidade da federação, cada uma vinculada à capital do estado onde está instalada.",
+    "Há 26 SES, localizadas nas capitais dos estados, sem unidade no Distrito Federal, com as agências municipais subordinadas às superintendências.",
     "As SES são vinculadas aos municípios, e as agências, ao Distrito Federal, que coordena a rede nacional de pesquisa do País."
    ],
    "ans": "B",
@@ -306,15 +306,15 @@
    "dif": "difícil",
    "cmd": "Um técnico propõe investigar 10% dos estabelecimentos sorteados no 12º Censo Agropecuário e estender o resultado a todo o País, argumentando que a amostra economizaria recursos. Segundo a apostila, qual é a objeção correta a essa proposta?",
    "alts": [
-    "O censo deve levantar informações sobre todos os estabelecimentos agropecuários do território nacional, enquanto pesquisas amostrais são outro instrumento.",
-    "O censo ocorre nas áreas urbanas, e a amostra não cobre essas áreas, onde se concentra a produção agropecuária do País.",
+    "O censo levanta dados de todos os estabelecimentos agropecuários do território nacional, e a amostra cobre só uma fração deles.",
+    "O censo ocorre nas áreas urbanas, e a amostra não cobre essas áreas, onde se concentra boa parte da produção agropecuária do País.",
     "A legislação estatística brasileira proíbe pesquisas amostrais, por isso o censo deve ser o instrumento de coleta do País.",
     "A apostila exige que o estabelecimento tenha forma jurídica de empresa para ser investigado, e a amostra não atende esse critério.",
     "Os DMCs não conseguem registrar mais de 10% dos estabelecimentos do setor, por limitação técnica de memória e de bateria."
    ],
    "ans": "A",
    "ex": {
-    "A": "Correto: o censo investiga todos os estabelecimentos do território nacional, e a apostila cita pesquisas amostrais como outro instrumento (p. 6 e 9).",
+    "A": "Correto: o censo investiga todos os estabelecimentos do território nacional, e a apostila menciona pesquisas amostrais como outro tipo de levantamento (p. 9).",
     "B": "A apostila diz que o estabelecimento independe de estar na área rural ou urbana, e a área urbana não é objeção (p. 6).",
     "C": "A apostila não fala em proibição de pesquisas amostrais. Ela cita a estruturação de cadastro para pesquisas amostrais (p. 9).",
     "D": "Forma jurídica não é exigida: o estabelecimento independe de sua forma jurídica (p. 6).",

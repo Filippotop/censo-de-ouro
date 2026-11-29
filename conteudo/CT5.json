@@ -142,7 +142,7 @@
    "alts": [
     "Número de identificação fiscal que a prefeitura atribui a cada imóvel para fins de cobrança do imposto predial.",
     "Código numérico de oito dígitos que a ECT atribui a uma área de endereçamento postal dentro do município.",
-    "Texto que permite identificar de forma adequada uma unidade construída ou em construção dentro de um município.",
+    "Texto que permite identificar de forma adequada uma unidade construída ou em construção dentro de um município, como uma casa ou um prédio.",
     "Ponto da superfície terrestre definido por latitude e longitude, obtido por receptor de sinais de satélites.",
     "Área pública de circulação de pessoas, veículos e mercadorias, reconhecida pela comunidade, onde a unidade se situa."
    ],
@@ -170,7 +170,7 @@
     "Registrar a matrícula no campo de complemento, pois ela identifica a unidade com mais precisão que o número.",
     "Não registrar a matrícula, porque ela não é um dos componentes do endereço descritos pela apostila.",
     "Registrá-la no lugar do CEP, pois ambos identificam a área de endereçamento do imóvel com precisão.",
-    "Registrá-la como modificador, já que o modificador aceita qualquer dado alfanumérico para diferenciar unidades.",
+    "Registrá-la como modificador, já que o modificador é alfanumérico e serve para diferenciar posições de mesma numeração no logradouro.",
     "Registrá-la como ponto de referência, pois descreve um ponto fixo e estável de fácil visualização na via."
    ],
    "ans": "B",
@@ -178,7 +178,7 @@
     "A": "Complemento serve para diferenciar unidades com a mesma posição no logradouro, como sala ou andar. A matrícula não é esse tipo de dado (p. 46).",
     "B": "Correto: a matrícula não aparece entre os componentes do endereço descritos pela apostila (p. 43 a 49).",
     "C": "O CEP é um código de área de endereçamento mantido pela ECT. A matrícula não substitui o CEP (p. 45).",
-    "D": "O modificador está associado ao número e serve para diferenciar posições do logradouro com a mesma numeração. Ele não aceita qualquer dado (p. 46).",
+    "D": "O modificador é alfanumérico e modifica o número para diferenciar posições com a mesma numeração. Uma matrícula de cartório não é esse tipo de dado (p. 46).",
     "E": "O ponto de referência é uma informação descritiva de pontos fixos e estáveis, como “ao lado da igreja”. A matrícula não é um ponto do local (p. 46)."
    },
    "traps": {
@@ -197,8 +197,8 @@
     "Modificador, pois é alfanumérico e pode diferenciar posições dentro do logradouro com a mesma numeração.",
     "CEP, pois é mantido pela ECT e identifica a área de endereçamento de toda a região rural do município.",
     "Complemento, como sala, andar ou fundos, que diferenciam unidades na mesma posição do logradouro.",
-    "Coordenadas geográficas, dispensando qualquer descrição textual do local, pois o GPS localiza a sede com exatidão.",
-    "Ponto de referência, descrevendo um ponto fixo e estável, como “ao lado da igreja” ou “próximo à caixa d’água”."
+    "Coordenadas geográficas, dispensando a descrição textual do local, pois o GPS integrado ao DMC localiza a sede com total exatidão.",
+    "Ponto de referência, descrevendo um ponto fixo e estável, como “ao lado da igreja”, normalmente precedido de expressão de posição relativa."
    ],
    "ans": "E",
    "ex": {
@@ -206,7 +206,7 @@
     "B": "O CEP é um código de área postal. Não é o recurso exigido para localizar a sede sem número (p. 45).",
     "C": "O complemento diferencia unidades na mesma posição; o enunciado diz que a sede não tem complemento que a localize, então ele não resolve o caso (p. 46).",
     "D": "A apostila não dispensa a descrição. As coordenadas são um componente à parte, e o ponto de referência é exigido nesse caso (p. 47).",
-    "E": "Correto: o ponto de referência é obrigatório quando o endereço não tem número ou complemento que permita sua localização (p. 47)."
+    "E": "Correto: ponto de referência é ponto fixo e estável, normalmente precedido de expressão de posição relativa (p. 46), e é obrigatório quando o endereço não tem número ou complemento que o localize (p. 47)."
    },
    "traps": {
     "A": "conteudo",
@@ -222,10 +222,10 @@
    "cmd": "Um recenseador anota no questionário o logradouro como “Rod. BR 101”, por achar o nome longo. Um morador comenta que a prefeitura reconhece a via como “Rodovia BR 101”, e que as placas trazem o nome completo. O recenseador quer saber o que a apostila manda para o registro do nome do logradouro, já que a via tem nome oficial e um nome usado pela população. Segundo a apostila, como deve ser registrado o nome do logradouro?",
    "alts": [
     "Pela forma oficial reconhecida pela prefeitura, sem omissão de termos e sem abreviações, como Rodovia BR 101.",
-    "Com abreviação padronizada, como “Rod.” e “Trav.”, para caber no espaço reservado do questionário.",
-    "Pelo nome que o morador usa no dia a dia, mesmo quando a prefeitura tem um nome oficial diferente.",
-    "Pelo número do quilômetro em que a rodovia começa no município, que identifica a via em qualquer mapa.",
-    "Sem o tipo de via, usando só o nome próprio, como BR 101, para simplificar o registro."
+    "Com abreviação padronizada, como “Rod.” e “Trav.”, para caber no espaço reservado do questionário e facilitar a digitação.",
+    "Pelo nome que o morador usa no dia a dia, mesmo quando a prefeitura tem um nome oficial diferente e reconhecido na região.",
+    "Pelo número do quilômetro em que a rodovia começa no município, que costuma identificar a via nos mapas rodoviários oficiais.",
+    "Sem o tipo de via, usando só o nome próprio, como BR 101, para simplificar o registro e ganhar espaço no questionário."
    ],
    "ans": "A",
    "ex": {
@@ -275,18 +275,18 @@
    "tag": "CEP",
    "cmd": "Uma agência dos Correios atende um município com grande volume de correspondências, e um recenseador percebe que o mesmo CEP aparece em vários endereços de um mesmo trecho de rua. Ele quer entender, pela apostila, o que um CEP pode representar em áreas de alta demanda postal, para não registrar o código de forma errada no questionário. Segundo a apostila, em áreas de alta demanda postal, um CEP pode estar associado a qual elemento?",
    "alts": [
-    "Obrigatoriamente a todos os números de um município inteiro, para padronizar as correspondências da cidade.",
+    "Aos números de um município inteiro, em bloco, para padronizar a entrega das correspondências nos bairros da cidade.",
     "Ao conjunto de estados de uma mesma região do País, para organizar as rotas de transporte das correspondências.",
     "A uma localidade, a um logradouro, a um trecho do logradouro ou, em casos muito particulares, a uma única edificação.",
-    "Às casas de produtores sem área, em qualquer situação, pois ficam fora das áreas de endereçamento postal.",
-    "Ao número de telefone da prefeitura de cada município, para contato dos moradores com a administração local."
+    "Às casas de produtores sem área, que ficam fora das áreas de endereçamento postal e não recebem CEP próprio no município.",
+    "Ao número de telefone da prefeitura de cada município, para contato dos moradores com a administração local e os serviços públicos."
    ],
    "ans": "C",
    "ex": {
-    "A": "A apostila não diz que o CEP cobre todos os números de um município. A palavra obrigatoriamente torna a alternativa incorreta (p. 45).",
+    "A": "A apostila não associa o CEP a um município inteiro, em bloco. Ela lista localidade, logradouro, trecho e edificação (p. 45).",
     "B": "Região de estados não é a associação descrita para o CEP. A apostila fala em localidade, logradouro e edificação (p. 45).",
     "C": "Correto: a apostila lista esses elementos como possíveis associações do CEP em áreas de alta demanda postal (p. 45).",
-    "D": "A apostila não associa o CEP a produtores sem área. A expressão em qualquer situação torna a alternativa incorreta (p. 45).",
+    "D": "A apostila não associa o CEP a produtores sem área (p. 45).",
     "E": "Telefone de prefeitura não aparece na apostila como associação do CEP (p. 45)."
    },
    "traps": {
@@ -387,7 +387,7 @@
    "cmd": "Um recenseador percebe que o morador de uma casa é muito conhecido na região, e quer facilitar a localização do endereço para a equipe. Ele pensa em registrar, no campo de ponto de referência, a frase “casa de Joana Lima, a costureira”, pois todos a conhecem. Antes de preencher o questionário, ele consulta a apostila para saber se a identificação de pessoas é permitida nos componentes do endereço. Segundo a apostila, isso é permitido?",
    "alts": [
     "Sim, se o próprio morador autorizar por escrito, pois a autorização retira o caráter de dado pessoal do registro.",
-    "Sim, pois o ponto de referência aceita qualquer pessoa conhecida na região como ponto fixo de localização.",
+    "Sim, pois o ponto de referência aceita uma pessoa conhecida na região como ponto fixo de localização da casa visitada.",
     "Sim, desde que o nome seja colocado no campo de localidade, que indica o nome das pessoas da região.",
     "Sim, quando o logradouro não tiver nome oficial reconhecido pela prefeitura, para evitar confusão no registro.",
     "Não, pois não é permitido identificar pessoas nos componentes do endereço, o que fere o sigilo estatístico."
@@ -395,7 +395,7 @@
    "ans": "E",
    "ex": {
     "A": "A apostila não prevê autorização do morador para identificar pessoas no endereço. A regra é de proibição (p. 47).",
-    "B": "O ponto de referência descreve pontos fixos e estáveis, não pessoas (p. 46).",
+    "B": "O ponto de referência descreve pontos fixos e estáveis, não pessoas (p. 46 e 47).",
     "C": "A localidade é o nome do local ou da região, não de pessoas (p. 44).",
     "D": "Mesmo sem nome oficial de logradouro, não se identifica pessoa no endereço. A regra de nome local não trata de pessoas (p. 44 e 47).",
     "E": "Correto: a apostila proíbe identificar pessoas nos componentes do endereço, por causa do sigilo estatístico que o IBGE deve preservar (p. 47)."

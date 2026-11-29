@@ -140,19 +140,19 @@
    "tag": "Definição de estabelecimento",
    "cmd": "Um produtor de hortaliças cultiva uma área de tamanho reduzido em seu sítio e vende a colheita na feira da cidade. Em outro ponto do setor, uma loja de produtos agrícolas em área urbana revende mercadorias que compra de fornecedores. O recenseador precisa decidir qual dessas unidades se enquadra no conceito de estabelecimento agropecuário. Segundo a apostila, a definição de estabelecimento agropecuário é:",
    "alts": [
-    "Toda propriedade rural com área superior a dez hectares, independentemente da atividade desenvolvida nela.",
-    "Todo imóvel rural registrado em cartório, de qualquer tamanho, mesmo sem produção ou exploração no local.",
-    "Toda unidade de produção ou exploração dedicada, total ou parcialmente, a atividades agropecuárias, florestais e aquícolas.",
-    "Unidade empresarial urbana que comercializa, como atividade principal, produtos agrícolas comprados de terceiros.",
-    "Unidade de produção dedicada à agricultura familiar, com produção voltada ao sustento da família, sem venda."
+    "Toda propriedade rural com área superior a dez hectares, independentemente da atividade desenvolvida nela e de haver produção no local.",
+    "Todo imóvel rural registrado em cartório, mesmo sem produção ou exploração no local, pois a área cadastrada define a unidade.",
+    "Toda unidade de produção ou exploração dedicada, total ou parcialmente, a atividades agropecuárias, florestais e aquícolas, de qualquer tamanho.",
+    "Unidade empresarial urbana que comercializa, como atividade principal, produtos agrícolas comprados de terceiros, mesmo sem produção própria.",
+    "Unidade de produção dedicada à agricultura familiar, com produção voltada ao sustento da família, sem venda e sem atividade florestal ou aquícola."
    ],
    "ans": "C",
    "ex": {
-    "A": "Tamanho não é critério: o estabelecimento agropecuário independe de tamanho, e uma área pequena também pode ser recenseada (p. 55).",
+    "A": "Tamanho não é critério: o estabelecimento agropecuário independe de tamanho, e a área não define a unidade (p. 55).",
     "B": "Registro em cartório não define a unidade; o que importa é haver produção ou exploração agropecuária no local (p. 51 e 55).",
     "C": "Correto: é a definição da apostila, que vale independentemente de tamanho, forma jurídica, localização ou valor da produção (p. 55).",
     "D": "Comprar produtos de terceiros para revender não configura produção ou exploração agropecuária, e lojas não fazem parte da coleta (p. 51 e 55).",
-    "E": "A produção de subsistência pode ser parcialmente vendida, e a definição não se limita à agricultura familiar (p. 53 e 55)."
+    "E": "A definição inclui a venda e também as atividades florestais e aquícolas; a produção de subsistência pode ser parcialmente vendida (p. 53 e 55)."
    },
    "traps": {
     "A": "conteudo",
@@ -254,7 +254,7 @@
     "Coletar o número de animais e deixar de lado as plantas e os demais dados da propriedade.",
     "Classificar a propriedade como estabelecimento agropecuário pela simples presença de animais e plantas no quintal.",
     "Decidir a classificação sozinho, olhando da cerca, se há atividade agropecuária a ser coletada.",
-    "Não coletar nada, pois a produção é voltada ao lazer e ao passatempo dos moradores."
+    "Não coletar nada, pois a produção é voltada ao lazer dos moradores, e a propriedade fica fora da coleta."
    ],
    "ans": "E",
    "ex": {
@@ -262,7 +262,7 @@
     "B": "Não há coleta parcial: ou a propriedade é recenseável e se coleta tudo, ou nada é coletado no caso de lazer (p. 53).",
     "C": "Animais e plantas de lazer não tornam a propriedade um estabelecimento; a classificação depende de exploração agropecuária (p. 52).",
     "D": "A classificação não é decisão direta do recenseador olhando pela cerca; é feita pelo questionário de abordagem inicial (p. 53).",
-    "E": "Correto: a produção de lazer ou passatempo não é investigada pelo Censo Agropecuário, e nada deve ser coletado (p. 52 e 53)."
+    "E": "Correto: a produção de lazer ou passatempo não é investigada, nada deve ser coletado e a propriedade fica fora da coleta (p. 52 e 53)."
    },
    "traps": {
     "A": "conteudo",
@@ -277,16 +277,16 @@
    "tag": "Produção de subsistência",
    "cmd": "Uma família de agricultores planta mandioca e feijão em um lote de sua propriedade. Parte da colheita é consumida em casa e parte é trocada com vizinhos ou vendida na feira para comprar açúcar e sal. Ao classificar essa produção, o recenseador precisa saber o que a apostila entende por produção de subsistência. Segundo a apostila, ela é:",
    "alts": [
-    "Produção voltada à venda para o mercado externo, em grande volume, sem nenhum consumo pela família.",
-    "Produção sem nenhuma relação com a alimentação da família, feita com o objetivo de gerar renda.",
+    "Produção voltada à venda para o mercado externo, em grande volume, com a família consumindo só a parte da colheita que sobra da exportação.",
+    "Produção sem relação com a alimentação da família, feita com o objetivo de gerar renda para a compra de insumos e máquinas agrícolas.",
     "Produção voltada às necessidades vitais do produtor e de sua família, podendo parte ser vendida ou trocada.",
-    "Produção destinada ao passatempo e ao lazer dos moradores, sem qualquer ligação com o sustento da casa.",
-    "Produção de qualquer alimento vendido na feira, em que a família não consome nada do que produz."
+    "Produção destinada ao passatempo e ao lazer dos moradores, sem ligação com o sustento da casa, mesmo quando há alguma colheita no ano.",
+    "Produção de alimentos vendidos na feira, em que a família não consome nada do que produz, sendo toda a colheita destinada ao comércio."
    ],
    "ans": "C",
    "ex": {
-    "A": "Mercado externo e grande volume não definem subsistência; a apostila fala de necessidades vitais da família (p. 53).",
-    "B": "Subsistência tem relação com a alimentação da família; a venda é possível, mas não é o objetivo central (p. 53).",
+    "A": "Venda ao mercado externo, em grande volume, não define subsistência; a apostila fala de necessidades vitais da família (p. 53).",
+    "B": "Subsistência tem relação com a alimentação da família; a apostila admite venda de parte da produção, mas o critério é a alimentação (p. 53).",
     "C": "Correto: a produção atende às necessidades vitais da família, e parte pode ser vendida ou trocada (p. 53).",
     "D": "Lazer e passatempo são casos de produção sem exploração investigada, não de subsistência (p. 52 e 53).",
     "E": "Se a família não consome nada do que produz, não há subsistência; a definição exige ligação com a alimentação da família (p. 53)."
@@ -304,19 +304,19 @@
    "tag": "Classificação da unidade",
    "cmd": "Um recenseador chega a uma propriedade rural com cerca alta e muro, e não consegue ver o que acontece dentro do terreno. Ele tem vontade de classificar logo o imóvel só pela aparência do lugar, para ganhar tempo no trabalho de campo. Segundo a apostila, a classificação pela observação de fora não é possível porque:",
    "alts": [
-    "A atividade agropecuária só aparece nos registros de cartório, depois da data de referência do Censo.",
-    "O Censo só coleta informações de propriedades sem cerca, abertas à visitação pública.",
+    "A atividade agropecuária fica registrada nos cartórios, e esses registros só são atualizados depois da data de referência do Censo.",
+    "O Censo só coleta informações de propriedades sem cerca e sem muro, abertas à visitação pública, por questão de organização das equipes de campo.",
     "Não dá para perceber a atividade só pela observação, e a classificação vem do questionário de abordagem inicial.",
     "O recenseador só pode entrar na propriedade com autorização do Posto Censitário, por questão de segurança.",
-    "A classificação depende da área total da propriedade, que não se mede de fora pela cerca ou muro."
+    "A classificação depende da área total da propriedade, que não se mede de fora pela cerca ou muro, e por isso só o tamanho decide a coleta."
    ],
    "ans": "C",
    "ex": {
     "A": "A apostila não relaciona a classificação a cartórios nem a registros de data de referência (p. 53).",
-    "B": "A apostila não condiciona a coleta a cercas nem a visitação pública (p. 53).",
+    "B": "A apostila não condiciona a coleta a cercas, muros nem visitação pública; a aparência do local não define a unidade (p. 53).",
     "C": "Correto: a apostila diz que não é possível identificar só olhando pela cerca, e a classificação é feita pelo questionário (p. 53).",
     "D": "A apostila não fala de autorização do Posto para entrar na propriedade (p. 53).",
-    "E": "A área total não é critério de classificação, pois o estabelecimento independe de tamanho (p. 55)."
+    "E": "A área total não é critério: o estabelecimento independe de tamanho, e o tamanho não decide a coleta (p. 55)."
    },
    "traps": {
     "A": "conteudo",
@@ -359,11 +359,11 @@
    "tag": "Pesque-pague",
    "cmd": "Um sítio de pesque-pague recebe visitantes para pescar nos tanques durante os fins de semana, e o recenseador precisa decidir se o local entra no Censo Agropecuário. O proprietário explica que os peixes são comprados de outros criadores e também são criados no local, mas o recenseador quer confirmar a regra no material de estudo antes de registrar a unidade. Segundo a apostila, o pesque-pague é considerado estabelecimento agropecuário quando:",
    "alts": [
-    "Compra peixes já criados para revender aos clientes, sem qualquer outra atividade no local.",
+    "Compra peixes já criados por outros para revender aos clientes, sem outra atividade de criação ou engorda no local.",
     "Recebe visitantes para a pesca de lazer, cobrando ingresso dos pescadores na entrada do sítio.",
     "Oferece aos visitantes, além da pesca, restaurante e área de lazer, mesmo sem criação de peixes.",
     "Está localizado em área urbana, com acesso de visitantes e equipamentos de lazer no terreno, mesmo sem criação.",
-    "Nele há criação e engorda de peixes, e não só a compra de peixes criados por outros."
+    "Nele há criação e engorda de peixes, e não só a compra de peixes já criados por outros."
    ],
    "ans": "E",
    "ex": {
@@ -371,7 +371,7 @@
     "B": "Receber visitantes e cobrar ingresso são fatos da atividade de lazer, que não definem a criação agropecuária (p. 56).",
     "C": "Estrutura de lazer não caracteriza o estabelecimento; o que conta é a criação e engorda de peixes (p. 56).",
     "D": "Localização urbana não caracteriza sozinha; sem criação e engorda, o pesque-pague não é estabelecimento (p. 55 e 56).",
-    "E": "Correto: nele há criação e engorda de peixes, e não é só a compra de peixes criados por outros (p. 56)."
+    "E": "Correto: o pesque-pague é estabelecimento quando nele há criação e engorda de peixes, e não só compra de peixes criados (p. 56)."
    },
    "traps": {
     "A": "conteudo",
@@ -389,7 +389,7 @@
     "Milho, feijão, arroz e soja, plantados e colhidos no mesmo ano, com replantio a cada safra.",
     "Bois, porcos e galinhas, criados para engorda e venda ao longo do ano.",
     "Babaçu, açaí e buriti, coletados de matas nativas, sem plantio do produtor na área.",
-    "Café, laranja e uva, plantados uma vez e produzindo frutos por muitos anos seguidos.",
+    "Café, laranja e uva, plantados uma vez no solo e produzindo frutos por muitos anos, sem replantio a cada ano.",
     "Camarões, moluscos e rãs, criados em tanques com água corrente e alimentação controlada."
    ],
    "ans": "D",
@@ -397,7 +397,7 @@
     "A": "Milho, feijão, arroz e soja são lavoura temporária, que é colhida no mesmo ano e precisa ser replantada (p. 55).",
     "B": "Bois, porcos e galinhas são criação de animais, não lavoura permanente (p. 56).",
     "C": "Babaçu, açaí e buriti são exploração de matas nativas, não lavoura permanente (p. 56).",
-    "D": "Correto: café, laranja e uva são lavoura permanente, plantados uma vez e com frutos por muitos anos (p. 56).",
+    "D": "Correto: café, laranja e uva são lavoura permanente, plantados uma vez no solo e com frutos por muitos anos (p. 56).",
     "E": "Camarões, moluscos e rãs são aquicultura, não lavoura permanente (p. 56)."
    },
    "traps": {
@@ -413,11 +413,11 @@
    "tag": "Horticultura",
    "cmd": "Uma produtora cultiva em sua chácara canteiros de alface, couve e cebolinha, além de pés de boldo e de cogumelos em estufa, que vende na feira da cidade. Ao preencher o questionário, o recenseador precisa classificar esse cultivo. Segundo a apostila, a horticultura abrange a produção de:",
    "alts": [
-    "Frutas de árvores perenes, como laranja, uva e manga, colhidas durante vários anos.",
+    "Frutas de árvores perenes, como laranja, uva e manga, colhidas durante vários anos, em pomares de lavoura permanente.",
     "Legumes, verduras, plantas medicinais, condimentares e cogumelos, como alface, couve e boldo.",
-    "Peixes, camarões, moluscos e rãs criados em tanques, em sistema de engorda e recriação.",
-    "Madeira e celulose de florestas plantadas para venda à indústria de papel e de móveis.",
-    "Bois, porcos e galinhas criados para a engorda e a venda ao longo do ano, de médio porte."
+    "Peixes, camarões, moluscos e rãs criados em tanques, em sistema de engorda e recriação, com alimentação controlada.",
+    "Madeira e celulose de florestas plantadas para venda à indústria de papel e de móveis, com manejo contínuo.",
+    "Bois, porcos e galinhas criados para a engorda e a venda ao longo do ano, de médio e grande porte."
    ],
    "ans": "B",
    "ex": {
@@ -440,16 +440,16 @@
    "tag": "Cultivo sem solo",
    "cmd": "Uma empresa instala uma estufa em que as mudas de alface ficam em canais, sem nenhum solo, e recebem água com todos os nutrientes essenciais dissolvidos. O recenseador pergunta à gerência como esse cultivo deve ser classificado pela apostila, já que não há terra na área. Segundo a apostila, o cultivo sem solo da hidroponia consiste em:",
    "alts": [
-    "Cultivar plantas em solo fértil, com irrigação por aspersão e adubação feita em covas no terreno.",
-    "Cultivar plantas sem solo, com as raízes recebendo uma solução nutritiva com água e todos os nutrientes essenciais.",
-    "Criar peixes em tanques com água corrente, com alimentação controlada e engorda para a venda.",
-    "Extrair látex de árvores de matas nativas, em coleta feita no mesmo lugar ao longo dos anos.",
-    "Plantar árvores para venda de celulose, em florestas plantadas com manejo contínuo na propriedade."
+    "Cultivar plantas em solo fértil, com irrigação por aspersão e adubação feita em covas no terreno, como se faz na lavoura comum.",
+    "Cultivar plantas sem solo, com as raízes recebendo uma solução nutritiva com água e todos os nutrientes essenciais ao cultivo.",
+    "Criar peixes em tanques com água corrente, com alimentação controlada, engorda e recriação, para venda em peixarias da cidade.",
+    "Extrair látex de árvores de matas nativas, em coleta feita no mesmo lugar ao longo dos anos, sem plantio do produtor na área.",
+    "Plantar árvores para venda de celulose, em florestas plantadas com manejo contínuo, com replantio das mudas no mesmo local."
    ],
    "ans": "B",
    "ex": {
     "A": "Cultivo em solo fértil com aspersão é lavoura comum, e não o cultivo sem solo da hidroponia (p. 56).",
-    "B": "Correto: hidroponia é cultivo em outros meios, sem solo, com as raízes recebendo solução nutritiva (p. 56).",
+    "B": "Correto: hidroponia é cultivo em outros meios, sem solo, com as raízes recebendo solução nutritiva balanceada com todos os nutrientes essenciais (p. 56).",
     "C": "Criação de peixes é aquicultura, e não cultivo sem solo (p. 56).",
     "D": "Extração de látex de matas nativas é exploração florestal, e não cultivo sem solo (p. 56).",
     "E": "Plantio de árvores para celulose é exploração de florestas, e não cultivo sem solo (p. 56)."
@@ -495,16 +495,16 @@
    "tag": "Exemplo de produtor sem área",
    "cmd": "Um apicultor instala colmeias na mata, em área que não é sua, e também em áreas de outros estabelecimentos agropecuários da região. Ao preencher o questionário, o recenseador precisa decidir como classificar esse produtor. Segundo a apostila, o apicultor é:",
    "alts": [
-    "Horticultor, pois o mel é produto de horta e deve ser classificado com as culturas de legumes.",
-    "Unidade não recenseável, por não ter terra própria e não ter espaço físico delimitado.",
-    "Lavoura permanente, pois as colmeias ficam no mesmo lugar e dão produção por muitos anos.",
-    "Pesque-pague sem criação de peixes, por receber visitantes que compram o mel no local.",
+    "Horticultor, pois o mel é produto de horta e deve ser classificado com as culturas de legumes, em canteiros da chácara.",
+    "Unidade não recenseável, por não ter terra própria nem espaço físico delimitado, e por ser atividade eventual sem registro no questionário.",
+    "Lavoura permanente, pois as colmeias ficam no mesmo lugar, dão produção por muitos anos e são plantadas uma vez, sem replantio.",
+    "Pesque-pague sem criação de peixes, por cobrar entrada dos visitantes que compram o mel no local, na própria chácara do apicultor.",
     "Produtor sem área, cuja atividade deve ser registrada e cujo questionário também deve ser aplicado."
    ],
    "ans": "E",
    "ex": {
     "A": "Mel de colmeia não é produto de horticultura, que trata de legumes, verduras e cogumelos (p. 56 e 57).",
-    "B": "O produtor sem área não é excluído por não ter terra própria; a apostila manda registrar sua atividade (p. 57).",
+    "B": "A atividade eventual é registrada e recebe o questionário; não ter terra própria não exclui o produtor sem área (p. 57).",
     "C": "Colmeias não são lavoura permanente, que trata de plantas que dão frutos (p. 56 e 57).",
     "D": "Pesque-pague é um tipo de sítio de pesca, e não se aplica a apicultura (p. 56).",
     "E": "Correto: o apicultor que instala colmeias em matas ou em áreas de outros estabelecimentos é produtor sem área (p. 57)."
@@ -522,11 +522,11 @@
    "tag": "Arrendamento",
    "cmd": "O Sr. Mário arrendou sua terra a outro produtor, o Sr. Jorge, durante o período de referência. Na data de referência, o Sr. Jorge já não estava mais na área, e o recenseador o encontra depois. O Sr. Jorge pergunta ao recenseador o que fazer com a produção de que cuidou naquela terra. Segundo a apostila, nesse caso, o recenseador deve:",
    "alts": [
-    "Descartar a produção, pois ela não está mais na propriedade do Sr. Mário na data de referência.",
-    "Coletar só as informações do proprietário da terra, deixando de lado a produção do Sr. Jorge.",
-    "Registrar a produção como lavoura do proprietário, porque a área pertence ao Sr. Mário na data de referência.",
-    "Não aplicar o questionário, por se tratar de atividade eventual sem registro no quadro específico.",
-    "Apresentar-se, explicar o Censo, coletar as informações da produção e assinalar, no quadro específico, o item de produtor sem área."
+    "Descartar a produção, pois ela não está mais na propriedade do Sr. Mário na data de referência, e o Sr. Jorge já não tem direito de registrá-la.",
+    "Coletar só as informações do proprietário da terra, deixando de lado a produção do Sr. Jorge, que já não estava na área na data de referência.",
+    "Registrar a produção como lavoura do proprietário, porque a área pertence ao Sr. Mário na data de referência, e o arrendamento vale para toda a colheita.",
+    "Não aplicar o questionário, por se tratar de atividade eventual sem registro no quadro específico, já que o produtor não ocupava a área.",
+    "Apresentar-se, explicar o Censo, coletar as informações da produção e assinalar, no quadro específico do questionário, o item de produtor sem área."
    ],
    "ans": "E",
    "ex": {
@@ -534,7 +534,7 @@
     "B": "A apostila manda coletar a produção, que é o dado a ser registrado, e não só o proprietário (p. 58).",
     "C": "A produção não é lavoura do proprietário: é registrada como produção do produtor sem área (p. 58).",
     "D": "A apostila manda aplicar o questionário, mesmo em atividade eventual (p. 57).",
-    "E": "Correto: o produtor localizado tem a produção coletada e o item de produtor sem área assinalado (p. 58)."
+    "E": "Correto: o produtor localizado tem a produção coletada e o item de produtor sem área assinalado no quadro do questionário (p. 58)."
    },
    "traps": {
     "A": "conteudo",

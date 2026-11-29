@@ -1,0 +1,112 @@
+{
+ "qs": [
+  {
+   "tag": "Sistema de coordenadas",
+   "cmd": "Um recenseador explica a um colega o que é o Sistema de Coordenadas Geográficas. Segundo a apostila, qual afirmação descreve esse sistema?",
+   "alts": [
+    "Conjunto de linhas imaginárias que localiza um ponto por latitude e longitude.",
+    "Lista de códigos numéricos de oito dígitos atribuídos às áreas de endereçamento postal.",
+    "Cadastro de vias públicas de circulação reconhecidas pela comunidade em cada município.",
+    "Número fiscal de cada imóvel, usado pela prefeitura para registrar o cadastro predial.",
+    "Tabela de altitudes que mede a altura do terreno em relação ao mar."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: o sistema é um conjunto de linhas imaginárias que localiza pontos por latitude e longitude (p. 48).",
+    "B": "Isso descreve o CEP, código de área de endereçamento mantido pela ECT, e não o sistema de coordenadas (p. 45).",
+    "C": "Isso descreve o logradouro, área pública de circulação. Não é um sistema de coordenadas (p. 43).",
+    "D": "Número fiscal não localiza pontos na superfície terrestre, e não é o sistema descrito pela apostila (p. 48).",
+    "E": "Altitude não é o sistema descrito: as coordenadas usam latitude e longitude, medidas em graus (p. 48)."
+   },
+   "traps": {
+    "B": "conteudo",
+    "C": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 43, 45 e 48",
+   "dif": "fácil"
+  },
+  {
+   "tag": "Referências locais",
+   "cmd": "Um morador de área sem endereço formal pergunta ao recenseador como identificar a sua casa no registro. Segundo a apostila, o que deve ser usado nesse caso?",
+   "alts": [
+    "O endereço formal da via, ainda que a prefeitura não o tenha oficializado.",
+    "O código de oito dígitos do CEP, que identifica a área de endereçamento postal.",
+    "Referências conhecidas no lugar, que distingam a unidade e a localizem depois.",
+    "O número da unidade vizinha da mesma rua, para facilitar a conferência do registro.",
+    "O nome do morador mais antigo da região, para identificar a unidade no registro."
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "O endereço formal é prioritário quando existe, mas o caso é de ausência dele. Não se registra o que não existe (p. 43).",
+    "B": "O CEP é um código de área de endereçamento, não uma referência da unidade. Ele não substitui as referências locais (p. 45).",
+    "C": "Correto: sem endereço formal, a apostila manda usar referências localmente reconhecidas que individualizem a unidade (p. 43).",
+    "D": "Número de unidade vizinha não identifica a unidade registrada, e a apostila não manda usá-lo assim (p. 46).",
+    "E": "Não se identifica pessoa nos componentes do endereço, por causa do sigilo estatístico (p. 47)."
+   },
+   "traps": {
+    "A": "conteudo",
+    "B": "conteudo",
+    "D": "detalhe",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 43, 45, 46 e 47",
+   "dif": "fácil"
+  },
+  {
+   "tag": "Definição de logradouro",
+   "cmd": "Um recenseador precisa explicar a um colega o que é o logradouro de um endereço. Segundo a apostila, qual afirmação define corretamente o logradouro?",
+   "alts": [
+    "Nome do lugar ou região em que fica o endereço, conhecido pela população.",
+    "Código de oito dígitos mantido pela ECT para áreas de endereçamento postal.",
+    "Parte da unidade que diferencia unidades com a mesma posição, como sala ou andar.",
+    "Número que indica a posição da edificação no logradouro e pode não existir.",
+    "Via pública para circulação de pessoas, veículos e mercadorias, conhecida pela comunidade."
+   ],
+   "ans": "E",
+   "ex": {
+    "A": "Nome do lugar ou região é a localidade, outro componente do endereço (p. 44).",
+    "B": "O CEP é o código de área de endereçamento mantido pela ECT, componente diferente do logradouro (p. 45).",
+    "C": "Complemento diferencia unidades com a mesma posição, e não é o logradouro (p. 46).",
+    "D": "Número é o valor que indica a posição da edificação; não é a via de circulação (p. 46).",
+    "E": "Correto: logradouro é a área pública de circulação reconhecida pela comunidade (p. 43)."
+   },
+   "traps": {
+    "A": "conteudo",
+    "B": "conteudo",
+    "C": "conteudo",
+    "D": "conteudo"
+   },
+   "src": "apostila p. 43, 44, 45 e 46",
+   "dif": "fácil"
+  },
+  {
+   "tag": "Tipos de unidade",
+   "cmd": "Um recenseador precisa saber quais unidades um endereço identifica. Segundo a apostila, qual alternativa descreve corretamente essas unidades?",
+   "alts": [
+    "Terrenos baldios e ruas sem construção, mesmo que estejam dentro do município.",
+    "Casas, prédios e estabelecimentos construídos ou em construção no município.",
+    "Logradouros, localidades e CEPs registrados no município.",
+    "Municípios inteiros, com seus setores censitários, identificados por um único CEP.",
+    "Pessoas moradoras da região, identificadas pelo nome na ficha de endereçamento."
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "Terreno sem construção não é unidade do endereço, segundo a apostila: a unidade é construída ou em construção (p. 43).",
+    "B": "Correto: a apostila diz que a unidade é uma casa, um prédio ou um estabelecimento, construídos ou em construção (p. 43).",
+    "C": "Logradouro, localidade e CEP são componentes do endereço, e não as unidades que ele identifica (p. 43 e 44).",
+    "D": "Município não é unidade do endereço. O CEP identifica área de endereçamento, e não um município inteiro (p. 43 e 45).",
+    "E": "Pessoas não podem ser identificadas nos componentes do endereço, por causa do sigilo estatístico (p. 47)."
+   },
+   "traps": {
+    "A": "conteudo",
+    "C": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 43, 44, 45 e 47",
+   "dif": "fácil"
+  }
+ ]
+}

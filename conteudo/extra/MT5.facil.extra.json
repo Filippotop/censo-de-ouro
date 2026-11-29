@@ -1,0 +1,116 @@
+{
+ "qs": [
+  {
+   "tag": "visitas no período",
+   "cmd": "Um recenseador visitou 18 domicílios por dia durante 15 dias de trabalho. Quantos domicílios ele visitou no total?",
+   "alts": [
+    "252 domicílios",
+    "270 domicílios",
+    "288 domicílios",
+    "540 domicílios",
+    "2.700 domicílios"
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "252 é ⟦18 \\times 14 = 252⟧: conta um dia a menos.",
+    "B": "Correto: ⟦18 \\times 15 = 270⟧ domicílios visitados no total, multiplicando visitas por dia pelo número de dias.",
+    "C": "288 é ⟦18 \\times 16 = 288⟧: conta um dia a mais.",
+    "D": "540 é ⟦18 \\times 30 = 540⟧: dobra os dias.",
+    "E": "2.700 é ⟦18 \\times 150 = 2.700⟧: acrescenta um zero aos 15 dias."
+   },
+   "traps": {
+    "A": "detalhe",
+    "C": "detalhe",
+    "D": "formula",
+    "E": "unidade"
+   },
+   "src": "Anexo III do edital, Matemática VII e VIII",
+   "dif": "fácil",
+   "ordem": true
+  },
+  {
+   "tag": "perímetro de cerca",
+   "cmd": "Um terreno retangular de um sítio mede 30 m de frente por 18 m de fundo. Quantos metros de cerca são necessários para cercar todo o terreno, dando uma volta completa?",
+   "alts": [
+    "18 m",
+    "36 m",
+    "48 m",
+    "60 m",
+    "96 m"
+   ],
+   "ans": "E",
+   "ex": {
+    "A": "18 m é só o lado de fundo: cobre um lado, e não a volta completa do terreno.",
+    "B": "36 m é ⟦2 \\times 18 = 36⟧: conta apenas os dois lados de fundo e deixa a frente de fora.",
+    "C": "48 m é ⟦30 + 18 = 48⟧: soma a frente e o fundo, mas esquece os dois lados iguais que faltam.",
+    "D": "60 m é ⟦2 \\times 30 = 60⟧: conta só os dois lados de frente e deixa o fundo de fora.",
+    "E": "Correto: ⟦2 \\times (30 + 18) = 96⟧ m, somando os quatro lados do retângulo."
+   },
+   "traps": {
+    "A": "detalhe",
+    "B": "detalhe",
+    "C": "formula",
+    "D": "detalhe"
+   },
+   "src": "Anexo III do edital, Matemática VII e VIII",
+   "dif": "fácil",
+   "ordem": true
+  },
+  {
+   "tag": "rateio igual de sacas",
+   "cmd": "Uma cooperativa tem 1.200 sacas de feijão para repartir igualmente entre 8 armazéns. Quantas sacas recebe cada armazém?",
+   "alts": [
+    "100 sacas",
+    "120 sacas",
+    "150 sacas",
+    "200 sacas",
+    "9.600 sacas"
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "100 sacas é ⟦1.200 \\div 12 = 100⟧: divide por 12 em vez de por 8 armazéns.",
+    "B": "120 sacas é ⟦1.200 \\div 10 = 120⟧: conta 10 armazéns em vez de 8.",
+    "C": "Correto: ⟦1.200 \\div 8 = 150⟧ sacas para cada armazém, porque a divisão é igual.",
+    "D": "200 sacas é ⟦1.200 \\div 6 = 200⟧: conta 6 armazéns em vez de 8.",
+    "E": "9.600 sacas é ⟦1.200 \\times 8 = 9.600⟧: multiplica em vez de dividir, como se cada armazém recebesse o total."
+   },
+   "traps": {
+    "A": "formula",
+    "B": "detalhe",
+    "D": "detalhe",
+    "E": "formula"
+   },
+   "src": "Anexo III do edital, Matemática VII e VIII",
+   "dif": "fácil",
+   "ordem": true
+  },
+  {
+   "tag": "compra de sacas e troco",
+   "cmd": "Cada saca de milho custa R$ 85. Um comprador levou 4 sacas e pagou com uma nota de R$ 500. Quanto recebeu de troco?",
+   "alts": [
+    "R$ 75",
+    "R$ 160",
+    "R$ 340",
+    "R$ 415",
+    "R$ 500"
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "R$ 75 é ⟦500 - 5 \\times 85 = 75⟧: conta cinco sacas em vez de quatro.",
+    "B": "Correto: ⟦4 \\times 85 = 340⟧ reais em sacas; ⟦500 - 340 = 160⟧ reais de troco.",
+    "C": "R$ 340 é o valor das sacas, sem subtrair da nota: esquece que o troco é a diferença.",
+    "D": "R$ 415 é ⟦500 - 85 = 415⟧: desconta só uma saca e esquece as outras três.",
+    "E": "R$ 500 é o valor da nota, como se nada tivesse sido pago com ela."
+   },
+   "traps": {
+    "A": "formula",
+    "C": "detalhe",
+    "D": "formula",
+    "E": "conteudo"
+   },
+   "src": "Anexo III do edital, Matemática VII e VIII",
+   "dif": "fácil",
+   "ordem": true
+  }
+ ]
+}

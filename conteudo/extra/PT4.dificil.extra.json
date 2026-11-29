@@ -4,16 +4,16 @@
    "tag": "pronomes",
    "dif": "difícil",
    "base": [
-    "O recenseador chegou à propriedade no fim da tarde. A dona da casa atendeu-o com cordialidade e pediu que ele voltasse no dia seguinte, pois o marido ainda não havia chegado do campo.",
-    "Ele agradeceu-lhe a paciência e explicou a importância da pesquisa. Os dados que ela forneceu seriam conferidos com o cadastro da região, cuja revisão já estava concluída."
+    "Na loja do bairro, o recenseador pediu informações, e o atendente atendeu-o com cordialidade e explicou cada preço. Alugam-se quartos no centro da cidade, perto da praça principal, e a placa está na vitrine.",
+    "Ao fim do dia, depois de conferir os formulários, o recenseador vai entregá-los à supervisora. Antes disso, ele confere se algum campo ficou em branco. Depois, ele guarda os papéis na pasta da área."
    ],
    "cmd": "No trecho “atendeu-o com cordialidade”, o pronome “o” é objeto direto. Qual alternativa apresenta um pronome com a mesma função sintática?",
    "alts": [
-    "Pediu-lhe o cadastro completo da região na sede do censo, sem pressa e com calma.",
-    "Convidaram-no para a reunião da equipe, na sede da supervisão da área rural.",
-    "Dei-lhe o crachá de identificação na entrada da fazenda, antes do início da coleta.",
-    "Falei-lhe sobre a importância da pesquisa com os moradores da região na semana passada.",
-    "Entregaram-lhes os formulários no posto de coleta da área, logo na primeira manhã."
+    "Pediu-lhe o cadastro completo na sede do censo.",
+    "Convidaram-no para a reunião da equipe na sede.",
+    "Dei-lhe o crachá de identificação na entrada da fazenda.",
+    "Falei-lhe sobre a importância da pesquisa na região.",
+    "Entregaram-lhes os formulários no posto de coleta."
    ],
    "ans": "B",
    "ex": {
@@ -34,28 +34,28 @@
    "tag": "pronomes relativos",
    "dif": "difícil",
    "base": [
-    "O recenseador chegou à propriedade no fim da tarde. A dona da casa atendeu-o com cordialidade e pediu que ele voltasse no dia seguinte, pois o marido ainda não havia chegado do campo.",
-    "Ele agradeceu-lhe a paciência e explicou a importância da pesquisa. Os dados que ela forneceu seriam conferidos com o cadastro da região, cuja revisão já estava concluída."
+    "Cheguei à chácara às oito horas da manhã. A moradora, dona Teresa, estava na varanda e pediu que eu esperasse um instante, porque ainda terminava o café. A casa, cuja janela dá para o pasto, tem três quartos e uma horta.",
+    "Expliquei-lhe a importância do censo, e ela respondeu a todas as perguntas. Peguei o questionário, cuja revisão já estava concluída, e conferi os dados com calma. Antes de sair, agradeci à moradora a quem entreguei o cartão de identificação."
    ],
    "cmd": "No trecho “cuja revisão já estava concluída”, o pronome cujo concorda em gênero e número com:",
    "alts": [
-    "revisão, o substantivo que vem logo depois de cujo, e não com o termo que aparece antes dele.",
-    "cadastro, o antecedente, que é o termo retomado pelo pronome relativo na oração anterior.",
-    "dados, o termo mais próximo da frase, que o pronome relativo retoma na oração que o antecede.",
-    "região, o termo que vem antes de cadastro e que concorda com o relativo na frase.",
-    "pesquisa, o assunto da visita, que o texto menciona antes do pronome, na oração principal."
+    "questionário, substantivo que vem antes de cujo na oração.",
+    "dados, termo que aparece logo depois na oração seguinte.",
+    "revisão, substantivo que vem logo depois de cujo.",
+    "perguntas, substantivo citado antes no parágrafo.",
+    "moradora, pessoa mencionada no fim do parágrafo."
    ],
-   "ans": "A",
+   "ans": "C",
    "ex": {
-    "A": "Cujo concorda com o substantivo seguinte, revisão, que é feminino singular: cuja.",
-    "B": "Cujo não concorda com o antecedente; ele se liga ao substantivo que vem depois dele.",
-    "C": "A proximidade não decide: cujo se liga ao substantivo seguinte, revisão, e não aos anteriores.",
-    "D": "Região vem antes de cujo, e a regra manda olhar o termo que vem depois dele, não o que vem antes.",
-    "E": "A pesquisa é assunto do texto, mas cujo não concorda com ela; ele concorda com revisão."
+    "A": "Questionário vem antes de cujo, mas cujo não concorda com termo anterior: concorda com o substantivo que vem logo depois dele.",
+    "B": "Dados vem depois de cujo, na oração seguinte; cujo concorda com o substantivo logo depois dele, que é revisão, não dados.",
+    "C": "Cujo concorda com o substantivo seguinte, revisão, que é feminino singular: cuja.",
+    "D": "Perguntas vem antes de cujo: o pronome não concorda com termo anterior, e sim com o substantivo que vem logo depois dele.",
+    "E": "Moradora aparece só no fim do parágrafo, depois de cujo: o pronome não concorda com ela, e sim com o substantivo logo depois dele."
    },
    "traps": {
+    "A": "formula",
     "B": "formula",
-    "C": "formula",
     "D": "formula",
     "E": "conteudo"
    }
@@ -63,10 +63,6 @@
   {
    "tag": "regência e pronomes",
    "dif": "difícil",
-   "base": [
-    "O recenseador chegou à propriedade no fim da tarde. A dona da casa atendeu-o com cordialidade e pediu que ele voltasse no dia seguinte, pois o marido ainda não havia chegado do campo.",
-    "Ele agradeceu-lhe a paciência e explicou a importância da pesquisa. Os dados que ela forneceu seriam conferidos com o cadastro da região, cuja revisão já estava concluída."
-   ],
    "cmd": "No trecho “Ele agradeceu-lhe a paciência”, a dona da casa é mulher. Qual alternativa reescreve a frase sem o pronome lhe, mantendo a norma e o sentido?",
    "alts": [
     "Ele agradeceu a ela a paciência, com toda a cordialidade que a visita exigia naquele dia.",
@@ -93,13 +89,17 @@
   {
    "tag": "verbos irregulares",
    "dif": "difícil",
-   "cmd": "Assinale a alternativa em que o verbo obter está corretamente flexionado no pretérito perfeito do indicativo, com sujeito plural.",
+   "base": [
+    "Eu fiz a visita ao domicílio logo cedo, antes que a família saísse para o trabalho. Minha colega pôs o crachá sobre a mesa antes de sair para o campo, e nós conferimos as listas juntos.",
+    "Os recenseadores obtiveram os dados de cada área em duas semanas de trabalho. Depois, trouxeram os formulários preenchidos para a sede do censo, onde foram revisados por toda a equipe."
+   ],
+   "cmd": "No trecho “obtiveram os dados de cada área”, o verbo obter está no pretérito perfeito com sujeito plural. Assinale a alternativa em que obter está corretamente flexionado com sujeito plural, no pretérito perfeito do indicativo.",
    "alts": [
-    "Os recenseadores obtiveram os dados de todas as áreas em apenas duas semanas de trabalho.",
-    "Os recenseadores obteram os dados de todas as áreas em apenas duas semanas de trabalho.",
-    "Os recenseadores obteveram os dados de todas as áreas em apenas duas semanas de trabalho.",
-    "Os recenseadores obtinham os dados de todas as áreas em apenas duas semanas de trabalho.",
-    "Os recenseadores obterão os dados de todas as áreas em apenas duas semanas de trabalho."
+    "Os agentes obtiveram os dados da área em duas semanas.",
+    "Os agentes obteram os dados da área em duas semanas.",
+    "Os agentes obteveram os dados da área em duas semanas.",
+    "Os agentes obtinham os dados da área em duas semanas.",
+    "Os agentes obterão os dados da área em duas semanas."
    ],
    "ans": "A",
    "ex": {
@@ -119,17 +119,21 @@
   {
    "tag": "verbos irregulares",
    "dif": "difícil",
-   "cmd": "Assinale a alternativa em que o verbo prever está corretamente flexionado no pretérito perfeito do indicativo, com eu.",
+   "base": [
+    "Na região rural, a chuva veio tarde e a safra ficou atrasada. Eu previ o atraso da coleta nas áreas mais afastadas, porque as estradas estavam ruins. Por isso, a equipe reorganizou as rotas da semana.",
+    "Os recenseadores tinham visto as casas vazias antes da chuva, pois muitos moradores estavam no roçado. Os recenseadores aspiram a uma remuneração justa pelo trabalho de campo."
+   ],
+   "cmd": "No trecho “Eu previ o atraso da coleta”, o verbo prever está no pretérito perfeito com eu. Assinale a alternativa em que prever está corretamente flexionado com eu, no pretérito perfeito.",
    "alts": [
-    "Eu previ o atraso da coleta nas áreas mais afastadas da região, antes de sair da sede.",
-    "Eu previu o atraso da coleta nas áreas mais afastadas da região, antes de sair da sede.",
-    "Eu prevejo o atraso da coleta nas áreas mais afastadas da região, antes de sair da sede.",
-    "Eu previra o atraso da coleta nas áreas mais afastadas da região, antes de sair da sede.",
-    "Eu preveu o atraso da coleta nas áreas mais afastadas da região, antes de sair da sede."
+    "Eu previ o atraso da entrega nas áreas afastadas.",
+    "Eu previu o atraso da entrega nas áreas afastadas.",
+    "Eu prevejo o atraso da entrega nas áreas afastadas.",
+    "Eu previra o atraso da entrega nas áreas afastadas.",
+    "Eu preveu o atraso da entrega nas áreas afastadas."
    ],
    "ans": "A",
    "ex": {
-    "A": "Prever conjuga-se como ver: com eu, no pretérito perfeito, a forma é previ, sem acento.",
+    "A": "Prever tem a forma previ com eu, no pretérito perfeito, sem acento.",
     "B": "Previu é a 3ª pessoa do singular; com eu, a forma é previ, sem acento.",
     "C": "Prevejo é presente do indicativo, e a frase pede o pretérito perfeito.",
     "D": "Previra é mais-que-perfeito, outro tempo verbal; a frase pede o pretérito perfeito.",
@@ -147,7 +151,7 @@
    "dif": "difícil",
    "cmd": "Assinale a alternativa em que o verbo está na voz reflexiva.",
    "alts": [
-    "O morador se apresentou ao recenseador logo na porta da casa, antes de qualquer pergunta.",
+    "O morador se apresentou ao recenseador logo na porta da casa, antes das perguntas.",
     "Os formulários foram entregues ao posto de coleta da área rural no final da semana.",
     "Vendem-se casas grandes nas proximidades da estrada principal que corta a região rural.",
     "A equipe recebeu o mapa da área rural antes do início da coleta de dados no setor.",
@@ -181,7 +185,7 @@
    ],
    "ans": "B",
    "ex": {
-    "A": "Casa, especificada por 'da supervisora', admite artigo; voltar pede a; logo a + a = à. Sem especificação (voltou a casa = ao próprio lar) não haveria crase.",
+    "A": "Falta a crase: voltar pede a, e a + a casa, especificada por da supervisora, forma à.",
     "B": "Voltar pede a, e a + a casa, com artigo feminino, forma à.",
     "C": "As é artigo plural; casa é singular, e a forma exigida é à.",
     "D": "Às é plural; a palavra casa é singular, e a combinação certa é à.",
@@ -197,20 +201,24 @@
   {
    "tag": "particípio",
    "dif": "difícil",
-   "cmd": "Assinale a alternativa em que o particípio está de acordo com a norma, com o verbo ter.",
+   "base": [
+    "Na região rural, a chuva veio tarde e a safra ficou atrasada. Eu previ o atraso da coleta nas áreas mais afastadas, porque as estradas estavam ruins. Por isso, a equipe reorganizou as rotas da semana.",
+    "Os recenseadores tinham visto as casas vazias antes da chuva, pois muitos moradores estavam no roçado. Os recenseadores aspiram a uma remuneração justa pelo trabalho de campo."
+   ],
+   "cmd": "No texto, muitos moradores “estavam no roçado”. Assinale a alternativa em que o particípio está de acordo com a norma, com o verbo ter.",
    "alts": [
-    "Os recenseadores tinham visto as casas vazias antes da chuva que chegou à tarde.",
-    "Os recenseadores tinham vistos as casas vazias antes da chuva que chegou à tarde.",
-    "Os recenseadores tinham vista as casas vazias antes da chuva que chegou à tarde.",
-    "Os recenseadores tinham vindo as casas vazias antes da chuva que chegou à tarde.",
-    "Os recenseadores tinham vido as casas vazias antes da chuva que chegou à tarde."
+    "Os agentes tinham visto as casas vazias antes da chuva.",
+    "Os agentes tinham vistos as casas vazias antes da chuva.",
+    "Os agentes tinham vista as casas vazias antes da chuva.",
+    "Os agentes tinham vindo as casas vazias antes da chuva.",
+    "Os agentes tinham vido as casas vazias antes da chuva."
    ],
    "ans": "A",
    "ex": {
     "A": "Com ter, o particípio fica invariável; o particípio de ver é visto: tinham visto.",
     "B": "Com ter, o particípio fica invariável; vistos concordaria com casas, mas não se usa aqui.",
     "C": "Vista é feminina singular, e a forma com ter é invariável.",
-    "D": "Vindo é particípio de vir, que não aceita objeto direto ('as casas'); o sentido pede ver.",
+    "D": "Vindo é particípio de vir, que não aceita objeto direto; o sentido pede ver.",
     "E": "Vido não existe; o particípio de ver é visto (vindo é de vir)."
    },
    "traps": {
@@ -223,18 +231,22 @@
   {
    "tag": "pronomes oblíquos",
    "dif": "média",
-   "cmd": "Assinale a alternativa em que o pronome oblíquo está de acordo com a norma, referindo-se aos formulários.",
+   "base": [
+    "Na loja do bairro, o recenseador pediu informações, e o atendente atendeu-o com cordialidade e explicou cada preço. Alugam-se quartos no centro da cidade, perto da praça principal, e a placa está na vitrine.",
+    "Ao fim do dia, depois de conferir os formulários, o recenseador vai entregá-los à supervisora. Antes disso, ele confere se algum campo ficou em branco. Depois, ele guarda os papéis na pasta da área."
+   ],
+   "cmd": "No texto, o pronome retoma “os formulários”. Assinale a alternativa em que o pronome oblíquo está de acordo com a norma.",
    "alts": [
-    "O recenseador vai entregá-los à supervisora da área no fim do dia de trabalho.",
-    "O recenseador vai entregar-los à supervisora da área no fim do dia de trabalho.",
-    "O recenseador vai entrega-los à supervisora da área no fim do dia de trabalho.",
-    "O recenseador vai entregar-lhes à supervisora da área no fim do dia de trabalho.",
-    "O recenseador vai entregá-lhes à supervisora da área no fim do dia de trabalho."
+    "Vou entregá-los à supervisora no fim do dia.",
+    "Vou entregar-los à supervisora no fim do dia.",
+    "Vou entrega-los à supervisora no fim do dia.",
+    "Vou entregar-lhes à supervisora no fim do dia.",
+    "Vou entregá-lhes à supervisora no fim do dia."
    ],
    "ans": "A",
    "ex": {
-    "A": "Os é objeto direto; depois do r do infinitivo, o r cai e o pronome vira -los com acento: entregá-los.",
-    "B": "Entregar-los mantém o r; a regra manda cair o r e acentuar o pronome: entregá-los.",
+    "A": "Os é objeto direto; depois de infinitivo, o r cai, o pronome vira -los e o verbo recebe acento: entregá-los.",
+    "B": "Entregar-los mantém o r; a regra manda cair o r, usar -los e acentuar o a tônico: entregá-los.",
     "C": "Falta o acento: no infinitivo o r cai e o a final, tônico, é acentuado: entregá-los.",
     "D": "Lhes é objeto indireto e refere-se a pessoa; os formulários recebem a ação de forma direta.",
     "E": "Entregá-lhes também usa lhes, pronome indireto de pessoa; a frase pede o pronome direto."
@@ -249,13 +261,17 @@
   {
    "tag": "regência verbal",
    "dif": "difícil",
-   "cmd": "Assinale a alternativa em que a regência do verbo aspirar está de acordo com a norma.",
+   "base": [
+    "Na região rural, a chuva veio tarde e a safra ficou atrasada. Eu previ o atraso da coleta nas áreas mais afastadas, porque as estradas estavam ruins. Por isso, a equipe reorganizou as rotas da semana.",
+    "Os recenseadores tinham visto as casas vazias antes da chuva, pois muitos moradores estavam no roçado. Os recenseadores aspiram a uma remuneração justa pelo trabalho de campo."
+   ],
+   "cmd": "No texto, os recenseadores desejam uma remuneração justa. Assinale a alternativa em que a regência de aspirar, nesse sentido, está correta.",
    "alts": [
-    "Os recenseadores aspiram a uma remuneração justa pelo trabalho de campo na região rural.",
-    "Os recenseadores aspiram à uma remuneração justa pelo trabalho de campo na região rural.",
-    "Os recenseadores aspiram de uma remuneração justa pelo trabalho de campo na região rural.",
-    "Os recenseadores aspiram com uma remuneração justa pelo trabalho de campo na região rural.",
-    "Os recenseadores aspiram em uma remuneração justa pelo trabalho de campo na região rural."
+    "Os agentes aspiram a uma remuneração justa pelo trabalho.",
+    "Os agentes aspiram à uma remuneração justa pelo trabalho.",
+    "Os agentes aspiram de uma remuneração justa pelo trabalho.",
+    "Os agentes aspiram com uma remuneração justa pelo trabalho.",
+    "Os agentes aspiram em uma remuneração justa pelo trabalho."
    ],
    "ans": "A",
    "ex": {

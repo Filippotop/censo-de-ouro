@@ -59,15 +59,15 @@
    "tag": "Obtenção das coordenadas",
    "cmd": "Durante uma reunião de treinamento, um supervisor explica que o Censo vai registrar o endereço de cada unidade e também suas coordenadas geográficas, que permitem localizar qualquer ponto da superfície terrestre. Um recenseador pergunta de onde saem esses valores, já que não há tabela de CEP nem consulta ao morador que os forneça. O supervisor pede que ele responda de acordo com a apostila. Segundo a apostila, como as coordenadas geográficas dos endereços são obtidas?",
    "alts": [
-    "Por um receptor de sinais de satélites, como o GPS integrado ao DMC, que registra o par latitude e longitude.",
-    "Por consulta a uma tabela de CEPs da ECT, convertendo o código de oito dígitos em latitude e longitude.",
-    "Pelo número de modificador, que é alfanumérico e indica a posição da edificação no logradouro.",
-    "Pela leitura do ponto de referência descrito pelo morador, como ao lado da igreja ou da caixa d’água.",
-    "Pela soma da latitude com a longitude do município, calculada no escritório do Posto Censitário."
+    "Por um receptor de sinais de satélites, como o GPS integrado ao DMC, que registra o par latitude e longitude do ponto de acesso.",
+    "Por consulta a uma tabela de CEPs da ECT, que converte o código de oito dígitos em um par de latitude e longitude para cada área.",
+    "Pelo número de modificador, que é alfanumérico e modifica a informação de posição da edificação no logradouro, quando necessário.",
+    "Pela leitura do ponto de referência descrito pelo morador, como ao lado da igreja ou da caixa d’água, que é anotado no campo.",
+    "Pela soma da latitude com a longitude do município, calculada no escritório do Posto Censitário a partir do mapa de referência."
    ],
    "ans": "A",
    "ex": {
-    "A": "Correto: as coordenadas são obtidas por receptor de sinais de satélites, como o GPS integrado ao DMC (p. 48).",
+    "A": "Correto: as coordenadas são obtidas por receptor de sinais de satélites, como o GPS integrado ao DMC, e servem para associar os pontos aos endereços (p. 48).",
     "B": "O CEP é um código de área postal. Ele não fornece coordenadas, e a apostila não fala em tabela de CEPs (p. 45).",
     "C": "O modificador é um componente do número, e não uma fonte de coordenadas (p. 46).",
     "D": "O ponto de referência ajuda a localizar, mas não é a forma de obter coordenadas (p. 46 e 47).",
@@ -114,10 +114,10 @@
    "tag": "Localidade rural",
    "cmd": "Um recenseador vai registrar a localidade de endereços em área rural. O nome do lugar não aparece em mapa, a prefeitura não o cadastrou, e o recenseador pensa em escrever uma expressão genérica ou pular o campo. Consultando a apostila, ele vê que há uma orientação sobre a forma de descobrir o nome do lugar, e quer segui-la com cuidado, já que o registro será conferido depois. Segundo a apostila, o que ele deve fazer?",
    "alts": [
-    "Registrar a expressão zona rural, que identifica toda a região do município de forma uniforme e simples.",
-    "Usar o nome do logradouro mais próximo como localidade, sem consultar a população do local.",
+    "Registrar a expressão zona rural, que identifica toda a região do município de forma uniforme, simples e fácil de conferir depois.",
+    "Usar o nome do logradouro mais próximo como localidade, sem consultar a população do local, já que a via identifica bem o lugar.",
     "Perguntar à população local o nome do lugar, quando possível, e registrar o nome pelo qual ele é conhecido.",
-    "Deixar o campo em branco, pois a localidade só é exigida no registro de endereços em área urbana.",
+    "Deixar o campo em branco até o fim da coleta, pois a localidade só é exigida no registro de endereços em área urbana.",
     "Registrar o número da edificação no campo, já que o número localiza a unidade e substitui o nome do lugar."
    ],
    "ans": "C",
@@ -198,16 +198,16 @@
     "Registrar a altitude do terreno em relação ao nível do mar, para completar o cadastro de cada estabelecimento.",
     "Medir a área do estabelecimento em hectares, para comparar as propriedades do mesmo setor censitário.",
     "Substituir o número do logradouro no registro do endereço, quando a numeração do imóvel não estiver visível na via.",
-    "Garantir a visualização correta dos endereços no DMC e a qualidade das informações dos bancos de dados do IBGE.",
-    "Dispensar o uso do ponto de referência em qualquer caso, já que as coordenadas identificam o endereço sem descrição."
+    "Garantir a visualização correta dos endereços no DMC e a qualidade dos bancos de dados do IBGE, que dependem da localização precisa.",
+    "Dispensar o ponto de referência nos casos em que as coordenadas estiverem disponíveis, já que elas identificam o endereço sem descrição."
    ],
    "ans": "D",
    "ex": {
     "A": "A altitude não é o que a apostila pede. As coordenadas usam latitude e longitude (p. 48).",
     "B": "Hectares medem área, não a posição do ponto. A captura não serve para isso (p. 48 e 49).",
     "C": "O número é componente próprio do endereço. O ponto de coordenadas não o substitui (p. 46).",
-    "D": "Correto: o ponto correto garante a visualização no DMC e a qualidade das bases de dados do IBGE (p. 49).",
-    "E": "A expressão em qualquer caso torna a afirmação falsa. O ponto de referência é obrigatório em certos casos (p. 47)."
+    "D": "Correto: o ponto correto garante a visualização no DMC e a qualidade das bases do IBGE, que dependem da localização precisa dos endereços (p. 49).",
+    "E": "Dispensar o ponto não é a regra: ele é obrigatório quando não há número ou complemento que localize a unidade (p. 47)."
    },
    "traps": {
     "A": "conteudo",
@@ -223,10 +223,10 @@
    "cmd": "Um recenseador de área rural recebe do Posto Censitário o par de coordenadas de um ponto de interesse, mas não sabe o que pode fazer com essa informação antes de sair para o campo. Um colega sugere que basta o computador do Posto para capturar o ponto, e outro diz que o mapa em papel não é mais necessário. O recenseador quer responder de acordo com a apostila, que trata dessas possibilidades. Segundo a apostila, o que se pode fazer no computador do Posto com as coordenadas?",
    "alts": [
     "Capturar o ponto no local, dispensando o DMC e o posicionamento do recenseador na propriedade.",
-    "Substituir o ponto de referência por uma coordenada, sem nenhuma descrição textual do local.",
+    "Substituir o ponto de referência por uma coordenada, dispensando a descrição textual do local e a consulta ao morador.",
     "Visualizar ou planejar uma rota até o ponto, antes de o recenseador seguir para o local.",
     "Alterar o nome oficial do logradouro registrado no setor, após a confirmação do morador da região.",
-    "Dispensar qualquer mapa durante a coleta, pois a rota já fica gravada no computador do Posto."
+    "Dispensar o mapa em papel durante a coleta, pois a rota já fica gravada no computador do Posto."
    ],
    "ans": "C",
    "ex": {
@@ -277,10 +277,10 @@
    "tag": "Registro de endereço rural",
    "cmd": "Um recenseador preencheu o registro de um endereço rural com estas anotações: logradouro “Rod. BR 101”; localidade “zona rural”; ponto de referência “próximo à caixa d’água”; sem número nem complemento. Antes de entregar o questionário ao supervisor, ele revisa o registro com a apostila e pergunta quais correções são necessárias. O supervisor quer que a conclusão esteja de acordo com o que a apostila permite afirmar sobre cada componente. Qual conclusão a apostila permite?",
    "alts": [
-    "Só a localidade está errada, pois zona rural é nome aceito para áreas de produção agropecuária.",
-    "O ponto de referência deve ser retirado, pois as coordenadas dispensam qualquer descrição do local.",
+    "Só a localidade está errada, pois zona rural é um nome aceito para áreas de produção agropecuária, mesmo quando o lugar não tem nome.",
+    "O ponto de referência deve ser retirado, pois as coordenadas bastam para localizar a unidade sem outra descrição do local, mesmo em área rural.",
     "Rodovia BR 101 sem abreviação, localidade com o nome local e ponto de referência, pois falta número ou complemento.",
-    "Nenhuma correção é necessária, pois abreviações e expressões genéricas são permitidas no registro do endereço.",
+    "Correção não é necessária, pois abreviações e expressões genéricas são permitidas no registro do endereço, desde que sejam usuais.",
     "O logradouro deve ser trocado pelo CEP, que é o nome oficial da via, e o ponto de referência deve ser apagado."
    ],
    "ans": "C",
@@ -304,11 +304,11 @@
    "tag": "Caso combinado em área rural",
    "cmd": "Num sítio situado numa comunidade quilombola, a via de acesso não tem nome oficial reconhecido pela prefeitura, e a sede do estabelecimento tem número na via. Um recenseador captura as coordenadas do estabelecimento na porteira da propriedade, afastada da sede, e registra o nome do proprietário no lugar do logradouro, para facilitar a localização. Um colega pergunta qual é a conduta correta para esse endereço, já que há várias informações em jogo: logradouro, localidade, captura e sigilo. Segundo a apostila, qual conduta está correta?",
    "alts": [
-    "Capturar as coordenadas na porteira, por ser o acesso mais próximo da estrada, mesmo afastada da sede.",
-    "Deixar o logradouro sem nome e registrar só o CEP, já que a prefeitura não reconhece a via.",
-    "Registrar o nome do proprietário no lugar do logradouro, para facilitar a localização do sítio pelos visitantes.",
-    "Obter as coordenadas pelo computador do Posto Censitário, sem ir ao local, a partir de um mapa.",
-    "Registrar o nome localmente reconhecido do logradouro e a comunidade como localidade, e capturar as coordenadas manualmente na entrada da sede."
+    "Capturar as coordenadas na porteira da propriedade, por ser o acesso mais próximo da estrada, mesmo que a sede fique afastada dela.",
+    "Deixar o logradouro sem nome e registrar só o CEP, já que a prefeitura não reconhece a via e a localidade fica em branco.",
+    "Registrar o nome do proprietário no lugar do logradouro, para facilitar a localização do sítio pelos visitantes e pelas equipes de apoio.",
+    "Obter as coordenadas pelo computador do Posto Censitário, sem ir ao local, a partir de um mapa, e registrá-las como medidas do sítio.",
+    "Registrar o nome local do logradouro e a comunidade como localidade, capturando manualmente as coordenadas na entrada da sede."
    ],
    "ans": "E",
    "ex": {

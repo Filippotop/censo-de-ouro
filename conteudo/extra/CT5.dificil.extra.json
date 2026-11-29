@@ -61,10 +61,10 @@
    "cmd": "Numa fazenda, a sede tem número 80 na estrada. O recenseador pensa em usar como ponto de referência “o trator estacionado em frente à sede”. Segundo a apostila, essa escolha é:",
    "alts": [
     "Inadequada: o ponto deve ser fixo e estável, e um trator pode mudar de lugar; com número 80, a referência nem seria obrigatória.",
-    "Adequada, pois qualquer objeto visível no terreno serve como ponto de referência, mesmo que se desloque com facilidade.",
-    "Obrigatória, pois toda sede precisa de ponto de referência descritivo, mesmo quando há número que a localize no logradouro.",
-    "Adequada, pois a apostila admite qualquer referência como substituta das coordenadas geográficas no registro do endereço.",
-    "Inadequada, porque ponto de referência não pode ser registrado em área rural em nenhum caso, já que a apostila o proíbe."
+    "Adequada, pois um objeto visível no terreno serve como ponto de referência, mesmo que costume se deslocar com facilidade pelo campo.",
+    "Obrigatória, pois toda sede precisa de ponto de referência descritivo, mesmo quando já há número que a localize no logradouro e na via.",
+    "Adequada, pois a apostila admite as referências locais como substitutas das coordenadas geográficas no registro do endereço.",
+    "Inadequada, porque o ponto de referência não pode ser registrado em área rural, já que a apostila o reserva para áreas urbanas."
    ],
    "ans": "A",
    "ex": {
@@ -87,16 +87,16 @@
    "tag": "Hemisfério dos pontos",
    "cmd": "Um recenseador tem dois pontos. O ponto P tem latitude -22.326 e longitude -42.669. O ponto Q tem latitude 22.326 e longitude -42.669. Segundo a apostila, em relação ao ponto Q, o ponto P está:",
    "alts": [
-    "Ao norte de Q, na mesma longitude, pois a latitude negativa indica norte.",
-    "Ao sul de Q, na mesma longitude, pois a latitude negativa indica sul e as longitudes são iguais.",
-    "Ao sul de Q, a leste, pois a longitude -42.669 indica leste.",
-    "A leste de Q, na mesma latitude, pois as duas longitudes são iguais.",
-    "Ao norte de Q, a 44,652 graus de distância, pois a latitude negativa indica norte."
+    "Ao norte de Q, na mesma longitude, pois a latitude negativa indica o hemisfério norte, a partir da linha do Equador.",
+    "Ao sul de Q, na mesma longitude, pois a latitude negativa indica sul, a partir do Equador, e as longitudes são iguais.",
+    "Ao sul de Q, a leste, pois a longitude -42.669 indica leste do meridiano de Greenwich, e não oeste.",
+    "A leste de Q, na mesma latitude, pois as duas longitudes são iguais, e o mapa mostra os dois pontos na mesma linha vertical.",
+    "Ao norte de Q, a 44,652 graus de distância em latitude, pois a latitude negativa indica norte, medida a partir do Equador."
    ],
    "ans": "B",
    "ex": {
     "A": "Latitude negativa indica sul, e não norte: o exemplo da apostila é -22.326, ao sul da linha do Equador (p. 49).",
-    "B": "Correto: latitude negativa indica sul (p. 49), e a longitude -42.669 é igual nos dois pontos, a oeste de Greenwich (p. 49).",
+    "B": "Correto: latitude negativa indica sul da linha do Equador (p. 49), e as longitudes são iguais nos dois pontos, então P fica na mesma vertical de Q (p. 49).",
     "C": "Longitude negativa indica oeste, e não leste; além disso, as duas longitudes são iguais (p. 49).",
     "D": "As latitudes são diferentes, -22.326 e 22.326, então os pontos não estão na mesma linha horizontal (p. 48).",
     "E": "Latitude negativa indica sul, e não norte: P fica ao sul de Q. A diferença de 44,652° entre as latitudes existe, mas não faz de P um ponto ao norte (p. 48 e 49)."
@@ -112,12 +112,12 @@
   },
   {
    "tag": "Logradouro e ponto de referência",
-   "cmd": "Um recenseador registra uma casa na zona rural. O logradouro tem nome oficial “Estrada Buriti”. A casa não tem número nem complemento que a localize, e os moradores chamam a via de “Estrada do Bonfim”. A casa fica é a primeira depois da ponte do Rio Pedra Linda. Segundo a apostila, o registro correto é:",
+   "cmd": "Um recenseador registra uma casa na zona rural. O logradouro tem nome oficial “Estrada Buriti”. A casa não tem número nem complemento que a localize, e os moradores chamam a via de “Estrada do Bonfim”. A casa é a primeira depois da ponte do Rio Pedra Linda. Segundo a apostila, o registro correto é:",
    "alts": [
     "Logradouro “Estrada do Bonfim”, pelo nome que os moradores usam, sem ponto de referência, pois o nome local dispensa a descrição do lugar.",
     "Logradouro “Est. Buriti”, abreviado para caber no campo, e ponto de referência opcional, porque a casa já está na estrada.",
     "Logradouro “Estrada Buriti”, sem ponto de referência, pois a localidade já identifica a casa dentro da estrada registrada.",
-    "Logradouro em branco até a prefeitura confirmar o nome, com a casa localizada apenas pelas coordenadas geográficas registradas.",
+    "Logradouro em branco até a prefeitura confirmar o nome, com a casa localizada pelas coordenadas geográficas registradas, sem outro recurso.",
     "Logradouro “Estrada Buriti”, sem abreviações, e ponto de referência “primeira casa após a ponte do Rio Pedra Linda”, obrigatório pela falta de número."
    ],
    "ans": "E",
@@ -142,16 +142,16 @@
    "cmd": "Um recenseador descreve o ponto de referência de uma casa como “a casa de Dona Maria, ao lado da porteira”. Segundo a apostila, esse registro é:",
    "alts": [
     "Adequado, pois a casa é um ponto fixo e a porteira é um ponto estável, de fácil visualização para quem chega ao local.",
-    "Adequado, pois o ponto de referência pode identificar moradores, desde que citados apenas pelo primeiro nome.",
-    "Inadequado: o ponto de referência descreve pontos fixos e estáveis e não pode identificar pessoas, por causa do sigilo estatístico.",
-    "Inadequado, pois ponto de referência só pode ser descrito por coordenadas geográficas, nunca por palavras que descrevam o lugar.",
+    "Adequado, pois o ponto de referência pode identificar moradores, desde que citados pelo primeiro nome, como ponto fixo.",
+    "Inadequado: o ponto de referência descreve pontos fixos e estáveis e não identifica pessoas, pois o IBGE tem a obrigação legal de preservar o sigilo estatístico.",
+    "Inadequado, pois ponto de referência só pode ser descrito por coordenadas geográficas, sem palavras que descrevam o lugar.",
     "Adequado, pois o ponto de referência é obrigatório em toda casa habitada, mesmo quando há número que a localize no logradouro."
    ],
    "ans": "C",
    "ex": {
     "A": "Ponto fixo e estável é o critério certo, mas a descrição identifica uma pessoa, o que a apostila proíbe (p. 47).",
     "B": "Não é permitido identificar pessoas nos componentes do endereço, nem pelo primeiro nome (p. 47).",
-    "C": "Correto: ponto de referência é ponto fixo e estável (p. 47), e identificar pessoas nos componentes fere o sigilo estatístico (p. 47).",
+    "C": "Correto: ponto de referência é ponto fixo e estável (p. 47), e identificar pessoas nos componentes fere o sigilo estatístico, que o IBGE tem a obrigação legal de preservar (p. 47).",
     "D": "Coordenadas não são o único recurso: a apostila dá exemplos descritivos em palavras, como ao lado de uma igreja (p. 47).",
     "E": "O ponto só é obrigatório quando não há número nem complemento que localize a unidade (p. 47)."
    },
@@ -169,10 +169,10 @@
    "cmd": "Um recenseador registrou, para um ponto da propriedade, latitude 90° Norte e longitude 180° Leste. Segundo a apostila, esses valores são:",
    "alts": [
     "Inválidos, pois latitude e longitude têm o mesmo limite de 90° e não podem ser usadas juntas no registro.",
-    "Válidos somente se a longitude for Oeste, pois a longitude máxima é sempre Oeste, e não Leste.",
+    "Válidos desde que a longitude seja Oeste, pois o valor máximo de 180° só existe nesse lado da superfície terrestre.",
     "Válidos, pois a latitude vai de 0° a 90°, Norte ou Sul, e a longitude de 0° a 180°, Leste ou Oeste.",
     "Inválidos, pois a latitude só pode ser captada em área rural, e o valor 90° fica fora desse limite.",
-    "Válidos somente se convertidos em quilômetros, pois graus não medem latitude nem longitude."
+    "Válidos se convertidos em quilômetros, pois graus não medem latitude nem longitude."
    ],
    "ans": "C",
    "ex": {
@@ -225,7 +225,7 @@
    "alts": [
     "Modificador, pois ele é alfanumérico e diferencia unidades que estejam sob a mesma numeração no logradouro.",
     "O número 301, pois o número não pode repetir no mesmo logradouro, mesmo para uma unidade situada nos fundos.",
-    "Ponto de referência obrigatório, sempre que houver duas unidades com a mesma numeração no logradouro.",
+    "Ponto de referência obrigatório, quando houver duas unidades com a mesma numeração no logradouro, ainda que elas tenham número.",
     "Complemento, como “fundos”, pois a unidade tem a mesma posição da sede no logradouro.",
     "CEP próprio do galpão, já que cada unidade construída recebe um código de área de endereçamento."
    ],
@@ -250,15 +250,15 @@
    "tag": "Localidade e nome local",
    "cmd": "Num povoado rural, os moradores conhecem o local como “Vila Velha”, mas o nome no mapa antigo é “Bairro Novo”. Segundo a apostila, a localidade deve ser registrada:",
    "alts": [
-    "Como Vila Velha, o nome pelo qual o local é conhecido, confirmado perguntando-se à população local, quando possível.",
-    "Como Bairro Novo, pois o nome do mapa é o registro oficial e não pode ser contestado pelo recenseador em campo.",
+    "Como Vila Velha, nome pelo qual o povoado é conhecido, e que se recomenda perguntar à população local, quando possível.",
+    "Como Bairro Novo, pois o nome do mapa é o registro oficial do IBGE e não deve ser contestado pelo recenseador em campo, mesmo com outra informação dos moradores.",
     "Como zona rural, expressão genérica que identifica toda a região do município e dispensa perguntas aos moradores.",
-    "Como o nome do logradouro principal do povoado, pois a localidade repete sempre o nome da via de acesso.",
+    "Como o nome do logradouro principal do povoado, pois a localidade costuma repetir o nome da via de acesso ao lugar.",
     "Como “Bairro de Vila Velha”, pois toda localidade rural deve ser registrada como um bairro do município."
    ],
    "ans": "A",
    "ex": {
-    "A": "Correto: localidade é o nome pelo qual o local é conhecido, e a apostila recomenda perguntá-lo à população local (p. 44).",
+    "A": "Correto: localidade é o nome pelo qual o local é conhecido; nas áreas rurais indica o povoado, e a apostila recomenda perguntá-lo à população local sempre que possível (p. 44).",
     "B": "A apostila define localidade como o nome pelo qual o local é conhecido e recomenda perguntá-lo à população local (p. 44).",
     "C": "Zona rural é expressão genérica, que a apostila manda não usar na localidade (p. 44).",
     "D": "Localidade e logradouro são componentes diferentes, e um não repete o outro (p. 44 e 45).",

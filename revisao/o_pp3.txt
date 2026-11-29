@@ -1,0 +1,49 @@
+PT5 | html, seção "Conectivos", parágrafo "Teste da troca" | ERRO | "embora" e "ainda que" pedem o mesmo modo verbal, o subjuntivo. Texto novo: "Ao trocar, confira o verbo: 'porque chovia' pode virar 'já que chovia' sem mudança; já 'chovia, mas a visita aconteceu' vira 'embora chovesse, a visita aconteceu', porque 'embora' e 'ainda que' exigem o subjuntivo."
+
+PT5 | html "Conectivos" (item Conclusão), resumo "Conectivo", cartão 4, vf 3 (why) | AJUSTE | Pela gramática tradicional (Bechara, Cegalla), "por isso" é conjunção coordenativa conclusiva. No item Conclusão, escrever "portanto, logo, assim, por isso". No cartão 4, a resposta passa a ser: "Conclusão (ou consequência): a segunda ideia decorre da primeira." No resumo: "'por isso', conclusão/consequência". No why do vf 3: "...consequência ou conclusão é o sentido de 'por isso'."
+
+PT5 | html "Conectivos", item Condição, e cartão 12 | AJUSTE | Acrescentar: "'desde que' com indicativo pode indicar tempo ('desde que chegou, trabalha'); com subjuntivo indica condição."
+
+PT5 | html Passo 4, Exemplo | AJUSTE | O exemplo cita uma "visita" que não está na frase. Texto novo: "Em 'O recenseador ficou em dúvida. Isso o obrigou a voltar', 'isso' retoma a situação inteira (ter ficado em dúvida), e não um substantivo isolado."
+
+PT5 | vf 9 | AJUSTE | Falta sujeito, e "não veio" fica sem referente. Texto novo: "Em 'Como o morador não veio, o recenseador anotou o endereço', o 'como' indica comparação."
+
+PT5 | PT5.json qs[1] | AJUSTE | O enunciado entrega a resposta: a alternativa A só repete o trecho citado. Enunciado novo: "Ao indicar a unidade local do IBGE 'em caso de dúvida', logo depois de dizer que os profissionais estarão identificados com crachá, o aviso sugere que o morador pode:". A nova: "confirmar na unidade local se a visita e o profissional são mesmo do IBGE." Ex A: "Correto: a orientação vem logo após a menção ao crachá; a unidade serve para esclarecer dúvidas, inclusive sobre a identidade do visitante."
+
+PT5 | PT5.json qs[3] | AJUSTE | As alternativas A, C e E trazem acréscimos sem base no texto ("percorre", "as entrega ao censo"), o que abre recurso. Alternativas novas: A "a quantidade de estabelecimentos em cada região."; B "a área plantada em cada região."; C "os animais criados em cada região."; E "dados fornecidos pelo produtor e anotados pelo recenseador." Ex E: "O texto diz que as informações registradas são fornecidas pelo produtor e anotadas pelo recenseador."
+
+PT5 | PT5.json qs[13], ex C | AJUSTE | O ex atribui à alternativa "em todos os casos", o que ela não diz. Ex C novo: "Voltar à casa é só uma das tarefas citadas; a ideia central é que localizar e confirmar o domicílio tomam boa parte do dia e que a entrevista é só a última etapa."
+
+PT5 | PT5.dificil.extra.json qs[10], ex D | ERRO | "Linguagem" nunca levou trema: o trema só existia em gue, gui, que, qui com u pronunciado. Ex novo: "Está errado: 'linguagem' nunca teve trema, que só se usava em gue/gui/que/qui com u pronunciado e foi abolido pelo Acordo; a grafia é 'linguagem'." No ex A, trocar "o trema caiu com o acordo" por "o trema de 'freqüência' caiu com o Acordo".
+
+PT5 | PT5.dificil.extra.json qs[10], cmd e tag | AJUSTE | Trocar "Acordo Ortográfico de 2009" por "Acordo Ortográfico de 1990 (em vigor desde 2009)". Fazer a mesma troca nos ex B e D.
+
+PT5 | PT5.dificil.extra.json qs[7], alternativa E | AJUSTE | "entrevista feita pelo recenseador" tem particípio com agente da passiva e serve de base para recurso. Alternativa nova: "O morador responde às perguntas com calma durante a entrevista."
+
+PT5 | PT5.dificil.extra.json qs[6], ex A | AJUSTE | Gramáticos de peso (Luft, Bechara) registram a omissão da preposição antes do "que" integrante. Ex novo: "Está errado pela norma-padrão cobrada em prova: 'certificar-se' pede 'de' antes da oração com 'que'; a omissão é comum na fala, mas evitada no registro formal."
+
+PT5 | PT5.facil.extra.json qs[0], ex B | AJUSTE | "Depois da oração" confunde com "pois" posposto ao verbo, que tem valor conclusivo. Ex novo: "Correto: 'pois', no início da segunda oração, introduz o motivo; a chuva explica por que ele não saiu."
+
+PT5 | PT5.facil.extra.json qs[3], alternativa A | AJUSTE | Com pretérito mais-que-perfeito, a norma (Cegalla) pede "havia". Alternativa nova: "tinha chegado da rua pouco antes de receber o recenseador." Fazer o mesmo ajuste no ex A.
+
+PT1 | PT1.facil.extra.json qs[0], cmd | AJUSTE | O enunciado pede uma palavra, mas as alternativas são frases. Enunciado novo: "Em qual frase a palavra que substitui 'iniciar' mantém o sentido de 'O recenseador vai iniciar a coleta amanhã'?"
+
+PT1 | PT1.facil.extra.json qs[3], alternativa D | AJUSTE | "Zona" fica sem sentido. Alternativa nova: "O cadastro da cidade é mais antigo que o da zona rural."
+
+PT2 | PT2.facil.extra.json qs[0] | AJUSTE | O enunciado cita a frase já pontuada corretamente, e o gabarito B acrescenta "bem" sem motivo. Enunciado novo: "Assinale a alternativa com a pontuação correta." B nova: "Os recenseadores chegaram cedo ao posto de apoio." Ex B: "Está correta: sujeito e verbo ficam juntos, sem vírgula entre eles."
+
+PT2 | PT2.facil.extra.json qs[3], ex C | ERRO | A sequência 3, 2, 1 começa pela visita às casas, não pela entrega. Ex novo: "Está errada: começa pela visita às casas (frase com 'Depois'), antes de conferir o mapa, o que contradiz a marca 'Primeiro' da frase 2."
+
+PT2 | PT2.facil.extra.json qs[1], ex E | AJUSTE | "fácíl" tem dois acentos, não um acento fora do lugar. Ex novo: "Está errada: a palavra recebeu dois acentos; só a sílaba tônica 'fá' leva acento agudo."
+
+PT2 | PT2.facil.extra.json qs[1] e qs[2] | AJUSTE | O trecho citado ("o trabalho exige cuidado", "A agente de saúde acompanhou...") não contém a palavra pedida e a questão não depende do texto. Remover o "No texto, lê-se..." e o campo base. Na qs[1], cmd novo: "Assinale a alternativa em que a palavra que significa 'simples de fazer' está acentuada corretamente."
+
+PT3 | PT3.facil.extra.json qs[2], base | AJUSTE | Pela norma de Cegalla, "lembrar" com "de" é pronominal. Trocar "muitos moradores ainda lembram da visita" por "muitos moradores ainda se lembram da visita".
+
+PT3 | PT3.facil.extra.json qs[1], qs[2], qs[3] | AJUSTE | O trecho citado é só pretexto e a pergunta não depende do texto-base. Remover o "No texto, lemos que..." ou criar uma ligação real com o texto.
+
+ESTAÇÕES COM ERRO: PT5 (html, teste da troca; dificil qs[10], ex D), PT2 (facil qs[3], ex C).
+
+ESTAÇÕES SEM PROBLEMA: PT4 (as 4 questões fáceis).
+
+NÃO CONFERI: a afirmação marcada com `<span class="confira">` no html do PT5 ("mais da metade das questões..."), por falta de estatística das provas da Cesgranrio. Também não conferi PT5.extra.json, que não existe. Não consultei Cegalla, Bechara nem o VOLP durante a revisão: as regras vêm da norma de consenso conhecida, e os dois pontos discutíveis (regência de "certificar-se que" e "lembrar de" sem pronome) estão marcados como AJUSTE, não como ERRO.

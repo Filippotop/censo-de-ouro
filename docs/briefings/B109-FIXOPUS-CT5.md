@@ -1,0 +1,23 @@
+# Briefing de subagente: CT5, aplicar a revisão do Opus
+PROJETO: app de estudos para a prova de Recenseador do IBGE (Cesgranrio, Edital 03/2026, nível fundamental). Pasta: C:/Users/User/censo-de-ouro (git-bash no Windows).
+CONTEXTO: o revisor forte (Opus) leu a estação CT5 depois de uma rodada de correções e achou os problemas abaixo. VOCÊ NÃO DEVE CONFIAR CEGAMENTE: o revisor também erra. Para CADA item: (1) vá ao arquivo e à posição indicados (posição 0-based dentro de "qs" do arquivo; a questão é identificada também pela descrição); (2) confira a alegação na fonte (fontes/ct5.txt e fontes/apostila-12-censo-completa.txt) ou refazendo a conta em Python; (3) se confirmada, aplique a correção sugerida (pode melhorar a redação, mas mantenha o sentido e os fatos); se não confirmada, NÃO aplique e explique no relatório.
+COMO EDITAR: script Python (grave com a ferramenta de escrever arquivo; rode com C:/Users/User/AppData/Local/Programs/Python/Python314/python.exe); carregue o JSON, altere só o necessário (alts, ex, traps, cmd, src, base conforme o item), grave com ensure_ascii=False, indent=1; preserve o fim de linha do arquivo (CRLF se já for). Não rode git (exceto git show de leitura), npm, registra-estacoes, fm.mjs. Só arquivos da sua estação (CT5).
+REGRAS QUE CONTINUAM VALENDO: uma só alternativa correta de fato; erradas plausíveis e com a mesma estrutura da certa, sem "sempre/nunca/somente/apenas/todos/nenhum/qualquer/exclusivamente/necessariamente/obrigatoriamente" como pista; ex de cada alternativa diz a verdade e descreve a conta ou o erro que leva a ela, sem citar letras; traps coerentes (oposto, unidade, formula, detalhe, exagero, conteudo: "exagero" é só para afirmações absolutas). Português correto.
+TAREFA ADICIONAL (tamanho): o teste agora também reprova a certa MUITO mais longa que as erradas (mais de 1,4x a média delas) ou muito mais curta (menos de 0,65x). Rode node tests/vies.test.mjs --relatorio e leia a seção "TAMANHO FORA DA FAIXA": cada linha da sua estação é uma questão (arquivo + posição) em que a certa foge da faixa. Para cada uma: se a certa está longa demais, ENXUGUE-A (tire repetição e enchimento, preservando fatos exigidos pela pergunta); se estiver curta demais, acrescente fato verdadeiro da apostila a ela. Nunca estufe as erradas com enchimento sem sentido. Depois confira que a certa continua entre 0,65x e 1,4x e que a distribuição "mais longa/mais curta" da estação ficou entre 10% e 30%.
+ITENS DO OPUS PARA CT5:
+CT5 | conteudo/CT5.json | 1 | AJUSTE | alt D: "Registrá-la como modificador, já que o modificador é alfanumérico e serve para diferenciar posições de mesma numeração no logradouro." Quem diferencia unidades é o complemento (p. 46).
+
+CT5 | conteudo/CT5.json | 2 | AJUSTE | alt E: trocar "precedido de posição relativa" por "normalmente precedido de expressão de posição relativa". ex E: "Correto: ponto de referência é ponto fixo e estável, normalmente precedido de expressão de posição relativa (p. 46), e é obrigatório quando o endereço não tem número ou complemento que o localize (p. 47)."
+
+CT5 | conteudo/CT5.json | 9 | AJUSTE | ex B: trocar "(p. 46)" por "(p. 46 e 47)". A proibição de identificar pessoas está na p. 47.
+
+CT5 | conteudo/extra/CT5.dificil.extra.json | 2 | AJUSTE | alt D, concordância: "Adequada, pois a apostila admite as referências locais como substitutas das coordenadas geográficas no registro do endereço."
+
+CT5 | conteudo/extra/CT5.dificil.extra.json | 3 | AJUSTE | alt C: "Ao sul de Q, a leste, pois a longitude -42.669 indica leste do meridiano de Greenwich, e não oeste." Na alt D, trocar "na mesma linha horizontal" por "na mesma linha vertical" (longitudes iguais ficam na mesma vertical, p. 48).
+
+CT5 | conteudo/extra/CT5.dificil.extra.json | 4 | AJUSTE | alt E: "Logradouro “Estrada Buriti”, sem abreviações, e ponto de referência “primeira casa após a ponte do Rio Pedra Linda”, obrigatório pela falta de número." No enunciado, trocar "A casa fica é a primeira depois da ponte" por "A casa é a primeira depois da ponte".
+
+CT5 | conteudo/extra/CT5.facil.extra.json | 3 | AJUSTE | alt C se desmente ("…e não unidades"). Texto novo: "Logradouros, localidades e CEPs registrados no município."
+
+VALIDAR: node tools/build-conteudo.mjs CT5  ("conteúdo OK", máx. 3 tentativas). Depois node tests/vies.test.mjs --relatorio e olhe as linhas da sua estação (CT5): a certa mais longa e mais curta cada uma entre 10% e 30% e nenhuma linha CT5 em "TAMANHO FORA DA FAIXA" (certa entre 0,65x e 1,4x do tamanho médio das erradas).
+RELATÓRIO FINAL (curto): saída real do validador e do teste; itens aplicados e itens recusados (com o motivo e a prova); qualquer gabarito que ache errado (relate).

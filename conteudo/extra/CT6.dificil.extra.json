@@ -61,18 +61,18 @@
    "cmd": "Um produtor plantou milho em vazante de rio durante o período de referência de 2025, mas não estava mais na vazante na data de referência, 31/12/2025. O recenseador o localiza depois. Segundo a apostila, ele deve:",
    "alts": [
     "Não coletar nada, pois a produção terminou antes da data de referência e o produtor já não está na área.",
-    "Coletar somente se a lavoura ainda estiver de pé na data de referência, sem assinalar item de produtor sem área.",
+    "Coletar a produção só se a lavoura ainda estiver de pé na data de referência, sem assinalar o item de produtor sem área no questionário.",
     "Coletar as informações da produção do período e assinalar, no quadro específico, o item de produtor sem área.",
-    "Registrar a produção como lavoura permanente da vazante, pois o plantio fica sempre no mesmo lugar.",
-    "Coletar apenas a área da vazante, sem nenhuma informação sobre a produção, para não repetir dados."
+    "Registrar a produção como lavoura permanente da vazante, pois o plantio fica no mesmo lugar e a área de vazante é usada de ano em ano.",
+    "Coletar a área da vazante e o tamanho do terreno, sem informação sobre a produção, para não repetir dados já coletados no setor."
    ],
    "ans": "C",
    "ex": {
     "A": "A apostila manda coletar a produção do produtor sem área, mesmo que ele já não ocupe a área na data de referência (p. 57 e 58).",
     "B": "A apostila não condiciona a coleta à lavoura estar de pé, e manda assinalar o item de produtor sem área (p. 58).",
     "C": "Correto: o produtor localizado tem a produção coletada e o item de produtor sem área assinalado (p. 58).",
-    "D": "Lavoura permanente é plantação que dá frutos por anos sem replantio; milho é temporária, e a vazante não define a classificação (p. 55 e 56).",
-    "E": "Coletar só a área ignora a produção, que é o dado que a apostila manda coletar (p. 58)."
+    "D": "Lavoura permanente é plantação que dá frutos por anos sem replantio; milho é temporária, e o lugar do plantio não define a classificação (p. 55 e 56).",
+    "E": "Coletar a área e o tamanho do terreno deixa de lado a produção, que é o dado a ser coletado (p. 58)."
    },
    "traps": {
     "A": "oposto",
@@ -88,10 +88,10 @@
    "cmd": "Uma empresa cultiva alface em galpão na zona urbana, sem solo, com as raízes em solução nutritiva, e vende toda a produção. Segundo a apostila, esse cultivo é:",
    "alts": [
     "Não recenseável, pois a hidroponia não é atividade agropecuária e a área é urbana, o que exclui a unidade.",
-    "Recenseável somente se a empresa tiver registro de produtor rural, pois a forma jurídica define o estabelecimento.",
+    "Recenseável se a empresa tiver registro de produtor rural na prefeitura, pois a forma jurídica define o estabelecimento.",
     "Recenseável, pois a localização urbana não impede a caracterização e o cultivo sem solo é atividade agropecuária.",
-    "Não recenseável, porque o estabelecimento precisa ter área maior que um hectare para ser recenseado.",
-    "Recenseável somente se a alface for registrada como lavoura permanente, pois é cultivada sem solo."
+    "Não recenseável, porque o estabelecimento precisa ter área maior que um hectare, medida no terreno da unidade, para ser recenseado.",
+    "Recenseável, mas só se a alface for registrada como lavoura permanente, pois é cultivada sem solo e dá colheitas por muitos anos."
    ],
    "ans": "C",
    "ex": {
@@ -114,19 +114,19 @@
    "tag": "Loja com criação no mesmo local",
    "cmd": "Uma loja agropecuária vende ração e insumos, mas nos fundos o dono cria galinhas para vender os ovos e mantém alguns cães de guarda. Segundo a apostila, quais atividades desse local são recenseadas?",
    "alts": [
-    "Somente a loja, pois é um estabelecimento comercial ligado à produção agropecuária, e por isso entra na coleta do Censo.",
-    "A loja e os cães, pois ambos fazem parte de um estabelecimento agropecuário com produção para venda.",
+    "A loja, pois é um estabelecimento comercial ligado à produção agropecuária, e por isso entra na coleta do Censo, mesmo sem criação no local.",
+    "A loja e os cães, pois ambos fazem parte de um estabelecimento agropecuário com produção para venda, no mesmo terreno.",
     "A loja e as galinhas, pois toda loja situada em área com criação de animais é estabelecimento agropecuário.",
-    "Somente as galinhas, pois a criação de animais de pequeno porte é atividade agropecuária, e a loja e os cães ficam de fora.",
-    "Nenhuma, pois a criação é de quintal e os ovos vendidos são apenas um complemento de renda do morador."
+    "As galinhas, pois a criação de animais de pequeno porte é atividade agropecuária, com produção para venda, e a loja e os cães ficam de fora.",
+    "Nem a loja nem as galinhas, pois a criação é de quintal e os ovos vendidos são um complemento de renda do morador."
    ],
    "ans": "D",
    "ex": {
-    "A": "Lojas não são recenseadas, mesmo em área rural; a coleta cuida apenas dos estabelecimentos agropecuários (p. 51).",
+    "A": "Loja não é recenseada, e estar ligada à produção não muda isso; a coleta cuida só dos estabelecimentos agropecuários (p. 51).",
     "B": "Cães de guarda não são atividade agropecuária, florestal ou aquícola, segundo a apostila (p. 54).",
     "C": "A loja não se torna recenseável por haver criação no mesmo local; o que conta é a atividade (p. 51 e 55).",
-    "D": "Correto: criação de animais de pequeno porte é atividade agropecuária (p. 56), e cães e lojas ficam de fora (p. 51 e 54).",
-    "E": "Venda de ovos é produção para venda, que é objetivo do estabelecimento, e não lazer (p. 52 e 55)."
+    "D": "Correto: criação de animais de pequeno porte é atividade agropecuária (p. 56), o estabelecimento produz para venda ou subsistência (p. 55), e cães e lojas ficam de fora (p. 51 e 54).",
+    "E": "Galinhas e venda de ovos não são lazer: a produção para venda é o objetivo do estabelecimento, e criar galinhas é atividade agropecuária (p. 52, 55 e 56)."
    },
    "traps": {
     "A": "conteudo",
@@ -141,19 +141,19 @@
    "tag": "Criação encerrada antes da data de referência",
    "cmd": "Em 2025, um produtor criou porcos de março a outubro e vendeu todos antes de 31/12/2025, data de referência, quando já não tinha animais. O período de referência é de 01/01/2025 a 31/12/2025. Segundo a apostila, a criação deve ser:",
    "alts": [
-    "Descartada, pois só entram na coleta os efetivos existentes na data de referência.",
-    "Coletada, pois as informações consideram a situação na data de referência e os acontecimentos de todo o período.",
-    "Descartada, pois a produção vendida antes da data de referência deixa de pertencer ao produtor.",
-    "Coletada, mas apenas o número de porcos vendidos em dezembro, que é o mês mais próximo da data de referência.",
-    "Descartada, pois o período de referência começa somente na data de referência e não antes dela."
+    "Descartada, pois só entram na coleta os efetivos existentes na data de referência, e os meses de criação do período não contam.",
+    "Coletada, pois as informações levam em conta a situação na data de referência e os acontecimentos ocorridos no decorrer de 2025.",
+    "Descartada, pois a produção vendida antes da data de referência deixa de pertencer ao produtor e não entra em registro algum.",
+    "Coletada, mas só o número de porcos vendidos em dezembro, que é o mês mais próximo da data de referência e o único que conta.",
+    "Descartada, pois o período de referência começa na data de referência e não inclui os meses anteriores a dezembro do ano."
    ],
    "ans": "B",
    "ex": {
     "A": "A apostila considera também os acontecimentos ocorridos ao longo de todo o período, e não só a situação da data (p. 51).",
-    "B": "Correto: a coleta combina a situação na data de referência com os acontecimentos do período inteiro (p. 51).",
+    "B": "Correto: a coleta combina a situação na data de referência com os acontecimentos do período de 2025 (p. 51).",
     "C": "A venda antes da data não apaga a produção do período, que é o que deve ser considerado (p. 51 e 53).",
     "D": "A coleta não se limita a dezembro: o período vai de 01/01 a 31/12 (p. 51).",
-    "E": "O período de referência cobre todo o intervalo, de 01/01/2025 a 31/12/2025, e não só o dia de referência (p. 51)."
+    "E": "O período de referência começa em 01/01/2025 e cobre todo o ano, e não só o dia de referência (p. 51)."
    },
    "traps": {
     "A": "oposto",
@@ -196,17 +196,17 @@
    "tag": "Cogumelos e criação de pássaros",
    "cmd": "Um sítio cultiva cogumelos em estufa e cria pássaros canoros em gaiolas para venda. Segundo a apostila, quais atividades devem ser recenseadas?",
    "alts": [
-    "Nenhuma, pois ambas as atividades são feitas em estufa e gaiola, sem área de solo.",
-    "Cogumelos e pássaros, pois ambas as produções são vendidas e têm finalidade comercial.",
-    "Somente os pássaros, pois a criação de animais é sempre atividade agropecuária, florestal ou aquícola.",
-    "Somente os cogumelos, pois são horticultura; a criação de pássaros não é atividade agropecuária, florestal ou aquícola.",
-    "Cogumelos e pássaros, mas somente se o sítio tiver área de solo superior a um hectare."
+    "Nem uma nem outra, pois ambas as atividades são feitas em estufa e gaiola, sem área de solo, e por isso ficam de fora da coleta.",
+    "Cogumelos e pássaros, pois ambas as produções são vendidas, têm finalidade comercial e são feitas no mesmo sítio, em instalações próprias.",
+    "Só os pássaros, pois a criação de animais é atividade agropecuária, florestal ou aquícola, mesmo quando é feita em gaiolas e vendida.",
+    "Só os cogumelos, pois são horticultura, e a criação de pássaros canoros não é atividade agropecuária, florestal ou aquícola.",
+    "Cogumelos e pássaros, mas só se o sítio tiver área de solo superior a um hectare, medida na divisa com a estrada."
    ],
    "ans": "D",
    "ex": {
-    "A": "Cogumelos entram na horticultura, que é atividade recenseável (p. 56).",
+    "A": "Os cogumelos são horticultura, que é recenseável (p. 56), e estufa ou gaiola não exclui a unidade.",
     "B": "A finalidade de venda não decide sozinha; o critério é a atividade, e pássaros não entram (p. 54 e 56).",
-    "C": "Nem toda criação é atividade agropecuária: pássaros, cães e gatos ficam de fora (p. 54).",
+    "C": "Nem toda criação é atividade agropecuária: a criação de pássaros não entra, mesmo que o animal seja vendido (p. 54).",
     "D": "Correto: cogumelos são horticultura (p. 56), e a criação de pássaros não é atividade recenseável (p. 54).",
     "E": "Tamanho e área não são critérios; a caracterização independe de tamanho (p. 55)."
    },
@@ -251,11 +251,11 @@
    "tag": "Horta de subsistência com venda",
    "cmd": "Uma família tem uma horta que abastece sua alimentação e vende parte das verduras excedentes na feira. A família depende da horta para a maior parte dos alimentos consumidos. Segundo a apostila, a horta é:",
    "alts": [
-    "Não recenseável, pois a venda do excedente na feira descaracteriza a horta doméstica da família.",
+    "Não recenseável, pois a venda do excedente na feira descaracteriza a horta doméstica da família, que deixa de ter caráter de subsistência.",
     "Recenseável, pois a produção é de subsistência: parte pode ser vendida e a família depende dela em sua maior parte.",
-    "Recenseável somente se a venda superar a metade da produção, pois só assim há atividade comercial.",
-    "Não recenseável, porque a horticultura exige área de mais de um hectare para ser caracterizada.",
-    "Recenseável, mas apenas se as verduras forem registradas como lavoura permanente, pois são plantadas no solo."
+    "Recenseável se a venda superar a metade da produção, pois só assim há atividade comercial de fato.",
+    "Não recenseável, porque a horticultura exige área de mais de um hectare para ser caracterizada, e a horta fica no quintal da casa.",
+    "Recenseável, mas só se as verduras forem registradas como lavoura permanente, pois são plantadas no solo e colhidas por anos."
    ],
    "ans": "B",
    "ex": {

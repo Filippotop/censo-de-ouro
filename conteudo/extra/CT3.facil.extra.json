@@ -1,0 +1,112 @@
+{
+ "qs": [
+  {
+   "tag": "Imagem de satélite - definição",
+   "dif": "fácil",
+   "cmd": "Segundo a apostila, o que é uma imagem de satélite?",
+   "alts": [
+    "Mapa desenhado com símbolos que mostra os limites do setor e as cores.",
+    "Retrato real do terreno, visto de cima, para reconhecer rios e estradas.",
+    "Texto que define detalhadamente os limites da área onde o recenseador irá atuar.",
+    "Lista de endereços com a quantidade de domicílios e as unidades a visitar.",
+    "Símbolo da legenda que indica a cor e o estilo de representação gráfica."
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "Erro de conceito: isso descreve um mapa desenhado com símbolos, e não a imagem real do terreno vista de cima (p. 23 e p. 26).",
+    "B": "Correta: a imagem de satélite é a imagem real do terreno vista de cima, que ajuda a reconhecer rios, estradas e plantações (p. 26).",
+    "C": "Erro de conceito: isso define o Descritivo do Setor, e não a imagem de satélite (p. 27).",
+    "D": "Erro de conceito: uma lista de endereços não é imagem do terreno, e a imagem de satélite mostra o terreno visto de cima (p. 26 e p. 27).",
+    "E": "Erro de conceito: isso é um símbolo da legenda, que explica cores e estilos do mapa, e não a imagem de satélite (p. 23)."
+   },
+   "traps": {
+    "A": "conteudo",
+    "C": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 26"
+  },
+  {
+   "tag": "Descritivo - o que é",
+   "dif": "fácil",
+   "cmd": "Segundo a apostila, o que é o Descritivo do Setor?",
+   "alts": [
+    "Desenho em escala que mostra cada rua e cada casa do setor com precisão.",
+    "Lista de domicílios e moradores que deve ser preenchida antes da visita.",
+    "Relação de símbolos e cores que explica os elementos representados no mapa.",
+    "Texto que descreve o perímetro da área de trabalho do recenseador em detalhe.",
+    "Imagem de satélite do setor, que mostra os limites da área com cores e formas."
+   ],
+   "ans": "D",
+   "ex": {
+    "A": "Erro de conceito: isso descreve o mapa do setor, que tem escala. O descritivo é um texto (p. 24 e p. 27).",
+    "B": "Erro de conceito: uma lista de domicílios não é o descritivo. Esse documento descreve o perímetro do setor (p. 27).",
+    "C": "Erro de conceito: isso é a legenda, que explica símbolos e cores do mapa, e não o descritivo (p. 23).",
+    "D": "Correta: o descritivo é um texto que define detalhadamente os limites da área de atuação do recenseador (p. 27).",
+    "E": "Erro de conceito: isso é a imagem de satélite, que mostra o terreno visto de cima, e não o descritivo (p. 26)."
+   },
+   "traps": {
+    "A": "conteudo",
+    "B": "conteudo",
+    "C": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 27"
+  },
+  {
+   "tag": "Corpos hídricos - delimitador",
+   "dif": "fácil",
+   "cmd": "Segundo a apostila, que tipo de elemento costuma servir de limite entre setores rurais?",
+   "alts": [
+    "Corpo hídrico, como rio, córrego ou lago, que facilita identificar o limite entre setores.",
+    "Imagem de satélite, que mostra com precisão o limite de cada setor vizinho.",
+    "Legenda do mapa, que define o perímetro do setor e o número de domicílios.",
+    "Setor urbano contido na área rural, que deve ser coletado pelo recenseador.",
+    "Ponto inicial do descritivo, que indica a referência para iniciar o percurso."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correta: rios, córregos e lagos são corpos hídricos que costumam limitar setores e facilitam a identificação em campo (p. 29).",
+    "B": "Erro de conceito: a imagem de satélite mostra o terreno visto de cima, e não define limites de setor (p. 26).",
+    "C": "Erro de conceito: a legenda explica símbolos e cores do mapa. O perímetro é descrito no descritivo (p. 23 e p. 28).",
+    "D": "Erro de conceito: setor urbano contido no perímetro é setor a ser excluído, que não é coletado pelo recenseador (p. 30).",
+    "E": "Detalhe verdadeiro, mas não responde: o ponto inicial indica a referência de início do percurso, e não o limite do setor (p. 28)."
+   },
+   "traps": {
+    "B": "conteudo",
+    "C": "conteudo",
+    "D": "oposto",
+    "E": "detalhe"
+   },
+   "src": "apostila p. 29"
+  },
+  {
+   "tag": "Mapa do setor - entrega",
+   "dif": "fácil",
+   "cmd": "Ao iniciar a coleta, quais instrumentos o recenseador recebe, segundo a apostila?",
+   "alts": [
+    "A legenda do mapa e uma lista de símbolos utilizados em campo.",
+    "A imagem de satélite do setor e o registro de domicílios já visitados.",
+    "O Descritivo do Setor e o DMC preenchido com os endereços da semana.",
+    "O Mapa do Setor, com o Descritivo entregue no fim da coleta, depois da visita.",
+    "O Mapa do Setor Censitário e o Descritivo do Setor, no início."
+   ],
+   "ans": "E",
+   "ex": {
+    "A": "Erro de conceito: a legenda faz parte do mapa, e a apostila não cita uma lista de símbolos entregue no início (p. 23).",
+    "B": "A p. 23 cita o Mapa do Setor e o Descritivo. A imagem de satélite aparece no DMC, e não há registro de domicílios já visitados entregue no início (p. 21 e p. 23).",
+    "C": "Detalhe: o Descritivo é recebido no início, mas o DMC não vem com os endereços da semana: sua lista prévia traz endereços de pesquisas anteriores. A p. 23 cita o Mapa do Setor e o Descritivo (p. 21 e p. 23).",
+    "D": "Erro de conceito: o Descritivo é recebido no início do trabalho, e não no fim da coleta (p. 23).",
+    "E": "Correta: a apostila diz que o recenseador recebe o Mapa do Setor Censitário e o Descritivo do Setor no início do trabalho (p. 23)."
+   },
+   "traps": {
+    "A": "conteudo",
+    "B": "conteudo",
+    "C": "detalhe",
+    "D": "oposto"
+   },
+   "src": "apostila p. 23"
+  }
+ ]
+}

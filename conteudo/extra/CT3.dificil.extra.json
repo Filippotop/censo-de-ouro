@@ -63,7 +63,7 @@
    "alts": [
     "Iniciar em outro ponto de fácil acesso, comunicar o Supervisor e não realizar coleta no setor urbano excluído.",
     "Iniciar no ponto indicado mesmo com dificuldade e coletar também o setor urbano, para não deixar lacunas no setor.",
-    "Ampliar o perímetro para incluir o ponto de acesso difícil e coletar o setor urbano, comunicando somente ao final do trabalho.",
+    "Ampliar o perímetro para incluir o ponto de acesso difícil e coletar o setor urbano, comunicando ao final do trabalho e sem consultar o Supervisor.",
     "Iniciar em outro ponto de fácil acesso sem avisar ninguém e coletar o setor urbano, porque ele fica dentro do perímetro.",
     "Encerrar a coleta na semana seguinte, depois de comunicar o Supervisor, e deixar o setor urbano sem coleta por enquanto."
    ],
@@ -92,7 +92,7 @@
     "A estrada municipal serve de delimitador independentemente do pavimento, e a linha seca deve ser conferida no mapa e no descritivo.",
     "Caminhos sem pavimento não podem servir de delimitador, e a linha seca só vale quando a supervisão a autoriza por escrito.",
     "A estrada municipal só é delimitador se for estadual ou federal, e a linha seca é um caminho de terra usado para acessar a propriedade.",
-    "A estrada de terra e a linha seca são delimitadores apenas quando o Supervisor autoriza, e nenhuma das duas precisa de conferência."
+    "A estrada de terra e a linha seca são delimitadores quando o Supervisor autoriza, e nem uma nem outra precisa de conferência no mapa."
    ],
    "ans": "B",
    "ex": {
@@ -171,10 +171,10 @@
    "cmd": "O descritivo de um setor traz a restrição ACESSO FLUVIAL A PARTIR DO POLO BASE, e o ponto inicial indicado é de difícil acesso. Qual conduta combina com a apostila?",
    "alts": [
     "Adotar um ponto de fácil acesso, comunicar o Supervisor e planejar com antecedência o deslocamento por rio, que pode exigir embarcação.",
-    "Iniciar pelo ponto de difícil acesso, pois o acesso fluvial dispensa planejamento e a embarcação substitui o descritivo do setor.",
-    "Pedir ao Supervisor que amplie o perímetro para incluir o rio, pois o acesso fluvial faz parte da área de coleta do setor.",
-    "Usar o acesso fluvial sem avisar ninguém, já que a embarcação é uma decisão individual de cada Recenseador no campo.",
-    "Deixar o ponto difícil para o fim do trabalho e registrar o acesso fluvial apenas no mapa de satélite, sem comunicar a supervisão."
+    "Iniciar pelo ponto de difícil acesso, já que o acesso fluvial dispensa planejamento e a embarcação substitui o descritivo do setor.",
+    "Pedir ao Supervisor que amplie o perímetro para incluir o rio, já que o acesso fluvial faz parte da área de coleta do setor, como um trecho comum.",
+    "Usar o acesso fluvial sem avisar ninguém, já que a embarcação é uma decisão individual de cada Recenseador, tomada na hora do deslocamento.",
+    "Deixar o ponto difícil para o fim do trabalho e registrar o acesso fluvial no mapa de satélite, sem comunicar a supervisão nem planejar a embarcação antes da saída."
    ],
    "ans": "A",
    "ex": {

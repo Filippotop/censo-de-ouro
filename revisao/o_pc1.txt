@@ -1,0 +1,31 @@
+Conferi contra `fontes/ct1.txt` a `ct4.txt` todas as questões de CT1 a CT4 cujas alternativas ou `ex` mudaram em relação ao HEAD, e também as 16 questões fáceis novas. Nenhum gabarito ficou errado e nenhuma alternativa errada reescrita virou correta. Achei 1 ERRO (uma explicação falsa) e 13 AJUSTES. As posições são 0-based em `qs`.
+
+- CT3 | extra/CT3.facil.extra.json | 3 | ERRO (a explicação de uma alternativa afirma algo falso) | O `ex` de "O Descritivo do Setor e o DMC preenchido com os endereços da semana" diz que o DMC não é instrumento recebido. A apostila diz o contrário (p. 18: "receberá do ACS… seus instrumentos de trabalho"; p. 20–21: o DMC é o instrumento 4). Texto novo do ex: "O Descritivo é recebido no início, mas o DMC não vem com os endereços da semana: sua lista prévia traz endereços de pesquisas anteriores. A p. 23 cita o Mapa do Setor e o Descritivo (p. 21 e p. 23)." No mesmo item, o ex de "A imagem de satélite do setor e o registro de domicílios já visitados" vira: "A p. 23 cita o Mapa do Setor e o Descritivo. A imagem de satélite aparece no DMC, e não há registro de domicílios já visitados entregue no início (p. 21 e p. 23)."
+- CT1 | extra/CT1.dificil.extra.json | 6 | AJUSTE (grave: a própria alternativa entrega o gabarito) | A questão pergunta o que NÃO aparece, e a certa agora diz "atividade que não consta da lista", enquanto as outras dizem "que consta". Voltar aos nomes simples: "Avicultura." / "Sericicultura." / "Extração de minério em jazidas." / "Criação de abelhas." / "Silvicultura."
+- CT1 | extra/CT1.dificil.extra.json | 7 | AJUSTE | A errada "fauna silvestre" se desmente sozinha ("que não integram o censo"). Texto novo: "Somente as ações da atividade florestal sobre a fauna silvestre, sem relação com a produção agropecuária do País." Na certa, tirar a sobra repetitiva: "As ações decorrentes dessa atividade sobre o meio ambiente."
+- CT1 | extra/CT1.dificil.extra.json | 0 | AJUSTE | Na errada "área urbana", a retirada de "apenas" deixou a justificativa incoerente ("mesmo que a produção seja para venda"). Texto novo: "Não, porque a unidade fica em área urbana, e o censo agropecuário registra apenas estabelecimentos situados na área rural do País."
+- CT1 | CT1.json | 11 | AJUSTE | A certa ficou com o dobro do tamanho das outras, o que denuncia a resposta. Além disso, "encarregadas da coordenação" deixa de fora planejamento, execução e monitoramento. Texto novo: "27 SES, sendo 26 nas capitais e 1 no Distrito Federal, além de 566 agências municipais, vinculadas à Presidência do Instituto." No ex, trocar "encarregadas da coordenação das atividades" por "encarregadas do planejamento, da coordenação, da execução e do monitoramento das atividades".
+- CT1 | CT1.json | 6 | AJUSTE | A certa perdeu "todos", e o ex ainda fala em "todos". Devolver: "Levantar informações sobre todos os estabelecimentos agropecuários situados no território nacional, para conhecer a estrutura e a produção do setor."
+- CT1 | extra/CT1.extra.json | 0 | AJUSTE | A certa ficou com o dobro do tamanho das outras. Texto novo: "É o levantamento que coleta dados de toda a população do universo investigado, que no Censo Agropecuário são os estabelecimentos agropecuários."
+- CT1 | extra/CT1.facil.extra.json | 1 | AJUSTE | A certa ficou com o dobro do tamanho das outras. Texto novo: "A principal e mais completa investigação estatística sobre a estrutura e a produção agropecuária do País."
+- CT2 | extra/CT2.facil.extra.json | 3 | AJUSTE | O "ligado" da certa concorda com "município", e não com o posto. Texto novo: "A um município ou a um conjunto de municípios, como base operacional da equipe."
+- CT3 | extra/CT3.extra.json | 2 | AJUSTE | O complemento "e ajuda a compará-los no campo" contradiz o enunciado ("sem ir ao campo"). Voltar ao texto do HEAD: "Tamanho, pois grandes construções e galpões têm dimensões maiores do que casas ou árvores, o que os diferencia na imagem." No ex, tirar "e recomenda comparar a imagem com o que se vê no campo".
+- CT3 | CT3.json | 2 | AJUSTE | Enchimento sem sentido nas alternativas. Na certa: "⟦1{:}50.000⟧, pois 1 cm no mapa equivale a 50.000 cm no terreno, o que dá 500 m, como pede o enunciado." Na errada D: "…o que dá 5 km, e não os 500 m do enunciado."
+- CT3 | extra/CT3.facil.extra.json | 0 | AJUSTE | O ex da errada "Mapa desenhado" está mal redigido ("é um mapa…"). Texto novo: "Erro de conceito: isso descreve um mapa desenhado com símbolos, e não a imagem real do terreno vista de cima (p. 23 e p. 26)."
+- CT4 | extra/CT4.facil.extra.json | 2 | AJUSTE | As descrições das alternativas erradas foram inventadas e não estão na apostila. "Indígenas… vivem em terras indígenas oficialmente delimitadas" contradiz a p. 40, que prevê agrupamentos indígenas identificados pelo IBGE fora das terras delimitadas. Pesca de caiçaras e de pescadores artesanais também não está na fonte. Textos novos:
+  - "Indígenas, povo tradicional citado na lista da apostila."
+  - "Extrativistas, categoria de povos e comunidades tradicionais citada na apostila." (a certa)
+  - "Quilombolas, povo tradicional citado na lista da apostila."
+  - "Pescadores artesanais, povo tradicional citado na lista da apostila."
+  - "Caiçaras, povo tradicional citado na lista da apostila."
+- CT4 | extra/CT4.extra.json | 9 | AJUSTE de português | Errada "100 habitantes": "Nenhuma das duas é acampamento, pois o mínimo para acampamento é de 100 habitantes residindo há mais de um ano no local." Errada "deixam de ser setor": "Nenhuma das duas forma setor, pois a lista de tipos de setor inclui instituições e presídios, mas não acampamentos."
+
+Um padrão para corrigir de uma vez: o outro agente tirou "apenas", "somente", "qualquer" e "todos" das erradas por sistema. Nas que conferi nenhuma virou correta, mas a justificativa de algumas ficou incoerente.
+
+ESTAÇÕES SEM PROBLEMA: nenhuma (só a CT2 ficou perto, com um único AJUSTE de concordância).
+
+NÃO CONFERI:
+- O `html`, o `resumo`, os `cartoes` e o `vf` das quatro estações, porque ficaram fora desta tarefa pós-correção. Também não verifiquei se mudaram em relação ao HEAD.
+- As questões cujas alternativas e `ex` estão idênticos ao HEAD.
+- A apostila completa (`apostila-12-censo-completa.txt`) em separado: usei os recortes `ct1.txt` a `ct4.txt`.
+- O `npm test`.

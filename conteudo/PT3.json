@@ -6,7 +6,7 @@
  "itens": "Anexo III: Português V e VI",
  "faixa": "A",
  "note": "Classes de palavras e concordância aparecem como pergunta direta e como alternativa com erro escondido; saber o que cada classe faz na frase evita a maioria dos erros.",
- "html": "<section class=\"block\"><h2>Classes de palavras e concordância</h2><p>Esta estação cobre os itens V e VI de Língua Portuguesa do Anexo III do edital: as classes de palavras e a concordância nominal e verbal. Na prova, esses pontos aparecem de duas formas: como pergunta direta sobre a classe de uma palavra e como alternativa que contém um erro de concordância. Por isso, decore o que cada classe faz na frase, e não apenas a definição.</p></section><section class=\"block\"><h2>As classes de palavras</h2><h3>Variáveis e invariáveis</h3><p>As classes variáveis mudam de forma para indicar gênero, número, pessoa, tempo ou modo. São elas: substantivo, adjetivo, artigo, numeral, pronome e verbo. As classes invariáveis não mudam de forma: advérbio, preposição, conjunção e interjeição.</p><h3>Principais funções</h3><ul><li><b>Substantivo:</b> nomeia seres, objetos, lugares e sentimentos (casa, morador, mapa).</li><li><b>Adjetivo:</b> qualifica ou determina o substantivo (rua estreita, mapa antigo).</li><li><b>Pronome:</b> substitui ou acompanha o substantivo (ele, meu, este).</li><li><b>Advérbio:</b> modifica verbo, adjetivo ou outro advérbio, indicando tempo, modo, lugar ou intensidade (chegou cedo; muito cansado).</li><li><b>Preposição:</b> liga termos, como de, para, com, sem e até.</li><li><b>Conjunção:</b> liga orações ou termos, como e, mas, porque e que.</li></ul><div class=\"box pegadinha\"><b class=\"box-t\">Pegadinha</b><p>Muitas palavras mudam de classe conforme a função na frase. “Muito” é advérbio em “muito cansado”, porque modifica o adjetivo, e é pronome indefinido em “muitos formulários”, porque acompanha o substantivo. Antes de classificar, pergunte o que a palavra faz na frase.</p></div></section><section class=\"block\"><h2>Concordância nominal</h2><p>A concordância nominal é a relação de gênero e número entre o substantivo e os termos que se referem a ele: artigo, adjetivo, numeral, pronome e particípio usado como adjetivo. O adjetivo concorda com o substantivo a que se refere: “as informações corretas”, “a casa anotada”.</p><p>Quando um adjetivo predicativo se refere a dois substantivos de gêneros diferentes, vai ao masculino plural: “a casa e o terreno estavam anotados”. Anteposto, o adjetivo concorda com o mais próximo: “velhas casas e terrenos”.</p><div class=\"box exemplo\"><b class=\"box-t\">Exemplo</b><p>“Elas chegaram muito cansadas.” Aqui “muito” é advérbio, modifica o adjetivo “cansadas” e, por isso, não varia. O adjetivo “cansadas”, sim, concorda com o sujeito “elas”.</p></div></section><section class=\"block\"><h2>Concordância verbal</h2><p>O verbo concorda em pessoa e número com o sujeito. Com dois núcleos ligados por “e”, o verbo vai ao plural: “os recenseadores e a supervisora chegaram cedo”.</p><h3>Casos que costumam cair</h3><ul><li><b>Haver</b>, no sentido de existir, é impessoal e fica no singular: “houve muitas visitas”.</li><li><b>Fazer</b>, indicando tempo decorrido, também é impessoal: “faz dez anos”.</li><li><b>Dezenas de</b> e outras expressões com núcleo plural pedem verbo no plural: “dezenas de fazendas foram visitadas”.</li><li><b>Cada um</b> é sujeito singular: “cada um recebeu um mapa”.</li><li><b>Índice de indeterminação do sujeito:</b> com “precisar de”, o verbo fica no singular, na 3ª pessoa: “precisa-se de recenseadores”.</li><li><b>Se apassivador:</b> o verbo concorda com o sujeito: “vendem-se casas”.</li></ul><div class=\"box pegadinha\"><b class=\"box-t\">Pegadinha</b><p>“Faltam três formulários”: o sujeito é “formulários”, plural, e por isso o verbo vai ao plural. O número três não é o sujeito. Já em “faz dez anos”, o verbo fazer é impessoal e fica no singular.</p></div></section><section class=\"block\"><h2>Como revisar</h2><p>Antes de responder, identifique o sujeito da frase e a classe da palavra destacada. Se a alternativa tem um adjetivo ou um verbo, confira com qual termo ele concorda. Na dúvida entre plural e singular, pergunte: qual é o núcleo do sujeito? Se o núcleo é plural, o verbo também é. Se o verbo é impessoal, como haver ou fazer no sentido de tempo, ele fica no singular.</p></section>",
+ "html": "<section class=\"block\"><h2>Classes de palavras e concordância</h2><p>Esta estação cobre os itens V e VI de Língua Portuguesa do Anexo III do edital: as classes de palavras e a concordância nominal e verbal. Na prova, esses pontos aparecem de duas formas: como pergunta direta sobre a classe de uma palavra e como alternativa que contém um erro de concordância. Por isso, decore o que cada classe faz na frase, e não apenas a definição.</p></section><section class=\"block\"><h2>As classes de palavras</h2><h3>Variáveis e invariáveis</h3><p>As classes variáveis mudam de forma para indicar gênero, número, pessoa, tempo ou modo. São elas: substantivo, adjetivo, artigo, numeral, pronome e verbo. As classes invariáveis não mudam de forma: advérbio, preposição, conjunção e interjeição.</p><h3>Principais funções</h3><ul><li><b>Substantivo:</b> nomeia seres, objetos, lugares e sentimentos (casa, morador, mapa).</li><li><b>Adjetivo:</b> qualifica ou determina o substantivo (rua estreita, mapa antigo).</li><li><b>Pronome:</b> substitui ou acompanha o substantivo (ele, meu, este).</li><li><b>Advérbio:</b> modifica verbo, adjetivo ou outro advérbio, indicando tempo, modo, lugar ou intensidade (chegou cedo; muito cansado).</li><li><b>Preposição:</b> liga termos, como de, para, com, sem e até.</li><li><b>Conjunção:</b> liga orações ou termos, como e, mas, porque e que.</li></ul><div class=\"box pegadinha\"><b class=\"box-t\">Pegadinha</b><p>Muitas palavras mudam de classe conforme a função na frase. “Muito” é advérbio em “muito cansado”, porque modifica o adjetivo, e é pronome indefinido em “muitos formulários”, porque acompanha o substantivo. Antes de classificar, pergunte o que a palavra faz na frase.</p></div></section><section class=\"block\"><h2>Concordância nominal</h2><p>A concordância nominal é a relação de gênero e número entre o substantivo e os termos que se referem a ele: artigo, adjetivo, numeral, pronome e particípio usado como adjetivo. O adjetivo concorda com o substantivo a que se refere: “as informações corretas”, “a casa anotada”.</p><p>Quando um adjetivo predicativo se refere a dois substantivos de gêneros diferentes, vai ao masculino plural: “a casa e o terreno estavam anotados”. Anteposto, o adjetivo concorda com o mais próximo: “velhas casas e terrenos”.</p><div class=\"box exemplo\"><b class=\"box-t\">Exemplo</b><p>“Elas chegaram muito cansadas.” Aqui “muito” é advérbio, modifica o adjetivo “cansadas” e, por isso, não varia. O adjetivo “cansadas”, sim, concorda com o sujeito “elas”.</p></div></section><section class=\"block\"><h2>Concordância verbal</h2><p>O verbo concorda em pessoa e número com o sujeito. Com dois núcleos ligados por “e”, o verbo vai ao plural: “os recenseadores e a supervisora chegaram cedo”.</p><h3>Casos que costumam cair</h3><ul><li><b>Haver</b>, no sentido de existir, é impessoal e fica no singular: “houve muitas visitas”.</li><li><b>Fazer</b>, indicando tempo decorrido, também é impessoal: “faz dez anos”.</li><li><b>Dezenas de</b> e outras expressões com núcleo plural pedem verbo no plural: “dezenas de fazendas foram visitadas”.</li><li><b>Cada um</b> é sujeito singular: “cada um recebeu um mapa”.</li><li><b>Índice de indeterminação do sujeito:</b> com “precisar de”, o verbo fica no singular, na 3ª pessoa: “precisa-se de recenseadores”.</li><li><b>Se apassivador:</b> o verbo concorda com o sujeito: “vendem-se casas”.</li></ul><div class=\"box pegadinha\"><b class=\"box-t\">Pegadinha</b><p>“Faltam três formulários”: o sujeito é “formulários”, plural, e por isso o verbo vai ao plural. O número três não é o sujeito. Já em “faz dez anos”, o verbo fazer é impessoal e fica no singular.</p></div></section><section class=\"block\"><h2>Meio ou meia?</h2><p>A palavra <b>meio</b> aparece em mais de um papel, e só alguns deles variam. Antes de marcar a alternativa, descubra o sentido: a palavra significa “um pouco” ou “metade”?</p><h3>Advérbio: não varia</h3><p>Quando <b>meio</b> significa “um pouco” ou “mais ou menos”, é advérbio e fica invariável. Quem concorda é o adjetivo que vem depois, com o sujeito: “Ela está meio cansada”, “as portas ficaram meio abertas”.</p><h3>Numeral ou adjetivo: varia</h3><p>Quando <b>meio</b> significa “metade”, concorda com o substantivo: “meio litro”, “meia garrafa”, “uma hora e meia”, “dois anos e meio”. Em “meio-dia e meia”, a forma feminina concorda com “hora”, que fica subentendida.</p><h3>Substantivo: plural meios</h3><p>Como substantivo, meio significa recurso ou ambiente: “os meios de comunicação”, “meios para chegar ao fim”. Aqui o plural é <b>meios</b>.</p><div class=\"box exemplo\"><b class=\"box-t\">Exemplo</b><p>“Ela está meio cansada” pode virar “ela está um pouco cansada”: advérbio, invariável. Já “comprei meio litro” pode virar “comprei metade de um litro”: numeral, que concorda com “litro”.</p></div><div class=\"box pegadinha\"><b class=\"box-t\">Pegadinha</b><p>“Ela está meia cansada” é erro, porque meio, com sentido de “um pouco”, não varia. Com sujeito plural, só o adjetivo vai ao plural: “elas estão meio cansadas”, e nunca “meias cansadas”. Quando o sentido é “metade”, a regra é outra: “meia garrafa”.</p></div></section><section class=\"block\"><h2>Mais casos de concordância nominal</h2><p>Estes termos caem com frequência porque parecem invariáveis, ou porque o sentido puxa a concordância para o lado errado.</p><ul><li><b>Anexo:</b> é adjetivo e concorda com o substantivo: “seguem anexos os mapas”, “seguem anexas as fichas”.</li><li><b>Obrigado e obrigada:</b> concordam com quem fala, não com o assunto: uma mulher diz “obrigada”.</li><li><b>Mesmo e próprio</b> (pronomes de reforço) concordam com o nome a que se referem: “as mesmas perguntas”, “elas mesmas responderam”, “as próprias famílias”.</li><li><b>Só:</b> quando significa “sozinho”, é adjetivo e varia: “eles estavam sós”. Quando significa “apenas”, é advérbio e não varia: “ela só queria o formulário”.</li><li><b>Bastante:</b> adjetivo, com sentido de “muitos”, varia: “havia bastantes casas”. Advérbio, com sentido de “muito”, não varia: “ficaram bastante cansadas”.</li><li><b>Menos</b> nunca varia: “menos casas”, “menos pessoas”.</li></ul><h3>Com artigo, o adjetivo concorda</h3><p>Quando a expressão “é proibido”, “é necessário” ou “é bom” vem antes de um substantivo com artigo, o adjetivo concorda com esse substantivo: “é proibida a entrada”, “são necessárias as fichas”.</p><div class=\"box pegadinha\"><b class=\"box-t\">Pegadinha</b><p>“Menos” nunca recebe plural: “menos pessoas”, “menos casas”. O plural está no substantivo, não em “menos”.</p></div></section><section class=\"block\"><h2>Mais casos de concordância verbal</h2><ul><li><b>Mais de um</b> seguido de substantivo singular pede verbo no singular: “mais de um morador respondeu”.</li><li><b>Cerca de</b> com número: o verbo concorda com o substantivo que vem depois do número: “cerca de dez casas foram visitadas”.</li><li><b>Sujeito depois do verbo:</b> a regra não muda: “chegaram os formulários e os mapas”, porque o sujeito é plural.</li><li><b>Pronome “nós” antes de “que”:</b> o verbo da oração iniciada por “que” concorda com o pronome: “fomos nós que chegamos”.</li></ul><div class=\"box exemplo\"><b class=\"box-t\">Exemplo</b><p>“Cerca de dez casas foram visitadas antes do almoço.” O verbo vai ao plural porque o núcleo do sujeito é “casas”, plural. O número “dez” só indica a quantidade.</p></div></section><section class=\"block\"><h2>Como saber a classe pela função</h2><p>Uma palavra só tem classe depois de lida na frase. Use dois testes: o da flexão e o da função.</p><h3>Teste da flexão</h3><p>Pergunte se a palavra aceita plural ou feminino dentro da frase. Se aceita, é variável. Se não aceita, é invariável. “Bem” como substantivo vira “bens”: “os bens do morador”. Já “bem” como advérbio não varia: “anotou bem cada resposta”.</p><h3>Teste da função</h3><p>Pergunte o que a palavra faz. Se modifica o verbo, um adjetivo ou outro advérbio, é advérbio. Se liga termos ou orações, é preposição ou conjunção. Se substitui ou acompanha um nome, é pronome. Em “chegou mais cedo”, “mais” modifica “cedo”: é advérbio. Em “tinha mais formulários”, “mais” acompanha o substantivo: é pronome indefinido.</p><div class=\"box pegadinha\"><b class=\"box-t\">Pegadinha</b><p>Nunca classifique só pela forma. “Bem” pode ser advérbio ou substantivo, e “mais” pode ser advérbio ou pronome. O sentido na frase decide.</p></div></section><section class=\"block\"><h2>Como resolver na prova</h2><ul><li>Localize a palavra ou o núcleo do sujeito antes de ler as alternativas.</li><li>Pergunte o sentido de “meio”: “um pouco” ou “metade”? Se for “um pouco”, não varia.</li><li>Se o núcleo do sujeito é plural, o verbo é plural. Verbo impessoal, como haver ou fazer no sentido de tempo, fica no singular.</li><li>Em alternativa com erro escondido, compare cada palavra com o termo a que ela se refere, na ordem em que aparece.</li></ul><p><b>Em uma frase:</b> meio varia quando significa metade; anexo e obrigado concordam com o termo a que se referem; o verbo acompanha o núcleo do sujeito.</p></section><section class=\"block\"><h2>Como revisar</h2><p>Antes de responder, identifique o sujeito da frase e a classe da palavra destacada. Se a alternativa tem um adjetivo ou um verbo, confira com qual termo ele concorda. Na dúvida entre plural e singular, pergunte: qual é o núcleo do sujeito? Se o núcleo é plural, o verbo também é. Se o verbo é impessoal, como haver ou fazer no sentido de tempo, ele fica no singular.</p></section>",
  "resumo": [
   [
    "Classes variáveis",
@@ -31,6 +31,14 @@
   [
    "Verbos impessoais",
    "<span>haver (existir) e fazer (tempo decorrido) ficam no singular.</span>"
+  ],
+  [
+   "Meio e meia",
+   "<span>advérbio “meio” (um pouco) não varia; “meia” (metade) concorda com o substantivo.</span>"
+  ],
+  [
+   "Outros casos nominais",
+   "<span>anexo, obrigado, mesmo e só (= sozinho) concordam com o termo a que se referem; só (= apenas) e menos são invariáveis.</span>"
   ]
  ],
  "cartoes": [
@@ -64,7 +72,7 @@
   },
   {
    "q": "Quando “muito” é variável?",
-   "a": "Quando é pronome ou adjetivo, como em “muitos formulários”. Como advérbio, diante de adjetivo, fica invariável."
+   "a": "Quando é pronome indefinido e acompanha um substantivo, como em “muitos formulários”. Como advérbio, diante de adjetivo, fica invariável."
   },
   {
    "q": "Como concorda o verbo com “precisa-se de”?",
@@ -73,6 +81,26 @@
   {
    "q": "Como concorda o verbo com a partícula se apassivadora?",
    "a": "Com o sujeito: “vendem-se casas”, verbo no plural."
+  },
+  {
+   "q": "Quando “meio” é advérbio?",
+   "a": "Quando significa “um pouco” ou “mais ou menos”: fica invariável, como em “ela está meio cansada”."
+  },
+  {
+   "q": "Como fica “meia” em “uma hora e meia”?",
+   "a": "No feminino, porque significa metade de hora e concorda com “hora”."
+  },
+  {
+   "q": "Qual é o teste para saber se “meio” varia?",
+   "a": "Troque por “um pouco”: se couber, é advérbio e não varia. Se a troca for por “metade de”, varia."
+  },
+  {
+   "q": "Como concorda “anexo” em “os mapas”?",
+   "a": "Com o substantivo: “seguem anexos os mapas”."
+  },
+  {
+   "q": "“Menos” varia diante de substantivo plural?",
+   "a": "Não. É invariável: “menos casas”, “menos pessoas”."
   }
  ],
  "vf": [
@@ -125,31 +153,52 @@
    "s": "Bastante, usado como advérbio, é variável.",
    "v": false,
    "why": "Como advérbio, bastante é invariável: “ficaram bastante cansadas”."
+  },
+  {
+   "s": "Em “ela está meio cansada”, meio é advérbio e não varia.",
+   "v": true,
+   "why": "Meio, com sentido de “um pouco”, é advérbio; o adjetivo “cansada” concorda com “ela”."
+  },
+  {
+   "s": "“Comprei meia litro” está correto, porque litro é substantivo feminino.",
+   "v": false,
+   "why": "Litro é masculino, então o certo é “meio litro”: meio, como metade, concorda com o substantivo."
+  },
+  {
+   "s": "Em “seguem anexos os mapas”, anexos concorda com mapas.",
+   "v": true,
+   "why": "Anexo é adjetivo e concorda com o substantivo a que se refere."
+  },
+  {
+   "s": "“Menos casas” está correto, porque menos é invariável.",
+   "v": true,
+   "why": "Menos não recebe plural: menos casas, menos pessoas."
+  },
+  {
+   "s": "Com “mais de um recenseador”, o verbo vai ao plural.",
+   "v": false,
+   "why": "Com mais de um e substantivo singular, o verbo fica no singular: mais de um recenseador chegou."
   }
  ],
  "qs": [
   {
    "tag": "classes de palavras",
    "dif": "difícil",
-   "base": [
-    "Na área rural, o recenseador chegou cedo à fazenda e foi recebido pelo morador. Ele mostrou o mapa da região e explicou, com calma, quais casas ainda não tinham sido visitadas.",
-    "Depois, após o almoço, os dois conferiram juntos os formulários preenchidos naquela manhã, e o morador pediu que a pesquisa também fosse explicada à família."
-   ],
-   "cmd": "No trecho “Ele mostrou o mapa da região”, a palavra “mapa” é classificada como:",
+   "cmd": "No trecho “O recenseador mostrou o mapa da região”, a palavra “mapa” é classificada como:",
    "alts": [
-    "substantivo, pois nomeia um objeto e é o núcleo do termo “o mapa da região”.",
-    "adjetivo, pois qualifica o substantivo “região” e concorda com ele em gênero e número.",
-    "verbo, pois indica uma ação praticada pelo recenseador sobre o território da área rural.",
-    "pronome, pois substitui o nome da região e concorda com o termo que acompanha no texto.",
-    "advérbio, pois modifica o verbo “mostrou” e indica de que modo a ação do recenseador aconteceu."
+    "substantivo, pois nomeia um objeto e é núcleo de “o mapa da região”.",
+    "adjetivo, pois qualifica o substantivo “região” e concorda com ele.",
+    "verbo, pois indica uma ação praticada pelo recenseador sobre a região.",
+    "pronome, pois substitui o nome da região e concorda com o termo anterior.",
+    "advérbio, pois modifica o verbo “mostrou” e indica o modo da ação."
    ],
    "ans": "A",
    "ex": {
-    "A": "Mapa nomeia um objeto e é o núcleo de “o mapa da região”: é substantivo, com artigo antes e plural possível.",
-    "B": "Qualificar é função do adjetivo, e quem é qualificado seria a região; mapa não qualifica nada.",
+    "A": "Mapa nomeia um objeto e é núcleo de “o mapa da região”: é substantivo, com artigo antes e plural possível.",
+    "B": "Qualificar é função do adjetivo; quem seria qualificado é a região, e mapa não qualifica nada.",
     "C": "Verbo indica ação e varia em tempo e pessoa; mapa é o objeto mostrado, sem ação própria.",
     "D": "Pronome substitui ou acompanha nome; mapa não substitui região nem concorda com ela.",
-    "E": "Advérbio modifica verbo ou adjetivo; mapa não modifica o verbo mostrou."
+    "E": "Advérbio modifica verbo, adjetivo ou outro advérbio; mapa não modifica o verbo mostrou."
    },
    "traps": {
     "B": "conteudo",
@@ -157,30 +206,30 @@
     "D": "conteudo",
     "E": "conteudo"
    },
-   "src": ""
+   "src": "",
+   "base": [
+    "Na terça-feira, a equipe chegou cedo ao bairro para o trabalho de campo. O recenseador mostrou o mapa da região ao morador da primeira casa, e os dois conferiram os limites da área.",
+    "Após o almoço, os dois conferiram juntos os formulários. O recenseador explicou que a pesquisa é sigilosa, e o morador respondeu com paciência. Ao final da visita, o recenseador reuniu os formulários e os guardou na pasta antes de sair."
+   ]
   },
   {
    "tag": "classes de palavras",
    "dif": "difícil",
-   "base": [
-    "Na área rural, o recenseador chegou cedo à fazenda e foi recebido pelo morador. Ele mostrou o mapa da região e explicou, com calma, quais casas ainda não tinham sido visitadas.",
-    "Depois, após o almoço, os dois conferiram juntos os formulários preenchidos naquela manhã, e o morador pediu que a pesquisa também fosse explicada à família."
-   ],
-   "cmd": "Na frase “Depois, após o almoço, os dois conferiram juntos os formulários”, a palavra “após” é:",
+   "cmd": "Na frase “Após o almoço, os dois conferiram juntos os formulários”, a palavra “após” é:",
    "alts": [
-    "conjunção subordinativa temporal, pois introduz uma oração com sujeito e verbo próprios no texto.",
-    "preposição, pois liga o termo “o almoço” ao restante da oração e indica o tempo da conferência.",
-    "advérbio de tempo, pois modifica o verbo “conferiram” e indica quando a ação foi realizada.",
-    "substantivo, pois nomeia o momento da refeição em que o trabalho de conferência foi retomado.",
-    "adjetivo, pois qualifica o substantivo “almoço” e concorda com ele em gênero e número."
+    "conjunção subordinativa temporal, pois introduz uma oração com verbo próprio.",
+    "preposição, pois liga o termo “o almoço” ao restante da oração.",
+    "advérbio de tempo, pois modifica o verbo “conferiram” e indica quando.",
+    "substantivo, pois nomeia o momento da refeição em que o trabalho parou.",
+    "adjetivo, pois qualifica o substantivo “almoço” e concorda com ele."
    ],
    "ans": "B",
    "ex": {
-    "A": "Conjunção subordinativa exige oração com verbo próprio; após vem só com um termo, “o almoço”.",
-    "B": "Após liga “o almoço” ao verbo e marca o tempo: é preposição, classe invariável.",
-    "C": "Advérbio modifica verbo ou adjetivo; após introduz um termo e não modifica o verbo.",
-    "D": "Substantivo nomeia ser, coisa ou lugar; após não nomeia nada e não tem plural.",
-    "E": "Adjetivo qualifica e varia; após não varia nem qualifica “almoço”."
+    "A": "Após não introduz oração com verbo próprio; é palavra invariável que liga termos, não orações.",
+    "B": "Após é preposição invariável: liga “o almoço” ao restante da frase e indica o tempo.",
+    "C": "Modificar o verbo seria função de advérbio; após liga termos e não modifica conferiram.",
+    "D": "Substantivo nomeia coisas ou ideias; após não nomeia momento e não vem com artigo.",
+    "E": "Adjetivo qualifica substantivo com gênero e número; após é invariável e não qualifica almoço."
    },
    "traps": {
     "A": "conteudo",
@@ -188,30 +237,30 @@
     "D": "conteudo",
     "E": "conteudo"
    },
-   "src": ""
+   "src": "",
+   "base": [
+    "Na terça-feira, a equipe chegou cedo ao bairro para o trabalho de campo. O recenseador mostrou o mapa da região ao morador da primeira casa, e os dois conferiram os limites da área.",
+    "Após o almoço, os dois conferiram juntos os formulários. O recenseador explicou que a pesquisa é sigilosa, e o morador respondeu com paciência. Ao final da visita, o recenseador reuniu os formulários e os guardou na pasta antes de sair."
+   ]
   },
   {
    "tag": "concordância nominal",
    "dif": "difícil",
-   "base": [
-    "O relatório da área rural foi entregue no fim da semana, com as fichas das casas visitadas e os mapas da região.",
-    "A supervisora conferiu cada página e encontrou pequenos erros de anotação. Ela pediu que a equipe corrigisse os dados, pois o instituto precisava de informações exatas para o total da cidade."
-   ],
-   "cmd": "Segundo o texto, a supervisora conferiu o relatório. Assinale a alternativa em que os adjetivos concordam corretamente com os substantivos a que se referem.",
+   "cmd": "Segundo o texto, “as informações das casas visitadas” chegaram ao escritório. Assinale a alternativa em que os adjetivos concordam corretamente com os substantivos a que se referem.",
    "alts": [
-    "As informações das casas visitadas estavam correto e completas, conforme a supervisora constatou ao revisar o relatório.",
-    "As informações das casas visitadas estavam corretos e completos, conforme a supervisora constatou ao revisar o relatório.",
-    "As informações das casas visitadas estavam corretas e completas, conforme a supervisora constatou ao revisar o relatório.",
-    "As informações das casas visitadas estavam correta e completo, conforme a supervisora constatou ao revisar o relatório.",
-    "As informações das casas visitadas estavam corretas e completo, conforme a supervisora constatou ao revisar o relatório."
+    "As informações das casas estavam correto e completas, segundo a supervisora.",
+    "As informações das casas estavam corretos e completos, segundo a supervisora.",
+    "As informações das casas estavam corretas e completas, segundo a supervisora.",
+    "As informações das casas estavam correta e completo, segundo a supervisora.",
+    "As informações das casas estavam corretas e completo, segundo a supervisora."
    ],
    "ans": "C",
    "ex": {
-    "A": "Correto é masculino singular; com informações, o adjetivo precisa ir ao feminino plural.",
-    "B": "Corretos e completos são masculinos plurais; informações pede o feminino plural.",
-    "C": "Informações é feminino plural: corretas e completas concordam com ele.",
-    "D": "Correta está no singular e completo no masculino; informações pede corretas e completas.",
-    "E": "Corretas concorda, mas completo está no masculino singular; deveria ser completas."
+    "A": "Correto está no masculino singular; informações é feminino plural e pede corretas.",
+    "B": "Corretos e completos são masculinos; informações é feminino, e o adjetivo deve concordar com ele.",
+    "C": "Informações é feminino plural: corretas e completas concordam com esse substantivo.",
+    "D": "Correta e completo estão no singular e no masculino; informações pede o plural feminino.",
+    "E": "Corretas concorda, mas completo fica no masculino singular; deveria ser completas."
    },
    "traps": {
     "A": "formula",
@@ -219,16 +268,16 @@
     "D": "formula",
     "E": "formula"
    },
-   "src": ""
+   "src": "",
+   "base": [
+    "Em março, a chuva chegou tarde à região, e os produtores temiam perder parte da safra. Ainda assim, a safra de milho foi boa, segundo os técnicos que visitaram os sítios.",
+    "Na mesma semana, a supervisora recebeu as fichas da equipe. As informações das casas visitadas chegaram ao escritório no fim do dia, e a supervisora conferiu cada uma delas."
+   ]
   },
   {
    "tag": "concordância nominal",
    "dif": "média",
-   "base": [
-    "O relatório da área rural foi entregue no fim da semana, com as fichas das casas visitadas e os mapas da região.",
-    "A supervisora conferiu cada página e encontrou pequenos erros de anotação. Ela pediu que a equipe corrigisse os dados, pois o instituto precisava de informações exatas para o total da cidade."
-   ],
-   "cmd": "Assinale a alternativa em que o adjetivo concorda corretamente com o substantivo a que se refere.",
+   "cmd": "O texto diz que “a supervisora recebeu as fichas”. Assinale a alternativa em que o adjetivo concorda corretamente com o substantivo a que se refere.",
    "alts": [
     "A supervisora recebeu as fichas completos, e a recenseadora entregou os mapas atualizados.",
     "A supervisora recebeu as fichas completas, e a recenseadora entregou os mapas atualizada.",
@@ -238,11 +287,11 @@
    ],
    "ans": "D",
    "ex": {
-    "A": "Completos é masculino; fichas é feminino, então o adjetivo deve ser completas.",
-    "B": "Atualizada é feminina singular; mapas é masculino plural e pede atualizados.",
-    "C": "Completa está no singular; fichas é plural e pede completas.",
-    "D": "Fichas é feminino plural e mapas é masculino plural: completas e atualizados concordam.",
-    "E": "Atualizado está no singular; mapas é plural e pede atualizados."
+    "A": "Fichas é feminino; completos está no masculino, então o adjetivo não concorda.",
+    "B": "Mapas é masculino plural; atualizada está no feminino singular e não concorda.",
+    "C": "Fichas pede o plural; completa está no singular e não concorda com o substantivo.",
+    "D": "Fichas é feminino plural e mapas é masculino plural: completas e atualizados concordam com cada um.",
+    "E": "Atualizado está no singular; mapas pede o plural masculino, atualizados."
    },
    "traps": {
     "A": "formula",
@@ -250,30 +299,30 @@
     "C": "formula",
     "E": "formula"
    },
-   "src": ""
+   "src": "",
+   "base": [
+    "Em março, a chuva chegou tarde à região, e os produtores temiam perder parte da safra. Ainda assim, a safra de milho foi boa, segundo os técnicos que visitaram os sítios.",
+    "Na mesma semana, a supervisora recebeu as fichas da equipe. As informações das casas visitadas chegaram ao escritório no fim do dia, e a supervisora conferiu cada uma delas."
+   ]
   },
   {
    "tag": "concordância verbal",
    "dif": "difícil",
-   "base": [
-    "Já se passaram dez anos desde o último censo agropecuário da região, e poucos moradores lembram os detalhes da pesquisa.",
-    "Hoje, a equipe chegou cedo à fazenda para explicar o trabalho. Muitas famílias perguntaram sobre o sigilo das respostas, e a equipe respondeu com calma e paciência."
-   ],
-   "cmd": "Assinale a alternativa em que a concordância verbal está de acordo com a norma-padrão.",
+   "cmd": "O texto trata do último censo da região. Assinale a alternativa em que a concordância verbal está de acordo com a norma-padrão.",
    "alts": [
-    "Fazem dez anos que a região passou pelo último censo agropecuário, segundo os moradores mais antigos.",
-    "Houveram muitas perguntas sobre o sigilo das respostas durante a visita da supervisora.",
-    "Precisam-se de recenseadores para a área rural, segundo o aviso que a supervisora deixou na fazenda.",
-    "Chegou, por fim, as horas do almoço, e a equipe voltou à fazenda para descansar um pouco.",
-    "Faz dez anos que a região passou pelo último censo agropecuário, segundo os moradores mais antigos."
+    "Fazem dez anos que a região recebeu o último censo, segundo os moradores.",
+    "Houveram muitas dúvidas sobre o sigilo das respostas durante a visita.",
+    "Precisam-se de recenseadores para a área rural, segundo o aviso da supervisora.",
+    "Chegou, por fim, as horas do almoço, e a equipe voltou à fazenda.",
+    "Faz dez anos que a região recebeu o último censo, segundo os moradores."
    ],
    "ans": "E",
    "ex": {
-    "A": "Fazer com sentido de tempo decorrido não vai ao plural, mesmo com a indicação de dez anos.",
-    "B": "Haver no sentido de existir é impessoal: houve perguntas, sem plural.",
-    "C": "Com o se de indeterminação, o verbo fica no singular: precisa-se de recenseadores.",
+    "A": "Fazer no sentido de tempo decorrido é impessoal e não vai ao plural, mesmo com dez anos.",
+    "B": "Haver no sentido de existir é impessoal: houve dúvidas, sem plural.",
+    "C": "Com se de indeterminação, o verbo fica no singular: precisa-se de recenseadores.",
     "D": "Com as horas como sujeito plural, o verbo vai ao plural: chegaram as horas.",
-    "E": "Fazer com sentido de tempo decorrido é impessoal e fica no singular: faz dez anos."
+    "E": "Fazer no sentido de tempo decorrido é impessoal e fica no singular: faz dez anos."
    },
    "traps": {
     "A": "formula",
@@ -281,30 +330,30 @@
     "C": "formula",
     "D": "formula"
    },
-   "src": ""
+   "src": "",
+   "base": [
+    "A região passou pelo último censo há dez anos, e muitos moradores ainda se lembram da visita. Hoje a prefeitura quer atualizar os dados dos postos de saúde da área rural.",
+    "Os recenseadores e a supervisora passaram pelo posto antes da abertura das portas, e a equipe anotou cada pedido com cuidado."
+   ]
   },
   {
    "tag": "concordância verbal",
    "dif": "média",
-   "base": [
-    "Já se passaram dez anos desde o último censo agropecuário da região, e poucos moradores lembram os detalhes da pesquisa.",
-    "Hoje, a equipe chegou cedo à fazenda para explicar o trabalho. Muitas famílias perguntaram sobre o sigilo das respostas, e a equipe respondeu com calma e paciência."
-   ],
-   "cmd": "Assinale a alternativa em que o verbo concorda corretamente com o sujeito.",
+   "cmd": "No texto, a equipe “anotou cada pedido com cuidado”. Assinale a alternativa em que o verbo concorda corretamente com o sujeito.",
    "alts": [
-    "Os recenseadores e a supervisora chegaram cedo à fazenda, antes do início da visita.",
-    "Os recenseadores e a supervisora chegou cedo à fazenda, antes do início da visita.",
-    "Falta três formulários no envelope que a supervisora entregou à equipe antes da visita.",
-    "Vários moradores, segundo a supervisora, respondeu às perguntas da pesquisa com paciência.",
-    "Os censos e a pesquisa foi divulgada pelo instituto no mês passado, segundo o aviso oficial."
+    "Os recenseadores e a supervisora chegaram cedo à fazenda, antes da visita.",
+    "Os recenseadores e a supervisora chegou cedo à fazenda, antes da visita.",
+    "Falta três formulários no envelope que a supervisora entregou à equipe.",
+    "Vários moradores, segundo a supervisora, respondeu às perguntas com paciência.",
+    "Os censos e a pesquisa foi divulgada pelo instituto no mês passado."
    ],
    "ans": "A",
    "ex": {
-    "A": "Sujeito composto com os recenseadores e a supervisora pede verbo no plural: chegaram.",
+    "A": "Sujeito ligado por e é plural: os recenseadores e a supervisora chegaram.",
     "B": "Com sujeito composto ligado por e, o verbo vai ao plural; chegou está no singular.",
-    "C": "Formulários é o sujeito plural: o verbo deveria ser faltam, não falta.",
-    "D": "Vários é plural e concorda com moradores; o verbo deveria ser responderam.",
-    "E": "Censos e pesquisa formam sujeito plural: o verbo deveria ser foram divulgados."
+    "C": "Três formulários é sujeito plural; o verbo deveria ir ao plural: faltam três formulários.",
+    "D": "Moradores é sujeito plural; o verbo deveria estar no plural: responderam às perguntas.",
+    "E": "Censos e pesquisa formam sujeito plural; o verbo deveria estar no plural: foram divulgados."
    },
    "traps": {
     "B": "formula",
@@ -312,30 +361,30 @@
     "D": "formula",
     "E": "formula"
    },
-   "src": ""
+   "src": "",
+   "base": [
+    "A região passou pelo último censo há dez anos, e muitos moradores ainda se lembram da visita. Hoje a prefeitura quer atualizar os dados dos postos de saúde da área rural.",
+    "Os recenseadores e a supervisora passaram pelo posto antes da abertura das portas, e a equipe anotou cada pedido com cuidado."
+   ]
   },
   {
    "tag": "classes de palavras",
    "dif": "difícil",
-   "base": [
-    "A recenseadora foi ao sítio logo de manhã e encontrou o morador já acordado. Ela trouxe muitos formulários, pois a área tinha casas espalhadas, e a visita foi rápida.",
-    "Antes de sair, conferiu os dados sem pressa, mas com atenção, e deixou o telefone da supervisora."
-   ],
-   "cmd": "Em qual alternativa a palavra destacada entre aspas é advérbio?",
+   "cmd": "No texto, lemos que “a equipe trabalhou sem pressa”. Em qual alternativa a palavra destacada entre aspas é advérbio?",
    "alts": [
-    "A visita foi “rápida”, e o morador respondeu a todas as perguntas com bastante paciência.",
-    "Ela chegou “cedo” ao sítio, antes do horário combinado com o morador da casa vizinha.",
-    "Ela trouxe “muitos” formulários para a área, o que facilitou o trabalho de toda a equipe.",
-    "O mapa “dessa” área está atualizado, segundo a supervisora que conferiu as páginas ontem.",
-    "Ela foi “a” última a sair, depois de conferir os dados sem pressa e com muita atenção."
+    "A visita foi “rápida”, e o morador respondeu com paciência.",
+    "Ela chegou “cedo” ao sítio, antes do horário combinado com o morador.",
+    "Ela trouxe “muitos” formulários para a área, facilitando o trabalho.",
+    "O mapa “dessa” área está atualizado, segundo a supervisora.",
+    "Ela foi “a” última a sair, depois de conferir os dados com atenção."
    ],
    "ans": "B",
    "ex": {
-    "A": "Rápida qualifica visita e concorda com ela em gênero e número: é adjetivo.",
-    "B": "Cedo modifica o verbo chegou e indica tempo: é advérbio, classe que não varia.",
-    "C": "Muitos acompanha formulários e indica quantidade: é pronome indefinido, não advérbio.",
-    "D": "Dessa junta de com essa, pronome demonstrativo que concorda com área: não é advérbio.",
-    "E": "A acompanha última e é artigo definido feminino: não modifica nem indica circunstância."
+    "A": "Rápida qualifica o substantivo visita, então é adjetivo.",
+    "B": "Cedo modifica o verbo chegou e indica o momento da chegada; é advérbio de tempo.",
+    "C": "Muitos acompanha o substantivo formulários e indica quantidade imprecisa: é pronome indefinido, não advérbio.",
+    "D": "Dessa é contração de preposição com pronome demonstrativo; não é advérbio.",
+    "E": "A é artigo definido antes de última; não modifica nada e não é advérbio."
    },
    "traps": {
     "A": "conteudo",
@@ -343,30 +392,30 @@
     "D": "conteudo",
     "E": "conteudo"
    },
-   "src": ""
+   "src": "",
+   "base": [
+    "Depois de muitas visitas, a recenseadora estava cansada e pediu água no posto de saúde. A equipe trabalhou sem pressa, para não errar nenhuma resposta do questionário.",
+    "A recenseadora visitou as casas com cuidado, e os moradores falaram sobre a compra de remédios e de alimentos no mercado da região. Anotar cada resposta é importante, pois as informações sobre consumo ajudam o planejamento do município."
+   ]
   },
   {
    "tag": "classes invariáveis",
    "dif": "difícil",
-   "base": [
-    "A recenseadora foi ao sítio logo de manhã e encontrou o morador já acordado. Ela trouxe muitos formulários, pois a área tinha casas espalhadas, e a visita foi rápida.",
-    "Antes de sair, conferiu os dados sem pressa, mas com atenção, e deixou o telefone da supervisora."
-   ],
-   "cmd": "Assinale a alternativa em que todas as palavras destacadas entre aspas são invariáveis.",
+   "cmd": "No texto, lemos que “a recenseadora visitou as casas com cuidado”. Assinale a alternativa em que todas as palavras destacadas entre aspas são invariáveis.",
    "alts": [
-    "A recenseadora visitou “sem” pressa as casas “bonitas”, “mas” anotou cada resposta com cuidado.",
-    "A recenseadora visitou “sem” pressa “as” casas, “mas” anotou cada resposta com cuidado.",
-    "A recenseadora visitou “sem” pressa as casas, “mas” anotou “bem” cada resposta ao final.",
-    "A recenseadora visitou “sem” pressa as casas, e “ela” anotou cada resposta com cuidado.",
+    "A recenseadora visitou “sem” pressa as casas “bonitas”, “mas” anotou cada resposta.",
+    "A recenseadora visitou “sem” pressa “as” casas, “mas” anotou cada resposta.",
+    "A recenseadora visitou “sem” pressa as casas, “mas” anotou “bem” cada resposta.",
+    "A recenseadora visitou “sem” pressa as casas, e “ela” anotou cada resposta.",
     "A recenseadora visitou “dois” setores sem pressa, “mas” anotou “bem” cada resposta."
    ],
    "ans": "C",
    "ex": {
-    "A": "Bonitas é adjetivo feminino plural: varia em gênero e número, por isso não é invariável.",
-    "B": "As é artigo definido feminino plural, que varia: a forma muda conforme o substantivo.",
-    "C": "Sem é preposição, mas é conjunção e bem é advérbio: as três classes são invariáveis.",
-    "D": "Ela é pronome pessoal, que varia em número e pessoa: o plural seria elas.",
-    "E": "Dois é numeral que varia em gênero: a forma feminina seria duas."
+    "A": "Bonitas varia em gênero e número; não é invariável, mesmo com sem e mas.",
+    "B": "As é artigo, que varia em número; não é invariável.",
+    "C": "Sem, mas e bem são palavras invariáveis: preposição, conjunção e advérbio.",
+    "D": "Ela é pronome pessoal, que varia em pessoa e número; não é invariável.",
+    "E": "Dois é numeral cardinal e varia em gênero (dois/duas); por isso não é invariável."
    },
    "traps": {
     "A": "conteudo",
@@ -374,30 +423,30 @@
     "D": "conteudo",
     "E": "conteudo"
    },
-   "src": ""
+   "src": "",
+   "base": [
+    "Depois de muitas visitas, a recenseadora estava cansada e pediu água no posto de saúde. A equipe trabalhou sem pressa, para não errar nenhuma resposta do questionário.",
+    "A recenseadora visitou as casas com cuidado, e os moradores falaram sobre a compra de remédios e de alimentos no mercado da região. Anotar cada resposta é importante, pois as informações sobre consumo ajudam o planejamento do município."
+   ]
   },
   {
    "tag": "concordância verbal",
    "dif": "média",
-   "base": [
-    "Na sede da cidade, os recenseadores receberam o material de trabalho. Cada um dos recenseadores recebeu um mapa e um caderno de anotações.",
-    "Depois do almoço, a supervisora separou os formulários e os mapas da área rural para levar à fazenda."
-   ],
-   "cmd": "Assinale a alternativa em que o verbo, com o sujeito posposto ao verbo, está de acordo com a norma.",
+   "cmd": "No texto, a supervisora levou à fazenda “os questionários e as plantas do setor”. Assinale a alternativa em que o verbo concorda com o sujeito posposto, de acordo com a norma.",
    "alts": [
-    "Chegou à fazenda, depois do almoço, os formulários e os mapas que a supervisora separou.",
-    "Chegaram à fazenda, depois do almoço, o formulário que a supervisora havia separado.",
-    "Chegou à fazenda, depois do almoço, os mapas e um formulário que a supervisora separou.",
-    "Chegaram à fazenda, depois do almoço, os formulários e os mapas que a supervisora separou.",
-    "Chegaram à fazenda, depois do almoço, a equipe com os formulários e os mapas da área."
+    "Chegou à fazenda, depois do almoço, os formulários e os mapas da área.",
+    "Chegaram à fazenda, depois do almoço, o formulário da área.",
+    "Chegou à fazenda, depois do almoço, os mapas e um formulário da área.",
+    "Chegaram à fazenda, depois do almoço, os formulários e os mapas da área.",
+    "Chegaram à fazenda, depois do almoço, a supervisora da área."
    ],
    "ans": "D",
    "ex": {
-    "A": "Chegou está no singular e não concorda com o sujeito plural formulários e mapas.",
-    "B": "O formulário é sujeito singular: o verbo deveria ser chegou, não chegaram.",
-    "C": "O núcleo mais próximo, os mapas, é plural; o verbo deveria ser chegaram.",
-    "D": "Com sujeito plural (formulários e mapas), o verbo vai ao plural, mesmo quando vem depois.",
-    "E": "A equipe é sujeito singular, por isso o verbo é chegou; chegaram não concorda."
+    "A": "Formulários e mapas formam sujeito plural; o verbo deveria estar no plural: chegaram.",
+    "B": "O formulário é sujeito singular; o verbo deveria estar no singular: chegou.",
+    "C": "Os mapas e um formulário são sujeito plural; o verbo deveria estar no plural.",
+    "D": "Com sujeito posposto e plural, o verbo concorda com os formulários e os mapas: chegaram.",
+    "E": "A supervisora é sujeito singular; o verbo deveria estar no singular: chegou."
    },
    "traps": {
     "A": "formula",
@@ -405,15 +454,15 @@
     "C": "formula",
     "E": "formula"
    },
-   "src": ""
+   "src": "",
+   "base": [
+    "Ao chegar ao sítio, a equipe leu o aviso que estava na porteira. Depois do almoço, a supervisora levou à fazenda os questionários e as plantas do setor.",
+    "A recenseadora agradeceu ao morador ao final da visita, pois ele respondeu a todas as perguntas. Antes de sair, a equipe conferiu o horário que o morador tinha marcado para a próxima visita."
+   ]
   },
   {
    "tag": "interpretação",
    "dif": "difícil",
-   "base": [
-    "Na sede da cidade, os recenseadores receberam o material de trabalho. Cada um dos recenseadores recebeu um mapa e um caderno de anotações.",
-    "Depois do almoço, a supervisora separou os formulários e os mapas da área rural para levar à fazenda."
-   ],
    "cmd": "No trecho “Cada um dos recenseadores recebeu um mapa e um caderno de anotações”, o verbo “recebeu” está no singular porque concorda com:",
    "alts": [
     "recenseadores, porque é o termo plural mais próximo do verbo e por isso determina a concordância.",
@@ -441,25 +490,21 @@
   {
    "tag": "classes de palavras",
    "dif": "difícil",
-   "base": [
-    "O recenseador chegou à casa no fim da tarde e se apresentou ao morador. Explicou que a pesquisa é sigilosa, pois ninguém verá as respostas individuais.",
-    "Em seguida, ele mostrou o crachá e os documentos, e os guardou na pasta antes de sair."
-   ],
    "cmd": "No trecho “e os guardou na pasta antes de sair”, a palavra “os” é classificada como:",
    "alts": [
-    "pronome pessoal oblíquo átono, que retoma “o crachá e os documentos” e funciona como objeto direto do verbo “guardou”.",
-    "artigo definido, que acompanha um substantivo e indica que ele é conhecido pelo leitor.",
-    "pronome possessivo, que indica posse e concorda com o substantivo que acompanha no texto.",
-    "conjunção aditiva, que liga a oração anterior à oração que indica o destino dos documentos.",
-    "numeral ordinal, que indica a posição dos documentos numa sequência de documentos guardados."
+    "pronome pessoal oblíquo átono, objeto direto do verbo “guardou”.",
+    "artigo definido, que acompanha um substantivo e indica que ele é conhecido.",
+    "pronome possessivo, que indica posse e concorda com o substantivo seguinte.",
+    "conjunção aditiva, que liga a oração anterior à oração do destino.",
+    "numeral ordinal, que indica a posição dos documentos numa sequência."
    ],
    "ans": "A",
    "ex": {
-    "A": "Os retoma o crachá e os documentos, objeto direto de guardou: é pronome oblíquo átono.",
-    "B": "Artigo acompanha nome e não substitui nada; aqui os está no lugar do complemento.",
-    "C": "Pronome possessivo indica posse, e não há posse expressa no trecho.",
-    "D": "Conjunção liga orações; os fica dentro de uma oração e não liga nada.",
-    "E": "Numeral ordinal indica posição numa série; os não marca ordem alguma."
+    "A": "Os substitui os formulários e funciona como objeto direto de guardou: é pronome oblíquo átono.",
+    "B": "Artigo vem antes de substantivo; em “os guardou” não há substantivo depois dele.",
+    "C": "Possessivo acompanha substantivo e indica posse; os aqui não indica posse nem acompanha nome.",
+    "D": "Conjunção liga orações; os não liga nada e funciona como termo da oração.",
+    "E": "Numeral ordinal indica posição numa série; os aqui não indica ordem de nenhuma sequência."
    },
    "traps": {
     "B": "conteudo",
@@ -467,30 +512,30 @@
     "D": "conteudo",
     "E": "conteudo"
    },
-   "src": ""
+   "src": "",
+   "base": [
+    "Na terça-feira, a equipe chegou cedo ao bairro para o trabalho de campo. O recenseador mostrou o mapa da região ao morador da primeira casa, e os dois conferiram os limites da área.",
+    "Após o almoço, os dois conferiram juntos os formulários. O recenseador explicou que a pesquisa é sigilosa, e o morador respondeu com paciência. Ao final da visita, o recenseador reuniu os formulários e os guardou na pasta antes de sair."
+   ]
   },
   {
    "tag": "classes de palavras",
    "dif": "média",
-   "base": [
-    "O recenseador chegou à casa no fim da tarde e se apresentou ao morador. Explicou que a pesquisa é sigilosa, pois ninguém verá as respostas individuais.",
-    "Em seguida, ele mostrou o crachá e os documentos, e os guardou na pasta antes de sair."
-   ],
    "cmd": "No trecho “O recenseador explicou que a pesquisa é sigilosa”, a palavra “que” é:",
    "alts": [
-    "pronome relativo, que retoma “recenseador” e exerce a função de sujeito na oração seguinte.",
-    "conjunção integrante, que introduz a oração que completa o sentido do verbo “explicou”.",
-    "conjunção coordenativa explicativa, que liga duas orações e indica a razão do que foi dito.",
-    "pronome indefinido, que acompanha o substantivo “pesquisa” e indica uma quantidade qualquer.",
-    "advérbio de intensidade, que modifica o adjetivo “sigilosa” e reforça o grau de sigilo."
+    "pronome relativo, que retoma “recenseador” e exerce a função de sujeito.",
+    "conjunção integrante, que introduz a oração que completa o sentido de “explicou”.",
+    "conjunção coordenativa explicativa, que liga orações e indica a razão do dito.",
+    "pronome indefinido, que acompanha o substantivo “pesquisa” e indica quantidade.",
+    "advérbio de intensidade, que modifica o adjetivo “sigilosa” e reforça o grau."
    ],
    "ans": "B",
    "ex": {
-    "A": "Pronome relativo retoma um termo anterior; aqui não há termo retomado com função de sujeito.",
-    "B": "Que introduz a oração que completa explicou: é conjunção integrante.",
-    "C": "Explicativa liga duas orações pela razão; o que introduz a oração completiva, sem explicar nada.",
-    "D": "Pronome indefinido acompanha um nome e indica quantidade; que não acompanha pesquisa.",
-    "E": "Advérbio modifica adjetivo ou verbo; que não modifica sigilosa."
+    "A": "Relativo retoma um antecedente e exerce função na sua oração; aqui não há antecedente.",
+    "B": "Conjunção integrante introduz oração que completa o verbo explicou: a pesquisa é sigilosa é objeto dele.",
+    "C": "Explicativa liga orações independentes e indica razão; aqui a oração é complemento do verbo.",
+    "D": "Indefinido acompanha nome e indica quantidade; que não acompanha pesquisa nem indica quantidade.",
+    "E": "Intensidade modifica adjetivo; que não modifica sigilosa nem reforça grau algum."
    },
    "traps": {
     "A": "conteudo",
@@ -498,26 +543,30 @@
     "D": "conteudo",
     "E": "conteudo"
    },
-   "src": ""
+   "src": "",
+   "base": [
+    "Na terça-feira, a equipe chegou cedo ao bairro para o trabalho de campo. O recenseador mostrou o mapa da região ao morador da primeira casa, e os dois conferiram os limites da área.",
+    "Após o almoço, os dois conferiram juntos os formulários. O recenseador explicou que a pesquisa é sigilosa, e o morador respondeu com paciência. Ao final da visita, o recenseador reuniu os formulários e os guardou na pasta antes de sair."
+   ]
   },
   {
-   "tag": "concordância nominal",
+   "tag": "concordância verbal",
    "dif": "média",
-   "cmd": "Qual das frases apresenta erro de concordância?",
+   "cmd": "No texto, a equipe pegou “a estrada da região” para chegar às casas. Qual das frases apresenta erro de concordância?",
    "alts": [
-    "As vacas e os bezerros estavam no pasto quando o recenseador chegou à fazenda, cedo pela manhã.",
-    "Ela estava muito cansada depois da visita, pois percorreu sozinha todas as casas da área rural.",
-    "Estava necessário muitas explicações sobre o formulário, pois o morador não entendeu as perguntas.",
-    "Eles precisam de ajuda para concluir o levantamento da área rural até o fim da semana.",
-    "Houve muitos problemas na área rural, por isso a supervisora reuniu a equipe ao final do dia."
+    "As vacas e os bezerros estavam no pasto quando o recenseador chegou.",
+    "Ela estava muito cansada, pois percorreu sozinha as casas da área.",
+    "Haviam muitas explicações sobre o formulário, pois o morador não entendeu.",
+    "Eles precisam de ajuda para concluir o levantamento até o fim da semana.",
+    "Houve muitos problemas na área rural, por isso a supervisora reuniu a equipe."
    ],
    "ans": "C",
    "ex": {
-    "A": "Estavam, no plural, concorda com o sujeito plural vacas e bezerros: não há erro.",
-    "B": "Muito é advérbio, invariável, e modifica cansada: a concordância está correta.",
-    "C": "Erro: com muitas explicações como sujeito, necessário deveria ser necessárias, e o verbo, estavam.",
-    "D": "Precisam tem sujeito eles, plural, e o verbo concorda: não há erro.",
-    "E": "Houve é impessoal com haver no sentido de existir: não há erro."
+    "A": "Está correta: o verbo estavam vai ao plural porque o sujeito as vacas e os bezerros é plural.",
+    "B": "Está correta: muito é advérbio e fica invariável diante de cansada.",
+    "C": "Haver no sentido de existir é impessoal: deveria ser havia muitas explicações, sem plural.",
+    "D": "Está correta: o sujeito eles é plural, e o verbo precisam vai ao plural.",
+    "E": "Está correta: houve é impessoal no sentido de existir e não tem sujeito plural."
    },
    "traps": {
     "A": "conteudo",
@@ -525,7 +574,11 @@
     "D": "conteudo",
     "E": "conteudo"
    },
-   "src": ""
+   "src": "",
+   "base": [
+    "Para chegar às casas afastadas, a equipe pegou a estrada da região logo cedo. Ao fim do dia, quase todos os questionários estavam preenchidos, e ninguém reclamou do atraso no ônibus.",
+    "A recenseadora chegou cansada ao ponto de ônibus, mas sorriu ao ver a supervisora. Os moradores dizem que o transporte precisa melhorar, pois a viagem é longa e cansativa."
+   ]
   }
  ]
 }

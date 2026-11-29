@@ -5,11 +5,11 @@
    "dif": "difícil",
    "cmd": "Um morador urbano cultiva uma horta de 40 m² e consome toda a produção com a família. Segundo a apostila, essa unidade deve ser considerada estabelecimento agropecuário?",
    "alts": [
-    "Não, porque a unidade fica em área urbana, e o censo agropecuário registra apenas estabelecimentos situados na área rural do País.",
-    "Não, porque a produção destinada ao sustento da família não é considerada produção pelo censo, que trata apenas de comercialização.",
+    "Não, porque a unidade fica em área urbana, e o censo agropecuário investiga estabelecimentos situados na área rural do País.",
+    "Não, porque a produção destinada ao sustento da família não é considerada produção pelo censo, que trata da comercialização de produtos agropecuários.",
     "Sim. A horta é uma unidade dedicada à produção de alimentos para subsistência, e a área urbana e o tamanho não impedem o enquadramento.",
-    "Sim, mas somente se a área tiver pelo menos um hectare, porque o censo não registra unidades menores que esse tamanho mínimo.",
-    "Não, porque apenas estabelecimentos com personalidade jurídica e registro de empresa entram no universo investigado pelo censo agropecuário."
+    "Sim, desde que a área tenha pelo menos um hectare, porque o censo não registra unidades menores que esse tamanho mínimo de área.",
+    "Não, porque os estabelecimentos com personalidade jurídica e registro de empresa são os que entram no universo investigado pelo censo agropecuário."
    ],
    "ans": "C",
    "ex": {
@@ -32,10 +32,10 @@
    "dif": "difícil",
    "cmd": "Um produtor faz extrativismo de castanhas em mata nativa e também cria gado de corte no mesmo estabelecimento. Segundo as definições da apostila, quais atividades entram no universo do censo?",
    "alts": [
-    "Apenas a criação de gado, pois o extrativismo florestal é uma coleta de produtos naturais, e não uma atividade de produção do censo.",
-    "Apenas o extrativismo, pois a criação de bovinos só é classificada como aquícola quando é feita em tanques, açudes ou outros corpos de água.",
-    "Nenhuma delas, pois o censo só registra atividades realizadas em áreas plantadas, e a mata nativa fica excluída do universo investigado.",
-    "As duas, mas somente se o extrativismo ocorrer em floresta plantada, porque a apostila considera florestal apenas o cultivo de áreas plantadas.",
+    "A criação de gado, mas não o extrativismo, pois o extrativismo florestal é uma coleta de produtos naturais, e não uma atividade de produção do censo.",
+    "O extrativismo, mas não a criação de gado, pois a criação de bovinos é classificada como aquícola quando é feita em tanques, açudes ou outros corpos de água.",
+    "Nem o extrativismo nem a criação de gado entram, pois o censo registra atividades em áreas plantadas, e a mata nativa fica fora do universo investigado.",
+    "As duas, mas desde que o extrativismo ocorra em floresta plantada, porque a apostila considera florestal o cultivo de áreas plantadas.",
     "As duas, porque o extrativismo florestal é atividade florestal e a criação de animais é atividade agropecuária, ambas no universo investigado."
    ],
    "ans": "E",
@@ -115,16 +115,16 @@
    "dif": "difícil",
    "cmd": "Um técnico quer o total de estabelecimentos agropecuários em Terras Indígenas e em Biomas, com resultados por município. Segundo a apostila, isso é possível?",
    "alts": [
-    "Não, porque os resultados do censo são divulgados apenas para o País como um todo, sem qualquer recorte territorial nem agregação por município.",
-    "Sim, porque os resultados são referidos aos municípios e a apostila cita Terras Indígenas e Biomas entre os recortes possíveis de agregação.",
-    "Não, porque Terras Indígenas ficam fora do universo investigado, que cobre somente estabelecimentos situados em áreas rurais fora de reservas.",
-    "Sim, mas apenas por unidade da federação, pois os municípios não são o nível de referência para a divulgação dos resultados do censo.",
-    "Sim, mas só para estabelecimentos com produção destinada à venda, pois a subsistência não entra nas agregações por recorte territorial."
+    "Não, porque os resultados do censo são divulgados para o País como um todo, sem recorte territorial e sem agregação por município.",
+    "Sim, porque os resultados são referidos aos municípios, e a apostila cita Terras Indígenas, Biomas e Territórios Quilombolas como recortes de agregação e análise.",
+    "Não, porque Terras Indígenas ficam fora do universo investigado, que cobre estabelecimentos situados em áreas rurais fora de reservas.",
+    "Sim, mas por unidade da federação, pois os municípios não são o nível de referência para a divulgação dos resultados do censo.",
+    "Sim, mas para estabelecimentos com produção destinada à venda, pois a subsistência fica fora das agregações por recorte territorial e das análises por município."
    ],
    "ans": "B",
    "ex": {
     "A": "Os resultados são referidos ao nível dos municípios, e não apenas ao País. A apostila permite agregações por recortes territoriais (p. 10).",
-    "B": "Correto: os resultados são referidos aos municípios, e Terras Indígenas e Biomas são recortes que a apostila cita para agregações e análises (p. 10).",
+    "B": "Correto: os resultados são referidos aos municípios, e Terras Indígenas, Biomas e Territórios Quilombolas oficialmente delimitados são recortes que a apostila cita para agregações e análises (p. 10).",
     "C": "Terras Indígenas não são excluídas do universo. A apostila as cita como recorte possível de análise dos resultados (p. 10).",
     "D": "Os resultados também são divulgados por unidade da federação e grande região, mas o município é o nível de referência (p. 9 e 10).",
     "E": "A subsistência entra na finalidade de produção do estabelecimento. A apostila não restringe as agregações à produção para venda (p. 6 e 10)."
@@ -169,11 +169,11 @@
    "dif": "média",
    "cmd": "Qual das atividades abaixo NÃO aparece entre os segmentos do universo investigado pelo censo, segundo a apostila?",
    "alts": [
-    "Avicultura.",
-    "Sericicultura.",
+    "Avicultura, criação de aves para produção.",
+    "Sericicultura, criação do bicho-da-seda.",
     "Extração de minério em jazidas.",
-    "Criação de abelhas.",
-    "Silvicultura."
+    "Criação de abelhas, apicultura.",
+    "Silvicultura, cultivo de florestas."
    ],
    "ans": "C",
    "ex": {
@@ -197,10 +197,10 @@
    "cmd": "Além de conhecer a estrutura, a dinâmica e o tipo de produção da atividade agropecuária, o censo busca conhecer o quê, segundo a apostila?",
    "alts": [
     "Os preços praticados pelos produtores em cada safra, para definir a política de preços agrícolas do governo federal no período.",
-    "As ações decorrentes dessa atividade sobre o meio ambiente, que integram o objetivo do censo segundo a apostila.",
+    "As ações decorrentes dessa atividade sobre o meio ambiente, além da estrutura e da dinâmica da produção agropecuária.",
     "A renda pessoal de cada produtor e a sua declaração de imposto de renda, informadas no questionário do censo agropecuário.",
     "A quantidade de recenseadores necessária para cada posto censitário, definida depois do treinamento de cada equipe de coleta.",
-    "Somente as ações da atividade florestal sobre a fauna silvestre, sem qualquer relação com a produção agropecuária do País."
+    "As ações da atividade florestal sobre a fauna silvestre, sem relação com a produção agropecuária do País."
    ],
    "ans": "B",
    "ex": {
@@ -208,7 +208,7 @@
     "B": "Correto: além da estrutura, da dinâmica e do tipo de produção, o censo busca conhecer as ações decorrentes da atividade sobre o meio ambiente (p. 9).",
     "C": "Renda pessoal e imposto não são objetivo do censo descrito na apostila. O foco é a atividade agropecuária e seus efeitos (p. 9).",
     "D": "Quantidade de recenseadores não é objetivo do censo, que é levantar informações sobre os estabelecimentos agropecuários (p. 9).",
-    "E": "A apostila não menciona fauna silvestre, e o termo somente torna a alternativa incorreta. O objetivo é mais amplo (p. 9)."
+    "E": "A apostila não menciona fauna silvestre, e a atividade florestal não é o foco do objetivo. O censo busca conhecer a produção agropecuária e suas ações (p. 9)."
    },
    "traps": {
     "A": "conteudo",
@@ -251,11 +251,11 @@
    "dif": "difícil",
    "cmd": "Um morador mantém um tanque de 20 m² com tilápias, cujo ciclo de vida ocorre em meio aquático, e consome os peixes em casa. Segundo a apostila, esse tanque deve ser registrado como estabelecimento?",
    "alts": [
-    "Não, porque o tanque tem área menor que um hectare, e a apostila só registra estabelecimentos com esse tamanho mínimo de área.",
-    "Não, porque a criação de peixes é florestal e não aquícola, e o censo só registra atividades florestais em tanques de água.",
+    "Não, porque o tanque tem área menor que um hectare, e a apostila registra estabelecimentos a partir desse tamanho mínimo de área.",
+    "Não, porque a criação de peixes é florestal e não aquícola, e o censo registra atividades florestais em tanques de água.",
     "Sim. A criação de animais com ciclo de vida em meio aquático é aquícola, e tamanho e subsistência não excluem a unidade.",
-    "Sim, mas somente se a criação atingir mais de dez animais, porque abaixo disso a unidade não é dedicada à produção agropecuária.",
-    "Não, porque o consumo da família não é produção, e somente a venda dos peixes caracteriza um estabelecimento para o censo."
+    "Sim, mas desde que a criação atinja mais de dez animais, porque abaixo disso a unidade não é dedicada à produção agropecuária.",
+    "Não, porque o consumo da família não é produção, e a venda dos peixes é o que caracteriza um estabelecimento para o censo."
    ],
    "ans": "C",
    "ex": {

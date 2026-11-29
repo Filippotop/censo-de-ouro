@@ -24,49 +24,34 @@
     "A": "formula",
     "B": "formula"
    },
-   "base": [
-    "O recenseador começa o dia cedo, com a lista de endereços e o mapa da sua área.",
-    "Na sede do posto, a equipe recebe o material e confere os crachás antes da saída.",
-    "Muitas famílias moram em casas afastadas, e a estrada de terra exige cuidado nas chuvas.",
-    "Por isso, o trabalho é planejado por etapas, e cada etapa tem um prazo definido.",
-    "Ao fim da semana, o supervisor reúne os dados e avalia o andamento da coleta."
-   ],
    "dif": "média",
    "src": ""
   },
   {
    "tag": "concordância nominal",
-   "cmd": "Assinale a alternativa que completa corretamente a lacuna: “Ainda são ____ duas visitas para concluir a área, segundo o supervisor.”",
+   "cmd": "Assinale a alternativa com a concordância correta do adjetivo na frase: “A visita foi ____ para concluir a área.”",
    "alts": [
-    "Ainda são necessária duas visitas para concluir a área, segundo o supervisor.",
-    "Ainda são necessariamente duas visitas para concluir a área, segundo o supervisor.",
-    "Ainda são necessitadas duas visitas para concluir a área, segundo o supervisor.",
-    "Ainda são necessárias duas visitas para concluir a área, segundo o supervisor.",
-    "Ainda são necessário duas visitas para concluir a área, segundo o supervisor."
+    "A visita foi necessário para concluir a área, segundo o supervisor.",
+    "A visita foi necessária para concluir a área, segundo o supervisor.",
+    "A visita foi necessários para concluir a área, segundo o supervisor.",
+    "A visita foi necessárias para concluir a área, segundo o supervisor.",
+    "A visita foi necessaria para concluir a área, segundo o supervisor."
    ],
-   "ans": "D",
+   "ans": "B",
    "ex": {
-    "D": "Está correta: o adjetivo concorda com o sujeito, duas visitas, que é plural feminino.",
-    "E": "Está errada: o adjetivo está no singular masculino; o sujeito, duas visitas, é plural e feminino.",
-    "A": "Está errada: necessária está no singular feminino; o sujeito plural pede o adjetivo no plural.",
-    "B": "Está errada: necessariamente é advérbio, que indica modo; não qualifica o substantivo visitas.",
-    "C": "Está errada: necessitadas significa carentes, que passam necessidade; não tem o sentido de precisas."
+    "A": "Está errada: necessário está no masculino singular, e o sujeito, a visita, é feminino.",
+    "B": "Está correta: o adjetivo concorda com visita, que é feminina e singular.",
+    "C": "Está errada: necessários é masculino plural; o sujeito é feminino e singular.",
+    "D": "Está errada: necessárias é feminino plural, mas a visita é uma só, e o adjetivo fica no singular.",
+    "E": "Está errada: necessária é paroxítona terminada em ditongo crescente (-ia), terminação que exige acento."
    },
    "traps": {
-    "E": "formula",
     "A": "formula",
-    "B": "conteudo",
-    "C": "conteudo"
+    "C": "formula",
+    "D": "formula",
+    "E": "conteudo"
    },
-   "base": [
-    "O recenseador começa o dia cedo, com a lista de endereços e o mapa da sua área.",
-    "Na sede do posto, a equipe recebe o material e confere os crachás antes da saída.",
-    "Muitas famílias moram em casas afastadas, e a estrada de terra exige cuidado nas chuvas.",
-    "Por isso, o trabalho é planejado por etapas, e cada etapa tem um prazo definido.",
-    "Ao fim da semana, o supervisor reúne os dados e avalia o andamento da coleta."
-   ],
-   "dif": "difícil",
-   "src": ""
+   "dif": "difícil"
   },
   {
    "tag": "crase",
@@ -74,16 +59,16 @@
    "alts": [
     "Ele chegou a tarde, como tinha combinado com o morador, e começou a coleta.",
     "Ele respondeu à perguntas com calma, como tinha combinado com o morador.",
-    "Ele foi à Recife para o treinamento, como tinha combinado com o morador.",
+    "Ele foi à Brasília para o treinamento, como tinha combinado com o morador.",
     "Ele visitou àquela casa logo cedo, como tinha combinado com o morador.",
-    "Ele chegou à tarde, como tinha combinado com o morador, e começou a coleta."
+    "Ele chegou à tarde, como tinha combinado com o morador, e começou a coleta da área."
    ],
    "ans": "E",
    "ex": {
     "E": "Está correta: à tarde é locução adverbial feminina de tempo, e o acento grave indica a crase.",
     "A": "Está errada: falta a crase, porque a preposição a se junta ao artigo a de tarde.",
     "B": "Está errada: responder pede a preposição a, e com o plural perguntas a forma é às; à está no singular.",
-    "C": "Está errada: antes de nome de cidade sem artigo não há crase; a forma correta é a Recife.",
+    "C": "Está errada: com Brasília, não há crase, porque o nome não pede artigo (venho de Brasília; fui a Brasília); a preposição fica sem acento.",
     "D": "Está errada: visitar pede complemento sem preposição, por isso o a não existe e não há crase."
    },
    "traps": {
@@ -92,13 +77,6 @@
     "C": "formula",
     "D": "conteudo"
    },
-   "base": [
-    "O recenseador começa o dia cedo, com a lista de endereços e o mapa da sua área.",
-    "Na sede do posto, a equipe recebe o material e confere os crachás antes da saída.",
-    "Muitas famílias moram em casas afastadas, e a estrada de terra exige cuidado nas chuvas.",
-    "Por isso, o trabalho é planejado por etapas, e cada etapa tem um prazo definido.",
-    "Ao fim da semana, o supervisor reúne os dados e avalia o andamento da coleta."
-   ],
    "dif": "média",
    "src": ""
   },
@@ -117,7 +95,7 @@
     "A": "Está correta: quando introduz ação futura e incerta, e a forma exigida é o futuro do subjuntivo, vier.",
     "B": "Está errada: vem é presente do indicativo; a frase trata de ação ainda por acontecer, e o tempo não combina.",
     "C": "Está errada: veio é pretérito perfeito, que indica ação já concluída, e não futura.",
-    "D": "Está errada: vir é infinitivo; a frase precisa de uma forma flexionada do futuro do subjuntivo.",
+    "D": "Está errada: vir é o infinitivo de vir e também o futuro do subjuntivo de ver (quando eu vir = enxergar). Para o verbo vir, o futuro do subjuntivo é vier.",
     "E": "Está errada: venha é presente do subjuntivo; para ação futura depois de quando, a norma pede o futuro do subjuntivo."
    },
    "traps": {
@@ -126,13 +104,6 @@
     "D": "conteudo",
     "E": "formula"
    },
-   "base": [
-    "O recenseador começa o dia cedo, com a lista de endereços e o mapa da sua área.",
-    "Na sede do posto, a equipe recebe o material e confere os crachás antes da saída.",
-    "Muitas famílias moram em casas afastadas, e a estrada de terra exige cuidado nas chuvas.",
-    "Por isso, o trabalho é planejado por etapas, e cada etapa tem um prazo definido.",
-    "Ao fim da semana, o supervisor reúne os dados e avalia o andamento da coleta."
-   ],
    "dif": "difícil",
    "src": ""
   },
@@ -140,11 +111,11 @@
    "tag": "regência",
    "cmd": "Assinale a alternativa que completa corretamente a frase quanto à regência do verbo obedecer.",
    "alts": [
-    "O recenseador obedece aos normas do IBGE durante a coleta, em todas as visitas.",
-    "O recenseador obedece às normas do IBGE durante a coleta, em todas as visitas.",
-    "O recenseador obedece as normas do IBGE durante a coleta, em todas as visitas.",
-    "O recenseador obedece à normas do IBGE durante a coleta, em todas as visitas.",
-    "O recenseador obedece a as normas do IBGE durante a coleta, em todas as visitas."
+    "O recenseador obedece aos normas do IBGE durante a coleta.",
+    "O recenseador obedece às normas do IBGE durante a coleta.",
+    "O recenseador obedece as normas do IBGE durante a coleta.",
+    "O recenseador obedece à normas do IBGE durante a coleta.",
+    "O recenseador obedece a as normas do IBGE durante a coleta."
    ],
    "ans": "B",
    "ex": {
@@ -160,12 +131,6 @@
     "E": "formula",
     "A": "conteudo"
    },
-   "base": [
-    "Antes de começar a coleta, o recenseador lê com atenção o manual de instruções.",
-    "A regra é clara: as normas do instituto devem ser seguidas em cada visita, sem improvisar.",
-    "Um domicílio pode ficar fora do cadastro se não for registrado, por isso a conferência é feita duas vezes.",
-    "Quando a família se mostra desconfiada, o recenseador explica o objetivo da pesquisa e mostra seus documentos."
-   ],
    "dif": "difícil",
    "src": ""
   },
@@ -193,12 +158,6 @@
     "A": "conteudo",
     "B": "conteudo"
    },
-   "base": [
-    "Antes de começar a coleta, o recenseador lê com atenção o manual de instruções.",
-    "A regra é clara: as normas do instituto devem ser seguidas em cada visita, sem improvisar.",
-    "Um domicílio pode ficar fora do cadastro se não for registrado, por isso a conferência é feita duas vezes.",
-    "Quando a família se mostra desconfiada, o recenseador explica o objetivo da pesquisa e mostra seus documentos."
-   ],
    "dif": "difícil",
    "src": ""
   },
@@ -226,12 +185,6 @@
     "B": "formula",
     "C": "formula"
    },
-   "base": [
-    "Antes de começar a coleta, o recenseador lê com atenção o manual de instruções.",
-    "A regra é clara: as normas do instituto devem ser seguidas em cada visita, sem improvisar.",
-    "Um domicílio pode ficar fora do cadastro se não for registrado, por isso a conferência é feita duas vezes.",
-    "Quando a família se mostra desconfiada, o recenseador explica o objetivo da pesquisa e mostra seus documentos."
-   ],
    "dif": "média",
    "src": ""
   },
@@ -259,12 +212,6 @@
     "C": "conteudo",
     "D": "conteudo"
    },
-   "base": [
-    "Antes de começar a coleta, o recenseador lê com atenção o manual de instruções.",
-    "A regra é clara: as normas do instituto devem ser seguidas em cada visita, sem improvisar.",
-    "Um domicílio pode ficar fora do cadastro se não for registrado, por isso a conferência é feita duas vezes.",
-    "Quando a família se mostra desconfiada, o recenseador explica o objetivo da pesquisa e mostra seus documentos."
-   ],
    "dif": "difícil",
    "src": ""
   },
@@ -272,7 +219,7 @@
    "tag": "classes de palavras",
    "cmd": "Assinale a alternativa em que a palavra em MAIÚSCULAS é advérbio.",
    "alts": [
-    "A equipe visitou a área ONTEM, pela manhã, e conferiu cada domicílio do setor.",
+    "A equipe visitou a área ONTEM, pela manhã, e conferiu cada domicílio.",
     "A equipe visitou o MAPA da área pela manhã, e conferiu cada domicílio do setor.",
     "A família foi ATENCIOSA com a equipe, que conferiu cada domicílio do setor pela manhã.",
     "A equipe ABRIU a porta da área pela manhã, e conferiu cada domicílio do setor.",
@@ -292,12 +239,6 @@
     "D": "conteudo",
     "E": "conteudo"
    },
-   "base": [
-    "Na área rural, o recenseador encontra casas afastadas e caminhos de terra difíceis de percorrer.",
-    "Certo dia, o mapa indicava uma estrada nova, mas um morador disse que ela ainda não tinha sido aberta.",
-    "O recenseador anotou a informação, voltou ao posto e pediu a atualização do cadastro.",
-    "Naquela semana, surgiram muitas dúvidas sobre os limites do setor, e a equipe consultou o supervisor."
-   ],
    "dif": "difícil",
    "src": ""
   },
@@ -317,7 +258,7 @@
     "C": "Está errada: o é pronome de objeto direto; ao morador é indireto, por isso o pronome muda.",
     "D": "Está errada: lhes é plural; o morador é um só, e o pronome deve concordar com ele.",
     "E": "Está errada: a é pronome de objeto direto feminino; o termo substituído é indireto e masculino.",
-    "A": "Está errada: se é reflexivo e não substitui o objeto indireto; o pronome muda de sentido."
+    "A": "Está errada: aqui se é pronome apassivador (o questionário foi entregue) e não substitui o objeto indireto ao morador."
    },
    "traps": {
     "C": "formula",
@@ -325,18 +266,12 @@
     "E": "formula",
     "A": "conteudo"
    },
-   "base": [
-    "Na área rural, o recenseador encontra casas afastadas e caminhos de terra difíceis de percorrer.",
-    "Certo dia, o mapa indicava uma estrada nova, mas um morador disse que ela ainda não tinha sido aberta.",
-    "O recenseador anotou a informação, voltou ao posto e pediu a atualização do cadastro.",
-    "Naquela semana, surgiram muitas dúvidas sobre os limites do setor, e a equipe consultou o supervisor."
-   ],
    "dif": "difícil",
    "src": ""
   },
   {
    "tag": "hífen",
-   "cmd": "Assinale a alternativa com a grafia oficial correta quanto ao hífen e aos acentos.",
+   "cmd": "No texto, lê-se “ouviu a opinião de um morador”. Assinale a alternativa com a grafia oficial correta quanto ao hífen e aos acentos.",
    "alts": [
     "O recenseador ouviu a opinião de um pré-escolar e de um pósgraduado sobre a pesquisa.",
     "O recenseador ouviu a opinião de um pre-escolar e de um pos-graduado sobre a pesquisa.",
@@ -358,14 +293,12 @@
     "A": "conteudo",
     "B": "conteudo"
    },
-   "base": [
-    "Na área rural, o recenseador encontra casas afastadas e caminhos de terra difíceis de percorrer.",
-    "Certo dia, o mapa indicava uma estrada nova, mas um morador disse que ela ainda não tinha sido aberta.",
-    "O recenseador anotou a informação, voltou ao posto e pediu a atualização do cadastro.",
-    "Naquela semana, surgiram muitas dúvidas sobre os limites do setor, e a equipe consultou o supervisor."
-   ],
    "dif": "difícil",
-   "src": ""
+   "src": "",
+   "base": [
+    "A agente de saúde acompanhou o recenseador em algumas visitas. Ela disse que o trabalho exige cuidado e que um posto de saúde perto da área ajuda muito.",
+    "Em uma das casas, o recenseador ouviu a opinião de um morador sobre a pesquisa, e a família mostrou a caderneta de vacinação. Ele anotou o nome de cada pessoa da casa e registrou tudo com atenção."
+   ]
   },
   {
    "tag": "verbos impessoais",
@@ -383,7 +316,7 @@
     "E": "Está errada: fazer, com sentido de tempo decorrido, é impessoal e fica no singular: faz.",
     "A": "Está errada: haver com sentido de existir é impessoal e não tem plural: houve, e não houveram.",
     "B": "Está errada: existir concorda com o sujeito, que é plural, muitos domicílios; a forma é existem.",
-    "C": "Está errada: haver no sentido de existir é impessoal e passa a impessoalidade ao auxiliar; o certo é deve haver alguns erros."
+    "C": "Está errada: com sentido de existir, haver é impessoal e fica no singular: deve haver alguns erros, sem plural no verbo."
    },
    "traps": {
     "E": "formula",
@@ -391,12 +324,6 @@
     "B": "conteudo",
     "C": "formula"
    },
-   "base": [
-    "Na área rural, o recenseador encontra casas afastadas e caminhos de terra difíceis de percorrer.",
-    "Certo dia, o mapa indicava uma estrada nova, mas um morador disse que ela ainda não tinha sido aberta.",
-    "O recenseador anotou a informação, voltou ao posto e pediu a atualização do cadastro.",
-    "Naquela semana, surgiram muitas dúvidas sobre os limites do setor, e a equipe consultou o supervisor."
-   ],
    "dif": "média",
    "src": ""
   }

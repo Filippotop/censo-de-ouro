@@ -1,0 +1,39 @@
+# Briefing de subagente: PT4, aplicar a revisão do Opus
+PROJETO: app de estudos para a prova de Recenseador do IBGE (Cesgranrio, Edital 03/2026, nível fundamental). Pasta: C:/Users/User/censo-de-ouro (git-bash no Windows).
+CONTEXTO: o revisor forte (Opus) leu a estação PT4 depois de uma rodada de correções e achou os problemas abaixo. VOCÊ NÃO DEVE CONFIAR CEGAMENTE: o revisor também erra. Para CADA item: (1) vá ao arquivo e à posição indicados (posição 0-based dentro de "qs" do arquivo; a questão é identificada também pela descrição); (2) confira a alegação na fonte (gramática normativa de consenso (Cegalla, Bechara, Houaiss/VOLP, Acordo de 1990); conteudo/PT4.json) ou refazendo a conta em Python; (3) se confirmada, aplique a correção sugerida (pode melhorar a redação, mas mantenha o sentido e os fatos); se não confirmada, NÃO aplique e explique no relatório.
+COMO EDITAR: script Python (grave com a ferramenta de escrever arquivo; rode com C:/Users/User/AppData/Local/Programs/Python/Python314/python.exe); carregue o JSON, altere só o necessário (alts, ex, traps, cmd, src, base conforme o item), grave com ensure_ascii=False, indent=1; preserve o fim de linha do arquivo (CRLF se já for). Não rode git (exceto git show de leitura), npm, registra-estacoes, fm.mjs. Só arquivos da sua estação (PT4).
+REGRAS QUE CONTINUAM VALENDO: uma só alternativa correta de fato; erradas plausíveis e com a mesma estrutura da certa, sem "sempre/nunca/somente/apenas/todos/nenhum/qualquer/exclusivamente/necessariamente/obrigatoriamente" como pista; ex de cada alternativa diz a verdade e descreve a conta ou o erro que leva a ela, sem citar letras; traps coerentes (oposto, unidade, formula, detalhe, exagero, conteudo: "exagero" é só para afirmações absolutas). Português correto.
+Gramática: use só regra de consenso (Cegalla, Bechara, Houaiss/VOLP, Acordo Ortográfico de 1990). Se um item do revisor for controverso, prefira simplificar o caso a insistir. Teoria (html, resumo, cartoes, vf) e questões: corrija o texto exato indicado. ATENÇÃO AO TEXTO-BASE: o banco de PT precisa manter pelo menos 50% das questões ancoradas em texto (a prova real tem quase 100%); por isso, quando o revisor disser que a pergunta não depende do texto ou que o enunciado entrega a resposta, NÃO resolva apagando o campo base: reescreva a pergunta para depender de um trecho real do texto (citado entre aspas, copiado literalmente) sem que o trecho traga a forma certa pedida, ou ajuste o texto-base. Apague o base só se for impossível, e diga qual questão foi. Quando o revisor pedir para mudar um texto-base compartilhado por várias questões, mude o MESMO texto em todas as questões que o repetem (procure o parágrafo nas questões da estação, inclusive nos arquivos extra). Depois da correção, ao rodar o teste de vícios, nenhuma linha da sua estação pode aparecer em texto-base decorativo. REGRA EXTRA DESTA RODADA: quando o texto-base trouxer a frase da alternativa certa (o texto entrega a resposta), mude o TEXTO-BASE ou a alternativa certa de modo que a certa NÃO seja cópia do texto, mantendo a pergunta ancorada num trecho do texto. Se o mesmo texto-base é repetido em várias questões, altere todas as cópias iguais.
+ITENS DO OPUS PARA PT4:
+PT4 | resumo "Crase na prática" | ERRO | O resumo diz o contrário da teoria: com "ao = sem crase", o aluno conclui que "vou à feira" (que vira "vou ao mercado") não leva crase. Texto novo: "<span>Teste: troque por masculino. Se aparece ao, o feminino leva crase (à); se fica a, não há crase.</span>"
+
+PT4 | qs[6] (Isso), ex E | ERRO | A explicação mente: esse texto-base tem um só parágrafo e não fala em supervisora. Novo ex E: "O texto não menciona supervisora; a alternativa traz um elemento de fora do texto." Na alt C, tirar "para o campo", que também não está no texto: "a conferência dos formulários da área, feita antes de sair."
+
+PT4 | html "Possessivos, demonstrativos e relativos" (O qual) | AJUSTE | O exemplo "com a qual" contradiz a regra, porque "com" tem uma sílaba só. Trocar "a equipe com a qual trabalho" por "a reunião durante a qual anotei os dados".
+
+PT4 | html "Regência: verbos que faltam" (Visar) | AJUSTE | Antes de infinitivo, a norma admite tirar a preposição (Bechara, Luft). Acrescentar: "Antes de infinitivo, a preposição costuma ser dispensada: 'o plano visa reduzir erros'."
+
+PT4 | html "Possessivos" | AJUSTE | Em "entregou o formulário dela", o "dela" não tem referente na frase. Trocar por: "A recenseadora visitou a moradora e entregou o formulário dela" (dela = da moradora).
+
+PT4 | qs[7], ex C | AJUSTE | "A forma certa é à qual" dá a entender que "a que" está errado. Texto novo: "Que não admite artigo, por isso não há crase: o certo é 'a que' ou 'à qual'."
+
+PT4 | qs[1] (cujo) | AJUSTE | O texto-base traz a alternativa B palavra por palavra ("A casa, cuja janela dá para o pasto"), então o texto entrega a resposta. Trocar nas 5 alternativas "A casa, cuj… janela dá para o pasto" por "O sítio, cuj… porteira dá para a estrada" (B: "O sítio, cuja porteira dá para a estrada, tem três quartos."). Ajustar os ex para "porteira".
+
+PT4 | qs[2] (lhe) | AJUSTE | O texto traz "Expliquei-lhe a importância do censo" igual à alternativa A. Trocar nas 5 alternativas "a importância do censo" por "o objetivo da visita" e o cmd por "Qual pronome completa 'Expliquei-___ o objetivo da visita', referindo-se à moradora?".
+
+PT4 | qs[3] (a quem) | AJUSTE | O texto traz "à moradora a quem entreguei o cartão", que entrega a alternativa A. Trocar nas 5 alternativas "entreguei o cartão" por "mostrei o crachá" (A: "A moradora a quem mostrei o crachá respondeu ao questionário."). Ajustar os ex: "Mostrar algo a alguém pede a…".
+
+PT4 | qs[4] (crase) | AJUSTE | O trecho citado ("conferiu os formulários…") não serve para a pergunta, e o texto traz "chegou à fazenda" e "voltou à casa", que entregam A e E. Trocar "fazenda" por "escola" nas alts A e B. Trocar o cmd por: "Assinale a alternativa em que o emprego da crase está correto."
+
+PT4 | qs[5] (entregar) | AJUSTE | O texto traz "entregou o formulário à supervisora da área", igual à alternativa A, e o trecho citado ("checou cada página") não serve para a pergunta. Trocar "supervisora da área" por "coordenadora do setor" em A, B, D e E. Cmd: "Assinale a alternativa em que a crase, com entregar, está de acordo com a norma."
+
+PT4 | qs[7] (à qual) | AJUSTE | O texto traz "A pesquisa à qual ele se dedicou", igual à alternativa A. Trocar "A pesquisa … se dedicou" por "A tarefa … se dedicou" nas 5 alternativas e corrigir o ex D ("tarefa é coisa").
+
+PT4 | qs[8] (voz passiva) | AJUSTE | A alternativa B só repete o trecho modelo, trocando "recenseador" por "recenseadores". Nova B: "Os domicílios foram visitados pela equipe da área."
+
+PT4 | qs[9] (aberta) | AJUSTE | O texto traz "A porta foi aberta pelo morador antes da chuva", praticamente igual à alternativa A, e o trecho citado ("começou logo depois") não tem relação com a pergunta. Trocar "A janela" por "A porteira" nas 5 alternativas. Cmd: "Assinale a alternativa em que o particípio de abrir está corretamente empregado na voz passiva."
+
+PT4 | qs[12] (fiz) | AJUSTE | O texto traz "Eu fiz a visita ao domicílio", igual à alternativa A. Trocar nas 5 alternativas "a visita ao domicílio" por "a revisão da lista" (A: "Eu fiz a revisão da lista ontem, antes do almoço.").
+
+VALIDAR: node tools/build-conteudo.mjs PT4  ("conteúdo OK", máx. 3 tentativas). Depois node tests/vies.test.mjs --relatorio e olhe as linhas da sua estação (PT4): a certa mais longa e mais curta cada uma entre 10% e 30% e nenhuma linha PT4 em "TAMANHO FORA DA FAIXA" (certa entre 0,65x e 1,4x do tamanho médio das erradas).
+RELATÓRIO FINAL (curto): saída real do validador e do teste; itens aplicados e itens recusados (com o motivo e a prova); qualquer gabarito que ache errado (relate).

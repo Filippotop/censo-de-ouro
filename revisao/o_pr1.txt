@@ -1,0 +1,63 @@
+Revisei a versão atual dos três arquivos. Não consegui comparar com `HEAD`, porque o `git diff` foi bloqueado por permissão.
+
+**(a) Problemas**
+
+PT3 | html, seção "Meio ou meia?", box Pegadinha | ERRO | A frase "“Meio cansadas” também é erro" contradiz a própria regra: "elas estão meio cansadas" é correto. Texto novo: "“Ela está meia cansada” é erro, porque meio, com sentido de “um pouco”, não varia. Com sujeito plural, só o adjetivo vai ao plural: “elas estão meio cansadas”, e nunca “meias cansadas”."
+
+PT3 | qs[7], ex E | ERRO | O numeral "dois" não varia em número. Texto novo: "Dois é numeral cardinal e varia em gênero (dois/duas); por isso não é invariável."
+
+PT3 | qs[4], base | AJUSTE | O texto-base traz "Faz dez anos que a região passou pelo último censo", que é quase igual à alternativa correta E. Trocar por: "A região passou pelo último censo há dez anos, e muitos moradores ainda se lembram da visita."
+
+PT3 | qs[12], base, 2º parágrafo | AJUSTE | O pronome "Ela" não tem referente. Trocar "Ela chegou cansada ao ponto de ônibus" por "A recenseadora chegou cansada ao ponto de ônibus".
+
+PT3 | qs[12], tag | AJUSTE | O erro cobrado ("Haviam") é de concordância verbal. Mudar a tag para "concordância verbal".
+
+PT3 | qs[8], alternativa E | AJUSTE | Sujeito ligado por "com" admite verbo no plural em parte das gramáticas, o que deixa uma segunda resposta defensável. Alternativa nova: "Chegaram à fazenda, depois do almoço, a supervisora da área." Ex novo: "A supervisora é sujeito singular; o verbo deveria estar no singular: chegou."
+
+PT3 | resumo "Outros casos nominais" | AJUSTE | "Só" como advérbio não varia. Texto novo: "anexo, obrigado, mesmo e só (= sozinho) concordam com o termo a que se referem; só (= apenas) e menos são invariáveis."
+
+PT3 | cartão 8 ("Quando 'muito' é variável?") | AJUSTE | Resposta nova: "Quando é pronome indefinido e acompanha um substantivo, como em “muitos formulários”. Como advérbio, diante de adjetivo, fica invariável."
+
+PT2 | vf 10 | AJUSTE | O "why" diz que "por quê" não se usa no meio da frase, mas ele aparece no meio quando vem antes de pausa forte ("Saiu sem dizer por quê, e ninguém perguntou"). Afirmação nova: "Por quê deve ser usado no meio da frase, sem pausa depois dele, como em “Não sei por quê ela saiu”." (v: false). Why novo: "Por quê só se usa no fim da frase ou antes de pausa forte; sem pausa, usa-se por que."
+
+PT2 | qs[0], alternativa D | AJUSTE | A vírgula antes de "e" com sujeitos diferentes é recomendada por várias gramáticas, então D pode ser vista como uma segunda INCORRETA. Alternativa nova: "O morador respondeu às perguntas, e o recenseador anotou tudo com cuidado." Ex novo: "Está correta: a vírgula antes de “e” é aceita porque as orações têm sujeitos diferentes."
+
+PT2 | qs[0], cmd | AJUSTE | O trecho citado é a frase sem vírgula e entrega o erro de A. Texto novo: "No texto, o supervisor orienta a equipe antes da coleta. Assinale a alternativa em que a pontuação está INCORRETA."
+
+PT2 | qs[0], base, 1º parágrafo | AJUSTE | Mistura de tempos ("recebem … e cada um recebeu"). Texto novo: "Os recenseadores que trabalham no campo recebem treinamento antes da coleta. Naquele dia, cada um recebeu três itens: …"
+
+PT2 | qs[2], cmd | AJUSTE | O trecho citado repete a alternativa correta C quase palavra por palavra. Texto novo: "No texto, o supervisor distribui o material da coleta. Assinale a alternativa em que os dois-pontos estão usados corretamente."
+
+PT2 | qs[1], cmd | AJUSTE | Citar o aviso já pontuado ("Pessoal, a coleta…") elimina C e E de graça. Texto novo: "No texto, o supervisor começa a reunião com um aviso à equipe. Assinale a alternativa em que a pontuação do aviso está correta."
+
+PT2 | qs[4], alternativa E | AJUSTE | Só a alternativa correta termina com "de manhã", o que denuncia o gabarito. Alternativa nova: "Ninguém sabia por que a supervisora marcou a reunião tão cedo naquela quinta-feira."
+
+PT2 | qs[6], ex B | AJUSTE | "Vem de excetuar" é etimologia imprecisa. Texto novo: "Está correta: exceção se escreve com xc e ç, como exceto e excetuar, da mesma família; ss é a grafia de excesso."
+
+PT2 | qs[7] e qs[8], base | AJUSTE | Dois problemas no texto-base:
+- O "portanto" não tem premissa, e "a tarefa" não tem referente.
+- Há troca de tempo verbal ("confere… compra" no presente, entre frases no passado).
+
+Texto novo: "Lá, o recenseador conferiu o crachá e comprou uma lâmpada nova para o posto de apoio, além de café e pão. O lojista recebeu bem a equipe e mostrou os produtos com paciência, sem pressa para fechar a venda." Ajustar o cmd de qs[7] para citar "conferiu o crachá" e o de qs[8] para citar "comprou uma lâmpada nova".
+
+PT2 | qs[9], base, 4º parágrafo | AJUSTE | As frases embaralhadas começam com "Por fim, entrega…" sem sujeito: o referente "o recenseador" só aparece na última frase. A pergunta também não depende do texto, porque o cmd já lista as frases. Remover o 4º parágrafo do texto-base e deixar as frases só no cmd.
+
+PT1 | qs[1] e qs[0], base | AJUSTE | "Confirmasse a informação" não tem referente (que informação?). Texto novo: "…indicou o telefone da unidade do IBGE e esperou que ela ligasse para confirmar quem ele era antes da entrevista."
+
+PT1 | qs[10], alternativa C | AJUSTE | Troca de pessoa ("O recenseador… não cedo"), o que deixa a frase incoerente. Alternativa nova: "Eu cheguei cedo à fazenda, mas não cedo o meu lugar na equipe a ninguém."
+
+PT1 | qs[10], ex D | AJUSTE | Homônimos perfeitos também têm o mesmo som, então dizer que "não são homófonos" engana. Texto novo: "Rio (curso d'água) e rio (verbo rir) têm a mesma grafia e o mesmo som: são homônimos perfeitos, e a questão pede grafia diferente."
+
+PT1 | qs[10], alternativa A | AJUSTE | "Imigrar para a capital" é mau uso, porque imigrar é entrar em outro país. Alternativa nova: "Muitos brasileiros decidiram emigrar para o exterior, enquanto estrangeiros optaram por imigrar para o Brasil."
+
+PT1 | qs[4], alternativa C | AJUSTE | O sujeito de "se abaixou" fica ambíguo (pode ser a manga). Texto novo: "…e a manga da blusa rasgou quando ele se abaixou."
+
+PT1 | qs[8], cmd e alternativa E | AJUSTE | Dois problemas:
+- O trecho citado traz a definição ("sem influenciar o morador com a sua opinião"), que entrega a resposta. Cmd novo: "No trecho “precisa ser imparcial”, a palavra “imparcial” tem sentido mais próximo de:"
+- "Tomar partido do morador" muda o sentido. Alternativa nova: "neutro, que registra a resposta sem tomar partido."
+
+**(b)**
+
+ESTAÇÕES COM ERRO: PT3.
+ESTAÇÕES SEM PROBLEMA: nenhuma (PT1 e PT2 têm só AJUSTES).
+NÃO CONFERI: não comparei com `HEAD` (o `git diff` foi bloqueado), então avaliei só a versão atual, sem saber exatamente o que o agente menor alterou. Também não conferi estas estações em `conteudo/extra/` nem em `data/estacoes/`.

@@ -8,7 +8,7 @@
     "Criticar a falta de crédito para os agricultores do País, que não recebem assistência técnica.",
     "Mostrar que o censo coleta dados que orientam políticas para o campo, como crédito e assistência.",
     "Anunciar a data em que a coleta começará em cada estado da Federação brasileira.",
-    "Provar que o governo já atendeu todos os produtores rurais com crédito e assistência técnica."
+    "Provar que o governo já atendeu a maioria dos produtores rurais com crédito e assistência técnica."
    ],
    "ans": "C",
    "ex": {
@@ -16,7 +16,7 @@
     "A": "O texto não explica cálculo de área; ele fala da coleta e de seu uso pelo governo.",
     "B": "O texto não critica a falta de crédito; ele só cita o crédito como uma das políticas possíveis.",
     "D": "O texto não traz datas nem estados; a alternativa fala de um cronograma que não aparece.",
-    "E": "O texto não diz que o governo atendeu todos os produtores; essa afirmação vai além do que o relato traz."
+    "E": "O texto não diz que o governo atendeu a maioria dos produtores; essa afirmação vai além do que o texto traz."
    },
    "traps": {
     "A": "conteudo",
@@ -27,7 +27,7 @@
    "src": "",
    "dif": "difícil",
    "base": [
-    "O Censo Agropecuário coleta informações de toda a produção rural do País. Com esses dados, o governo planeja políticas para o campo, como crédito e assistência técnica. Em uma fazenda, o recenseador chegou logo cedo, e o administrador acompanhou a visita e mostrou os galpões e os registros de produção. Isso facilitou muito o trabalho. O recenseador precisa ser sigiloso com as informações que recebe e não comenta as respostas com vizinhos."
+    "O Censo Agropecuário coleta informações de toda a produção rural do País. Com esses dados, o governo planeja políticas para o campo, como crédito e assistência técnica. Em uma fazenda, o recenseador chegou logo cedo. O administrador acompanhou a visita e mostrou os galpões e os registros de produção. Isso facilitou muito o trabalho. O recenseador precisa ser sigiloso com as informações que recebe e não comenta as respostas com vizinhos."
    ]
   },
   {
@@ -57,17 +57,17 @@
    "src": "",
    "dif": "difícil",
    "base": [
-    "O Censo Agropecuário coleta informações de toda a produção rural do País. Com esses dados, o governo planeja políticas para o campo, como crédito e assistência técnica. Em uma fazenda, o recenseador chegou logo cedo, e o administrador acompanhou a visita e mostrou os galpões e os registros de produção. Isso facilitou muito o trabalho. O recenseador precisa ser sigiloso com as informações que recebe e não comenta as respostas com vizinhos."
+    "O Censo Agropecuário coleta informações de toda a produção rural do País. Com esses dados, o governo planeja políticas para o campo, como crédito e assistência técnica. Em uma fazenda, o recenseador chegou logo cedo. O administrador acompanhou a visita e mostrou os galpões e os registros de produção. Isso facilitou muito o trabalho. O recenseador precisa ser sigiloso com as informações que recebe e não comenta as respostas com vizinhos."
    ]
   },
   {
    "tag": "sinônimo em contexto",
-   "cmd": "No texto, a palavra sigiloso tem sentido mais próximo de:",
+   "cmd": "No trecho “o recenseador precisa ser sigiloso com as informações que recebe”, a palavra “sigiloso” tem sentido mais próximo de:",
    "alts": [
     "falador, que costuma comentar as informações recebidas com outras pessoas do bairro.",
     "discreto, que guarda para si as informações recebidas, sem comentá-las com outras pessoas.",
     "curioso, que quer saber detalhes das respostas dos moradores da casa visitada.",
-    "público, que pode ser conhecido por qualquer pessoa, sem nenhuma restrição de acesso.",
+    "público, que pode ser conhecido por quem se interessar, sem restrição de acesso.",
     "atento, que presta muita atenção ao que o morador diz durante a conversa."
    ],
    "ans": "B",
@@ -87,7 +87,7 @@
    "src": "",
    "dif": "difícil",
    "base": [
-    "O Censo Agropecuário coleta informações de toda a produção rural do País. Com esses dados, o governo planeja políticas para o campo, como crédito e assistência técnica. Em uma fazenda, o recenseador chegou logo cedo, e o administrador acompanhou a visita e mostrou os galpões e os registros de produção. Isso facilitou muito o trabalho. O recenseador precisa ser sigiloso com as informações que recebe e não comenta as respostas com vizinhos."
+    "O Censo Agropecuário coleta informações de toda a produção rural do País. Com esses dados, o governo planeja políticas para o campo, como crédito e assistência técnica. Em uma fazenda, o recenseador chegou logo cedo. O administrador acompanhou a visita e mostrou os galpões e os registros de produção. Isso facilitou muito o trabalho. O recenseador precisa ser sigiloso com as informações que recebe e não comenta as respostas com vizinhos."
    ]
   },
   {
@@ -97,12 +97,12 @@
     "Assim que o supervisor deu o sinal, o recenseador passou a concluir as visitas do setor, sem deixar casa alguma para trás.",
     "Assim que o supervisor deu o sinal, o recenseador passou a encerrar as visitas do setor, deixando de lado as casas mais distantes.",
     "Assim que o supervisor deu o sinal, o recenseador passou a adiar as visitas do setor até receber novas instruções.",
-    "Assim que o supervisor deu o sinal, o recenseador começou as visitas do setor.",
+    "Assim que o supervisor deu o sinal, o recenseador passou a dar início às visitas do setor, começando pela rua principal.",
     "Assim que o supervisor deu o sinal, o recenseador passou a interromper as visitas do setor por causa da chuva forte."
    ],
    "ans": "D",
    "ex": {
-    "D": "Começar é sinônimo de iniciar: marca o ponto de partida da ação.",
+    "D": "Dar início tem o mesmo sentido de iniciar: marca o ponto de partida das visitas.",
     "A": "Concluir indica o fim do trabalho, e não o começo; não é sinônimo de iniciar.",
     "B": "Encerrar é o oposto de iniciar: marca o fim, e não o começo.",
     "C": "Adiar significa deixar para depois. Não é sinônimo de iniciar, pois adia o começo.",
@@ -148,7 +148,7 @@
    "tag": "inferência",
    "cmd": "Pelo texto, é possível concluir que:",
    "alts": [
-    "os formulários de papel deixaram de ser usados em todas as áreas do País, sem exceção.",
+    "os formulários de papel deixaram de ser usados em todo o País.",
     "a digitação ficou mais demorada, porque agora exige duas etapas separadas do trabalho de campo.",
     "a digitação dos dados passou a acontecer durante a entrevista, e não semanas depois.",
     "a entrevista passou a exigir dois recenseadores em cada domicílio visitado durante o censo.",
@@ -157,7 +157,7 @@
    "ans": "C",
    "ex": {
     "C": "O texto diz que a digitação passou a ser feita durante a própria entrevista, e não semanas depois.",
-    "A": "O texto diz que os questionários substituíram 'em grande parte' os de papel; 'sem exceção' vai além do dito.",
+    "A": "O texto diz que os questionários substituíram 'em grande parte' os de papel; 'em todo o País' vai além do dito.",
     "B": "O texto diz que a digitação deixou de tomar semanas; a alternativa afirma o contrário.",
     "D": "O texto não fala em dois recenseadores; essa informação não aparece no relato.",
     "E": "O texto não diz que a entrevista dura semanas; quem tomava semanas era a digitação, antes da mudança."
@@ -176,7 +176,7 @@
   },
   {
    "tag": "forma verbal",
-   "cmd": "Na frase 'a área teria mais domicílios do que o cadastro indicava', a forma verbal 'teria' indica que a informação é apresentada como:",
+   "cmd": "Na frase “a área teria mais domicílios do que o cadastro indicava”, a forma verbal “teria” indica que a informação é apresentada como:",
    "alts": [
     "uma certeza, confirmada pelo cadastro atualizado da área do recenseador.",
     "uma ordem dada ao recenseador para ampliar a área de trabalho no setor.",
@@ -206,7 +206,7 @@
   },
   {
    "tag": "polissemia",
-   "cmd": "No texto, a palavra ponto tem o sentido de:",
+   "cmd": "No trecho “chegou ao ponto de coleta às oito horas”, a palavra “ponto” tem o sentido de:",
    "alts": [
     "momento exato em que a coleta foi encerrada pelo supervisor no fim do expediente.",
     "lugar determinado em que a coleta acontece naquele dia de trabalho.",
@@ -239,7 +239,7 @@
    "cmd": "A intenção do autor ao escrever esse trecho é:",
    "alts": [
     "defender que o morador responda sem ser ouvido pelo recenseador durante a coleta.",
-    "afirmar que os números do censo são exatos em todos os casos e dispensam conferência.",
+    "afirmar que os números do censo são exatos e dispensam conferência.",
     "explicar como os recenseadores são pagos pelo trabalho realizado em cada setor.",
     "lembrar que cada resposta representa pessoas e atividades reais, e não só números.",
     "criticar a falta de treinamento dos recenseadores antes de irem ao campo."
@@ -248,7 +248,7 @@
    "ex": {
     "D": "O trecho reforça que as respostas descrevem famílias e produções; por isso não são só números.",
     "A": "O texto defende o respeito ao morador, o contrário de deixá-lo sem ser ouvido.",
-    "B": "O texto não fala em exatidão dos números; a afirmação 'sempre exatos' vai além do trecho.",
+    "B": "O texto não fala em exatidão dos números; a afirmação de que os dados dispensam conferência vai além do trecho.",
     "C": "Pagamento de recenseador não é assunto do trecho.",
     "E": "O trecho não critica treinamento; fala de como tratar o morador."
    },
@@ -266,7 +266,7 @@
   },
   {
    "tag": "vocabulário: paráfrase",
-   "cmd": "A expressão 'de forma provisória' tem sentido equivalente a:",
+   "cmd": "A expressão “de forma provisória” tem sentido equivalente a:",
    "alts": [
     "em caráter temporário, enquanto a unidade aguardava a autorização do proprietário.",
     "de modo definitivo, encerrando de vez a coleta naquela propriedade.",
@@ -296,7 +296,7 @@
   },
   {
    "tag": "sentido figurado",
-   "cmd": "Na frase, a expressão 'virou um rio de lama' está em sentido:",
+   "cmd": "Na frase, a expressão “virou um rio de lama” está em sentido:",
    "alts": [
     "literal, indicando que a estrada passou a conduzir água corrente como um rio.",
     "técnico, como termo usado na engenharia de estradas para medir a lama.",
@@ -340,7 +340,7 @@
     "A": "O recenseador apenas anotou a informação; o pronome 'ela' retoma a família, sujeito da frase anterior.",
     "B": "O filho contou a informação, mas o pronome 'ela' não se refere a ele, que é masculino.",
     "C": "'Os geradores' é plural e masculino; o pronome 'ela' está no singular feminino.",
-    "D": "A informação anotada é um objeto, não um sujeito feminino do trecho; o pronome aponta para a família."
+    "D": "Informação também é feminina, mas não faz sentido dizer que a informação não usava os geradores; quem não os usava era a família."
    },
    "traps": {
     "A": "conteudo",

@@ -142,9 +142,9 @@
    "cmd": "Um estabelecimento agropecuário pertence a uma indústria de laticínios, cuja atividade principal é a própria indústria. Na área há uma unidade de criação de vacas, e a indústria também tem vendas, trabalhadores e salários. Ao recensear essa unidade, o recenseador precisa definir o que o Censo Agropecuário, Florestal e Aquícola deve investigar.",
    "alts": [
     "Toda a produção industrial da empresa, incluindo vendas, trabalhadores e salários da indústria.",
-    "Nada, pois a unidade fica excluída do censo quando estiver ligada a uma indústria.",
+    "Nada, pois a unidade fica excluída do censo quando estiver ligada a uma indústria com pesquisa própria.",
     "Os dados de vendas e salários da indústria, deixando a criação de vacas para outra pesquisa do IBGE.",
-    "A parte diretamente ligada à atividade agropecuária, como a criação de vacas, sem os dados da atividade industrial.",
+    "A parte ligada à atividade agropecuária, como a criação de vacas, sem os dados da atividade industrial.",
     "Os dados industriais e agropecuários juntos, em um só questionário, porque os dois compõem a mesma unidade."
    ],
    "ans": "D",
@@ -366,7 +366,7 @@
     "Soma-se também a área de 9 ha do município Y, para dar 61 ha no mesmo estabelecimento.",
     "Deixa-se de fora a área de 18 ha, e a conta fica com 9 ha, mais 22 ha e 12 ha, dando 43 ha.",
     "Soma-se a área de 18 ha duas vezes, por ser a maior do conjunto, chegando a 70 ha no total.",
-    "Os três pedaços do município X somam 52 ha; a área de 9 ha do município Y fica de fora desse estabelecimento."
+    "Os três pedaços de X somam 52 ha; a área de 9 ha de Y fica fora do estabelecimento."
    ],
    "ans": "E",
    "ex": {
@@ -391,7 +391,7 @@
    "alts": [
     "A área total é de 15,5 ha, pois só as terras próprias são informadas como área do estabelecimento.",
     "A área total é de 20 ha, mas o comodato de 0,5 ha foi deixado de fora da soma.",
-    "A área total é de 20,5 ha, somando as terras próprias, as arrendadas e as cedidas em comodato.",
+    "A área total é de 20,5 ha, somando as terras próprias, as arrendadas e as cedidas em comodato, num só estabelecimento.",
     "A área total é de 205 ha, pois a vírgula dos decimais é desconsiderada na soma das áreas.",
     "A área total é de 21 ha, arredondando os 20,5 ha para cima, porque a apostila pede número inteiro."
    ],
@@ -399,7 +399,7 @@
    "ex": {
     "A": "Errado: as terras arrendadas e as cedidas também entram no estabelecimento, e só as próprias não bastam (p. 63).",
     "B": "Errado: o comodato também é área do estabelecimento e entra na soma. Ficam 20 ha só se deixar o comodato de fora (p. 62 e 63).",
-    "C": "Correta: a área contínua com diferentes formas de posse é um só estabelecimento, e a área total é a soma das partes, 20,5 ha (p. 62 e 63).",
+    "C": "Correta: a área contínua com diferentes formas de posse é um só estabelecimento, e a área total é a soma das partes, 20,5 ha, incluindo o comodato, que é forma de acesso à terra (p. 60 e 63).",
     "D": "Errado: a vírgula é a casa decimal, e 20,5 ha não vira 205 ha (p. 63).",
     "E": "Errado: a apostila não pede arredondamento. A área total é informada com a soma exata (p. 63)."
    },
@@ -409,7 +409,7 @@
     "D": "unidade",
     "E": "formula"
    },
-   "src": "apostila p. 62 e 63"
+   "src": "apostila p. 60 e 63"
   },
   {
    "tag": "Partilha",
@@ -443,7 +443,7 @@
    "dif": "difícil",
    "cmd": "Um estabelecimento está em disputa judicial entre dois irmãos. Na data de referência, o irmão A era quem explorava a área e respondia economicamente pela produção, enquanto o irmão B era o inventariante, que apenas guardava os documentos do espólio. Ao iniciar a coleta, o recenseador precisa definir quem deve ser considerado produtor para o censo. Qual é a orientação correta?",
    "alts": [
-    "O inventariante, que tem a guarda dos documentos e responde pelo espólio em qualquer caso.",
+    "O inventariante, que tem a guarda dos documentos e responde pelo espólio, mesmo sem explorar a área.",
     "O mais velho dos irmãos, pela regra de que o mais velho responde pelo terreno da família.",
     "O juiz responsável pelo processo, que decide a titularidade e indica o produtor para o censo.",
     "Quem aparece como proprietário no cartório, mesmo que não tenha explorado a área na data de referência.",
@@ -500,7 +500,7 @@
    "alts": [
     "Só o segundo, pois estabelecimentos sem produção no período não entram no censo de forma alguma.",
     "Os dois, e o motivo da ausência de produção deve ser registrado no campo Observações do DMC.",
-    "Nenhum, pois a perda de produção por razões climáticas suspende o recenseamento até a próxima safra.",
+    "Ambos ficam fora, pois a perda de produção por razões climáticas suspende o recenseamento até a próxima safra.",
     "Os dois, mas o motivo da ausência de produção é levado ao supervisor por escrito, sem registro no DMC.",
     "Só o primeiro, pois pés em idade não produtiva são excluídos do censo até entrarem em produção."
    ],
@@ -553,9 +553,9 @@
    "dif": "média",
    "cmd": "Um candidato ao Processo Seletivo Simplificado termina a leitura da apostila de conhecimentos básicos e pergunta à equipe para que o material serve. A equipe lembra que o conteúdo será avaliado no processo seletivo e depois aprofundado no treinamento presencial. Segundo a apostila, qual é a finalidade do material?",
    "alts": [
-    "Apoiar a preparação dos candidatos aos Processos Seletivos Simplificados de pessoal temporário censitário.",
+    "Apoiar a preparação dos candidatos aos Processos Seletivos Simplificados de pessoal temporário.",
     "Substituir o treinamento presencial, que fica dispensado para quem estudar o material com atenção.",
-    "Habilitar o recenseador a coletar dados sem acionar o supervisor, em qualquer situação de campo.",
+    "Habilitar o recenseador a coletar dados sem acionar o supervisor, mesmo em situações de atenção especial.",
     "Definir o cronograma de pagamento dos recenseadores durante toda a operação do censo.",
     "Descrever os questionários do Censo Demográfico, que é uma pesquisa diferente desta."
    ],

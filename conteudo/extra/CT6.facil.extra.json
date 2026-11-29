@@ -1,0 +1,112 @@
+{
+ "qs": [
+  {
+   "tag": "Setor censitário",
+   "cmd": "Segundo a apostila, o que pode haver em cada setor censitário?",
+   "alts": [
+    "Lojas, escolas e hospitais, que também são coletados pelo Censo Agropecuário.",
+    "O estabelecimento da sede, que concentra toda a produção do setor.",
+    "Uma ou mais unidades recenseáveis, com informações coletadas pelo Censo.",
+    "Uma unidade doméstica por domicílio, sem coleta de informações agropecuárias.",
+    "Só as unidades domiciliares, que não fazem parte da coleta do Censo Agro."
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "Lojas, escolas e hospitais ficam fora da coleta do Censo Agro, e a apostila diz o contrário (p. 51).",
+    "B": "A sede não é critério: o que conta é a unidade com produção ou exploração agropecuária, e não a sede (p. 51).",
+    "C": "Correto: em cada setor pode haver uma ou mais unidades recenseáveis, e são elas que têm informações coletadas (p. 51).",
+    "D": "A apostila não fala em unidade por domicílio; as unidades domiciliares ficam fora da coleta (p. 51).",
+    "E": "Unidades domiciliares ficam fora da coleta; no setor, o que é coletado são as unidades recenseáveis (p. 51)."
+   },
+   "traps": {
+    "A": "oposto",
+    "B": "conteudo",
+    "D": "conteudo",
+    "E": "oposto"
+   },
+   "src": "apostila p. 51",
+   "dif": "fácil"
+  },
+  {
+   "tag": "Aquicultura",
+   "cmd": "Segundo a apostila, qual das atividades abaixo é aquicultura?",
+   "alts": [
+    "Criação de peixes, camarões, moluscos, jacarés e rãs.",
+    "Criação de bois, porcos e galinhas, de grande e médio porte.",
+    "Plantio de árvores para venda de celulose, em florestas plantadas.",
+    "Cultivo de café, laranja e uva em lavoura permanente, plantada uma vez.",
+    "Coleta de babaçu, açaí e buriti em matas nativas da região."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: a aquicultura é a criação de peixes, camarões, moluscos, jacarés e rãs (p. 56).",
+    "B": "Bois, porcos e galinhas são criação de animais, e não aquicultura (p. 56).",
+    "C": "Plantio de árvores para celulose é exploração de florestas, e não aquicultura (p. 56).",
+    "D": "Café, laranja e uva são lavoura permanente, e não aquicultura (p. 56).",
+    "E": "Babaçu, açaí e buriti são coleta de frutos de matas nativas, e não aquicultura (p. 56)."
+   },
+   "traps": {
+    "B": "conteudo",
+    "C": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 56",
+   "dif": "fácil"
+  },
+  {
+   "tag": "Período de referência",
+   "cmd": "Segundo a apostila, o período de referência corresponde a:",
+   "alts": [
+    "O momento específico ao qual as informações devem se referir.",
+    "A data em que o recenseador visita a propriedade para fazer a coleta de campo.",
+    "A situação existente no dia do fim da coleta, sem considerar outros acontecimentos.",
+    "Um intervalo de tempo usado para levantar determinadas informações, como de 01/01 a 31/12.",
+    "O conjunto de unidades recenseáveis que existe em cada setor censitário."
+   ],
+   "ans": "D",
+   "ex": {
+    "A": "Esse é o conceito de data de referência, que indica o momento, e não o intervalo (p. 51).",
+    "B": "A visita do recenseador não é conceito de referência; a apostila define um intervalo de tempo (p. 51).",
+    "C": "Isso descreve a situação de um dia, e a coleta considera também os acontecimentos do período (p. 51).",
+    "D": "Correto: período de referência é o intervalo de tempo considerado para o levantamento de determinadas informações, como de 01/01 a 31/12 (p. 51).",
+    "E": "Isso é o conjunto de unidades do setor, outro assunto, e não um intervalo de tempo (p. 51)."
+   },
+   "traps": {
+    "A": "conteudo",
+    "B": "conteudo",
+    "C": "detalhe",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 51",
+   "dif": "fácil"
+  },
+  {
+   "tag": "Criação de abelhas",
+   "cmd": "Segundo a apostila, a criação de abelhas é classificada como:",
+   "alts": [
+    "Lavoura permanente, por ser plantação que dá frutos por muitos anos.",
+    "Uma criação de animais, seja de porte grande, médio ou pequeno.",
+    "Horticultura, por ser produção de legumes, verduras e cogumelos.",
+    "Exploração de matas e florestas, por ser coleta de mel nas árvores.",
+    "Aquicultura, por ser criação de peixes, camarões e moluscos."
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "Lavoura permanente é plantação de frutos por anos; abelhas são animais, não plantas (p. 56).",
+    "B": "Correto: a apostila lista as abelhas entre os exemplos de criação de animais (p. 56).",
+    "C": "Horticultura é produção de legumes, verduras, plantas medicinais, condimentares e cogumelos, não de abelhas (p. 56).",
+    "D": "Exploração de matas é coleta de frutos de matas e plantio de árvores para celulose, não criação de abelhas (p. 56).",
+    "E": "Aquicultura é criação de peixes, camarões, moluscos, jacarés e rãs, e abelhas não estão nessa lista (p. 56)."
+   },
+   "traps": {
+    "A": "conteudo",
+    "C": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 56",
+   "dif": "fácil"
+  }
+ ]
+}

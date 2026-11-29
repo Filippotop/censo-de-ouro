@@ -1,0 +1,112 @@
+{
+ "qs": [
+  {
+   "tag": "Sucessão",
+   "dif": "fácil",
+   "cmd": "Segundo a apostila, o que é sucessão?",
+   "alts": [
+    "Divisão de bens, de herança ou de lucros entre os herdeiros.",
+    "Passagem de direitos, deveres e bens de uma pessoa a outra após a morte.",
+    "Disputa judicial ou pendência sobre a posse de uma terra rural.",
+    "Registro da produção do estabelecimento feito antes da morte do produtor.",
+    "Aluguel ou parceria de terras entre produtor e proprietário, sem divisão de bens."
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "Errado: essa é a definição de partilha, a divisão de bens entre os herdeiros, e não de sucessão (p. 64 e 65).",
+    "B": "Correta: sucessão é a transmissão de direitos, obrigações e bens de uma pessoa para outra após a sua morte (p. 64).",
+    "C": "Errado: essa é a definição de litígio, a disputa judicial, e não de sucessão (p. 65).",
+    "D": "Errado: nada na apostila liga sucessão a registro de produção feito antes da morte (p. 64).",
+    "E": "Errado: aluguel e parceria são formas de acesso à terra citadas na apostila, e não definem sucessão (p. 60)."
+   },
+   "traps": {
+    "A": "conteudo",
+    "C": "conteudo",
+    "D": "oposto",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 64"
+  },
+  {
+   "tag": "Trilha de capacitações",
+   "dif": "fácil",
+   "cmd": "Segundo a apostila, qual é a posição desta apostila na trilha de capacitações?",
+   "alts": [
+    "Ela inicia a trilha de capacitações do Censo Agropecuário, como primeira etapa.",
+    "Ela substitui o treinamento presencial, que fica dispensado para quem a estuda.",
+    "Ela é a última unidade da trilha, depois do treinamento presencial do recenseador.",
+    "Ela é o manual de pagamento dos recenseadores durante toda a operação censitária.",
+    "Ela é a segunda unidade, depois de um curso de informática para o recenseador."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correta: a apostila é a primeira unidade da trilha de capacitações do censo, e o treinamento presencial vem depois (p. 67 e 68).",
+    "B": "Errado: a apostila não substitui o treinamento presencial, que aprofunda o conteúdo (p. 67).",
+    "C": "Errado: a apostila é a primeira unidade da trilha, e não a última (p. 68).",
+    "D": "Errado: a apostila não trata de pagamento; ela apoia a preparação para o processo seletivo (p. 68).",
+    "E": "Errado: a apostila é a primeira unidade da trilha, e não a segunda (p. 68)."
+   },
+   "traps": {
+    "B": "conteudo",
+    "C": "oposto",
+    "D": "conteudo",
+    "E": "oposto"
+   },
+   "src": "apostila p. 68"
+  },
+  {
+   "tag": "Reserva extrativista",
+   "dif": "fácil",
+   "cmd": "Segundo a apostila, o que são as reservas extrativistas?",
+   "alts": [
+    "Áreas de terras indígenas, de uso individual e fora da coleta do censo.",
+    "Áreas de populações tradicionais que vivem sobretudo da indústria e do comércio urbano.",
+    "Áreas de populações tradicionais que vivem sobretudo do extrativismo, complementado pela roça.",
+    "Áreas de posseiros que cultivam sobretudo café e cana, sem criação de animais.",
+    "Áreas de propriedade privada cuja produção é vendida integralmente ao mercado urbano."
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "Errado: terras indígenas e reservas extrativistas são áreas de uso coletivo, e não de uso individual (p. 66).",
+    "B": "Errado: o eixo dessas áreas é o extrativismo, e não a indústria nem o comércio urbano (p. 66).",
+    "C": "Correta: reserva extrativista é área de populações tradicionais cuja subsistência vem sobretudo do extrativismo (p. 66).",
+    "D": "Errado: a apostila diz que há criação de animais de pequeno porte nessas áreas, como complemento (p. 66).",
+    "E": "Errado: a apostila fala em subsistência e preservação dos recursos, e não em venda integral ao mercado (p. 66)."
+   },
+   "traps": {
+    "A": "conteudo",
+    "B": "conteudo",
+    "D": "oposto",
+    "E": "exagero"
+   },
+   "src": "apostila p. 66"
+  },
+  {
+   "tag": "Terra indígena",
+   "dif": "fácil",
+   "cmd": "Segundo a apostila, o que são reservas indígenas?",
+   "alts": [
+    "Áreas de posse de empresas privadas, para exploração de minérios e madeira.",
+    "Áreas reservadas ao uso do governo federal, sem atividades produtivas dos moradores.",
+    "Áreas ocupadas por povos indígenas, com atividades produtivas voltadas só à venda externa.",
+    "Áreas ocupadas tradicionalmente por povos indígenas, usadas de forma permanente para suas atividades e modo de vida.",
+    "Áreas urbanas de uso comunitário, sem relação com atividades produtivas ou com a cultura."
+   ],
+   "ans": "D",
+   "ex": {
+    "A": "Errado: a apostila não fala de posse por empresas. Reserva indígena é ocupada tradicionalmente por povos indígenas (p. 66).",
+    "B": "Errado: a apostila diz que essas áreas são usadas em atividades produtivas, o contrário do que a alternativa afirma (p. 66).",
+    "C": "Errado: a apostila liga as atividades produtivas ao modo de vida, e não à venda externa (p. 66).",
+    "D": "Correta: reservas indígenas são áreas tradicionalmente ocupadas por povos indígenas, usadas de forma permanente para suas atividades e modo de vida (p. 66, nota 3).",
+    "E": "Errado: a apostila liga essas áreas a povos indígenas e à preservação, e não a áreas urbanas (p. 66)."
+   },
+   "traps": {
+    "A": "conteudo",
+    "B": "oposto",
+    "C": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "apostila p. 66"
+  }
+ ]
+}

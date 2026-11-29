@@ -6,16 +6,16 @@
    "cmd": "Um estabelecimento em partilha tem três herdeiros, e cada um ocupa uma parte diferente do terreno. Ao iniciar a coleta, o recenseador pergunta quantos estabelecimentos devem ser recenseados e quantos questionários preencher. Segundo a apostila, como o caso deve ser tratado?",
    "alts": [
     "Um só estabelecimento, com um questionário preenchido pelo inventariante, por causa da partilha.",
-    "Dois, porque o herdeiro mais velho responde pelo estabelecimento inteiro.",
-    "Três, um para cada parte ocupada por um herdeiro, cada qual recenseado separadamente.",
-    "Nenhum, pois a partilha suspende a coleta até a divisão legal da terra.",
-    "Três, mas só se a divisão tiver sido registrada em cartório."
+    "Dois, porque o herdeiro mais velho responde pelo estabelecimento inteiro, conforme a ordem de nascimento.",
+    "Três, um para cada parte ocupada por um herdeiro, cada qual recenseado como estabelecimento próprio.",
+    "Zero, pois a partilha suspende a coleta até a divisão legal da terra, feita em cartório.",
+    "Três, mas só se a divisão tiver sido registrada em cartório e a escritura estiver em nome dos herdeiros."
    ],
    "ans": "C",
    "ex": {
     "A": "Errado: estabelecimento único é o caso do consenso, e aqui cada herdeiro ocupa uma parte (p. 65).",
     "B": "Errado: a apostila não dá ao herdeiro mais velho a responsabilidade pelo estabelecimento inteiro (p. 65).",
-    "C": "Correta: cada parte ocupada por um herdeiro é um estabelecimento diferente, e cada um é recenseado separadamente (p. 65).",
+    "C": "Correta: cada parte ocupada por um herdeiro é um estabelecimento diferente, e cada um é recenseado separadamente, como estabelecimento próprio (p. 65).",
     "D": "Errado: a partilha não suspende a coleta. O estabelecimento em partilha é recenseado (p. 65).",
     "E": "Errado: a regra depende da ocupação de cada parte, e não de registro em cartório (p. 65)."
    },
@@ -32,11 +32,11 @@
    "dif": "média",
    "cmd": "Em uma área de exploração comunitária, como uma terra indígena, cada família decide sozinha o que plantar e qual será o destino da sua produção. O recenseador precisa definir quantos questionários preencher nessa área, de acordo com a forma de exploração. Qual é a orientação da apostila?",
    "alts": [
-    "Um só, para a área comunitária inteira, pois a terra é de uso coletivo.",
-    "Nenhum, porque a área é de uso coletivo e fica fora da coleta do censo.",
+    "Um só, para a área comunitária inteira, pois a terra é de uso coletivo e a produção é repartida.",
+    "Zero, porque a área é de uso coletivo e fica fora da coleta do censo agropecuário.",
     "Um para cada hectare da área comunitária, para medir a produção de forma uniforme.",
     "Dois, um para o grupo e outro para as famílias, por causa da forma de exploração.",
-    "Um questionário para cada família, pois a coleta considera a forma individualizada de exploração."
+    "Um para cada família, pois a coleta considera a forma individualizada de exploração."
    ],
    "ans": "E",
    "ex": {
@@ -90,7 +90,7 @@
     "Áreas no mesmo município, com as mesmas máquinas e o mesmo pessoal, sob uma só administração do produtor.",
     "Áreas no mesmo município, com os mesmos animais de trabalho e o mesmo pessoal, sob uma só administração.",
     "Áreas no mesmo município, separadas por uma estrada, com mesmos recursos técnicos, mesmo pessoal e um só administrador.",
-    "Áreas no mesmo município, com as mesmas máquinas e o mesmo pessoal, mas sob dois administradores independentes.",
+    "Áreas no mesmo município, com as mesmas máquinas e o mesmo pessoal, mas sob dois administradores independentes, sem uma só administração.",
     "Áreas no mesmo município, com os mesmos instrumentos agrários e o mesmo pessoal, sob uma só administração do produtor."
    ],
    "ans": "D",
@@ -98,7 +98,7 @@
     "A": "Atende às quatro condições: mesmo município, recursos técnicos e humanos e administração única (p. 61 e 62).",
     "B": "Atende: animais de trabalho são recursos técnicos, e a condição é cumprida (p. 61 e 63).",
     "C": "Atende: a estrada não quebra a continuidade, e as outras condições estão cumpridas (p. 62).",
-    "D": "Correta: falta a condição da administração única, pois há dois administradores independentes (p. 61 e 62).",
+    "D": "Correta: falta a condição da administração única, pois há dois administradores independentes, e não uma só administração para as áreas (p. 61 e 62).",
     "E": "Atende: instrumentos agrários são recursos técnicos, com pessoal comum e administração única (p. 61)."
    },
    "traps": {
@@ -115,7 +115,7 @@
    "cmd": "Um produtor tem três áreas não contínuas no município X, de 14 ha, 26 ha e 9 ha, que atendem às quatro condições em conjunto e estão sob uma só administração. Ele tem ainda uma área de 11 ha no município Y, que não atende à condição do município e forma outro estabelecimento. Qual é a área total a informar para o estabelecimento formado pelas áreas do município X?",
    "alts": [
     "A área total a informar é de 40 ha, pois a área de 9 ha foi deixada de fora da soma.",
-    "A área total a informar é de 49 ha, somando as três áreas do município X, sem a de 11 ha.",
+    "A área total a informar é de 49 ha, somando as três áreas do município X, sem a de 11 ha, que está em outro município.",
     "A área total a informar é de 60 ha, somando também a área de 11 ha do município Y.",
     "A área total a informar é de 50 ha, arredondando a soma das áreas para um número redondo.",
     "A área total a informar é de 23 ha, somando só as duas áreas menores do município X, de 14 ha e 9 ha."
@@ -123,7 +123,7 @@
    "ans": "B",
    "ex": {
     "A": "Errado: a área de 9 ha pertence ao mesmo estabelecimento e entra na soma (p. 63 e 64).",
-    "B": "Correta: as áreas do município X que atendem às condições são somadas, e a área de 11 ha do município Y fica de fora (p. 62 e 63).",
+    "B": "Correta: as áreas do município X que atendem às condições são somadas, e a área de 11 ha do município Y fica de fora, por ser outro estabelecimento (p. 62 e 63).",
     "C": "Errado: a área do município Y forma outro estabelecimento, porque está em outro município (p. 62).",
     "D": "Errado: a apostila não pede arredondamento. A área total é a soma exata (p. 63 e 64).",
     "E": "Errado: a área de 26 ha pertence ao mesmo estabelecimento e entra na soma (p. 63 e 64)."
@@ -227,7 +227,7 @@
     "Nos estabelecimentos dos respectivos proprietários, que são os donos dos animais.",
     "No boitel, que é o local onde os animais estão, em um único registro com as 300 cabeças.",
     "No boitel, em um registro para cada fazendeiro, porque o boitel é o estabelecimento.",
-    "Em nenhum lugar, pois o censo agropecuário não conta gado que pertence a terceiros.",
+    "Em lugar algum, pois o censo agropecuário não conta gado que pertence a terceiros.",
     "No município onde o boitel está localizado, por ser o local de registro dos animais."
    ],
    "ans": "A",
@@ -281,7 +281,7 @@
     "Não é recenseado, porque o litígio suspende a coleta até a sentença judicial sair.",
     "Deve ser recenseado, com o juiz indicado como produtor, sem registro do motivo da ausência.",
     "Não é recenseado, pois sem produção no período não há informação a coletar.",
-    "Deve ser recenseado, com o herdeiro responsável economicamente como produtor, e o motivo da ausência anotado no DMC.",
+    "Deve ser recenseado, com o responsável econômico na data de referência como produtor, e o motivo em Observações do DMC.",
     "Deve ser recenseado, com o inventariante como produtor, independentemente de quem explorava a área."
    ],
    "ans": "D",
@@ -289,7 +289,7 @@
     "A": "Errado: o litígio não suspende a coleta. O estabelecimento existente na data de referência é recenseado (p. 65 e 66).",
     "B": "Errado: o juiz não é o produtor, e o motivo da ausência de produção deve ser registrado (p. 65 e 66).",
     "C": "Errado: estabelecimento existente na data de referência é recenseado mesmo sem produção no período (p. 65 e 66).",
-    "D": "Correta: o produtor é quem era responsável economicamente pela exploração na data de referência, e o motivo da ausência é anotado no DMC (p. 65 e 66).",
+    "D": "Correta: o produtor é quem era responsável economicamente pela exploração na data de referência, e o motivo da ausência de produção é anotado no campo Observações do DMC (p. 65 e 66).",
     "E": "Errado: o inventariante não é o produtor por esse critério. Vale quem explorava a área na data de referência (p. 65)."
    },
    "traps": {

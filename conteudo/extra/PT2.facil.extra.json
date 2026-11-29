@@ -1,0 +1,121 @@
+{
+ "qs": [
+  {
+   "tag": "vírgula: sujeito e verbo",
+   "cmd": "No texto, lê-se “O supervisor deu uma orientação informal antes de a equipe partir”. Assinale a alternativa com a pontuação correta.",
+   "alts": [
+    "Os recenseadores, chegaram cedo ao posto de apoio.",
+    "Os recenseadores chegaram cedo ao posto de apoio.",
+    "Os, recenseadores chegaram cedo ao posto de apoio.",
+    "Os recenseadores; chegaram cedo ao posto de apoio.",
+    "Os recenseadores, chegaram, cedo ao posto de apoio."
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "Está errada: a vírgula separa o sujeito, “Os recenseadores”, do verbo “chegaram”, o que a norma não permite.",
+    "B": "Está correta: sujeito e verbo ficam juntos, sem vírgula entre eles.",
+    "C": "Está errada: a vírgula separa o artigo “Os” do substantivo que ele acompanha.",
+    "D": "Está errada: o ponto e vírgula separa o sujeito do verbo, e esse ponto não cabe aí.",
+    "E": "Está errada: além da vírgula entre o sujeito e o verbo, a segunda vírgula separa o verbo sem motivo."
+   },
+   "traps": {
+    "A": "formula",
+    "C": "conteudo",
+    "D": "formula",
+    "E": "formula"
+   },
+   "dif": "fácil",
+   "src": "Anexo III do edital, Língua Portuguesa",
+   "base": [
+    "Os recenseadores chegaram cedo ao posto de apoio, de carro, porque a estrada estava livre. O supervisor deu uma orientação informal antes de a equipe partir.",
+    "Depois do trajeto, cada um pegou o mapa da sua área. A equipe seguiu o caminho combinado e voltou ao posto ao fim do dia.",
+    "No fim da tarde, a equipe repassou os questionários e comentou as dúvidas do dia."
+   ]
+  },
+  {
+   "tag": "acentuação: paroxítona em l",
+   "cmd": "No texto, lê-se “é simples de fazer”. Assinale a alternativa em que a palavra que significa “simples de fazer” está acentuada corretamente.",
+   "alts": [
+    "A equipe achou o trabalho facil de organizar.",
+    "A equipe achou o trabalho fácil de dividir.",
+    "A equipe achou o trabalho fàcil de organizar.",
+    "A equipe achou o trabalho fâcil de organizar.",
+    "A equipe achou o trabalho fácíl de organizar."
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "Está errada: a palavra é paroxítona terminada em l, e esse final pede acento.",
+    "B": "Está correta: fácil é paroxítona terminada em l, e leva acento agudo.",
+    "C": "Está errada: o acento grave não existe nessa palavra; o acento certo é o agudo.",
+    "D": "Está errada: o circunflexo não é usado aqui; o acento correto é o agudo.",
+    "E": "Está errada: a palavra recebeu dois acentos; só a sílaba tônica “fá” leva acento agudo."
+   },
+   "traps": {
+    "A": "formula",
+    "C": "conteudo",
+    "D": "conteudo",
+    "E": "formula"
+   },
+   "dif": "fácil",
+   "src": "Anexo III do edital, Língua Portuguesa",
+   "base": [
+    "A agente de saúde acompanhou o recenseador em algumas visitas. Ela disse que preencher o formulário em casa é simples de fazer, e que um posto de saúde perto da área ajuda muito.",
+    "Em uma das casas, o recenseador ouviu a opinião de um morador sobre a pesquisa, e a família mostrou a caderneta de vacinação. Ele anotou o nome de cada pessoa da casa e registrou tudo com atenção."
+   ]
+  },
+  {
+   "tag": "hífen: vogal igual",
+   "cmd": "Assinale a frase com a grafia correta quanto ao hífen.",
+   "alts": [
+    "A agente de saúde levou um microondas portátil para o posto de apoio.",
+    "A agente de saúde levou um micro-ondas portátil para o posto de apoio.",
+    "A agente de saúde levou um micro ondas portátil para o posto de apoio.",
+    "A agente de saúde levou um microônda portátil para o posto de apoio.",
+    "A agente de saúde levou um micro-oondas portátil para o posto de apoio."
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "Está errada: o prefixo micro termina em o, e a palavra seguinte começa com o; essa junção de vogais iguais pede hífen.",
+    "B": "Está correta: micro-ondas leva hífen porque o prefixo termina em o e a palavra começa com a mesma vogal.",
+    "C": "Está errada: o prefixo não se separa da palavra por espaço; a grafia correta junta os dois termos com hífen.",
+    "D": "Está errada: a palavra é ondas, não ônda, e não existe acento nessa forma.",
+    "E": "Está errada: ondas se escreve com um o só; a repetição do o é erro de digitação, sem valor na norma."
+   },
+   "traps": {
+    "A": "formula",
+    "C": "formula",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "dif": "fácil",
+   "src": "Anexo III do edital, Língua Portuguesa"
+  },
+  {
+   "tag": "ordem lógica de três frases",
+   "cmd": "Ordene as frases: (1) Por fim, ele entrega o questionário. (2) Primeiro, o recenseador confere o mapa. (3) Depois, visita as casas. Qual é a sequência lógica?",
+   "alts": [
+    "A sequência lógica é 1, 2 e 3.",
+    "A sequência lógica é 2, 3 e 1.",
+    "A sequência lógica é 3, 2 e 1.",
+    "A sequência lógica é 2, 1 e 3.",
+    "A sequência lógica é 3, 1 e 2."
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "Está errada: entregar o questionário não pode vir antes de conferir o mapa e visitar as casas.",
+    "B": "Está correta: primeiro confere o mapa, depois visita as casas, e por fim entrega o questionário.",
+    "C": "Está errada: começa pela visita às casas (frase com “Depois”), antes de conferir o mapa, o que contradiz a marca “Primeiro” da frase 2.",
+    "D": "Está errada: a entrega aparece antes da visita, o que quebra a ordem lógica do trabalho.",
+    "E": "Está errada: a visita aparece antes do mapa conferido, e a frase de “por fim” ficou no meio."
+   },
+   "traps": {
+    "A": "formula",
+    "C": "formula",
+    "D": "formula",
+    "E": "formula"
+   },
+   "dif": "fácil",
+   "src": "Anexo III do edital, Língua Portuguesa"
+  }
+ ]
+}

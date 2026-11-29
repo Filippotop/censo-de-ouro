@@ -1,34 +1,38 @@
 {
  "qs": [
   {
-   "tag": "vírgulas: conector 'portanto'",
-   "cmd": "Na frase 'Essa boa recepção, portanto, deve-se em parte à clareza com que a tarefa foi explicada.', as vírgulas isolam:",
+   "tag": "vírgula e adjunto deslocado",
+   "cmd": "No texto, lê-se “Lá, o recenseador conferiu o crachá e comprou uma lâmpada nova para o posto de apoio, além de café e pão”. Nessa frase, a vírgula depois de “Lá” isola:",
    "alts": [
-    "o conector portanto, que introduz uma conclusão e poderia ser deslocado sem alterar o sentido do período.",
-    "o sujeito da oração, que ficaria separado do verbo deve-se sem nenhum prejuízo para a norma culta da língua.",
-    "uma enumeração de três itens, cada um com verbo próprio, como exige o uso do ponto e vírgula no período.",
-    "um aposto explicativo, que nomeia a recepção e poderia ser deslocado para o início do período sem problemas.",
-    "o adjunto adverbial de lugar, que indica onde a recepção aconteceu no setor de trabalho do recenseador."
+    "um adjunto adverbial de lugar deslocado para o início da frase, sem separar o sujeito do verbo.",
+    "o sujeito da oração, que ficaria separado do verbo “conferiu” sem prejuízo para a norma culta.",
+    "uma enumeração de três itens, como exige o uso do ponto e vírgula no período.",
+    "um aposto explicativo, que nomeia o recenseador e poderia ser deslocado sem problemas.",
+    "um vocativo, que chama diretamente o recenseador e ficaria isolado por vírgula."
    ],
    "ans": "A",
    "ex": {
-    "A": "Correto: portanto introduz uma conclusão e fica isolado entre vírgulas, podendo mudar de posição no período.",
-    "B": "O sujeito não é isolado: a oração trata de uma conclusão, e a vírgula não separa sujeito de verbo.",
-    "C": "Não há enumeração de itens; o período traz uma conclusão apoiada numa explicação, sem lista.",
-    "D": "Não há aposto: a expressão não nomeia nem explica a recepção, apenas a conclui.",
-    "E": "Não há adjunto de lugar; a frase não indica onde a recepção aconteceu, e sim uma conclusão."
+    "A": "Correto: “Lá” indica o lugar da ação e, deslocado para o início da frase, fica isolado por vírgula sem separar o sujeito do verbo.",
+    "B": "O sujeito não é isolado: a vírgula fica depois de “Lá”, e “o recenseador” continua ligado ao verbo “conferiu”.",
+    "C": "Não há enumeração de itens na frase; “Lá” não é um item de lista, e a vírgula não serve para isso.",
+    "D": "Não há aposto: a expressão não nomeia nem explica o recenseador; “Lá” indica o lugar da ação.",
+    "E": "Não há vocativo: ninguém é chamado na frase, e a vírgula depois de “Lá” não tem essa função."
    },
    "traps": {
-    "B": "conteudo",
-    "C": "conteudo",
+    "B": "oposto",
+    "C": "formula",
     "D": "conteudo",
     "E": "conteudo"
    },
-   "dif": "difícil"
+   "dif": "difícil",
+   "base": [
+    "A equipe passou na loja da cidade antes do expediente. Lá, o recenseador conferiu o crachá e comprou uma lâmpada nova para o posto de apoio, além de café e pão.",
+    "O lojista recebeu bem a equipe e mostrou os produtos com paciência, sem pressa para fechar a venda."
+   ]
   },
   {
    "tag": "ponto e vírgula",
-   "cmd": "Na frase 'Os moradores, em geral, receberam bem a visita; poucos pediram que a entrevista fosse marcada para outro dia', o ponto e vírgula foi empregado para:",
+   "cmd": "No texto, lê-se “Os moradores, em geral, receberam bem a visita; poucos pediram que a entrevista fosse marcada para outro dia”. Nessa frase, o ponto e vírgula foi empregado para:",
    "alts": [
     "substituir o ponto final, porque a segunda oração depende sintaticamente da primeira para ter sentido completo.",
     "introduzir uma enumeração, já que a segunda oração apresenta os itens que completam a ideia da primeira.",
@@ -50,11 +54,15 @@
     "C": "conteudo",
     "E": "conteudo"
    },
-   "dif": "difícil"
+   "dif": "difícil",
+   "base": [
+    "Dona Zélia gosta de ler. Ela guarda na estante a série completa de livros sobre a história do interior. Os moradores, em geral, receberam bem a visita; poucos pediram que a entrevista fosse marcada para outro dia.",
+    "O manual lembra que cada questionário precisa ser conferido antes da entrega, e que os formulários de papel seguem a mesma estrutura do digital."
+   ]
   },
   {
    "tag": "vírgula e aposto",
-   "cmd": "Assinale a frase em que a vírgula isola corretamente um aposto.",
+   "cmd": "No texto, lê-se “O IBGE, instituto responsável pelo censo, orienta cada passo”. Assinale a frase em que a vírgula isola corretamente um aposto.",
    "alts": [
     "O IBGE instituto, responsável pelo censo, orienta cada passo desse trabalho, desde o planejamento até a entrega.",
     "O IBGE, instituto responsável pelo censo orienta cada passo desse trabalho, desde o planejamento até a entrega.",
@@ -76,7 +84,11 @@
     "D": "formula",
     "E": "formula"
    },
-   "dif": "difícil"
+   "dif": "difícil",
+   "base": [
+    "Na segunda-feira, a equipe se reuniu cedo no posto de apoio. O supervisor começou a reunião com um aviso sobre a coleta, orientou a equipe e distribuiu o material da coleta. Os recenseadores que trabalham no campo recebem treinamento antes da coleta. Naquele dia, cada um recebeu três itens: um mapa, um crachá e uma lista de domicílios da sua área.",
+    "Antes de sair, cada recenseador confere o mapa com o supervisor. O IBGE, instituto responsável pelo censo, orienta cada passo desse trabalho, desde o planejamento até a entrega."
+   ]
   },
   {
    "tag": "concordância e 'meio' adverbial",
@@ -132,7 +144,7 @@
   },
   {
    "tag": "concordância e acento: contém / contêm",
-   "cmd": "Assinale a frase em que as formas verbais estão corretas quanto à concordância e à acentuação.",
+   "cmd": "No texto, lê-se “cada questionário precisa ser conferido”. Assinale a frase em que as formas verbais estão corretas quanto à concordância e à acentuação.",
    "alts": [
     "Cada questionário contêm perguntas obrigatórias, e os formulários de papel contêm a mesma estrutura do digital.",
     "Cada questionário contém perguntas obrigatórias, e os formulários de papel contêm a mesma estrutura do digital.",
@@ -154,7 +166,11 @@
     "D": "formula",
     "E": "formula"
    },
-   "dif": "difícil"
+   "dif": "difícil",
+   "base": [
+    "Dona Zélia gosta de ler. Ela guarda na estante a série completa de livros sobre a história do interior. Os moradores, em geral, receberam bem a visita; poucos pediram que a entrevista fosse marcada para outro dia.",
+    "O manual lembra que cada questionário precisa ser conferido antes da entrega, e que os formulários de papel seguem a mesma estrutura do digital."
+   ]
   },
   {
    "tag": "concordância: 'tem' e 'têm'",
@@ -184,7 +200,7 @@
   },
   {
    "tag": "grafia oficial: 'sequência'",
-   "cmd": "Assinale a frase em que a palavra que designa uma série ordenada está escrita com a grafia oficial atual.",
+   "cmd": "No texto, lê-se “a série completa de livros”. Assinale a frase em que a palavra que designa uma série ordenada está escrita com a grafia oficial atual.",
    "alts": [
     "A equipe seguiu uma seqüência de visitas definida pelo supervisor antes de sair do posto de coleta.",
     "A equipe seguiu uma sequencia de visitas definida pelo supervisor antes de sair do posto de coleta.",
@@ -206,11 +222,15 @@
     "D": "conteudo",
     "E": "conteudo"
    },
-   "dif": "média"
+   "dif": "média",
+   "base": [
+    "Dona Zélia gosta de ler. Ela guarda na estante a série completa de livros sobre a história do interior. Os moradores, em geral, receberam bem a visita; poucos pediram que a entrevista fosse marcada para outro dia.",
+    "O manual lembra que cada questionário precisa ser conferido antes da entrega, e que os formulários de papel seguem a mesma estrutura do digital."
+   ]
   },
   {
    "tag": "hífen: prefixo 'extra'",
-   "cmd": "Assinale a frase em que a palavra formada pelo prefixo extra e pela palavra oficial está escrita de acordo com a norma atual.",
+   "cmd": "No texto, lê-se “O supervisor deu uma orientação”. Assinale a frase em que a palavra formada pelo prefixo extra e pela palavra oficial está escrita de acordo com a norma atual.",
    "alts": [
     "O recenseador recebeu uma orientação extraoficial do supervisor, antes da abertura do posto de coleta.",
     "O recenseador recebeu uma orientação extra-oficial do supervisor, antes da abertura do posto de coleta.",
@@ -232,7 +252,12 @@
     "D": "conteudo",
     "E": "conteudo"
    },
-   "dif": "média"
+   "dif": "média",
+   "base": [
+    "Os recenseadores chegaram cedo ao posto de apoio, de carro, porque a estrada estava livre. O supervisor deu uma orientação informal antes de a equipe partir.",
+    "Depois do trajeto, cada um pegou o mapa da sua área. A equipe seguiu o caminho combinado e voltou ao posto ao fim do dia.",
+    "No fim da tarde, a equipe repassou os questionários e comentou as dúvidas do dia."
+   ]
   },
   {
    "tag": "plural de compostos: guarda-noturno",
