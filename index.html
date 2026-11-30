@@ -612,6 +612,7 @@ select{font:inherit;padding:8px 12px;border-radius:10px;border:1px solid var(--r
 <link rel="stylesheet" href="css/pro.css">
 <link rel="stylesheet" href="css/ascii.css">
 <link rel="stylesheet" href="css/grifo.css">
+<link rel="stylesheet" href="css/moody.css">
 
 <header class="top">
   <div class="wrap">
@@ -674,6 +675,7 @@ select{font:inherit;padding:8px 12px;border-radius:10px;border:1px solid var(--r
 <script src="data/biblioteca.js"></script>
 <script src="data/fm.js"></script>
 <script src="js/calc.js"></script>
+<script src="js/moody.js"></script>
 <!-- geradores:inicio -->
 <script src="js/gerador.js"></script>
 <script src="js/ger/mt1.js"></script>
@@ -744,7 +746,7 @@ window.EDO_FX={ get:k=>(S.fx&&S.fx[k])||null, set:(k,v)=>{ S.fx[k]={k:v,t:Date.n
 /* Contas passo a passo (js/contas.js): S.ct[id] = {s: acertos seguidos, n: tentativas, b: caixa de revisão 0-4, due: próxima revisão, t}. */
 window.EDO_CT={ get:k=>(S.ct&&S.ct[k])||null, set:(k,v)=>{ S.ct[k]={s:v.s,n:v.n,b:v.b||0,due:v.due==null?null:v.due,t:Date.now()}; markDel(['ct',k],false); save(); } };
 function save(){
-  S.updated=Date.now();
+  S.updated=Date.now(); if(window.moody) setTimeout(moody.refresh,0);
   try{ localStorage.setItem(KEY,JSON.stringify(S)); if(saveFail){ saveFail=false; setSync('salvo neste aparelho'); } }catch(e){ if(!saveFail){ saveFail=true; setSync(''); try{ toast('NÃO SALVO: a memória do navegador está cheia. Abra Aa → Copiar ou importar progresso e guarde o código.'); }catch(e2){} } }
   dirty=true; clearTimeout(saveTimer); saveTimer=setTimeout(flush,1200);
   if(window.onSaved) window.onSaved();
@@ -797,6 +799,10 @@ function modStats(mid){
   m.qs.forEach(id=>{ const a=S.ans[id]; if(a){done++; if(a.ok) ok++;} });
   return {done, ok, n:m.qs.length, read:!!S.read[mid]};
 }
+/* Estado "de humor" da estação (selo js/moody.js), derivado só de modStats: não grava nada. */
+function modStatus(mid){ const m=M[mid]; if(!m) return null; if(m.emBreve) return {s:'soon',p:null};
+  const s=modStats(mid), n=s.n; if(n&&s.done===n) return {s:s.ok===n?'dominada':(s.ok/n<0.67?'revisar':'concluida'),p:null};
+  if(s.done) return {s:'treino',p:s.done/n}; return {s:s.read?'lido':'novo',p:null}; }
 function lineStats(L){
   let done=0,ok=0,n=0; DATA.modules.filter(m=>m.line===L&&!m.emBreve).forEach(m=>{const s=modStats(m.id); done+=s.done; ok+=s.ok; n+=s.n;});
   return {done,ok,n};
@@ -907,8 +913,8 @@ function vLinhas(){
     return `<div class="line lc-${L}"><div class="line-head"><span class="badge">${L}</span><h3>${LINES[L].name}</h3><span class="pct">${ls.done}/${ls.n} questões · ${ls.done?pct(ls.ok,ls.done)+'% de acerto':'sem respostas ainda'}</span></div>
       ${mods.length?`<div class="track"><div class="stations">${mods.map(m=>{ if(m.emBreve) return `<button class="st soon" data-m="${m.id}" data-soon="1" title="${esc(m.title)}: em breve"><span class="c"></span><span class="code">${m.id}</span><span class="t">em breve</span></button>`;
         const s=modStats(m.id); const cls=[s.done===s.n&&s.n?'done':(s.done||s.read?'part':''), s.done===s.n&&s.n?(s.ok/s.n<0.67?'weak':(s.ok===s.n?'strong':'')):''].join(' ');
-        return `<button class="st ${cls}" data-m="${m.id}" title="${esc(m.title)}">${m.faixa==='A'?'<span class="fa">A</span>':''}<span class="c"></span><span class="code">${m.id}</span><span class="t">${esc(m.title.split(/[:(]/)[0])}</span></button>`}).join('')}</div></div>`:'<p class="soon-line">Estações em breve.</p>'}</div>`}).join('')}
-  <div class="legend"><span><i></i>não iniciado</span><span><i style="background:linear-gradient(90deg,var(--muted) 50%,transparent 50%)"></i>em andamento</span><span><i style="background:var(--muted)"></i>concluído</span><span><i style="box-shadow:0 0 0 2px var(--ok)"></i>tudo certo</span><span><i style="box-shadow:0 0 0 2px var(--bad)"></i>menos de 2 de 3</span><span><b class="chip A">A</b> pesa mais na prova</span></div>`;
+        return `<button class="st ${cls}" data-m="${m.id}" title="${esc(m.title)}">${m.faixa==='A'?'<span class="fa">A</span>':''}<span class="c"></span><span class="code">${m.id}</span><span class="t">${esc(m.title.split(/[:(]/)[0])}</span>${(()=>{const r=modStatus(m.id); return moody.html(r.s,{sm:1,p:r.p,mod:m.id});})()}</button>`}).join('')}</div></div>`:'<p class="soon-line">Estações em breve.</p>'}</div>`}).join('')}
+  <div class="legend mb-leg" role="group" aria-label="Estados das estações">${['novo','lido','treino','revisar','concluida','dominada'].map(k=>moody.html(k,{p:k==='treino'?.5:null})).join('')}<span><i style="box-shadow:0 0 0 2px var(--ok)"></i>anel verde: tudo certo</span><span><i style="box-shadow:0 0 0 2px var(--bad)"></i>anel vermelho: menos de 2 de 3</span><span><b class="chip A">A</b> pesa mais na prova</span></div>`;
   app.querySelectorAll('.task').forEach(b=>b.onclick=()=>tasks[+b.dataset.i].act());
   const nb=app.querySelector('.next'); if(nb) nb.onclick=()=>nx.act();
   app.querySelectorAll('[data-at]').forEach(b=>b.onclick=()=>({aq:()=>{SIM=null;go('treino',{s:'sim',foco:'fracos',n:10});},sim:()=>{SIM=null;go('treino',{s:'sim'});},err:()=>go('treino',{s:'erros'}),car:()=>go('game',{g:'cards'}),ct:()=>go('biblioteca',{s:'contas'}),bib:()=>go('biblioteca')})[b.dataset.at]());
@@ -927,6 +933,7 @@ function vMod(){
   app.innerHTML=`<div class="lc-${m.line}">
     <button class="back" id="back">← mapa das linhas</button>
     <div class="mod-head"><div class="row" tabindex="0" role="group" aria-label="Dados da estação"><span class="eyebrow">Linha ${LINES[m.line].name} · estação ${lineAll.indexOf(m)+1} de ${lineAll.length}</span><span class="chip ${m.faixa}">Faixa ${m.faixa}</span><span class="chip">Itens ${esc(m.itens||'')} do edital</span><span class="chip">${plural(PESO23[m.id]||0,'questão','questões')} na prova (estimativa)</span><span class="chip">leitura ~${Math.max(3,Math.round(strip(m.html).split(/\s+/).length/180))} min</span></div>
+      <div class="mb-row">${(()=>{ const r=modStatus(m.id), pv=(window.__mbPrev=window.__mbPrev||{})[m.id], ini=pv&&pv.s!==r.s?pv:r; window.__mbPrev[m.id]=r; if(pv&&pv.s!==r.s) setTimeout(moody.refresh,60); return moody.html(ini.s,{big:1,p:ini.p,mod:m.id}); })()}</div>
       <h1>${m.id} · ${esc(m.title)}</h1>${m.note?`<p class="note">${m.note}</p>`:''}</div>
     <div class="subtabs">
       ${[['teoria','Teoria'],...(m.formulas&&m.formulas.length?[['formulas','Fórmulas']]:[]),['resumo','Cartões-resumo'],['vf','V ou F'],['q',`Questões ${s.done}/${s.n}`],['notas',S.snotes[m.id]?'Anotações ●':'Anotações'],['tutor','Pergunte ao tutor']].map(([k,l])=>`<button data-t="${k}" aria-current="${k===tab}" class="${k==='tutor'?'tutor-only':''}">${l}</button>`).join('')}

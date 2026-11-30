@@ -1,0 +1,93 @@
+/* Selos de humor (js/moody.js). Pílula com rostinho: cor pastel por estado, olhos/boca/anel mudam com o estado.
+   Tokens nos dois temas; o contraste texto/fundo de cada estado foi conferido (>= 4,5:1). */
+:root{
+  --mb-novo-bg:#ECECEF;      --mb-novo-fg:#3A3D49;
+  --mb-lido-bg:#E8DEFA;      --mb-lido-fg:#4B2A86;
+  --mb-treino-bg:#FDE1D0;    --mb-treino-fg:#7A3412;
+  --mb-revisar-bg:#FBD8DD;   --mb-revisar-fg:#8A1F33;
+  --mb-concluida-bg:#D6EEF5; --mb-concluida-fg:#0E5463;
+  --mb-dominada-bg:#D5F1E0;  --mb-dominada-fg:#11603A;
+  --mb-soon-bg:transparent;  --mb-soon-fg:var(--muted);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --mb-novo-bg:#262A3C;      --mb-novo-fg:#CBCEDB;
+  --mb-lido-bg:#33285A;      --mb-lido-fg:#D3C0FF;
+  --mb-treino-bg:#4A2D1D;    --mb-treino-fg:#FFC4A2;
+  --mb-revisar-bg:#51222B;   --mb-revisar-fg:#FFB0BB;
+  --mb-concluida-bg:#173E49; --mb-concluida-fg:#98E0EE;
+  --mb-dominada-bg:#17422B;  --mb-dominada-fg:#98E6B8;
+}}
+:root[data-theme="dark"]{
+  --mb-novo-bg:#262A3C;      --mb-novo-fg:#CBCEDB;
+  --mb-lido-bg:#33285A;      --mb-lido-fg:#D3C0FF;
+  --mb-treino-bg:#4A2D1D;    --mb-treino-fg:#FFC4A2;
+  --mb-revisar-bg:#51222B;   --mb-revisar-fg:#FFB0BB;
+  --mb-concluida-bg:#173E49; --mb-concluida-fg:#98E0EE;
+  --mb-dominada-bg:#17422B;  --mb-dominada-fg:#98E6B8;
+}
+
+.mb{--bg:var(--mb-novo-bg);--fg:var(--mb-novo-fg);display:inline-flex;align-items:center;gap:.42em;box-sizing:border-box;max-width:100%;
+  padding:.3em .72em .3em .42em;border-radius:999px;background:var(--bg);color:var(--fg);font-family:var(--display);font-size:13px;font-weight:600;
+  line-height:1.2;letter-spacing:.005em;white-space:nowrap;vertical-align:middle;transition:background-color .35s,color .35s}
+.mb[data-s=novo]{--bg:var(--mb-novo-bg);--fg:var(--mb-novo-fg)}
+.mb[data-s=lido]{--bg:var(--mb-lido-bg);--fg:var(--mb-lido-fg)}
+.mb[data-s=treino]{--bg:var(--mb-treino-bg);--fg:var(--mb-treino-fg)}
+.mb[data-s=revisar]{--bg:var(--mb-revisar-bg);--fg:var(--mb-revisar-fg)}
+.mb[data-s=concluida]{--bg:var(--mb-concluida-bg);--fg:var(--mb-concluida-fg)}
+.mb[data-s=dominada]{--bg:var(--mb-dominada-bg);--fg:var(--mb-dominada-fg)}
+.mb[data-s=soon]{--bg:var(--mb-soon-bg);--fg:var(--mb-soon-fg);box-shadow:inset 0 0 0 1px var(--rule)}
+.mb.sm{font-size:11px;padding:.26em .6em .26em .34em;gap:.34em}
+.mb.big{font-size:14px;padding:.36em .9em .36em .5em}
+
+/* rosto */
+.mb-f{flex:none;width:1.45em;height:1.45em;overflow:visible;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.mb-ring{stroke-width:1.6;transition:stroke-dasharray .6s cubic-bezier(.2,.8,.2,1),stroke-dashoffset .6s}
+.mb-eyes .ey circle,.mb-mouths .mo-o{fill:currentColor;stroke:none}
+.mb .ey,.mb .mo,.mb .mb-sp{opacity:0;transition:opacity .22s,transform .3s cubic-bezier(.2,.8,.2,1)}
+.mb .ey{transform:scale(.7);transform-box:fill-box;transform-origin:center}
+.mb .mo{transform:scale(.7);transform-box:fill-box;transform-origin:center}
+.mb .mo-big{fill:currentColor;stroke:currentColor}
+.mb .brow{stroke-width:1.3}
+.mb-eyes{transform-box:fill-box;transform-origin:center}
+
+/* estado -> anel, olhos, boca */
+.mb[data-s=novo] .mb-ring,.mb[data-s=soon] .mb-ring{stroke-dasharray:5 4.3;stroke-dashoffset:0}
+.mb[data-s=lido] .mb-ring,.mb[data-s=revisar] .mb-ring,.mb[data-s=concluida] .mb-ring,.mb[data-s=dominada] .mb-ring{stroke-dasharray:100 0}
+.mb[data-s=treino] .mb-ring{stroke-dasharray:var(--p,50) calc(100 - var(--p,50));stroke-dashoffset:25}
+.mb[data-s=novo] .ey-line,.mb[data-s=soon] .ey-line,
+.mb[data-s=lido] .ey-dot,.mb[data-s=treino] .ey-side,.mb[data-s=revisar] .ey-worry,.mb[data-s=concluida] .ey-dot,.mb[data-s=dominada] .ey-arc{opacity:1;transform:none}
+.mb[data-s=novo] .mo-flat,.mb[data-s=soon] .mo-flat,.mb[data-s=lido] .mo-o,.mb[data-s=treino] .mo-slant,.mb[data-s=revisar] .mo-frown,
+.mb[data-s=concluida] .mo-smile,.mb[data-s=dominada] .mo-big{opacity:1;transform:none}
+.mb[data-s=dominada] .mb-sp{opacity:1}
+.mb-sp{stroke-width:1.2;stroke:var(--gold)}
+
+/* texto: cada troca desliza e desfoca; a largura anima de um rótulo ao outro (JS define a largura) */
+.mb-w{position:relative;display:inline-grid;overflow:hidden;transition:width .45s cubic-bezier(.2,.8,.2,1)}
+.mb-l{grid-area:1/1;display:block;transition:opacity .28s,transform .38s cubic-bezier(.2,.8,.2,1),filter .28s}
+.mb-l.out{position:absolute;left:0;top:0;opacity:0;transform:translateY(-70%);filter:blur(3px)}
+.mb-l.in{opacity:0;transform:translateY(70%);filter:blur(3px)}
+
+/* vida: pisca, balança no hover, pulo quando o estado muda; nada disso com movimento reduzido ou efeitos desligados */
+@media (prefers-reduced-motion:no-preference){
+  html[data-fx]:not([data-fx="off"]) .mb.pop .mb-f{animation:mb-pop .5s cubic-bezier(.3,1.6,.5,1)}
+  html[data-fx]:not([data-fx="off"]) .mb.big .mb-eyes{animation:mb-blink 5.6s infinite 1.2s}
+  html[data-fx]:not([data-fx="off"]) .st:hover .mb .mb-f,html[data-fx]:not([data-fx="off"]) .st:focus-visible .mb .mb-f{animation:mb-wob .5s}
+  html[data-fx]:not([data-fx="off"]) .st:hover .mb .mb-eyes{animation:mb-blink .45s}
+  html[data-fx]:not([data-fx="off"]) .mb.big[data-s=dominada] .mb-sp{animation:mb-tw 2.2s ease-in-out infinite}
+}
+@keyframes mb-pop{0%{transform:scale(1)}35%{transform:scale(1.3) rotate(-8deg)}70%{transform:scale(.94) rotate(4deg)}100%{transform:scale(1)}}
+@keyframes mb-blink{0%,92%,100%{transform:scaleY(1)}95.5%{transform:scaleY(.08)}}
+@keyframes mb-wob{0%,100%{transform:rotate(0)}30%{transform:rotate(-10deg) scale(1.12)}65%{transform:rotate(7deg)}}
+@keyframes mb-tw{0%,100%{opacity:.35}50%{opacity:1}}
+
+/* na malha de estações: selo pequeno sob o nome */
+.st .mb{margin-top:3px}
+/* cabeçalho da estação */
+.mb-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:2px 0 10px}
+/* legenda do mapa */
+.mb-leg{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center}
+.mb-leg .mb{font-size:12px}
+/* selos alinhados na base da fileira, mesmo com nomes de 1 a 4 linhas */
+.stations{align-items:stretch}
+.st .mb{margin-top:auto;align-self:center}
+.st .t{margin-bottom:4px}
