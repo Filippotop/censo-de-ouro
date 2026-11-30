@@ -81,8 +81,7 @@
     "E": "unidade"
    },
    "src": "Anexo III do edital, Matemática VI (áreas, perímetros e volumes)",
-   "dif": "difícil",
-   "ordem": true
+   "dif": "difícil"
   },
   {
    "tag": "conversão de área de terreno",
@@ -109,8 +108,7 @@
     "E": "unidade"
    },
    "src": "Anexo III do edital, Matemática VI (áreas, perímetros e volumes)",
-   "dif": "média",
-   "ordem": true
+   "dif": "média"
   },
   {
    "tag": "área de trapézio",
@@ -137,8 +135,7 @@
     "E": "formula"
    },
    "src": "Anexo III do edital, Matemática VI (áreas, perímetros e volumes)",
-   "dif": "difícil",
-   "ordem": true
+   "dif": "difícil"
   },
   {
    "tag": "figura composta com perímetro",
@@ -165,8 +162,7 @@
     "E": "formula"
    },
    "src": "Anexo III do edital, Matemática VI (áreas, perímetros e volumes)",
-   "dif": "difícil",
-   "ordem": true
+   "dif": "difícil"
   },
   {
    "tag": "volume de cilindro",
@@ -193,8 +189,7 @@
     "E": "formula"
    },
    "src": "Anexo III do edital, Matemática VI (áreas, perímetros e volumes)",
-   "dif": "média",
-   "ordem": true
+   "dif": "média"
   },
   {
    "tag": "área de círculo pelo diâmetro",
@@ -249,8 +244,7 @@
     "E": "formula"
    },
    "src": "Anexo III do edital, Matemática VI (áreas, perímetros e volumes)",
-   "dif": "média",
-   "ordem": true
+   "dif": "média"
   },
   {
    "tag": "volume de cilindro em litros",
@@ -305,8 +299,7 @@
     "E": "detalhe"
    },
    "src": "Anexo III do edital, Matemática VI (áreas, perímetros e volumes)",
-   "dif": "difícil",
-   "ordem": true
+   "dif": "difícil"
   },
   {
    "tag": "perímetro e área em hectares",
@@ -333,8 +326,7 @@
     "E": "unidade"
    },
    "src": "Anexo III do edital, Matemática VI (áreas, perímetros e volumes)",
-   "dif": "média",
-   "ordem": true
+   "dif": "média"
   }
  ],
  "cartoes": [

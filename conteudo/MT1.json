@@ -181,8 +181,7 @@
     "E": "conteudo"
    },
    "src": "Anexo III do edital, Matemática I (problemas com MDC e MMC)",
-   "dif": "difícil",
-   "ordem": true
+   "dif": "difícil"
   },
   {
    "tag": "Inteiros em saldo",
@@ -377,8 +376,7 @@
     "E": "formula"
    },
    "src": "Anexo III do edital, Matemática I (múltiplos e problemas)",
-   "dif": "difícil",
-   "ordem": true
+   "dif": "difícil"
   },
   {
    "tag": "Propriedades",
@@ -459,8 +457,7 @@
     "E": "formula"
    },
    "src": "Anexo III do edital, Matemática II (frações)",
-   "dif": "difícil",
-   "ordem": true
+   "dif": "difícil"
   },
   {
    "tag": "Divisão com quociente",

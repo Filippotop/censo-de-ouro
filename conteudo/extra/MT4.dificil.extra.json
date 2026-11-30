@@ -68,7 +68,6 @@
     "6 ha"
    ],
    "ans": "C",
-   "ordem": true,
    "ex": {
     "A": "0,15 ha vem de ⟦15.000\\text{ m}^2 \\div 100.000 = 0{,}15⟧. O fator de conversão está errado: 1 hectare são 10.000 m².",
     "B": "0,75 ha divide a área duas vezes por 2 e fica com 7.500 m². A metade do triângulo é 15.000 m².",
@@ -124,7 +123,6 @@
     "48 m²"
    ],
    "ans": "B",
-   "ordem": true,
    "ex": {
     "A": "12 m² é ⟦\\pi \\times \\text{raio externo} = 3 \\times 4⟧, sem elevar o raio ao quadrado.",
     "B": "Correta: ⟦\\text{raio externo} = 3 + 1 = 4\\text{ m}⟧; área externa = ⟦3 \\times 4^2 = 48\\text{ m}^2⟧; área do tanque = ⟦3 \\times 3^2 = 27\\text{ m}^2⟧; calçada = ⟦48 - 27 = 21\\text{ m}^2⟧.",
@@ -208,7 +206,6 @@
     "40 m²"
    ],
    "ans": "B",
-   "ordem": true,
    "ex": {
     "A": "16 m² é a área do tanque, sem a calçada. A pergunta pede só a faixa em volta.",
     "B": "Correta: ⟦\\text{lado externo} = 4 + 2 \\times 1 = 6\\text{ m}⟧; área externa = 36 m²; área do tanque = 16 m²; calçada = ⟦36 - 16 = 20\\text{ m}^2⟧.",
@@ -236,7 +233,6 @@
     "120.000 L"
    ],
    "ans": "B",
-   "ordem": true,
    "ex": {
     "A": "120 L usa 100 litros por m³ em vez de 1.000. O fator de conversão de volume está errado.",
     "B": "Correta: ⟦150\\text{ cm} = 1{,}5\\text{ m}⟧ e ⟦80\\text{ cm} = 0{,}8\\text{ m}⟧; volume = ⟦1{,}5 \\times 0{,}8 \\times 1 = 1{,}2\\text{ m}^3⟧; ⟦1{,}2\\text{ m}^3 = 1.200\\text{ litros}⟧.",

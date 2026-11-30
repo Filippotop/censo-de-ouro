@@ -96,7 +96,6 @@
     "1.545 ha"
    ],
    "ans": "C",
-   "ordem": true,
    "ex": {
     "A": "60 ha usa ⟦1\\text{ km}^2 = 10\\text{ ha}⟧, um fator errado: 1 km² tem 100 hectares.",
     "B": "150 ha é só o sítio de 1,5 km² convertido, e esquece o segundo sítio de 45 hectares.",
@@ -124,7 +123,6 @@
     "280 kg"
    ],
    "ans": "D",
-   "ordem": true,
    "ex": {
     "A": "49 kg soma 14 arrobas com 35 kg, sem converter a arroba em quilogramas.",
     "B": "175 kg usa 10 kg por arroba em vez de 15 kg: ⟦14 \\times 10 = 140⟧, mais 35.",
@@ -152,7 +150,6 @@
     "1.500,75 L"
    ],
    "ans": "C",
-   "ordem": true,
    "ex": {
     "A": "1,5 L considera só os 6 frascos e esquece o galão de 0,75 litro.",
     "B": "1,575 L trata 0,75 litro como 0,075 litro, um erro na casa decimal.",
@@ -208,7 +205,6 @@
     "265 min"
    ],
    "ans": "C",
-   "ordem": true,
    "ex": {
     "A": "42,25 min soma 2,25 horas com 40 minutos, sem converter as horas em minutos.",
     "B": "135 min esquece os 40 minutos do segundo setor.",
@@ -236,7 +232,6 @@
     "133,33 ha"
    ],
    "ans": "C",
-   "ordem": true,
    "ex": {
     "A": "31,25 ha multiplica ⟦50 \\times \\frac{5}{8}⟧ em vez de dividir. Falta achar o total de que 50 ha é a parte.",
     "B": "50 ha é só a pastagem, e a pergunta pede a área do talhão inteiro.",
@@ -292,7 +287,6 @@
     "46"
    ],
    "ans": "C",
-   "ordem": true,
    "ex": {
     "A": "31 km é o percurso do 3º dia (⟦23 + 8⟧), e não do 2º dia que a pergunta pede.",
     "B": "38 troca o sinal do −4: ⟦x + 2x + 4 + x + 8 = 96⟧, logo ⟦x = 21⟧ e o 2º dia tem ⟦2 \\times 21 − 4 = 38⟧ km.",

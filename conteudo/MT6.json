@@ -143,8 +143,7 @@
     "E": "detalhe"
    },
    "src": "Anexo III do edital, Matemática I, II e V",
-   "dif": "difícil",
-   "ordem": true
+   "dif": "difícil"
   },
   {
    "tag": "duração de trajeto",
@@ -199,8 +198,7 @@
     "E": "formula"
    },
    "src": "Anexo III do edital, Matemática I, II e V",
-   "dif": "difícil",
-   "ordem": true
+   "dif": "difícil"
   },
   {
    "tag": "média simples",
@@ -339,8 +337,7 @@
     "E": "detalhe"
    },
    "src": "Anexo III do edital, Matemática I, II e V",
-   "dif": "difícil",
-   "ordem": true
+   "dif": "difícil"
   },
   {
    "tag": "troco",
@@ -451,8 +448,7 @@
     "E": "formula"
    },
    "src": "Anexo III do edital, Matemática I, II e V",
-   "dif": "difícil",
-   "ordem": true
+   "dif": "difícil"
   },
   {
    "tag": "fração de fração",
@@ -535,8 +531,7 @@
     "E": "formula"
    },
    "src": "Anexo III do edital, Matemática I, II e V",
-   "dif": "média",
-   "ordem": true
+   "dif": "média"
   }
  ]
 }

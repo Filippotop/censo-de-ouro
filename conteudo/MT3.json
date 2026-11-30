@@ -222,7 +222,6 @@
     "3.350 m"
    ],
    "ans": "D",
-   "ordem": true,
    "ex": {
     "A": "852,35 m soma 2,35 km com 850 m como se fossem da mesma unidade, sem converter.",
     "B": "2.435 m divide 850 por 10 antes de somar (⟦850 \\div 10 = 85⟧): ⟦2.350 + 85 = 2.435⟧ m.",
@@ -250,7 +249,6 @@
     "128.750 m²"
    ],
    "ans": "D",
-   "ordem": true,
    "ex": {
     "A": "3.751,25 m² soma 1,25 hectare com 3.750 m² sem converter a unidade do primeiro talhão.",
     "B": "5.000 m² converte 1,25 hectare como 1.250 m², com fator 1.000 em vez de 10.000, e soma 3.750.",
@@ -278,7 +276,6 @@
     "480.000 g"
    ],
    "ans": "C",
-   "ordem": true,
    "ex": {
     "A": "3.200 g é o peso de uma saca só. O lote tem 15 sacas, então falta multiplicar.",
     "B": "4.800 g usa 100 em vez de 1.000 ao converter os 48 kg do lote.",
@@ -306,7 +303,6 @@
     "3.900 L"
    ],
    "ans": "B",
-   "ordem": true,
    "ex": {
     "A": "0,9 L converte o tanque para m³ (⟦1.500\\text{ L} = 1{,}5\\text{ m}^3⟧) e faz ⟦2{,}4 - 1{,}5 = 0{,}9⟧. Mas esse 0,9 está em m³ e foi marcado como litros: ⟦0{,}9\\text{ m}^3 = 900\\text{ L}⟧.",
     "B": "Correta: ⟦1\\text{ m}^3 = 1.000\\text{ L}⟧, então ⟦2{,}4\\text{ m}^3 = 2.400\\text{ L}⟧; ⟦2.400 - 1.500 = 900\\text{ L}⟧.",
@@ -362,7 +358,6 @@
     "375 min"
    ],
    "ans": "C",
-   "ordem": true,
    "ex": {
     "A": "170 min conta só a tarde (2 h 50 min) e esquece as 1 h 25 min da manhã.",
     "B": "245 min escreve 4 h 5 min no lugar de 4 h 15 min: troca 15 min por 5 min na soma.",
@@ -499,7 +494,6 @@
     "48"
    ],
    "ans": "C",
-   "ordem": true,
    "ex": {
     "A": "8 soma as duas vazões (⟦25 + 5 = 30⟧) em vez de subtrair a saída: ⟦240 \\div 30 = 8⟧.",
     "B": "9,6 ignora o cano: divide 240 litros pela vazão da bomba, 25 L por minuto, sem descontar a saída.",

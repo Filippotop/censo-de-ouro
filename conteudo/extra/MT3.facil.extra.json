@@ -96,7 +96,6 @@
     "88 domicílios"
    ],
    "ans": "C",
-   "ordem": true,
    "ex": {
     "A": "34 domicílios: ⟦x = 70 − 18 − 18 = 34⟧: subtrai os 18 domicílios duas vezes, em vez de uma.",
     "B": "35 domicílios: ⟦70 \\div 2 = 35⟧: divide o total pela quantidade de ruas, sem montar a equação.",

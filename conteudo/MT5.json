@@ -176,8 +176,7 @@
     "E": "formula"
    },
    "src": "Anexo III do edital, Matemática VII e VIII",
-   "dif": "média",
-   "ordem": true
+   "dif": "média"
   },
   {
    "tag": "variação percentual",
@@ -204,8 +203,7 @@
     "E": "formula"
    },
    "src": "Anexo III do edital, Matemática VII e VIII",
-   "dif": "difícil",
-   "ordem": true
+   "dif": "difícil"
   },
   {
    "tag": "colheita por área",
@@ -232,8 +230,7 @@
     "E": "formula"
    },
    "src": "Anexo III do edital, Matemática VII e VIII",
-   "dif": "difícil",
-   "ordem": true
+   "dif": "difícil"
   },
   {
    "tag": "conversão de hectare",
@@ -288,8 +285,7 @@
     "E": "unidade"
    },
    "src": "Anexo III do edital, Matemática VII e VIII",
-   "dif": "difícil",
-   "ordem": true
+   "dif": "difícil"
   },
   {
    "tag": "área de terreno",
@@ -400,8 +396,7 @@
     "E": "unidade"
    },
    "src": "Anexo III do edital, Matemática VII e VIII",
-   "dif": "difícil",
-   "ordem": true
+   "dif": "difícil"
   },
   {
    "tag": "produtividade por hectare",
@@ -428,8 +423,7 @@
     "E": "detalhe"
    },
    "src": "Anexo III do edital, Matemática VII e VIII",
-   "dif": "difícil",
-   "ordem": true
+   "dif": "difícil"
   },
   {
    "tag": "média de três valores",
@@ -456,8 +450,7 @@
     "E": "conteudo"
    },
    "src": "Anexo III do edital, Matemática VII e VIII",
-   "dif": "média",
-   "ordem": true
+   "dif": "média"
   },
   {
    "tag": "queda percentual",
@@ -484,8 +477,7 @@
     "E": "formula"
    },
    "src": "Anexo III do edital, Matemática VII e VIII",
-   "dif": "difícil",
-   "ordem": true
+   "dif": "difícil"
   },
   {
    "tag": "participação no total",

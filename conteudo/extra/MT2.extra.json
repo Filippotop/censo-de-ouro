@@ -25,8 +25,7 @@
     "E": "unidade"
    },
    "src": "Anexo III do edital, Matemática III (proporção)",
-   "dif": "média",
-   "ordem": true
+   "dif": "média"
   },
   {
    "tag": "Razão unitária",
@@ -137,8 +136,7 @@
     "E": "conteudo"
    },
    "src": "Anexo III do edital, Matemática III (proporção)",
-   "dif": "difícil",
-   "ordem": true
+   "dif": "difícil"
   },
   {
    "tag": "Divisão inversamente proporcional",
@@ -165,8 +163,7 @@
     "E": "detalhe"
    },
    "src": "Anexo III do edital, Matemática III (divisão proporcional)",
-   "dif": "difícil",
-   "ordem": true
+   "dif": "difícil"
   },
   {
    "tag": "Variação percentual",
@@ -277,8 +274,7 @@
     "E": "formula"
    },
    "src": "Anexo III do edital, Matemática III (regra de três)",
-   "dif": "difícil",
-   "ordem": true
+   "dif": "difícil"
   },
   {
    "tag": "Valor original",

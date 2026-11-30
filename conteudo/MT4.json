@@ -148,8 +148,7 @@
     "E": "formula"
    },
    "src": "",
-   "dif": "difícil",
-   "ordem": true
+   "dif": "difícil"
   },
   {
    "tag": "conversão para hectares",
@@ -176,8 +175,7 @@
     "E": "detalhe"
    },
    "src": "",
-   "dif": "difícil",
-   "ordem": true
+   "dif": "difícil"
   },
   {
    "tag": "área do triângulo",
@@ -232,8 +230,7 @@
     "E": "formula"
    },
    "src": "",
-   "dif": "difícil",
-   "ordem": true
+   "dif": "difícil"
   },
   {
    "tag": "volume de caixa-d'água",
@@ -343,8 +340,7 @@
     "E": "formula"
    },
    "src": "",
-   "dif": "difícil",
-   "ordem": true
+   "dif": "difícil"
   },
   {
    "tag": "figura composta",
@@ -427,8 +423,7 @@
     "E": "unidade"
    },
    "src": "",
-   "dif": "média",
-   "ordem": true
+   "dif": "média"
   },
   {
    "tag": "leitura de tabela",
@@ -483,8 +478,7 @@
     "E": "unidade"
    },
    "src": "",
-   "dif": "difícil",
-   "ordem": true
+   "dif": "difícil"
   }
  ]
 }

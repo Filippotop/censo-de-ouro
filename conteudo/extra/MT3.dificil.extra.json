@@ -12,7 +12,6 @@
     "29"
    ],
    "ans": "C",
-   "ordem": true,
    "ex": {
     "A": "21 vem de trocar o sinal do 8: ⟦x + 3x + 8 = 92⟧, então ⟦4x = 84⟧ e ⟦x = 21⟧. No enunciado, o termo é −8.",
     "B": "23 vem de ignorar o −8: ⟦x + 3x = 92⟧ e ⟦x = 23⟧. A segunda entrega perde 8 sacas, e a conta não considera isso.",
@@ -152,7 +151,6 @@
     "120 domicílios"
    ],
    "ans": "D",
-   "ordem": true,
    "ex": {
     "A": "20 é o número de domicílios que têm só água encanada (⟦50 − 30⟧). Deixa de fora os que têm energia.",
     "B": "30 é o número que tem os dois serviços. Não é o total de domicílios com pelo menos um deles.",
@@ -180,7 +178,6 @@
     "R$ 9.000"
    ],
    "ans": "C",
-   "ordem": true,
    "ex": {
     "A": "R$ 2.000 é a parte da equipe de 2 recenseadores, e não a da equipe de 4.",
     "B": "R$ 3.000 é a parte da equipe de 3 recenseadores, o valor do meio.",
@@ -208,7 +205,6 @@
     "144 kits"
    ],
    "ans": "B",
-   "ordem": true,
    "ex": {
     "A": "12 kits também divide 48 e 72 sem sobra, mas não é o maior número: 24 também divide os dois.",
     "B": "Correta: ⟦48 = 2 \\times 24⟧ e ⟦72 = 3 \\times 24⟧; 24 é o maior divisor comum de 48 e 72.",
@@ -236,7 +232,6 @@
     "R$ 102"
    ],
    "ans": "B",
-   "ordem": true,
    "ex": {
     "A": "R$ 9 é a diferença de preço entre rolo e pincel, e não o preço do pincel.",
     "B": "Correta: ⟦4p + 2(p + 9) = 120⟧, logo ⟦6p = 102⟧ e ⟦p = 17⟧. Confere: ⟦4 \\times 17 + 2 \\times 26 = 68 + 52 = 120⟧.",
