@@ -100,6 +100,15 @@ if (B && D && Array.isArray(D.edital)) {
     check(!/;/.test(u.u) && (!/adimensional/.test(u.u) || u.u === 'adimensional (não tem unidade)'), `unidade \"${u.u}\": rótulo que serviria de resposta a outra grandeza`);
   }
 
+  /* ---- Casos do "Entra no Censo?": regra com trecho literal da apostila ---- */
+  const apostila = fs.readFileSync(path.join(ROOT, 'fontes', 'apostila-12-censo-completa.txt'), 'utf8').replace(/\s+/g, ' ');
+  check(B.casos.length >= 20, 'casos: menos de 20');
+  check(B.casos.some(c => c.v) && B.casos.some(c => !c.v), 'casos: faltam os dois tipos de resposta');
+  for (const c of B.casos) {
+    check(stationIds.has(c.mod) && typeof c.v === 'boolean' && c.s && c.why && c.p >= 1 && c.p <= 68, `caso "${c.s}": campos incompletos`);
+    check(apostila.includes(c.fonte), `caso "${c.s}": o trecho "${c.fonte}" não está na apostila`);
+  }
+
   /* ---- Edital: Anexo III (Português e Matemática) e apostila (CT) ---- */
   const ed = D.edital;
   check(ed.length === 3, 'edital: precisa de três blocos (Português, Matemática e Conhecimentos Técnicos)');
