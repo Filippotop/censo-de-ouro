@@ -539,11 +539,11 @@ select{font:inherit;padding:8px 12px;border-radius:10px;border:1px solid var(--r
 .cell2.cur{outline:2px solid var(--gold);outline-offset:1px}
 .resgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
 .kpi{display:grid;gap:8px}
-/* barra de pontos do bloco com a linha de corte (50%, edital 7.1.4.3) */
+/* barra de pontos com a linha de corte (30% no total, edital 11.1) */
 .kpi .bar2{position:relative;height:8px;border-radius:4px;background:var(--sunk);overflow:visible}
 .kpi .bar2 i{display:block;height:100%;border-radius:4px;background:var(--gold)}
 .kpi .bar2.ok i{background:var(--ok)} .kpi .bar2.no i{background:var(--bad)}
-.kpi .bar2 .cut{position:absolute;left:50%;top:-4px;bottom:-4px;width:2px;background:var(--ink)}
+.kpi .bar2 .cut{position:absolute;left:30%;top:-4px;bottom:-4px;width:2px;background:var(--ink)}
 .verdict{background:var(--ok-soft)} .verdict.no{background:var(--bad-soft)}
 .pvnote{font-family:var(--read);font-size:14.5px;margin-top:10px}
 [data-st]{white-space:normal;text-align:left;max-width:100%;height:auto}
@@ -877,8 +877,8 @@ function vLinhas(){
       ${pd.done===pd.n?(()=>{ const nx=DATA.plan.find(x=>x.d>pday.d); return `<p class="fechado"><b>Dia fechado.</b>${nx?` Amanhã, ${nx.l}: ${esc(nx.foco)}.`:' Depois da prova, descanse.'} Pare aqui: dormir bem rende mais que mais uma hora.</p>`; })():''}
       ${pday.tasks.map((t,i)=>`<button class="ptk ${taskDone(pday,i)?'done':''}" data-pt="${i}"${taskGo(t)?'':' disabled'}><span class="ck" aria-hidden="true">${taskDone(pday,i)?'✓':''}</span><span>${taskDone(pday,i)?'<span class="sr">Feita: </span>':''}${taskLabel(t)}</span></button>`).join('')}
       <button class="chipbtn" id="vPl">ver o plano inteiro</button></div>`; })():'';
-  const TM=['Cartão de Confirmação aberto (sai em 26/01): local, horário do portão e trajeto conferidos','Documento original com foto e caneta esferográfica azul ou preta de corpo transparente','Prova das 13h às 17h de Brasília: sair de casa com folga para pegar o portão aberto','Sem relógio, lápis, borracha ou corretivo; celular desligado e lacrado no envelope','Ficar ao menos 2 horas na sala (sair antes elimina); o caderno só sai na última hora','Marcar uma alternativa nas 60: não há desconto por erro, e rasura ou marca dupla zera','Sem conteúdo novo: só caderno de erros, fórmulas e cartões']; // edital 03/2026: 10.1, 10.7, 10.8, 10.17 a 10.21
-  const tmin=(dl<=7)?`<div class="panel tmin"><b class="hb">Semana da prova: ${dl===0?'é hoje':dl===1?'falta 1 dia':'faltam '+dl+' dias'}</b>${TM.map((x,i)=>`<label class="tmr"><input type="checkbox" data-tm="${i}" ${S.plan['tm|'+i]?'checked':''}><span>${x}</span></label>`).join('')}<small class="muted">Regras do edital nº 03/2026, itens 10.1 a 10.21. Confira o local e o horário do portão no Cartão de Confirmação.</small></div>`:'';
+  const TM=['Cartão de Confirmação aberto (sai em 26/01): local, horário do portão e trajeto conferidos','Documento original com foto, comprovante de inscrição e caneta esferográfica azul ou preta de corpo transparente','Prova das 13h às 17h de Brasília: sair de casa com folga para pegar o portão aberto','Sem relógio, óculos escuros, boné, lápis, borracha ou corretivo; celular desligado e lacrado no envelope','Água e lanche só em embalagem transparente','Ficar ao menos 2 horas na sala (sair antes elimina); o caderno só sai na última hora','Marcar uma alternativa em cada uma das 60: em branco, marca dupla ou rasura valem zero','Sem conteúdo novo: só caderno de erros, fórmulas e cartões']; // edital 03/2026: 10.1, 10.7, 10.8 e 10.17 a 10.30
+  const tmin=(dl<=7)?`<div class="panel tmin"><b class="hb">Semana da prova: ${dl===0?'é hoje':dl===1?'falta 1 dia':'faltam '+dl+' dias'}</b>${TM.map((x,i)=>`<label class="tmr"><input type="checkbox" data-tm="${i}" ${S.plan['tm|'+i]?'checked':''}><span>${x}</span></label>`).join('')}<small class="muted">Regras do edital nº 03/2026, itens 10.1 a 10.30. Confira o local e o horário do portão no Cartão de Confirmação.</small></div>`:'';
   app.innerHTML=`
   <section class="hero">
     <div class="mission">
@@ -1127,7 +1127,7 @@ function endGame(key,score,total,lines){
   app.innerHTML=`<div class="stage"><button class="back" id="back">← Arena</button><div class="panel" style="text-align:center"><div class="eyebrow">${rec?'novo recorde':'resultado'}</div><div class="big">${score}</div><p class="muted">${esc(total)}</p></div>
     ${lines.length?`<div class="sec-title"><h2>Para revisar</h2></div><div class="tasks">${lines.map(l=>`<div class="panel" style="padding:12px 14px;font-family:var(--read)">${l}</div>`).join('')}</div>`:''}
     <div class="row" style="margin-top:16px"><button class="btn primary" id="again">Jogar de novo</button><button class="btn" id="ar">Voltar à Arena</button></div></div>`;
-  $('#back').onclick=$('#ar').onclick=()=>go('arena'); $('#again').onclick=()=>vGame();
+  $('#back').onclick=$('#ar').onclick=()=>go('arena'); $('#again').onclick=()=>vGame(); bindStations(app);
 }
 function runRounds({key,rounds,secs,renderRound}){
   let i=0,score=0,hits=0,streak=0; const miss=[];
@@ -1221,7 +1221,7 @@ function vSim(){
   const cfg=Object.assign({n:15,foco:'tudo',nivel:'misto'},S.simcfg||{});
   host().innerHTML=`<div class="sec-title"><h2>Simulado relâmpago</h2><span class="eyebrow">4 minutos por questão, como no dia (60 questões em 4 h)</span></div>
   <div class="panel" style="max-width:760px">
-    <p style="font-family:var(--read);margin-top:0">Sem correção durante a prova. As questões vêm das estações na proporção estimada de cada assunto na prova, com pelo menos 1 de cada estação a partir de 15 questões. No fim, você vê o acerto por linha e por bloco (a aprovação é 18 de 60 pontos no total, com ao menos 1 ponto em cada disciplina), as questões fáceis que errou e os tipos de erro que te pegaram.</p>
+    <p style="font-family:var(--read);margin-top:0">Sem correção durante a prova. As questões vêm das estações na proporção estimada de cada assunto na prova, com pelo menos 1 de cada estação a partir de 30 questões. No fim, você vê o acerto por linha e por bloco (a aprovação é 18 de 60 pontos no total, com ao menos 1 ponto em cada disciplina), as questões fáceis que errou e os tipos de erro que te pegaram.</p>
     <div class="eyebrow" style="margin:14px 0 8px">Quantas questões</div>
     <div class="choice" id="cn">${[10,15,20,30,60].map(n=>`<button data-n="${n}" aria-pressed="${cfg.n===n}">${n} · ${n*4} min</button>`).join('')}</div>
     <div class="eyebrow" style="margin:16px 0 8px">Foco</div>
@@ -1252,7 +1252,6 @@ function vSim(){
     SIM={qs:picked.map(q=>q.id),ans:{},cur:0,start:Date.now(),limit:picked.length*240000,running:true}; simSave(); simRun(); };
 }
 /* Cotas do simulado: cada disciplina na proporção do edital; dentro dela, as estações pelo peso estimado (mapa2023, nome herdado). */
-const PESO_DIVIDIDO={E1:2,E2:2,M2:2,M3:2,I1:2,I2:2,A1:2,A2:2};
 function simCotas(pool,n,foco){
   const disp={}; pool.forEach(q=>{ if(q.mod&&M[q.mod]) disp[q.mod]=(disp[q.mod]||0)+1; });
   const peso=id=>PESO23[id]||0; /* questões de 2023 mapeadas à estação (mapa2023): já é por estação, sem dividir */
@@ -1302,7 +1301,7 @@ function simResult(){
   const hardOk=rows.filter(r=>r.k===r.q.ans && /difícil|média/.test(r.q.dif));
   /* edital 11.1, em proporção ao tamanho do simulado; só vale com as três disciplinas */
   const disc=Object.values(byL), corte=Math.ceil(rows.length*0.3), passa=ok>=corte&&disc.every(v=>v.ok>0);
-  const veredito=disc.length<3?'':`<p id="simver" style="font-family:var(--read);margin-bottom:0"><strong>${passa?'Dentro do critério do edital':'Abaixo do critério do edital'}</strong>: corte de ${corte} de ${rows.length} no total${disc.some(v=>!v.ok)?', e uma disciplina ficou zerada':' e ao menos 1 ponto em cada disciplina'}.</p>`;
+  const veredito=disc.length<3?'':`<p id="simver" style="font-family:var(--read);margin-bottom:0"><strong>${passa?'Dentro do critério do edital':'Abaixo do critério do edital'}</strong>: corte de ${corte} de ${rows.length} no total${disc.some(v=>!v.ok)?', e há disciplina zerada':' e ao menos 1 ponto em cada disciplina'}.</p>`;
   const traps={}; rows.forEach(r=>{ if(r.k && r.k!==r.q.ans){ const t=erroKey(r.q.id,{first:r.k,trap:r.q.traps[r.k]||'conteudo'}); traps[t]=(traps[t]||0)+1; } });
   host().innerHTML=`<div class="sec-title"><h2>Resultado do simulado</h2><span class="eyebrow">${Math.round(s.time/60000)} min de ${s.qs.length*4}</span></div>
   <div class="grid2"><div class="panel"><div class="eyebrow">acertos</div><div class="big">${ok}/${s.qs.length}</div><div class="bars" style="margin-top:12px">${Object.entries(byL).map(([L,v])=>`<div class="brow lc-${L}"><span>${LINES[L].name}</span><span class="track2"><i style="width:${pct(v.ok,v.n)}%"></i></span><span class="mono">${v.ok}/${v.n}</span></div>`).join('')}</div>${veredito}</div>
@@ -1356,10 +1355,10 @@ function vPainel(){
   <div class="panel pronto" style="margin-bottom:14px"><div class="eyebrow">pronto para a prova?</div><b class="hb">${prOk} de ${pr.length} critérios atingidos</b>
     ${pr.map(x=>`<div class="pr ${x.ok?'ok':''}"><span class="ck" aria-hidden="true">${x.ok?'✓':'○'}</span><span><span class="sr">${x.ok?'Atingido: ':'Falta: '}</span>${x.t}<small class="muted" style="display:block">${x.v}</small></span></div>`).join('')}
     ${(()=>{ const c=chanceCortes(); return c?`<div class="pr ok"><span class="ck" aria-hidden="true">%</span><span>Chance estimada de passar, se a prova fosse com o seu acerto de hoje: <b>Aprovação (18 de 60 e ao menos 1 em cada disciplina) ${Math.round(c.t*100)}%</b><small class="muted" style="display:block">Conta binomial com o seu acerto de primeira, que costuma subestimar (a segunda tentativa não conta). Serve de termômetro, não de promessa.</small></span></div>`:`<div class="pr"><span class="ck" aria-hidden="true">%</span><span>Chance de passar nos cortes: responda pelo menos 15 questões de Conhecimentos Técnicos e 8 de cada uma das outras para a conta aparecer.</span></div>`; })()}
-    <p class="muted" style="font-size:12.5px;margin:8px 0 0">Os critérios são visíveis e conferíveis; nenhum número garante aprovação. Conhecimentos Técnicos vale 30 das 60 questões e é o primeiro critério de desempate, então não adianta ir bem em Português e Matemática e ficar fraco no Censo.</p></div>
+    <p class="muted" style="font-size:12.5px;margin:8px 0 0">Os critérios são visíveis e conferíveis; nenhum número garante aprovação. Conhecimentos Técnicos vale 30 das 60 questões e é o primeiro desempate depois da idade (60+), então não adianta ir bem em Português e Matemática e ficar fraco no Censo.</p></div>
   <div class="grid2">
     <div class="panel"><div class="eyebrow">por bloco da prova</div><p class="muted" style="font-family:var(--read);font-size:14px">A aprovação vale 18 de 60 pontos (30%) no total, com ao menos 1 ponto em cada disciplina. A barra é o seu acerto de primeira aqui.</p>
-      <div class="bars">${Object.entries(BLOCKS).map(([v,b])=>{ const st=volStats(v); return `<div class="brow lc-${b.lines[0]}"><span>${b.name}</span><span class="track2"><i style="width:${st.done?pct(st.ok,st.done):0}%"></i><b style="left:50%"></b></span><span class="mono">${st.done?pct(st.ok,st.done)+'%':'—'}</span></div>`; }).join('')}</div>
+      <div class="bars">${Object.entries(BLOCKS).map(([v,b])=>{ const st=volStats(v); return `<div class="brow lc-${b.lines[0]}"><span>${b.name}</span><span class="track2"><i style="width:${st.done?pct(st.ok,st.done):0}%"></i></span><span class="mono">${st.done?pct(st.ok,st.done)+'%':'—'}</span></div>`; }).join('')}</div>
       <div class="eyebrow" style="margin-top:18px">por linha</div>
       <div class="bars" style="margin-top:8px">${STUDY_LINES.map(L=>{const s=lineStats(L); return `<div class="brow lc-${L}"><span>${LINES[L].name}</span><span class="track2"><i style="width:${s.done?pct(s.ok,s.done):0}%"></i></span><span class="mono">${s.done?pct(s.ok,s.done)+'%':'—'}</span></div>`}).join('')}</div>
       <div class="eyebrow" style="margin-top:18px">por item do edital</div><p class="muted" style="font-family:var(--read);font-size:14px;margin:6px 0 0">${ed.some(x=>x.ref!=null)?'A linha preta é o seu acerto no mesmo item na última prova completa.':'Este painel mostra seu acerto por item do edital.'}</p>
@@ -1567,7 +1566,7 @@ function prontoCriterios(){
   ];
 }
 /* Chance de passar nos cortes: binomial com o seu acerto de primeira (prior de 2 acertos e 2 erros, para amostra pequena).
-   Específicas: 20 de 40. Gerais: 10 de 20 (Português + Matemática) e nenhuma das duas zerada (edital 7.1.4.3). */
+   Edital 11.1: 18 de 60 no total e ao menos 1 em cada disciplina. */
 function binom(n,p){ const d=[]; let c=Math.pow(1-p,n); d.push(c); for(let k=1;k<=n;k++){ c=c*(n-k+1)/k*p/(1-p); d.push(c); } return d; }
 function chanceCortes(){
   const el=volStats('EL'), mt=volStats('MT'), pt=volStats('PT'), P=s=>(s.ok+2)/(s.done+4);
@@ -1613,7 +1612,7 @@ function vPlano(){
   const prova=`<div class="day"><div class="dl">dom 31/01<small>prova</small></div><div><b style="font-size:16px">Cesgranrio · IBGE</b><p class="muted" style="font-family:var(--read);margin:4px 0 0">Recenseador. Data da prova: 31/01/2027.</p></div></div>`;
   app.innerHTML=`<div class="sec-title"><h2>Plano até a prova</h2><span class="eyebrow">${done} de ${tot} tarefas · ${daysLeft()} dias</span></div>
     ${DATA.plan.length?`<div class="panel" style="margin-bottom:14px"><div class="stat" style="border:0;padding:0"><div class="bar2"><i style="width:${pct(done,tot)}%"></i></div></div>
-    <p style="font-family:var(--read);margin:10px 0 0;font-size:15.5px">As estações vêm na ordem do peso de cada assunto na prova. Depois, simulado e pontos fracos; a véspera é só para reler. A prova soma 60 pontos (aprovação: 18, com ao menos 1 em cada disciplina) e o desempate começa por Conhecimentos Técnicos. As tarefas <span class="out mono" style="font-size:10px;background:var(--sunk);border-radius:4px;padding:1px 5px">fora do app</span> você marca à mão. Estações e provas se marcam sozinhas quando concluídas.</p>
+    <p style="font-family:var(--read);margin:10px 0 0;font-size:15.5px">As estações vêm na ordem do peso de cada assunto na prova. Depois, simulado e pontos fracos; a véspera é só para reler. A prova soma 60 pontos (aprovação: 18, com ao menos 1 em cada disciplina) e, depois da idade (60+), o desempate é por Conhecimentos Técnicos. As tarefas <span class="out mono" style="font-size:10px;background:var(--sunk);border-radius:4px;padding:1px 5px">fora do app</span> você marca à mão. Estações e provas se marcam sozinhas quando concluídas.</p>
     </div>
     <div>${DATA.plan.filter(p=>p.d<'2027-01-31').map(dayRow).join('')}${prova}${DATA.plan.filter(p=>p.d>'2027-01-31').map(dayRow).join('')}</div>`
     :`<p class="empty">O plano dia a dia até 31/01 chega junto com as estações. Enquanto isso, siga a Missão de hoje na tela inicial: ela já escolhe a próxima estação pelo peso na prova.</p><div>${prova}</div>`}`;

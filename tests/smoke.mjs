@@ -64,6 +64,10 @@ if (meta.nq) {
 const cotas = await page.evaluate(() => [10, 15, 20, 30, 60].map(n => { const r = { n, CT: 0, PT: 0, MT: 0 }; simCotas(DATA.questions.slice(), n, 'tudo').forEach(([id, k]) => r[id.slice(0, 2)] += k); return r; }));
 const esperado = { 10: [5, 2, 3], 15: [8, 3, 4], 20: [10, 5, 5], 30: [15, 7, 8], 60: [30, 15, 15] };
 for (const c of cotas) if (String([c.CT, c.PT, c.MT]) !== String(esperado[c.n])) falha(`simulado de ${c.n}: CT/PT/MT ${c.CT}/${c.PT}/${c.MT}, esperado ${esperado[c.n].join('/')}`);
+for (const n of [30, 60]) { const k = await page.evaluate(n => simCotas(DATA.questions.slice(), n, 'tudo').length, n); if (k !== 19) falha(`simulado de ${n} cobre só ${k} estações`); }
+await page.evaluate(() => endGame('censo', 0, '', [stationBtn('CT7')]));
+await page.click('[data-go="CT7"]');
+if (await page.evaluate(() => document.body.dataset.view) !== 'mod') falha('botão de estação no fim do jogo não abre a estação');
 await page.evaluate(() => { SIM = null; S.simcfg = { n: 60, foco: 'tudo', nivel: 'misto' }; go('treino', { s: 'sim' }); });
 await page.click('#start');
 const sim = await page.evaluate(() => { const r = { n: SIM.qs.length, min: SIM.limit / 60000 }; simFinish(); r.ver = document.querySelector('#simver')?.textContent || ''; return r; });

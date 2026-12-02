@@ -467,9 +467,9 @@ window.DATA = window.DATA || {};
     {"mod":"CT6","s":"Criatório comercial de pássaros.","v":false,"why":"Criação de pássaros não é atividade agropecuária.","p":54,"fonte":"Atividades de criação de pássaros, cães, gatos e de animais"},
     {"mod":"CT6","s":"Biotério que cria animais para experiências de laboratório.","v":false,"why":"Animais para laboratório ficam de fora.","p":54,"fonte":"destinados a experiências de laboratórios"},
     {"mod":"CT6","s":"Unidade que cria animais para produzir soros e vacinas.","v":false,"why":"Produção de soros e vacinas fica de fora.","p":54,"fonte":"à produção de soros"},
-    {"mod":"CT6","s":"Escola rural em um terreno grande, sem exploração agropecuária.","v":false,"why":"Lojas, escolas, hospitais, igrejas e domicílios não são unidades recenseáveis.","p":51,"fonte":"como lojas, escolas"},
+    {"mod":"CT6","s":"Escola rural em um terreno grande, sem exploração agropecuária.","v":false,"why":"Lojas, escolas, hospitais e igrejas sem exploração agropecuária não são unidades recenseáveis.","p":51,"fonte":"como lojas, escolas"},
     {"mod":"CT6","s":"Horta em área urbana que vende verduras na feira.","v":true,"why":"A localização, rural ou urbana, não importa.","p":55,"fonte":"Localização (área rural ou urbana)"},
-    {"mod":"CT6","s":"Produção muito pequena, de baixo valor, destinada à venda.","v":true,"why":"Tamanho e valor da produção não importam.","p":55,"fonte":"Valor da produção."},
+    {"mod":"CT6","s":"Sítio bem pequeno, com produção de baixo valor destinada à venda.","v":true,"why":"Tamanho do estabelecimento e valor da produção não importam.","p":55,"fonte":"Valor da produção."},
     {"mod":"CT6","s":"Cultivo comercial de cogumelos.","v":true,"why":"Cogumelos fazem parte da horticultura.","p":56,"fonte":"condimentares e cogumelos"},
     {"mod":"CT6","s":"Alface produzida para venda em hidroponia, sem solo.","v":true,"why":"Cultivo em outros meios, como hidroponia, é atividade agropecuária.","p":56,"fonte":"Tais como a hidroponia"},
     {"mod":"CT6","s":"Apiário que cria abelhas para vender mel.","v":true,"why":"Abelhas são criação de animais.","p":56,"fonte":"galinhas, abelhas etc."},
@@ -478,13 +478,13 @@ window.DATA = window.DATA || {};
     {"mod":"CT6","s":"Pesque-pague que cria e engorda os próprios peixes.","v":true,"why":"Com criação e engorda, o pesque-pague é estabelecimento agropecuário.","p":56,"fonte":"O pesque-pague é considerado estabelecimento agropecuário"},
     {"mod":"CT6","s":"Pesque-pague que só compra peixes já criados.","v":false,"why":"Somente compra de peixes criados não conta.","p":56,"fonte":"somente compra de peixes criados, não deve ser considerado"},
     {"mod":"CT6","s":"Coleta de açaí em mata nativa para venda.","v":true,"why":"Exploração de matas nativas, com coleta de frutos, é investigada.","p":56,"fonte":"babaçu, açaí, buriti"},
-    {"mod":"CT6","s":"Apicultor sem terra própria que instala colmeias na mata.","v":true,"why":"É produtor sem área: registra a atividade e aplica o questionário.","p":57,"fonte":"Produtor de mel que instala colmeias em matas"},
-    {"mod":"CT6","s":"Pessoa que cria animais na beira de uma estrada.","v":true,"why":"Criador em beira de estrada é produtor sem área.","p":57,"fonte":"Criador de animais em beira de estradas"},
+    {"mod":"CT6","s":"Apicultor sem área própria nem arrendada que instala colmeias na mata para vender mel.","v":true,"why":"É produtor sem área: registra a atividade e aplica o questionário.","p":57,"fonte":"Produtor de mel que instala colmeias em matas"},
+    {"mod":"CT6","s":"Criador que mantém bois na beira de uma estrada e os vende.","v":true,"why":"Criador em beira de estrada é produtor sem área.","p":57,"fonte":"Criador de animais em beira de estradas"},
     {"mod":"CT7","s":"Confinamento (boitel) só com gado de terceiros e nenhuma outra atividade agropecuária.","v":false,"why":"Sem animais próprios nem outra atividade, não é estabelecimento; o gado conta no estabelecimento do dono.","p":59,"fonte":"só serão consideradas estabelecimentos agropecuários se"},
     {"mod":"CT7","s":"Confinamento (boitel) que também tem gado próprio.","v":true,"why":"Com animais próprios, é estabelecimento; os de terceiros contam no do dono.","p":59,"fonte":"possuírem animais próprios"},
     {"mod":"CT7","s":"Sítio usado somente para lazer, sem atividade que deva ser recenseada.","v":false,"why":"Nem toda propriedade rural é estabelecimento agropecuário.","p":60,"fonte":"sítios de lazer ou unidades produtoras de vacinas"},
-    {"mod":"CT7","s":"Pomar recém-plantado, com pés ainda sem idade de produzir.","v":true,"why":"Estabelecimento novo é recenseado mesmo sem produção.","p":65,"fonte":"Estabelecimento novo apresentando pés"},
-    {"mod":"CT7","s":"Estabelecimento que perdeu toda a produção do ano por causa do clima.","v":true,"why":"Perda por razões climáticas não tira do Censo; o motivo vai em Observações do DMC.","p":65,"fonte":"Estabelecimento com perda de produção por razões climáticas"}
+    {"mod":"CT7","s":"Estabelecimento que já existia na data de referência, com pomar para venda ainda sem idade de produzir.","v":true,"why":"Estabelecimento novo é recenseado mesmo sem produção.","p":65,"fonte":"Estabelecimento novo apresentando pés"},
+    {"mod":"CT7","s":"Estabelecimento que perdeu toda a produção do ano por causa do clima.","v":true,"why":"Perda de produção por razões climáticas não tira o estabelecimento do Censo.","p":65,"fonte":"Estabelecimento com perda de produção por razões climáticas"}
   ];
 
   D.bib = { formulas: formulas, glos: glos, ancoras: ancoras, unidades: unidades, casos: casos };
