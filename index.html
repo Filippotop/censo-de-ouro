@@ -613,6 +613,7 @@ select{font:inherit;padding:8px 12px;border-radius:10px;border:1px solid var(--r
 <link rel="stylesheet" href="css/ascii.css">
 <link rel="stylesheet" href="css/grifo.css">
 <link rel="stylesheet" href="css/moody.css">
+<link rel="stylesheet" href="css/revisao.css">
 
 <header class="top">
   <div class="wrap">
@@ -864,7 +865,7 @@ function vLinhas(){
   if(rc) tasks.push({ic:'↺',t:`Refazer o seu erro na questão ${rc.num} de 2023`,s:`${rc.subj}: tente de novo e faça a questão de reforço.`,act:()=>go('treino',{s:'recal'})});
   tasks.push({ic:'↺',t:'Aquecimento: 10 questões dos seus pontos fracos',s:'Mistura estações de propósito (em matemática, misturar tipos de problema rendeu mais que estudar em bloco num ensaio com turmas). 40 minutos, sem consulta; corrija depois.',act:()=>{ SIM=null; go('treino',{s:'sim',foco:'fracos',n:10}); }});
   /* o "Próximo passo" segue o plano do dia (a primeira tarefa ainda aberta); sem plano, a primeira da lista */
-  { const pi=pday?pday.tasks.findIndex((t,i)=>!taskDone(pday,i)&&taskGo(t)):-1; nx=pi>=0?{t:'Do plano de hoje: '+strip(taskLabel(pday.tasks[pi])),s:pday.foco+'. É a primeira tarefa do dia que ainda está aberta.',act:taskGo(pday.tasks[pi])}:(tasks[0]||null); }
+  { const pi=pday?pday.tasks.findIndex((t,i)=>!taskDone(pday,i)&&taskGo(t)):-1; nx=pi>=0?{t:'Do plano de hoje: '+strip(taskLabel(pday.tasks[pi])),s:pday.foco+'. É a primeira tarefa do dia que ainda está aberta.',act:taskGo(pday.tasks[pi])}:(pday&&/^pausa/.test(pday.fase||'')&&!(pi>=0)?{t:'Hoje: '+pday.foco,s:'Dia de manutenção: o plano do IBGE começa em 07/12.',act:()=>go('plano')}:(tasks[0]||null)); }
   const bankAns=Object.entries(S.ans).filter(([id])=>!isGen(id)).map(([,a])=>a);
   const tot=DATA.questions.length, done=bankAns.length, ok=bankAns.filter(a=>a.ok).length;
   const mastered=Object.values(S.cards).filter(c=>c.box>=3).length;
@@ -2196,6 +2197,7 @@ render();
 <script src="js/pill.js" defer></script>
 <script src="js/choreo.js" defer></script>
 <script src="js/ascii.js" defer></script>
+<script src="js/revisao.js" defer></script>
 <script src="js/grifo.js" defer></script>
 <script src="pwa.js" defer></script>
 <script src="gist-sync.js" defer></script>

@@ -13,6 +13,8 @@ const TITULO = {};
 for (const id of Object.keys(PESO)) if (existe(id)) { const m = fs.readFileSync(path.join(ROOT, 'data', 'estacoes', id + '.js'), 'utf8').match(/"title":\s*"([^"]+)"/); TITULO[id] = m ? m[1] : id; }
 const ids = Object.keys(TITULO);
 
+/* INICIO: dia em que a primeira passada começa (padrão 07/12/2026, depois da outra prova do estudante em 06/12). Antes dele, só manutenção leve. */
+const INICIO = process.env.INICIO || '2026-12-07';
 const SEMANA = ['dom', 'seg', 'ter', 'qua', 'qui', 'sex', 'sáb'];
 const dias = [];
 for (let d = new Date('2026-11-28T12:00:00Z'); d <= new Date('2027-01-30T12:00:00Z'); d = new Date(d.getTime() + 864e5)) dias.push(new Date(d));
@@ -37,10 +39,15 @@ const provasReais = [['p17:PME', 'Recenseador 2017 (FGV, 40 questões)'], ['p10:
 const plano = [];
 const n1 = fase1.length;
 let seg = 0, jogos = 0;
-dias.forEach((d, idx) => {
-  const di = iso(d), fim = di >= '2027-01-25', f3 = di >= '2027-01-11', f2 = di >= '2026-12-20';
+const i0 = Math.max(0, dias.findIndex(d => iso(d) >= INICIO));
+dias.forEach((d, idx0) => {
+  const di = iso(d), fim = di >= '2027-01-25', f3 = di >= '2027-01-11', idx = idx0 - i0, f2 = idx >= n1 + 2;
   let foco, tasks = [], fase;
-  if (idx < n1 + 2 && !f2) {
+  if (idx < 0) {
+    fase = 'pausa · manutenção';
+    if (di === '2026-12-06') { foco = 'Dia de outra prova: sem estudo do IBGE'; tasks = [O('Descansar e fazer a outra prova. O plano do IBGE começa amanhã.')]; }
+    else { foco = 'Manutenção leve (a outra prova vem primeiro)'; tasks = [T('game', 'cards', 'Cartões vencidos: 10 minutos, só para não esquecer')]; }
+  } else if (idx < n1 + 2 && !f2) {
     fase = 'fase 1 · primeira passada';
     if (idx < n1) {
       const id = fase1[idx], ant = idx > 0 ? fase1[idx - 1] : null;
@@ -78,7 +85,7 @@ dias.forEach((d, idx) => {
   plano.push({ d: di, l: rot(d), foco, fase, tasks });
 });
 
-const js = `/* Gerado por tools/gera-plano.mjs. Não edite à mão: mude o gerador e rode de novo. Plano de 28/11/2026 a 30/01/2027; prova em 31/01/2027 (domingo).
+const js = `/* Gerado por tools/gera-plano.mjs. Não edite à mão: mude o gerador e rode de novo. Plano de 28/11/2026 a 30/01/2027 (primeira passada a partir de ${INICIO.slice(8)}/${INICIO.slice(5, 7)}); prova em 31/01/2027 (domingo).
    Datas e regras da prova: Edital 03/2026 (Cesgranrio). Os pesos por estação são estimativa (docs/CALIBRACAO-PROVAS.md). */
 (function (D) { D.plan = ${JSON.stringify(plano)}; })(window.DATA);
 `;

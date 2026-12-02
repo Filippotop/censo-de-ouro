@@ -115,11 +115,8 @@
       $$('[data-k]',d).forEach(b=>b.onclick=()=>{ const good=b.dataset.k==='1'; if(good) ok++; const all2=all(); const t=(all2[m]||[]).find(x=>x.id===it.id); if(t){ next(t,good); put(K.g,all2); } n++; show(); });
       $('[data-x]',d).onclick=()=>d.close(); $('[data-s]',d).focus(); };
     show(); d.showModal(); }
-  function dueNote(){ /* aviso na Início: quantos itens vencem hoje */ const now=Date.now(); let n=0; const a=all(); Object.values(a).forEach(l=>l.forEach(it=>{ if(due(it,now)) n++; })); const r=Object.values(rec()).filter(x=>x.due&&x.due<=now).length;
-    const hero=$('.hero',app); let c=$('.gr-due',app); if(!hero||!(n||r)){ if(c) c.remove(); return; }
-    const sig=n+'|'+r; if(c&&c.dataset.sig===sig) return; /* só mexe no DOM se mudou: senão o observer chama de novo, sem fim */
-    if(!c){ c=document.createElement('div'); c.className='gr-due'; hero.after(c); } c.dataset.sig=sig;
-    c.innerHTML=`<span><b>Revisão ativa:</b> ${n?`${n} grifo${n>1?'s':''} para revisar`:''}${n&&r?' · ':''}${r?`${r} seç${r>1?'ões':'ão'} para testar de memória`:''}.</span>${n?'<button type="button" class="btn primary" id="grGo">Revisar agora</button>':''}`; const b=$('#grGo',c); if(b) b.onclick=()=>review(null); }
+  function dueNote(){ if(window.revisaoHoje) revisaoHoje.draw(); } /* o aviso da Início agora é a 'Revisão de hoje' (js/revisao.js) */
+  window.grifo={review:n=>review(n)};
 
   /* ---------- montagem a cada tela ---------- */
   function mount(){ const p=document.getElementById('prose');
