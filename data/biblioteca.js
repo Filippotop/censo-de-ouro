@@ -5,6 +5,7 @@
    - bib.ancoras: números que o estudante deve saber de cor. src: 'edital' (prova e edital), 'apostila' (conferido por
      tests/biblioteca.test.mjs contra fontes/) ou 'mat' (conversões e constantes de Matemática).
    - bib.unidades: pares grandeza → unidade do jogo "Grandeza e unidade"; fam agrupa os distratores.
+   - bib.casos: situações de campo do jogo "Entra no Censo?" (apostila p. 51 a 65).
    - edital: Anexo III do edital 03/2026 (Português I–IX, Matemática I–VIII) e a apostila (CT1–CT7), cada subitem
      ligado às estações que o cobrem (mods).
    Texto entre chaves, como {V}, vira <var>V</var>. Em bib.formulas (f, sim e erros) a matemática vai entre ⟦ ⟧ em LaTeX
@@ -458,6 +459,34 @@ window.DATA = window.DATA || {};
     ] }
   ];
 
-  D.bib = { formulas: formulas, glos: glos, ancoras: ancoras, unidades: unidades };
+  /* Jogo "Entra no Censo?": v = o recenseador coleta; p = página da apostila; fonte = trecho literal conferido pelo teste. */
+  var casos = [
+    {"mod":"CT6","s":"Casa com quintal: horta, galinhas e frutas só para o lazer dos moradores.","v":false,"why":"Produção só para lazer ou passatempo não é coletada.","p":53,"fonte":"apenas produção para lazer ou passatempo"},
+    {"mod":"CT6","s":"Família que depende do que planta para comer e às vezes vende uma sobra.","v":true,"why":"Produção de subsistência é investigada, mesmo com venda eventual.","p":53,"fonte":"Produção de subsistência"},
+    {"mod":"CT6","s":"Canil que cria cães para vender.","v":false,"why":"Criação de cães não é atividade agropecuária, mesmo com venda.","p":54,"fonte":"Atividades de criação de pássaros, cães, gatos e de animais"},
+    {"mod":"CT6","s":"Criatório comercial de pássaros.","v":false,"why":"Criação de pássaros não é atividade agropecuária.","p":54,"fonte":"Atividades de criação de pássaros, cães, gatos e de animais"},
+    {"mod":"CT6","s":"Biotério que cria animais para experiências de laboratório.","v":false,"why":"Animais para laboratório ficam de fora.","p":54,"fonte":"destinados a experiências de laboratórios"},
+    {"mod":"CT6","s":"Unidade que cria animais para produzir soros e vacinas.","v":false,"why":"Produção de soros e vacinas fica de fora.","p":54,"fonte":"à produção de soros"},
+    {"mod":"CT6","s":"Escola rural em um terreno grande, sem exploração agropecuária.","v":false,"why":"Lojas, escolas, hospitais e igrejas sem exploração agropecuária não são unidades recenseáveis.","p":51,"fonte":"como lojas, escolas"},
+    {"mod":"CT6","s":"Horta em área urbana que vende verduras na feira.","v":true,"why":"A localização, rural ou urbana, não importa.","p":55,"fonte":"Localização (área rural ou urbana)"},
+    {"mod":"CT6","s":"Sítio bem pequeno, com produção de baixo valor destinada à venda.","v":true,"why":"Tamanho do estabelecimento e valor da produção não importam.","p":55,"fonte":"Valor da produção."},
+    {"mod":"CT6","s":"Cultivo comercial de cogumelos.","v":true,"why":"Cogumelos fazem parte da horticultura.","p":56,"fonte":"condimentares e cogumelos"},
+    {"mod":"CT6","s":"Alface produzida para venda em hidroponia, sem solo.","v":true,"why":"Cultivo em outros meios, como hidroponia, é atividade agropecuária.","p":56,"fonte":"Tais como a hidroponia"},
+    {"mod":"CT6","s":"Apiário que cria abelhas para vender mel.","v":true,"why":"Abelhas são criação de animais.","p":56,"fonte":"galinhas, abelhas etc."},
+    {"mod":"CT6","s":"Criação de jacarés para venda.","v":true,"why":"Jacarés fazem parte da aquicultura.","p":56,"fonte":"Criação de peixes, camarões, moluscos, jacarés e rãs"},
+    {"mod":"CT6","s":"Criação de rãs para venda.","v":true,"why":"Rãs fazem parte da aquicultura.","p":56,"fonte":"Criação de peixes, camarões, moluscos, jacarés e rãs"},
+    {"mod":"CT6","s":"Pesque-pague que cria e engorda os próprios peixes.","v":true,"why":"Com criação e engorda, o pesque-pague é estabelecimento agropecuário.","p":56,"fonte":"O pesque-pague é considerado estabelecimento agropecuário"},
+    {"mod":"CT6","s":"Pesque-pague que só compra peixes já criados.","v":false,"why":"Somente compra de peixes criados não conta.","p":56,"fonte":"somente compra de peixes criados, não deve ser considerado"},
+    {"mod":"CT6","s":"Coleta de açaí em mata nativa para venda.","v":true,"why":"Exploração de matas nativas, com coleta de frutos, é investigada.","p":56,"fonte":"babaçu, açaí, buriti"},
+    {"mod":"CT6","s":"Apicultor sem área própria nem arrendada que instala colmeias na mata para vender mel.","v":true,"why":"É produtor sem área: registra a atividade e aplica o questionário.","p":57,"fonte":"Produtor de mel que instala colmeias em matas"},
+    {"mod":"CT6","s":"Criador que mantém bois na beira de uma estrada e os vende.","v":true,"why":"Criador em beira de estrada é produtor sem área.","p":57,"fonte":"Criador de animais em beira de estradas"},
+    {"mod":"CT7","s":"Confinamento (boitel) só com gado de terceiros e nenhuma outra atividade agropecuária.","v":false,"why":"Sem animais próprios nem outra atividade, não é estabelecimento; o gado conta no estabelecimento do dono.","p":59,"fonte":"só serão consideradas estabelecimentos agropecuários se"},
+    {"mod":"CT7","s":"Confinamento (boitel) que também tem gado próprio.","v":true,"why":"Com animais próprios, é estabelecimento; os de terceiros contam no do dono.","p":59,"fonte":"possuírem animais próprios"},
+    {"mod":"CT7","s":"Sítio usado somente para lazer, sem atividade que deva ser recenseada.","v":false,"why":"Nem toda propriedade rural é estabelecimento agropecuário.","p":60,"fonte":"sítios de lazer ou unidades produtoras de vacinas"},
+    {"mod":"CT7","s":"Estabelecimento que já existia na data de referência, com pomar para venda ainda sem idade de produzir.","v":true,"why":"Estabelecimento novo é recenseado mesmo sem produção.","p":65,"fonte":"Estabelecimento novo apresentando pés"},
+    {"mod":"CT7","s":"Estabelecimento que perdeu toda a produção do ano por causa do clima.","v":true,"why":"Perda de produção por razões climáticas não tira o estabelecimento do Censo.","p":65,"fonte":"Estabelecimento com perda de produção por razões climáticas"}
+  ];
+
+  D.bib = { formulas: formulas, glos: glos, ancoras: ancoras, unidades: unidades, casos: casos };
   D.edital = edital;
 })(window.DATA);

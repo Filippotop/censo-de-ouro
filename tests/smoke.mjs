@@ -60,6 +60,25 @@ if (meta.nq) {
   const alts = await page.$$('.alt'); if (!alts.length) falha('aba Questões sem alternativas');
   else { let ex = null; for (let k = 0; k < 3 && !ex; k++) { const a = (await page.$$('.alt'))[k]; if (!a) break; await a.click(); await page.waitForTimeout(250); ex = await page.$('.ex'); } if (!ex) falha('sem explicação depois de responder'); }
 }
+/* Regras do edital 03/2026: proporção do simulado, veredito, jogo "Entra no Censo?" e checklist. */
+const cotas = await page.evaluate(() => [10, 15, 20, 30, 60].map(n => { const r = { n, CT: 0, PT: 0, MT: 0 }; simCotas(DATA.questions.slice(), n, 'tudo').forEach(([id, k]) => r[id.slice(0, 2)] += k); return r; }));
+const esperado = { 10: [5, 2, 3], 15: [8, 3, 4], 20: [10, 5, 5], 30: [15, 7, 8], 60: [30, 15, 15] };
+for (const c of cotas) if (String([c.CT, c.PT, c.MT]) !== String(esperado[c.n])) falha(`simulado de ${c.n}: CT/PT/MT ${c.CT}/${c.PT}/${c.MT}, esperado ${esperado[c.n].join('/')}`);
+for (const n of [30, 60]) { const k = await page.evaluate(n => simCotas(DATA.questions.slice(), n, 'tudo').length, n); if (k !== 19) falha(`simulado de ${n} cobre só ${k} estações`); }
+await page.evaluate(() => endGame('censo', 0, '', [stationBtn('CT7')]));
+await page.click('[data-go="CT7"]');
+if (await page.evaluate(() => document.body.dataset.view) !== 'mod') falha('botão de estação no fim do jogo não abre a estação');
+await page.evaluate(() => { SIM = null; S.simcfg = { n: 60, foco: 'tudo', nivel: 'misto' }; go('treino', { s: 'sim' }); });
+await page.click('#start');
+const sim = await page.evaluate(() => { const r = { n: SIM.qs.length, min: SIM.limit / 60000 }; simFinish(); r.ver = document.querySelector('#simver')?.textContent || ''; return r; });
+if (sim.n !== 60 || sim.min !== 240) falha(`simulado completo: ${sim.n} questões em ${sim.min} min`);
+if (!/Abaixo do critério/.test(sim.ver)) falha('simulado em branco sem veredito de eliminação: ' + sim.ver);
+await page.evaluate(() => go('game', { g: 'censo' }));
+await page.click('#rd button.opt');
+if (!/apostila p\. \d+/.test(await page.innerText('#rd'))) falha('jogo Entra no Censo sem a regra na resposta');
+const sem = await page.evaluate(() => { const d = window.daysLeft; window.daysLeft = () => 3; go('linhas'); const t = document.querySelector('.tmin')?.innerText || ''; window.daysLeft = d; return t; });
+if (!/26\/01/.test(sem) || /01\/12|8\.18/.test(sem)) falha('checklist da semana da prova com regra de outro edital: ' + sem.slice(0, 120));
+
 await browser.close(); server.close();
 if (falhas.length) { console.error(`FALHOU (${falhas.length}):\n- ` + [...new Set(falhas)].join('\n- ')); process.exit(1); }
 console.log(`smoke OK: ${tabs.length} abas, ${meta.mods.length} estações, sem erros de console nem texto de outra prova.`);

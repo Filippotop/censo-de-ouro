@@ -1,0 +1,11 @@
+/* Revisão de hoje (js/revisao.js), na Início. Tokens do app; claro e escuro vêm deles. */
+.rv-hoje{margin:14px 0;padding:16px 18px;border:1px solid var(--rule);border-radius:18px;background:var(--surface)}
+.rv-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 18px}
+.rv-top h3{margin:2px 0 4px;font-family:var(--display);font-size:18px;font-weight:700;letter-spacing:-.01em}
+.rv-top p{margin:0;font-size:13.5px;color:var(--muted);max-width:52ch}
+.rv-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.rv-chip{display:inline-flex;align-items:baseline;gap:6px;padding:7px 12px;border:1px solid var(--rule);border-radius:999px;background:var(--bg);color:var(--ink);font:inherit;font-size:13.5px;cursor:pointer}
+.rv-chip b{font-family:var(--mono);font-size:14px}
+.rv-chip small{color:var(--muted);font-size:12px}
+.rv-chip:hover{border-color:var(--gold)}
+.rv-chip:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
