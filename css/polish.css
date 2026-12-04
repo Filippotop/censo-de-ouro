@@ -44,9 +44,8 @@
 /* ---------- Superfícies: anel de 1px em vez de borda + sombra baixa ---------- */
 .panel,.stat,.line,.task,.excard,.game,.err,.fc,.aula{border-color:transparent;border-radius:var(--card-radius);box-shadow:var(--card-shadow)}
 .task.done{box-shadow:0 0 0 1px var(--ring);background:var(--sunk)}
-.btn,.chipbtn{border-radius:8px;border-color:var(--rule);transition:border-color .15s,background-color .15s,transform .1s}
+.btn,.chipbtn{border-radius:8px;border-color:var(--rule);transition:border-color .15s,background-color .15s}
 .btn:hover,.chipbtn:hover{border-color:color-mix(in srgb,var(--ink) 40%,var(--rule))}
-.btn:active,.chipbtn:active{transform:scale(.985)}
 .btn.gold{background:var(--gold);color:var(--surface);border-color:var(--gold)}
 :root[data-theme="dark"] .btn.gold{color:#17140A}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .btn.gold{color:#17140A}}
@@ -57,7 +56,6 @@
 .mission p.lead{font-size:15.5px;line-height:1.55}
 .task{transition:box-shadow .16s,background-color .16s,transform .1s}
 .task:hover{transform:none;box-shadow:0 0 0 1px color-mix(in srgb,var(--lc,var(--gold)) 45%,var(--ring)),0 6px 16px -10px rgba(0,0,0,.18);background:var(--surface)}
-.task:active{transform:scale(.995)}
 .task .ic{width:32px;height:32px;background:color-mix(in srgb,var(--lc,var(--gold)) 13%,var(--surface));color:var(--lc,var(--gold));box-shadow:none}
 .task b{font-weight:700;letter-spacing:-.005em}
 

@@ -39,7 +39,7 @@
       if(now.length&&!vtOn){
         /* Coluna da direita da Início: cortina (clip-path) de cima para baixo, em cascata; o resto sobe com desfoque curto */
         const side=now.filter(e=>e.closest('.side-home')), rest=now.filter(e=>!side.includes(e));
-        if(rest.length) gsap.from(rest,{opacity:.001,y:12,filter:document.documentElement.dataset.fx==='full'?'blur(4px)':'blur(0px)',duration:.42,ease:'power3.out',stagger:{amount:Math.min(.42,now.length*.06)},clearProps:'opacity,transform,filter'});
+        if(rest.length){ const v={opacity:.001,y:12,duration:.42,ease:'power3.out',stagger:{amount:Math.min(.42,now.length*.06)},clearProps:'opacity,transform,filter'}; if(root.dataset.fx==='full') v.filter='blur(4px)'; gsap.from(rest,v); } /* filtro só no modo completo: no leve, nenhum cartão ganha camada de filtro */
         if(side.length) gsap.from(side,{clipPath:'inset(0 0 100% 0 round 18px)',y:22,duration:.95,ease:'expo.out',stagger:{amount:.5},delay:.08,clearProps:'clipPath,transform'});
       }
       if(io) all.filter(e=>e.matches('.line')&&!now.includes(e)).forEach(e=>io.observe(e)); // linha fora da tela liga quando aparecer

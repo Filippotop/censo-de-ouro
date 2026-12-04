@@ -832,7 +832,12 @@ function nextModules(k){ return DATA.modules.slice().sort((a,b)=>priority(b)-pri
 let view='linhas', param=null;
 function go(v,p){ view=v; param=p||null; if(v==='mod'&&param){ lsSet('cdo-last',{id:param.id,tab:param.tab||'teoria',t:Date.now()}); } closePop(); render(); window.scrollTo({top:0}); }
 $('#tabs').addEventListener('click',e=>{const b=e.target.closest('button'); if(!b) return; const f=()=>go(b.dataset.v), fx=document.documentElement.dataset.fx;
-  if(document.startViewTransition&&fx&&fx!=='off') document.startViewTransition(f); else f(); /* troca de aba com fusão nativa (View Transitions); sem suporte ou com animações desligadas, troca direta */ });
+  /* troca de aba com fusão nativa (View Transitions) só por toque/mouse; teclado (detail 0), sem suporte ou com animações desligadas, troca direta.
+     A aba ativa muda na hora (o cabeçalho é a camada viva cdo-top), sem esperar a captura da tela antiga. */
+  if(document.startViewTransition&&fx&&fx!=='off'&&e.detail!==0){
+    document.querySelectorAll('#tabs button').forEach(x=>x.setAttribute('aria-current',String(x===b)));
+    document.startViewTransition(f);
+  } else f(); });
 $('#brand').addEventListener('click',()=>go('linhas'));
 function render(){
   regGen();

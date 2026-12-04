@@ -66,14 +66,14 @@ header.top::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1p
 
 /* Transições entre telas: deslize direcional nas abas, abertura em círculo ao abrir estação/tarefa */
 @media (prefers-reduced-motion:no-preference){
-  html[data-vt="fwd"]::view-transition-old(root){animation:pro-out-l .26s cubic-bezier(.23,1,.32,1) both}
-  html[data-vt="fwd"]::view-transition-new(root){animation:pro-in-r .38s cubic-bezier(.23,1,.32,1) both}
-  html[data-vt="back"]::view-transition-old(root){animation:pro-out-r .26s cubic-bezier(.23,1,.32,1) both}
-  html[data-vt="back"]::view-transition-new(root){animation:pro-in-l .38s cubic-bezier(.23,1,.32,1) both}
-  @keyframes pro-out-l{to{opacity:0;translate:-28px 0}} @keyframes pro-out-r{to{opacity:0;translate:28px 0}}
-  @keyframes pro-in-r{from{opacity:0;translate:28px 0}} @keyframes pro-in-l{from{opacity:0;translate:-28px 0}}
+  html[data-vt="fwd"]::view-transition-old(root){animation:pro-out-l .15s cubic-bezier(.23,1,.32,1) both}
+  html[data-vt="fwd"]::view-transition-new(root){animation:pro-in-r .25s cubic-bezier(.23,1,.32,1) both}
+  html[data-vt="back"]::view-transition-old(root){animation:pro-out-r .15s cubic-bezier(.23,1,.32,1) both}
+  html[data-vt="back"]::view-transition-new(root){animation:pro-in-l .25s cubic-bezier(.23,1,.32,1) both}
+  @keyframes pro-out-l{to{opacity:0;translate:-8px 0}} @keyframes pro-out-r{to{opacity:0;translate:8px 0}}
+  @keyframes pro-in-r{from{opacity:0;translate:8px 0}} @keyframes pro-in-l{from{opacity:0;translate:-8px 0}}
   html[data-vt="reveal"]::view-transition-old(root){animation:none;mix-blend-mode:normal}
-  html[data-vt="reveal"]::view-transition-new(root){animation:pro-circle .62s cubic-bezier(.23,1,.32,1) both;mix-blend-mode:normal}
+  html[data-vt="reveal"]::view-transition-new(root){animation:pro-circle .4s cubic-bezier(.23,1,.32,1) both;mix-blend-mode:normal}
   @keyframes pro-circle{from{clip-path:circle(0 at var(--vx,50%) var(--vy,50%))}to{clip-path:circle(150vmax at var(--vx,50%) var(--vy,50%))}}
 }
 
@@ -82,3 +82,12 @@ header.top::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1p
 
 /* cartões de linha: sem repintura do gradiente ao rolar sob o mouse (só o contorno muda) */
 html[data-fx]:not([data-fx="off"]) .line:hover{background-image:none}
+/* Pressão vence o hover: sem subir 2px enquanto o dedo/mouse aperta (a escala .96 vem de allo.css, uma vez só). */
+@media (prefers-reduced-motion:no-preference){
+  html[data-fx]:not([data-fx="off"]) :is(.task,.game,.excard,.aula,.next):active{translate:0 0}
+}
+/* Animações desligadas (Aa ou "reduzir movimento"): nada anima nem escala; o cartão-resumo vira na hora. */
+html[data-fx="off"] *,html[data-fx="off"] *::before,html[data-fx="off"] *::after{transition-duration:0s!important;transition-delay:0s!important;animation:none!important}
+html[data-fx="off"] :is(.btn,.chipbtn,.task,.game,.excard,.alt,.at,.bL):is(:hover,:active),
+html[data-fx="off"] .st:hover .c,html[data-fx="off"] .next:is(:hover,:active) .cta,
+html[data-fx="off"] .next:hover .cta :is(svg,.go){transform:none}
