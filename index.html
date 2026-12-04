@@ -460,9 +460,6 @@ input:focus-visible,textarea:focus-visible,select:focus-visible{outline:2px soli
   .layout2{grid-template-columns:minmax(0,1fr)}
   .side{display:none}
   .toc-m{display:block;margin-bottom:var(--sp-3);border-bottom:1px solid var(--rule)}
-  .mod-head>.row{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
-  .mod-head>.row::-webkit-scrollbar{display:none}
-  .mod-head>.row>*{flex:none}
   .opts{grid-template-columns:1fr}
   .brow{grid-template-columns:100px 1fr 44px}
   .heat .hl{grid-template-columns:1fr}
@@ -872,8 +869,11 @@ function vLinhas(){
   const el=volStats('EL'), mt=volStats('MT'), pt=volStats('PT');
   const open=DATA.modules.filter(m=>STUDY_LINES.includes(m.line)&&!m.emBreve);
   const dl=daysLeft();
+  /* Uma ação só: com tarefa aberta no plano, o botão mora no cartão do plano; senão, no cartão "Próximo passo". */
+  const doPlano=!!(pday&&pday.tasks.some((t,i)=>!taskDone(pday,i)&&taskGo(t)));
   const hoje=pday?(()=>{ const pd=planDone(pday); return `<div class="panel hoje"><div class="eyebrow">${pday.l} · ${planFase(pday.d)}</div><b class="hb">Plano de hoje: ${esc(pday.foco)}</b>
       <div class="bar2"><i style="width:${pct(pd.done,pd.n)}%"></i></div><small class="muted">${pd.done} de ${pd.n} tarefas feitas${pd.done===pd.n?'. Dia fechado.':''}</small>
+      ${doPlano?`<button class="btn primary" data-nx="1" style="display:inline-flex;align-items:center;justify-content:center;gap:6px">Começar ${ICON.go}</button>`:''}
       ${pd.done===pd.n?(()=>{ const nx=DATA.plan.find(x=>x.d>pday.d); return `<p class="fechado"><b>Dia fechado.</b>${nx?` Amanhã, ${nx.l}: ${esc(nx.foco)}.`:' Depois da prova, descanse.'} Pare aqui: dormir bem rende mais que mais uma hora.</p>`; })():''}
       ${pday.tasks.map((t,i)=>`<button class="ptk ${taskDone(pday,i)?'done':''}" data-pt="${i}"${taskGo(t)?'':' disabled'}><span class="ck" aria-hidden="true">${taskDone(pday,i)?'✓':''}</span><span>${taskDone(pday,i)?'<span class="sr">Feita: </span>':''}${taskLabel(t)}</span></button>`).join('')}
       <button class="chipbtn" id="vPl">ver o plano inteiro</button></div>`; })():'';
@@ -883,10 +883,11 @@ function vLinhas(){
   <section class="hero">
     <div class="mission">
       <div class="eyebrow">Missão de hoje · ${new Date().toLocaleDateString('pt-BR',{weekday:'long',day:'numeric',month:'long'})}</div>
-      <h2>${done===0?'Comece pela estação que mais pesa na prova.':'Continue de onde parou. A ordem abaixo já considera seus erros.'}</h2>
-      ${done===0?'<p class="lead">A missão escolhe as estações pelo peso estimado de cada assunto na prova (Conhecimentos Técnicos vale 30 das 60 questões) e pelo que você errou aqui.</p>':''}
-      ${tmin}${hoje}
-      ${nx?`<button class="next ${nx.lc?'lc-'+nx.lc:''}" data-nx="1"><span class="eyebrow">Próximo passo</span><b>${esc(nx.t)}</b><small>${esc(nx.s)}</small><span class="cta">Começar ${ICON.go}</span></button>`:''}
+      <h2>${doPlano?'Hoje, o plano é este.':done===0?'Comece pela estação que mais pesa na prova.':'Continue de onde parou. A ordem abaixo já considera seus erros.'}</h2>
+      ${done===0&&!pday?'<p class="lead">A missão escolhe as estações pelo peso estimado de cada assunto na prova (Conhecimentos Técnicos vale 30 das 60 questões) e pelo que você errou aqui.</p>':''}
+      ${hoje}
+      ${nx&&!doPlano?`<button class="next ${nx.lc?'lc-'+nx.lc:''}" data-nx="1"><span class="eyebrow">Próximo passo</span><b>${esc(nx.t)}</b><small>${esc(nx.s)}</small><span class="cta">Começar ${ICON.go}</span></button>`:''}
+      ${tmin}
       <div class="tasks">${tasks.map((t,i)=>i===0?'':`<button class="task ${t.done?'done':''} ${t.lc?'lc-'+t.lc:''}" data-i="${i}"><span class="ic">${TASK_IC[t.ic]||esc(t.ic)}</span><span><b>${esc(t.t)}</b><small>${esc(t.s)}</small></span><span class="go" aria-hidden="true">${ICON.go}</span></button>`).join('')}</div>
     </div>
     <aside class="side-home">
@@ -917,7 +918,7 @@ function vLinhas(){
         return `<button class="st ${cls}" data-m="${m.id}" title="${esc(m.title)}">${m.faixa==='A'?'<span class="fa">A</span>':''}<span class="c"></span><span class="code">${m.id}</span><span class="t">${esc(m.title.split(/[:(]/)[0])}</span>${(()=>{const r=modStatus(m.id); return moody.html(r.s,{sm:1,p:r.p,mod:m.id});})()}</button>`}).join('')}</div></div>`:'<p class="soon-line">Estações em breve.</p>'}</div>`}).join('')}
   <div class="legend mb-leg" role="group" aria-label="Estados das estações">${['novo','lido','treino','revisar','concluida','dominada'].map(k=>moody.html(k,{p:k==='treino'?.5:null})).join('')}<span><i style="box-shadow:0 0 0 2px var(--ok)"></i>anel verde: tudo certo</span><span><i style="box-shadow:0 0 0 2px var(--bad)"></i>anel vermelho: menos de 2 de 3</span><span><b class="chip A">A</b> pesa mais na prova</span></div>`;
   app.querySelectorAll('.task').forEach(b=>b.onclick=()=>tasks[+b.dataset.i].act());
-  const nb=app.querySelector('.next'); if(nb) nb.onclick=()=>nx.act();
+  const nb=app.querySelector('[data-nx]'); if(nb) nb.onclick=()=>nx.act();
   app.querySelectorAll('[data-at]').forEach(b=>b.onclick=()=>({aq:()=>{SIM=null;go('treino',{s:'sim',foco:'fracos',n:10});},sim:()=>{SIM=null;go('treino',{s:'sim'});},err:()=>go('treino',{s:'erros'}),car:()=>go('game',{g:'cards'}),ct:()=>go('biblioteca',{s:'contas'}),bib:()=>go('biblioteca')})[b.dataset.at]());
   app.querySelectorAll('.ptk').forEach(b=>b.onclick=()=>{ const g=taskGo(pday.tasks[+b.dataset.pt]); if(g) g(); });
   if($('#vPl')) $('#vPl').onclick=()=>go('plano');
@@ -954,7 +955,7 @@ function vMod(){
       <div class="callout" style="margin-top:24px"><strong>Terminou a leitura?</strong> Confira as fórmulas, vire os cartões-resumo e ${m.qs.length?`depois faça ${m.qs.length===1?'a questão':'as '+m.qs.length+' questões'}`:'responda o V ou F (as questões desta estação chegam em breve)'}. A teoria fica marcada como lida.</div>
       <div class="row"><button class="btn primary" id="toResumo">Ir para os cartões-resumo →</button></div></article>
       <aside class="side"><div class="eyebrow">Nesta estação</div><nav class="toc" id="toc"></nav></aside></div>`;
-    const hs=[...body.querySelectorAll('.prose h4')]; hs.forEach((h,i)=>h.id='s'+i);
+    const hs=[...body.querySelectorAll('.prose .block>h2')]; hs.forEach((h,i)=>h.id='s'+i);
     const tocHtml=hs.map((h,i)=>`<a href="#s${i}" data-i="${i}">${esc(h.textContent)}</a>`).join('');
     $('#toc').innerHTML=tocHtml; $('#tocm').innerHTML=tocHtml; $('#tocm').previousElementSibling.textContent=`Nesta estação · ${plural(hs.length,'seção','seções')}`;
     body.querySelectorAll('.toc a').forEach(a=>a.onclick=e=>{e.preventDefault(); const d=a.closest('details'); if(d) d.open=false; hs[+a.dataset.i].scrollIntoView({behavior:'smooth',block:'start'});});

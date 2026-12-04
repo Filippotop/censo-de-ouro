@@ -79,6 +79,20 @@ if (!/apostila p\. \d+/.test(await page.innerText('#rd'))) falha('jogo Entra no 
 const sem = await page.evaluate(() => { const d = window.daysLeft; window.daysLeft = () => 3; go('linhas'); const t = document.querySelector('.tmin')?.innerText || ''; window.daysLeft = d; return t; });
 if (!/26\/01/.test(sem) || /01\/12|8\.18/.test(sem)) falha('checklist da semana da prova com regra de outro edital: ' + sem.slice(0, 120));
 
+/* Início com uma ação visível, sumário preenchido, selos e contador dentro da tela. */
+await page.evaluate(() => { go('linhas'); scrollTo(0, 0); }); await page.waitForTimeout(900);
+const acao = await page.evaluate(() => { const b = [...document.querySelectorAll('.mission [data-nx]')]; return { n: b.length, fundo: b[0]?.getBoundingClientRect().bottom }; });
+if (acao.n !== 1 || !(acao.fundo < 780)) falha(`Início: ${acao.n} botões de ação, fundo em ${acao.fundo}px`);
+for (const id of meta.mods) {
+  const e = await page.evaluate(id => { go('mod', { id, tab: 'teoria' }); return { toc: document.querySelectorAll('#tocm a').length, fora: [...document.querySelectorAll('.mod-head>.row>*')].filter(x => x.getBoundingClientRect().right > innerWidth).length }; }, id);
+  if (!e.toc || e.fora) falha(`${id}: ${e.toc} seções no sumário, ${e.fora} selos fora da tela`);
+}
+for (const w of [1100, 1280]) {
+  await page.setViewportSize({ width: w, height: 800 }); await page.evaluate(() => go('linhas')); await page.waitForTimeout(600);
+  const t = await page.evaluate(() => { const r = s => document.querySelector(s).getBoundingClientRect(); return { dir: r('#count').right, aba: r('#tabs button:last-child').right, busca: r('#sq').left, larg: r('#sq').width }; });
+  if (t.dir > w || t.aba > t.busca || t.larg < 90) falha(`topo em ${w}px: contador até ${Math.round(t.dir)}, última aba ${Math.round(t.aba)}, busca de ${Math.round(t.busca)} com ${Math.round(t.larg)}px`);
+}
+
 await browser.close(); server.close();
 if (falhas.length) { console.error(`FALHOU (${falhas.length}):\n- ` + [...new Set(falhas)].join('\n- ')); process.exit(1); }
 console.log(`smoke OK: ${tabs.length} abas, ${meta.mods.length} estações, sem erros de console nem texto de outra prova.`);
