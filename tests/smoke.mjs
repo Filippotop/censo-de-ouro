@@ -84,7 +84,7 @@ await page.evaluate(() => { go('linhas'); scrollTo(0, 0); }); await page.waitFor
 const acao = await page.evaluate(() => { const b = [...document.querySelectorAll('.mission [data-nx]')]; return { n: b.length, fundo: b[0]?.getBoundingClientRect().bottom }; });
 if (acao.n !== 1 || !(acao.fundo < 780)) falha(`Início: ${acao.n} botões de ação, fundo em ${acao.fundo}px`);
 for (const id of meta.mods) {
-  const e = await page.evaluate(id => { go('mod', { id, tab: 'teoria' }); return { toc: document.querySelectorAll('#tocm a').length, fora: [...document.querySelectorAll('.mod-head>.row>*')].filter(x => x.getBoundingClientRect().right > innerWidth).length }; }, id);
+  const e = await page.evaluate(id => { go('mod', { id, tab: 'teoria' }); return { toc: document.querySelectorAll('#tocm a').length, fora: [...document.querySelectorAll('.mh-nav>*, .mod-head>.mh-data')].filter(x => x.getBoundingClientRect().right > innerWidth || x.scrollWidth > x.clientWidth + 1).length }; }, id);
   if (!e.toc || e.fora) falha(`${id}: ${e.toc} seções no sumário, ${e.fora} selos fora da tela`);
 }
 for (const w of [1100, 1280]) {

@@ -890,7 +890,7 @@ function vLinhas(){
   const rc=DATA.recal.find(r=>!S.recal[r.vol+r.num]);
   const tasks=[]; let nx=null;
   const last=lsGet('cdo-last'); if(last&&M[last.id]&&!M[last.id].emBreve){ const lm=M[last.id], ls=modStats(lm.id); if(ls.done<ls.n) tasks.push({lc:lm.line,ic:'▸',t:`Continuar: ${lm.id} · ${lm.title}`,s:`Você parou em ${({teoria:'Teoria',formulas:'Fórmulas',resumo:'Cartões-resumo',vf:'V ou F',q:'Questões',tutor:'Tutor',notas:'Anotações'})[last.tab]||'Teoria'} · ${ls.done}/${ls.n} questões`,act:()=>go('mod',{id:lm.id,tab:last.tab})}); }
-  nm.forEach(m=>{const s=modStats(m.id); tasks.push({lc:m.line,ic:m.id,t:`${m.id} · ${m.title}`,s: s.read? `Teoria lida. Faltam ${s.n-s.done} de ${s.n} questões.` : `Faixa ${m.faixa} · ${plural(PESO23[m.id]||0,'questão','questões')} na prova (estimativa) · itens ${m.itens}`,act:()=>go('mod',{id:m.id,tab:s.read?'q':'teoria'})});});
+  nm.forEach(m=>{const s=modStats(m.id); tasks.push({lc:m.line,ic:m.id,t:`${m.id} · ${m.title}`,s: s.read? `Teoria lida. Faltam ${s.n-s.done} de ${s.n} questões.` : `Faixa ${m.faixa} · ${plural(PESO23[m.id]||0,'questão','questões')} na prova (estimativa) · ${itensTxt(m)}`,act:()=>go('mod',{id:m.id,tab:s.read?'q':'teoria'})});});
   if(DATA.cards.length) tasks.push({ic:'◷',t:`Revisar ${Math.min(15,due)} cartões de véspera`,s:due? `${due} cartões vencidos hoje. Leva uns 6 minutos.`:'Nenhum cartão vencido. Volte amanhã.',act:()=>go('game',{g:'cards'}),done:!due});
   if(rc) tasks.push({ic:'↺',t:`Refazer o seu erro na questão ${rc.num} de 2023`,s:`${rc.subj}: tente de novo e faça a questão de reforço.`,act:()=>go('treino',{s:'recal'})});
   tasks.push({ic:'↺',t:'Aquecimento: 10 questões dos seus pontos fracos',s:'Mistura estações de propósito (em matemática, misturar tipos de problema rendeu mais que estudar em bloco num ensaio com turmas). 40 minutos, sem consulta; corrija depois.',act:()=>{ SIM=null; go('treino',{s:'sim',foco:'fracos',n:10}); }});
@@ -961,15 +961,23 @@ function vLinhas(){
 }
 
 /* ---------- MODULE ---------- */
+/* "Itens" do edital: número de item vira "Itens 1.2 do edital"; referência textual (Apostila p. 3 a 10, Anexo III: ...) fica como está. */
+function itensTxt(m){ const t=String(m.itens||'').trim(); return /^\d/.test(t)?`Itens ${t} do edital`:t?`Edital: ${t}`:''; }
+/* Subabas numa linha com rolagem lateral: a ativa fica à vista e, depois do clique (que redesenha), o foco volta para ela. */
+function subtabScroll(){ app.querySelectorAll('.subtabs').forEach(t=>{ const b=t.querySelector('button[aria-current="true"]'); if(b&&t.scrollWidth>t.clientWidth) t.scrollLeft=Math.max(0,b.offsetLeft-t.clientWidth/2+b.offsetWidth/2); }); }
+function subtabFocus(){ const b=app.querySelector('.subtabs button[aria-current="true"]'); if(b) b.focus({preventScroll:true}); subtabScroll(); }
 function vMod(){
   const m=M[param&&param.id]; if(!m||m.emBreve){ view='linhas'; param=null; return render(); }
   const tab=param.tab||'teoria'; const s=modStats(m.id);
   const lineAll=DATA.modules.filter(x=>x.line===m.line); const lineMods=lineAll.filter(x=>!x.emBreve); const idx=lineMods.indexOf(m);
+  const lerMin=Math.max(3,Math.round(strip(m.html).split(/\s+/).length/180)), nPv=PESO23[m.id]||0;
+  /* Cabeçalho curto (rodada 2): título + uma linha de dados (código, faixa, questões na prova, minutos de leitura). O selo de estado
+     fica na linha do "voltar"; a nota e os itens do edital só na Teoria. */
   app.innerHTML=`<div class="lc-${m.line}">
-    <button class="back" id="back">← mapa das linhas</button>
-    <div class="mod-head"><div class="row" tabindex="0" role="group" aria-label="Dados da estação"><span class="eyebrow">Linha ${LINES[m.line].name} · estação ${lineAll.indexOf(m)+1} de ${lineAll.length}</span><span class="chip ${m.faixa}">Faixa ${m.faixa}</span><span class="chip">Itens ${esc(m.itens||'')} do edital</span><span class="chip">${plural(PESO23[m.id]||0,'questão','questões')} na prova (estimativa)</span><span class="chip">leitura ~${Math.max(3,Math.round(strip(m.html).split(/\s+/).length/180))} min</span></div>
-      <div class="mb-row">${(()=>{ const r=modStatus(m.id), pv=(window.__mbPrev=window.__mbPrev||{})[m.id], ini=pv&&pv.s!==r.s?pv:r; window.__mbPrev[m.id]=r; if(pv&&pv.s!==r.s) setTimeout(moody.refresh,60); return moody.html(ini.s,{big:1,p:ini.p,mod:m.id}); })()}</div>
-      <h1>${m.id} · ${esc(m.title)}</h1>${m.note?`<p class="note">${m.note}</p>`:''}</div>
+    <div class="mh-nav"><button class="back" id="back">← mapa das linhas</button><div class="mb-row">${(()=>{ const r=modStatus(m.id), pv=(window.__mbPrev=window.__mbPrev||{})[m.id], ini=pv&&pv.s!==r.s?pv:r; window.__mbPrev[m.id]=r; if(pv&&pv.s!==r.s) setTimeout(moody.refresh,60); return moody.html(ini.s,{big:1,p:ini.p,mod:m.id}); })()}</div></div>
+    <div class="mod-head"><h1>${m.id} · ${esc(m.title)}</h1>
+      <p class="mh-data" title="Linha ${esc(LINES[m.line].name)} · estação ${lineAll.indexOf(m)+1} de ${lineAll.length}"><span class="mh-c">${m.id}</span> · Faixa ${m.faixa} · ~${plural(nPv,'questão','questões')} na prova<span class="sr-only"> (estimativa)</span> · ${lerMin} min</p>
+      ${tab==='teoria'&&m.note?`<p class="note">${m.note}</p>`:''}${tab==='teoria'&&m.itens?`<p class="mh-itens">${esc(itensTxt(m))}</p>`:''}</div>
     <div class="subtabs">
       ${[['teoria','Teoria'],...(m.formulas&&m.formulas.length?[['formulas','Fórmulas']]:[]),['resumo','Cartões-resumo'],['vf','V ou F'],['q',`Questões ${s.done}/${s.n}`],['notas',S.snotes[m.id]?'Anotações ●':'Anotações'],['tutor','Pergunte ao tutor']].map(([k,l])=>`<button data-t="${k}" aria-current="${k===tab}" class="${k==='tutor'?'tutor-only':''}">${l}</button>`).join('')}
     </div>
@@ -981,7 +989,8 @@ function vMod(){
   $('#back').onclick=()=>go('linhas');
   if($('#prev')) $('#prev').onclick=()=>go('mod',{id:lineMods[idx-1].id,tab:'teoria'});
   if($('#next')) $('#next').onclick=()=>go('mod',{id:lineMods[idx+1].id,tab:'teoria'});
-  app.querySelectorAll('.subtabs button').forEach(b=>b.onclick=()=>{param.tab=b.dataset.t; lsSet('cdo-last',{id:m.id,tab:param.tab,t:Date.now()}); vMod();});
+  app.querySelectorAll('.subtabs button').forEach(b=>b.onclick=()=>{param.tab=b.dataset.t; lsSet('cdo-last',{id:m.id,tab:param.tab,t:Date.now()}); vMod(); subtabFocus();});
+  subtabScroll();
   const body=$('#modbody');
   if(tab==='teoria'){
     body.innerHTML=`<div class="layout2"><article class="prose estacao" id="prose"><details class="toc-m"><summary>Nesta estação</summary><nav class="toc" id="tocm"></nav></details>${modHtml(m)}
@@ -1459,7 +1468,7 @@ const norm = s => String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLo
 const lineOf = mod => mod&&M[mod]? M[mod].line : (mod? mod[0] : 'E');
 function subtabs(items,cur,onpick){
   const html=`<div class="subtabs">${items.map(([k,l])=>`<button data-t="${k}" aria-current="${k===cur}">${l}</button>`).join('')}</div>`;
-  setTimeout(()=>app.querySelectorAll('.subtabs button').forEach(b=>b.onclick=()=>onpick(b.dataset.t)),0);
+  setTimeout(()=>{ app.querySelectorAll('.subtabs button').forEach(b=>b.onclick=()=>{ onpick(b.dataset.t); subtabFocus(); }); subtabScroll(); },0); /* o redesenho recria os botões: o foco volta à subaba ativa */
   return html;
 }
 function stationBtn(mod){ if(M[mod]&&M[mod].emBreve) return `<span class="chip">${mod} · em breve</span>`; return `<button class="chipbtn lc-${lineOf(mod)}" data-go="${mod}" style="border-color:var(--lc);color:var(--lc)">${mod}</button>`; }

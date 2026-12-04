@@ -69,6 +69,21 @@ if (!/Questão 3 de/.test(await page.textContent('#qpos'))) falha('reabrir não 
 const rol = await page.evaluate(() => document.documentElement.scrollHeight);
 if (rol > 6000) falha(`aba Questões ainda rola ${rol}px`);
 
+/* ---- G2: cabeçalho curto, subabas numa linha, foco volta à subaba, texto dos itens ---- */
+const g2 = await page.evaluate(() => { go('mod', { id: 'CT1', tab: 'q' }); scrollTo(0, 0); const h = document.querySelector('.mod-head').getBoundingClientRect(), t = document.querySelector('.subtabs').getBoundingClientRect();
+  return { h: Math.round(h.height), sub: Math.round(t.height), corpo: Math.round(document.getElementById('modbody').getBoundingClientRect().top) }; });
+if (g2.h > 120) falha(`.mod-head com ${g2.h}px na aba Questões`);
+if (g2.sub > 60) falha(`subabas em mais de uma linha (${g2.sub}px)`);
+if (g2.corpo > 400) falha(`a questão só começa em y=${g2.corpo}`);
+await page.click('.subtabs button[data-t="vf"]'); await page.waitForTimeout(150);
+const foco = await page.evaluate(() => ({ t: document.activeElement.dataset.t, cur: document.activeElement.getAttribute('aria-current') }));
+if (foco.t !== 'vf' || foco.cur !== 'true') falha('depois de clicar na subaba o foco não voltou ao botão ativo: ' + JSON.stringify(foco));
+const itens = await page.evaluate(() => DATA.modules.filter(m => !m.emBreve).map(m => { go('mod', { id: m.id, tab: 'teoria' }); return document.getElementById('app').innerText; }).join(' '));
+if (/Itens Apostila|Itens Anexo/i.test(itens)) falha('texto "Itens Apostila/Anexo ... do edital" ainda aparece');
+await page.evaluate(() => { param = { s: 'erros' }; go('treino', { s: 'erros' }); });
+await page.click('.subtabs button[data-t="sim"]'); await page.waitForTimeout(150);
+if (await page.evaluate(() => document.activeElement.dataset.t) !== 'sim') falha('Treino: foco não voltou à subaba clicada');
+
 await browser.close(); server.close();
 if (falhas.length) { console.error('estrutura FALHOU (' + falhas.length + '):' + String.fromCharCode(10) + '- ' + [...new Set(falhas)].join(String.fromCharCode(10) + '- ')); process.exit(1); }
-console.log(`estrutura OK: uma questão por vez (rolagem ${rol}px), foco depois do erro, teclado e posição mantida.`);
+console.log(`estrutura OK: uma questão por vez (rolagem ${rol}px), foco depois do erro, teclado e posição mantida; cabeçalho ${g2.h}px e subabas em 1 linha.`);
