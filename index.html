@@ -171,7 +171,7 @@ main{padding-block:22px 80px}
 .prose{font-family:var(--read);font-size:calc(17px*var(--scale));line-height:1.62;max-width:52ch}
 .prose h2{font-size:calc(22px*var(--scale));line-height:1.25;margin:32px 0 8px}
 .prose h3{font-size:calc(18px*var(--scale));line-height:1.3;margin:24px 0 6px}
-.prose h4{font-family:var(--display);font-size:calc(16px*var(--scale));font-weight:600;margin:28px 0 8px;letter-spacing:-.01em}
+.prose h4{font-family:var(--display);font-size:calc(17px*var(--scale));font-weight:650;margin:28px 0 8px;letter-spacing:-.01em}
 .prose p{margin:0 0 12px}
 .prose ul,.prose ol{padding-left:22px;margin:0 0 14px}
 .prose li{margin-bottom:6px}
@@ -322,6 +322,7 @@ textarea{width:100%;min-height:90px;font:inherit;font-family:var(--read);font-si
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 .grid2>*{min-width:0}
 .empty{font-family:var(--read);color:var(--muted);padding:14px;border:1px dashed var(--rule);border-radius:8px}
+.toast.err{z-index:90;bottom:calc(140px + env(safe-area-inset-bottom,0px))}
 .toast{position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--surface);padding:10px 16px;border-radius:999px;font-weight:600;z-index:20;font-size:14px}
 
 form.search{flex:1 1 220px;min-width:0;max-width:380px}
@@ -747,7 +748,7 @@ window.EDO_FX={ get:k=>(S.fx&&S.fx[k])||null, set:(k,v)=>{ S.fx[k]={k:v,t:Date.n
 window.EDO_CT={ get:k=>(S.ct&&S.ct[k])||null, set:(k,v)=>{ S.ct[k]={s:v.s,n:v.n,b:v.b||0,due:v.due==null?null:v.due,t:Date.now()}; markDel(['ct',k],false); save(); } };
 function save(){
   S.updated=Date.now(); if(window.moody) setTimeout(moody.refresh,0);
-  try{ localStorage.setItem(KEY,JSON.stringify(S)); if(saveFail){ saveFail=false; setSync('salvo neste aparelho'); } }catch(e){ if(!saveFail){ saveFail=true; setSync(''); try{ toast('NÃO SALVO: a memória do navegador está cheia. Abra Aa → Copiar ou importar progresso e guarde o código.',{alert:true}); }catch(e2){} } }
+  try{ localStorage.setItem(KEY,JSON.stringify(S)); if(saveFail){ saveFail=false; setSync('salvo neste aparelho'); const t=document.getElementById('toast'); if(t&&t.classList.contains('err')) t.hidden=true; } }catch(e){ if(!saveFail){ saveFail=true; setSync(''); try{ toast('NÃO SALVO: a memória do navegador está cheia. Abra Aa → Copiar ou importar progresso e guarde o código.',{alert:true}); }catch(e2){} } }
   dirty=true; clearTimeout(saveTimer); saveTimer=setTimeout(flush,1200);
   if(window.onSaved) window.onSaved();
 }
@@ -868,6 +869,7 @@ function viewTitle(){ let h=app.querySelector('h1');
   if(!h){ h=document.createElement('h1'); h.className='sr-only vt-h1'; app.prepend(h); }
   if(h.classList.contains('vt-h1')) h.textContent=name;
   document.title=(name&&name!=='Censo de Ouro'?name+' · ':'')+'Censo de Ouro'; }
+new MutationObserver(()=>{ if(!app.querySelector('h1')) viewTitle(); }).observe(app,{childList:true}); /* redesenhos internos (subabas, Plano, Prova) apagam o h1 oculto */
 /* Depois de trocar de tela, o foco vai para o título (o botão que abriu pode ter sumido). Não tira o foco de quem está digitando. */
 function focusView(){ const a=document.activeElement; if(a&&/^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName)) return;
   const h=app.querySelector('h1'); if(!h) return; if(!h.hasAttribute('tabindex')) h.tabIndex=-1; h.focus({preventScroll:true}); }
@@ -1085,11 +1087,11 @@ function questionCard(el,q,opts={}){
     const fbz=el.querySelector('.fbz');
     if(!reveal && st.tries.length===1){
       const k=st.tries[0], tr=q.traps[k];
-      fbz.innerHTML = tr ? `<div class="fb trap${fresh?' novo':''}" role="status"><strong>Armadilha: ${TRAPS[tr].name}.</strong> ${TRAPS[tr].tip} Você tem mais uma tentativa.</div>` : `<div class="fb no${fresh?' novo':''}" role="status"><strong>Ainda não.</strong> Releia o comando, traduza o texto numa frase sua e tente de novo. Você tem mais uma tentativa.</div>`;
+      fbz.innerHTML = tr ? `<div class="fb trap${fresh?' novo':''}"><strong>Armadilha: ${TRAPS[tr].name}.</strong> ${TRAPS[tr].tip} Você tem mais uma tentativa.</div>` : `<div class="fb no${fresh?' novo':''}"><strong>Ainda não.</strong> Releia o comando, traduza o texto numa frase sua e tente de novo. Você tem mais uma tentativa.</div>`;
     }
     if(reveal){
       const first=st.tries[0]; const okFirst=first===q.ans;
-      fbz.innerHTML=`<div class="fb ${okFirst?'ok':'no'}${fresh?' novo':''}" role="status"><strong>${okFirst?(q.dif==='difícil'?'Certa de primeira, e era difícil.':'Certa de primeira.'):(st.tries.includes(q.ans)?'Certa na segunda tentativa. Conta como erro na sua estatística.':'Gabarito: '+q.ans+'.')}</strong> ${okFirst?'':'Leia o porquê de cada alternativa.'}</div>
+      fbz.innerHTML=`<div class="fb ${okFirst?'ok':'no'}${fresh?' novo':''}"><strong>${okFirst?(q.dif==='difícil'?'Certa de primeira, e era difícil.':'Certa de primeira.'):(st.tries.includes(q.ans)?'Certa na segunda tentativa. Conta como erro na sua estatística.':'Gabarito: '+q.ans+'.')}</strong> ${okFirst?'':'Leia o porquê de cada alternativa.'}</div>
         ${qFigResp(q)}
         <div class="ex">${L.split('').map(k=>`<div class="${k===q.ans?'c':''}"><span class="L">${k}</span><span>${q.ex[k]||''}${q.erros&&q.erros[k]&&DATA.erros&&DATA.erros[q.erros[k]]?`<span class="tg">${esc(DATA.erros[q.erros[k]].n)}</span>`:q.traps[k]?`<span class="tg">${TRAPS[q.traps[k]].name}</span>`:''}</span></div>`).join('')}</div>
         ${elimLine(q)}${!okFirst&&opts.regra!==false?`<div class="regra"><label class="eyebrow" for="rg-${esc(q.id)}">a regra que teria evitado este erro (em uma frase, sua)</label><textarea id="rg-${esc(q.id)}" placeholder="Ex.: na escala, converter cm para m antes de multiplicar.">${esc(S.notes[q.id]||'')}</textarea></div>`:''}
@@ -1811,7 +1813,7 @@ function pomoStop(){ pomo={running:false,sessions:pomo.sessions||0,day:pomo.day}
 function pomoPaint(){
   const b=$('#pomoBtn'); if(!b) return;
   if(!pomo.running){ b.textContent='Foco'; b.classList.remove('on'); return; }
-  const rem=Math.max(0,pomo.end-Date.now()); b.textContent=`${pomo.phase==='foco'?'Foco':'Pausa'} ${Math.floor(rem/60000)}:${String(Math.floor(rem/1000)%60).padStart(2,'0')}`; b.classList.toggle('on',pomo.phase==='foco');
+  const rem=Math.max(0,pomo.end-Date.now()); b.textContent=`${pomo.phase==='foco'?'Foco':'Pausa'} ${Math.floor(rem/60000)}:${String(Math.floor(rem/1000)%60).padStart(2,'0')}`; b.classList.toggle('on',pomo.phase==='foco'); b.setAttribute('aria-label',b.textContent+': timer de estudo');
 }
 function pomoTick(){
   if(!pomo.running) return;
