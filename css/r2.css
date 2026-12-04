@@ -30,3 +30,34 @@
 .subtabs{flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;gap:2px;scrollbar-width:none;-webkit-overflow-scrolling:touch;margin-bottom:14px}
 .subtabs::-webkit-scrollbar{display:none}
 .subtabs button{flex:none;min-height:44px;padding:10px 12px}
+
+/* ---- G3: topo numa linha só (celular) e simulado sem moldura ---- */
+.tool.more{display:none}
+.tool .ti{display:none}
+.morel{display:grid;gap:8px;margin:4px 0 12px}
+.morel .btn{display:flex;flex-direction:column;align-items:flex-start;gap:2px;text-align:left;min-height:52px;width:100%}
+.morel .btn small{font-size:12.5px;color:var(--muted);font-weight:400}
+@media (max-width:700px){
+  .bar{flex-wrap:wrap;gap:4px 6px;padding-block:6px}
+  .tools{order:1;flex-basis:auto;margin-left:auto;overflow:visible;gap:4px;justify-content:flex-end}
+  .count{order:2;margin-left:0}
+  #goalBtn,#pomoBtn,#prefsBtn{display:none}
+  .tool.sbtn,.tool.more{display:inline-flex;align-items:center;justify-content:center;gap:4px;padding:0 10px}
+  .tool .ti{display:inline-flex}
+  .tool.sbtn .tl{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .tool.more .tl:empty{display:none}
+  .tool.more.tm{font-family:var(--mono);font-size:12px}
+}
+@media (max-width:420px){ .count .cd{display:none} }
+/* simulado em andamento: sem topo, sem barra de abas, sem título e subabas do Treino */
+body.sim-on header.top,body.sim-on nav.tabs,body.sim-on #app>.sec-title,body.sim-on #app>.subtabs{display:none}
+body.sim-on{padding-left:0}
+body.sim-on main{padding-bottom:32px}
+body.sim-on #app{padding-top:8px}
+.simtop{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:4px}
+.simtop .back{margin:0;white-space:nowrap}
+.simtop #clock{font-size:14px;font-weight:600;color:var(--ink);white-space:nowrap}
+body.sim-on .stage>.row:last-child{flex-wrap:nowrap;gap:6px}
+body.sim-on .stage>.row:last-child .btn{padding-inline:12px;white-space:nowrap}
+.simtop #clock.late{color:var(--bad)}
+.timer.qprog i{background:var(--ink);transition:none}

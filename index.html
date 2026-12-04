@@ -626,7 +626,8 @@ select{font:inherit;padding:8px 12px;border-radius:10px;border:1px solid var(--r
         <button class="tool" id="goalBtn" aria-label="hoje: meta e sequência de dias" aria-expanded="false" aria-controls="pop"></button>
         <button class="tool" id="pomoBtn" aria-label="Foco: timer de estudo" aria-expanded="false" aria-controls="pop">Foco</button>
         <button class="tool" id="prefsBtn" aria-label="Aa: preferências de leitura e atalhos" aria-expanded="false" aria-controls="pop">Aa</button>
-        <button class="tool sbtn" id="searchBtn">Buscar</button>
+        <button class="tool sbtn" id="searchBtn"><span class="ti"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg></span><span class="tl">Buscar</span></button>
+        <button class="tool more" id="moreBtn" aria-label="Mais: meta do dia, foco e leitura" aria-expanded="false" aria-controls="pop"><span class="ti"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="12" r="1.3" fill="currentColor"/><circle cx="12" cy="12" r="1.3" fill="currentColor"/><circle cx="19" cy="12" r="1.3" fill="currentColor"/></svg></span><span class="tl"></span></button>
       </div>
       <span class="count" id="count"></span>
     </div>
@@ -856,10 +857,10 @@ function render(){
   regGen();
   document.querySelectorAll('#tabs button').forEach(b=>b.setAttribute('aria-current', String(b.dataset.v===view || (view==='mod'&&b.dataset.v==='linhas') || (view==='game'&&b.dataset.v==='arena') || ((view==='prova'||view==='provares'||view==='papel')&&b.dataset.v==='provas'))));
   if(view!=='prova' && typeof pvTimer!=='undefined') clearInterval(pvTimer);
-  document.body.dataset.view=view;
+  document.body.dataset.view=view; document.body.classList.remove('sim-on');
   if(view!=='game') clearInterval(gameTimer);
   $('#readbar').hidden=true; updateGoal();
-  const d=daysLeft(), dd=examTarget().toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit'}); $('#count').title='Prova: '+examTarget().toLocaleDateString('pt-BR')+' ('+EXAM_NOTE+')'; $('#count').innerHTML = d===1? `<span class="cl">falta </span>1 dia · ${dd}` : `<span class="cl">faltam </span>${d} dias · ${dd}`;
+  const d=daysLeft(), dd=examTarget().toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit'}); $('#count').title='Prova: '+examTarget().toLocaleDateString('pt-BR')+' ('+EXAM_NOTE+')'; $('#count').innerHTML = d===1? `<span class="cl">falta </span>1 dia<span class="cd"> · ${dd}</span>` : `<span class="cl">faltam </span>${d} dias<span class="cd"> · ${dd}</span>`;
   ({linhas:vLinhas,mod:vMod,arena:vArena,game:vGame,biblioteca:vBib,treino:vTreino,plano:vPlano,painel:vPainel,busca:vBusca,provas:vProvas,prova:vProva,provares:vProvaRes,papel:vPapel}[view]||vLinhas)();
   viewTitle();
 }
@@ -1345,7 +1346,9 @@ function simCotas(pool,n,foco){
 function simRun(){
   clearInterval(gameTimer); simSave();
   const s=SIM; const q=Q[s.qs[s.cur]];
-  host().innerHTML=`<div class="stage" style="max-width:820px"><div class="score"><span>questão ${s.cur+1}/${s.qs.length}</span><span id="clock"></span><span>${Object.keys(s.ans).length} respondidas</span></div><div class="timer"><i id="ti"></i></div>
+  document.body.classList.add('sim-on'); /* sem topo nem barra de abas enquanto o simulado roda (rodada 2); render() desfaz */
+  const nRes=Object.keys(s.ans).length;
+  host().innerHTML=`<div class="stage" style="max-width:820px"><div class="simtop"><button type="button" class="back" id="simexit">← sair (o relógio continua)</button><span id="clock" class="mono"></span></div><div class="score"><span>questão ${s.cur+1}/${s.qs.length}</span><span>${nRes} de ${s.qs.length} respondidas</span></div><div class="timer qprog" aria-hidden="true"><i style="width:${Math.round(100*nRes/s.qs.length)}%"></i></div>
     <div class="simnav">${s.qs.map((id,i)=>`<button class="${s.ans[id]?'a':''} ${i===s.cur?'cur':''}" data-i="${i}">${i+1}</button>`).join('')}</div>
     <div class="q"><div class="qh"><b>Questão ${s.cur+1}</b><span class="chip">${esc(q.mod&&M[q.mod]?LINES[M[q.mod].line].name:volLabel(q))}</span></div>
       ${q.base.length?`<blockquote>${q.base.map(p=>`<p>${p}</p>`).join('')}</blockquote>`:''}${q.src?`<div class="qsrc">(${q.src})</div>`:''}${q.fig?qFig(q):''}<p class="cmd">${q.cmd}</p>
@@ -1355,12 +1358,13 @@ function simRun(){
   app.querySelectorAll('.simnav button').forEach(b=>b.onclick=()=>{s.cur=+b.dataset.i; simRun();});
   if(q.fig&&window.montarCalculadoras) montarCalculadoras(host());
   $('#pv').onclick=()=>{s.cur--; simRun();}; $('#nx').onclick=()=>{s.cur++; simRun();};
+  $('#simexit').onclick=()=>go('linhas'); /* o simulado segue salvo; a pílula "Simulado em andamento" leva de volta */
   $('#fin').onclick=()=>{ const left=s.qs.length-Object.keys(s.ans).length; if(left && !s.confirm){ s.confirm=true; toast(`Faltam ${left} questões. Toque de novo em Entregar para encerrar.`); return; } simFinish(); };
-  const tick=()=>{ const el=Date.now()-s.start, rem=Math.max(0,s.limit-el); const c=$('#clock'); if(!c) return clearInterval(gameTimer); if(!s.running) return clearInterval(gameTimer); c.textContent=`${Math.floor(rem/60000)}:${String(Math.floor(rem/1000)%60).padStart(2,'0')} restantes`; $('#ti').style.width=(rem/s.limit*100)+'%'; if(rem<=0){ simFinish(); } };
+  const tick=()=>{ const el=Date.now()-s.start, rem=Math.max(0,s.limit-el); const c=$('#clock'); if(!c) return clearInterval(gameTimer); if(!s.running) return clearInterval(gameTimer); c.textContent=`${Math.floor(rem/60000)}:${String(Math.floor(rem/1000)%60).padStart(2,'0')} restantes`; c.classList.toggle('late',rem<5*60000); /* tempo só no texto: a barra mostra as questões respondidas */ if(rem<=0){ simFinish(); } };
   tick(); gameTimer=setInterval(tick,1000);
 }
 function simFinish(){
-  clearInterval(gameTimer); const s=SIM; s.running=false; s.finished=true; s.time=Math.min(Date.now()-s.start,s.limit); lsDel('cdo-sim');
+  clearInterval(gameTimer); document.body.classList.remove('sim-on'); const s=SIM; s.running=false; s.finished=true; s.time=Math.min(Date.now()-s.start,s.limit); lsDel('cdo-sim');
   let ok=0; s.qs.forEach(id=>{ const q=Q[id], k=s.ans[id]; if(k===q.ans) ok++; if(k && !S.ans[id]) S.ans[id]=ansRec(q,k,'simulado'); });
   S.sims.push({t:Date.now(),n:s.qs.length,ok,time:s.time}); bump(Object.keys(s.ans).length); save(); simResult();
 }
@@ -1765,16 +1769,17 @@ function updateGoal(){
 
 /* ---- popover ---- */
 let popKind=null;
-const POP_BTN={goal:'goalBtn',pomo:'pomoBtn',prefs:'prefsBtn',keys:'prefsBtn',sync:'prefsBtn'}; let popTrigger=null;
-function popExpanded(kind){ ['goalBtn','pomoBtn','prefsBtn'].forEach(id=>{ const b=document.getElementById(id); if(b) b.setAttribute('aria-expanded',String(!!kind&&POP_BTN[kind]===id)); }); }
+const POP_BTN={goal:'goalBtn',pomo:'pomoBtn',prefs:'prefsBtn',keys:'prefsBtn',sync:'prefsBtn',more:'moreBtn'}; let popTrigger=null;
+const shown=b=>!!(b&&b.offsetParent); /* no celular Meta, Foco e Aa moram dentro do ⋯ (rodada 2) */
+function popExpanded(kind){ ['goalBtn','pomoBtn','prefsBtn'].forEach(id=>{ const b=document.getElementById(id); if(b) b.setAttribute('aria-expanded',String(!!kind&&POP_BTN[kind]===id)); }); const mb=$('#moreBtn'); if(mb) mb.setAttribute('aria-expanded',String(!!kind&&(kind==='more'||(shown(mb)&&!shown(document.getElementById(POP_BTN[kind])))))); }
 /* back=false: fecha sem devolver o foco (troca de tela, toque fora). Com o foco dentro do painel (Esc, Fechar), ele volta ao botão que abriu. */
 function closePop(back){ const p=$('#pop'); if(!p) return; const was=!p.hidden, a=document.activeElement; p.hidden=true; popKind=null; popExpanded(null);
   if(was&&back!==false&&popTrigger&&(p.contains(a)||a===document.body||!a)) popTrigger.focus(); if(was) popTrigger=null; }
 function openPop(kind){
   if(popKind===kind){ closePop(); return; }
-  const p=$('#pop'); if(p.hidden) popTrigger=document.getElementById(POP_BTN[kind])||document.activeElement;
+  const p=$('#pop'); if(p.hidden){ const t=document.getElementById(POP_BTN[kind]); popTrigger=shown(t)?t:shown($('#moreBtn'))?$('#moreBtn'):document.activeElement; }
   popKind=kind; p.hidden=false; const hb=document.querySelector('header.top .bar').getBoundingClientRect().bottom; p.style.top=(Math.max(0,hb)+8)+'px';
-  if(kind==='prefs') popPrefs(); else if(kind==='goal') popGoal(); else if(kind==='pomo') popPomo(); else if(kind==='keys') popKeys(); else if(kind==='sync') popSync();
+  if(kind==='prefs') popPrefs(); else if(kind==='goal') popGoal(); else if(kind==='pomo') popPomo(); else if(kind==='keys') popKeys(); else if(kind==='sync') popSync(); else if(kind==='more') popMore();
   popExpanded(kind); const f=p.querySelector('button,input,select,textarea,a[href]'); if(f) f.focus({preventScroll:true});
 }
 function seg(name,opts,cur){ return `<div class="seg" data-seg="${name}">${opts.map(([v,l])=>`<button data-v="${v}" aria-pressed="${String(cur)===String(v)}">${l}</button>`).join('')}</div>`; }
@@ -1833,6 +1838,9 @@ function popGoal(){
     <div class="row"><button class="btn" id="chg">Mudar a meta</button><button class="btn primary" id="gp">Abrir o plano de hoje</button><button class="btn" id="pc">Fechar</button></div>`;
   $('#pc').onclick=closePop; $('#chg').onclick=()=>{ popKind=null; openPop('prefs'); }; $('#gp').onclick=()=>go('plano');
 }
+function popMore(){ const g=$('#goalBtn').textContent, f=$('#pomoBtn').textContent;
+  $('#pop').innerHTML=`<h3>Mais</h3><div class="morel"><button class="btn" data-k="goal"><b>${esc(g)}</b><small>meta do dia e sequência</small></button><button class="btn" data-k="pomo"><b>${esc(f)}</b><small>timer de estudo</small></button><button class="btn" data-k="prefs"><b>Aa</b><small>leitura, tema, atalhos e progresso</small></button></div><div class="row"><button class="btn" id="pc">Fechar</button></div>`;
+  $('#pop').querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>openPop(b.dataset.k)); $('#pc').onclick=closePop; }
 function popKeys(){
   const rows=[['/','Buscar'],['?','Mostrar esta lista'],['A a E ou 1 a 5','Responder a questão em foco'],['V / F','Verdadeiro ou falso (Arena)'],['1 a 5','Escolher opção nos jogos'],['Enter','Próxima rodada ou questão'],['Espaço','Virar cartão'],['S / N','Sabia / não sabia (cartões)'],['← →','Questão anterior / próxima (estação e simulado)'],['Esc','Fechar este painel']];
   $('#pop').innerHTML=`<h3>Atalhos de teclado</h3><table><tbody>${rows.map(([k,d])=>`<tr><td><kbd>${k}</kbd></td><td>${d}</td></tr>`).join('')}</tbody></table><p class="muted" style="font-size:12.5px;margin:0">Nas estações, as questões vêm uma por vez; as letras respondem a que está na tela, que ganha um contorno tracejado. Os atalhos de uma tecla podem ser desligados em Aa${prefs.keys===false?' (agora estão desligados)':''}.</p><div class="row"><button class="btn" id="pc">Fechar</button></div>`;
@@ -1851,8 +1859,10 @@ function pomoStart(focus,pause,phase='foco'){
 function pomoStop(){ pomo={running:false,sessions:pomo.sessions||0,day:pomo.day}; lsSet('cdo-pomo',pomo); pomoPaint(); closePop(); }
 function pomoPaint(){
   const b=$('#pomoBtn'); if(!b) return;
-  if(!pomo.running){ b.textContent='Foco'; b.classList.remove('on'); return; }
+  const mb=$('#moreBtn'), mt=mb&&mb.querySelector('.tl');
+  if(!pomo.running){ b.textContent='Foco'; b.classList.remove('on'); b.setAttribute('aria-label','Foco: timer de estudo'); if(mb){ mt.textContent=''; mb.classList.remove('on','tm'); mb.setAttribute('aria-label','Mais: meta do dia, foco e leitura'); } return; }
   const rem=Math.max(0,pomo.end-Date.now()); b.textContent=`${pomo.phase==='foco'?'Foco':'Pausa'} ${Math.floor(rem/60000)}:${String(Math.floor(rem/1000)%60).padStart(2,'0')}`; b.classList.toggle('on',pomo.phase==='foco'); b.setAttribute('aria-label',b.textContent+': timer de estudo');
+  if(mb){ mt.textContent=b.textContent.replace(/^\S+ /,''); mb.classList.add('tm'); mb.classList.toggle('on',pomo.phase==='foco'); mb.setAttribute('aria-label','Mais: meta do dia, foco e leitura ('+b.textContent+')'); }
 }
 function pomoTick(){
   if(!pomo.running) return;
@@ -1998,7 +2008,7 @@ function buildReport(){
 
 /* ---- busca no celular ---- */
 $('#searchBtn').onclick=()=>{ const f=$('#sform'); f.classList.toggle('open'); if(f.classList.contains('open')) $('#sq').focus(); };
-$('#goalBtn').onclick=()=>openPop('goal'); $('#pomoBtn').onclick=()=>openPop('pomo'); $('#prefsBtn').onclick=()=>openPop('prefs');
+$('#goalBtn').onclick=()=>openPop('goal'); $('#pomoBtn').onclick=()=>openPop('pomo'); $('#prefsBtn').onclick=()=>openPop('prefs'); $('#moreBtn').onclick=()=>openPop('more');
 document.addEventListener('pointerdown',e=>{ const p=$('#pop'); if(!p.hidden && !p.contains(e.target) && !e.target.closest('.tool')) closePop(false); });
 
 /* ---- teclado ---- */

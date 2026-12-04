@@ -84,6 +84,29 @@ await page.evaluate(() => { param = { s: 'erros' }; go('treino', { s: 'erros' })
 await page.click('.subtabs button[data-t="sim"]'); await page.waitForTimeout(150);
 if (await page.evaluate(() => document.activeElement.dataset.t) !== 'sim') falha('Treino: foco não voltou à subaba clicada');
 
+/* ---- G3: topo numa linha só; simulado sem topo nem barra; barra do simulado não começa cheia ---- */
+const g3 = await page.evaluate(() => { go('linhas'); const h = document.querySelector('header.top').getBoundingClientRect(), t = document.querySelector('nav.tabs').getBoundingClientRect();
+  const vis = [...document.querySelectorAll('header .bar > *')].filter(e => e.getBoundingClientRect().width > 0).map(e => Math.round(e.getBoundingClientRect().top));
+  return { h: Math.round(h.height), tabs: Math.round(t.height), linhas: new Set(vis.map(y => Math.round(y / 20))).size, mais: !!document.getElementById('moreBtn').offsetParent, abas: [...document.querySelectorAll('#tabs button')].filter(b => b.offsetParent).length }; });
+if (g3.h > 60) falha(`topo com ${g3.h}px (esperado ≤ 60, uma linha)`);
+if (g3.abas !== 7) falha(`fora do simulado aparecem ${g3.abas} abas (esperado 7)`);
+if (!g3.mais) falha('botão ⋯ não aparece no celular');
+await page.click('#moreBtn'); await page.waitForTimeout(100);
+if ((await page.$$('#pop .morel [data-k]')).length !== 3) falha('⋯ não lista Meta, Foco e Aa');
+await page.click('#pop [data-k="pomo"]'); await page.waitForTimeout(100);
+await page.keyboard.press('Escape'); await page.waitForTimeout(100);
+if (await page.evaluate(() => document.activeElement.id) !== 'moreBtn') falha('Esc não devolveu o foco ao ⋯');
+await page.evaluate(() => { SIM = null; localStorage.removeItem('cdo-sim'); S.simcfg = { n: 10, foco: 'tudo', nivel: 'misto' }; go('treino', { s: 'sim' }); });
+await page.click('#start'); await page.waitForTimeout(200); await page.evaluate(() => scrollTo(0, 0));
+const sim = await page.evaluate(() => { const d = s => { const e = document.querySelector(s); return !e || getComputedStyle(e).display === 'none' || !e.getBoundingClientRect().height; };
+  return { topo: d('header.top'), abas: d('nav.tabs'), sub: d('#app>.subtabs'), barra: document.querySelector('.timer i').style.width, q: Math.round(document.querySelector('.stage .q').getBoundingClientRect().top) }; });
+if (!sim.topo || !sim.abas || !sim.sub) falha('simulado em andamento ainda mostra topo/abas/subabas: ' + JSON.stringify(sim));
+if (sim.barra !== '0%') falha('barra do simulado começa em ' + sim.barra + ' (parece progresso)');
+await page.evaluate(() => { simFinish(); });
+const fim = await page.evaluate(() => ({ topo: getComputedStyle(document.querySelector('header.top')).display !== 'none', abas: [...document.querySelectorAll('#tabs button')].filter(b => b.offsetParent).length }));
+if (!fim.topo || fim.abas !== 7) falha('depois de entregar o simulado o topo/abas não voltaram: ' + JSON.stringify(fim));
+await page.evaluate(() => { SIM = null; go('linhas'); });
+
 await browser.close(); server.close();
 if (falhas.length) { console.error('estrutura FALHOU (' + falhas.length + '):' + String.fromCharCode(10) + '- ' + [...new Set(falhas)].join(String.fromCharCode(10) + '- ')); process.exit(1); }
-console.log(`estrutura OK: uma questão por vez (rolagem ${rol}px), foco depois do erro, teclado e posição mantida; cabeçalho ${g2.h}px e subabas em 1 linha.`);
+console.log(`estrutura OK: uma questão por vez (rolagem ${rol}px), foco depois do erro, teclado e posição mantida; cabeçalho ${g2.h}px e subabas em 1 linha; topo ${g3.h}px; simulado sem moldura (questão em y=${sim.q}).`);
