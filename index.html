@@ -894,13 +894,12 @@ function vLinhas(){
   nm.forEach(m=>{const s=modStats(m.id); tasks.push({lc:m.line,ic:m.id,t:`${m.id} · ${m.title}`,s: s.read? `Teoria lida. Faltam ${s.n-s.done} de ${s.n} questões.` : `Faixa ${m.faixa} · ${plural(PESO23[m.id]||0,'questão','questões')} na prova (estimativa) · ${itensTxt(m)}`,act:()=>go('mod',{id:m.id,tab:s.read?'q':'teoria'})});});
   if(DATA.cards.length) tasks.push({ic:'◷',t:`Revisar ${Math.min(15,due)} cartões de véspera`,s:due? `${due} cartões vencidos hoje. Leva uns 6 minutos.`:'Nenhum cartão vencido. Volte amanhã.',act:()=>go('game',{g:'cards'}),done:!due});
   if(rc) tasks.push({ic:'↺',t:`Refazer o seu erro na questão ${rc.num} de 2023`,s:`${rc.subj}: tente de novo e faça a questão de reforço.`,act:()=>go('treino',{s:'recal'})});
-  tasks.push({ic:'↺',t:'Aquecimento: 10 questões dos seus pontos fracos',s:'Mistura estações de propósito (em matemática, misturar tipos de problema rendeu mais que estudar em bloco num ensaio com turmas). 40 minutos, sem consulta; corrija depois.',act:()=>{ SIM=null; go('treino',{s:'sim',foco:'fracos',n:10}); }});
+  tasks.push({ic:'↺',t:'Aquecimento: 10 questões dos seus pontos fracos',s:'10 questões · ~40 min, sem consulta',act:()=>{ SIM=null; go('treino',{s:'sim',foco:'fracos',n:10}); }});
   /* o "Próximo passo" segue o plano do dia (a primeira tarefa ainda aberta); sem plano, a primeira da lista */
   { const pi=pday?pday.tasks.findIndex((t,i)=>!taskDone(pday,i)&&taskGo(t)):-1; nx=pi>=0?{t:'Do plano de hoje: '+strip(taskLabel(pday.tasks[pi])),s:pday.foco+'. É a primeira tarefa do dia que ainda está aberta.',act:taskGo(pday.tasks[pi])}:(pday&&/^pausa/.test(pday.fase||'')&&!(pi>=0)?{t:'Hoje: '+pday.foco,s:'Dia de manutenção: o plano do IBGE começa em 07/12.',act:()=>go('plano')}:(tasks[0]||null)); }
   const bankAns=Object.entries(S.ans).filter(([id])=>!isGen(id)).map(([,a])=>a);
   const tot=DATA.questions.length, done=bankAns.length, ok=bankAns.filter(a=>a.ok).length;
   const mastered=Object.values(S.cards).filter(c=>c.box>=3).length;
-  const el=volStats('EL'), mt=volStats('MT'), pt=volStats('PT');
   const open=DATA.modules.filter(m=>STUDY_LINES.includes(m.line)&&!m.emBreve);
   const dl=daysLeft();
   /* Uma ação só: com tarefa aberta no plano, o botão mora no cartão do plano; senão, no cartão "Próximo passo". */
@@ -912,48 +911,33 @@ function vLinhas(){
       ${pday.tasks.map((t,i)=>`<button class="ptk ${taskDone(pday,i)?'done':''}" data-pt="${i}"${taskGo(t)?'':' disabled'}><span class="ck" aria-hidden="true">${taskDone(pday,i)?'✓':''}</span><span>${taskDone(pday,i)?'<span class="sr">Feita: </span>':''}${taskLabel(t)}</span></button>`).join('')}
       <button class="chipbtn" id="vPl">ver o plano inteiro</button></div>`; })():'';
   const TM=['Cartão de Confirmação aberto (sai em 26/01): local, horário do portão e trajeto conferidos','Documento original com foto, comprovante de inscrição e caneta esferográfica azul ou preta de corpo transparente','Prova das 13h às 17h de Brasília: sair de casa com folga para pegar o portão aberto','Sem relógio, óculos escuros, boné, lápis, borracha ou corretivo; celular desligado e lacrado no envelope','Água e lanche só em embalagem transparente','Ficar ao menos 2 horas na sala (sair antes elimina); o caderno só sai na última hora','Marcar uma alternativa em cada uma das 60: em branco, marca dupla ou rasura valem zero','Sem conteúdo novo: só caderno de erros, fórmulas e cartões']; // edital 03/2026: 10.1, 10.7, 10.8 e 10.17 a 10.30
-  const tmin=(dl<=7)?`<div class="panel tmin"><b class="hb">Semana da prova: ${dl===0?'é hoje':dl===1?'falta 1 dia':'faltam '+dl+' dias'}</b>${TM.map((x,i)=>`<label class="tmr"><input type="checkbox" data-tm="${i}" ${S.plan['tm|'+i]?'checked':''}><span>${x}</span></label>`).join('')}<small class="muted">Regras do edital nº 03/2026, itens 10.1 a 10.30. Confira o local e o horário do portão no Cartão de Confirmação.</small></div>`:'';
+  const tmin=(dl<=7)?`<div class="panel tmin"><b class="hb">Semana da prova: ${dl===0?'é hoje':dl===1?'falta 1 dia':'faltam '+dl+' dias'} · ${TM.filter((x,i)=>S.plan['tm|'+i]).length} de ${TM.length} conferidos</b>${TM.map((x,i)=>`<label class="tmr"><input type="checkbox" data-tm="${i}" ${S.plan['tm|'+i]?'checked':''}><span>${x}</span></label>`).join('')}<small class="muted">Regras do edital nº 03/2026, itens 10.1 a 10.30. Confira o local e o horário do portão no Cartão de Confirmação.</small></div>`:'';
   app.innerHTML=`
   <section class="hero">
     <div class="mission">
       <div class="eyebrow">Missão de hoje · ${new Date().toLocaleDateString('pt-BR',{weekday:'long',day:'numeric',month:'long'})}</div>
       <h2>${doPlano?'Hoje, o plano é este.':done===0?'Comece pela estação que mais pesa na prova.':'Continue de onde parou. A ordem abaixo já considera seus erros.'}</h2>
       ${done===0&&!pday?'<p class="lead">A missão escolhe as estações pelo peso estimado de cada assunto na prova (Conhecimentos Técnicos vale 30 das 60 questões) e pelo que você errou aqui.</p>':''}
+      ${dl<=7?tmin:''}
       ${hoje}
       ${nx&&!doPlano?`<button class="next ${nx.lc?'lc-'+nx.lc:''}" data-nx="1"><span class="eyebrow">Próximo passo</span><b>${esc(nx.t)}</b><small>${esc(nx.s)}</small><span class="cta">Começar ${ICON.go}</span></button>`:''}
-      ${tmin}
-      <div class="tasks">${tasks.map((t,i)=>i===0?'':`<button class="task ${t.done?'done':''} ${t.lc?'lc-'+t.lc:''}" data-i="${i}"><span class="ic">${TASK_IC[t.ic]||esc(t.ic)}</span><span><b>${esc(t.t)}</b><small>${esc(t.s)}</small></span><span class="go" aria-hidden="true">${ICON.go}</span></button>`).join('')}</div>
+      ${tasks.length>1?'<div class="eyebrow depois-h">Depois</div>':''}
+      <div class="tasks tlist">${tasks.map((t,i)=>i===0?'':`<button class="task ${t.done?'done':''} ${t.lc?'lc-'+t.lc:''}" data-i="${i}"><span class="ic">${TASK_IC[t.ic]||esc(t.ic)}</span><span><b>${esc(t.t)}</b><small>${esc(t.s)}</small></span><span class="go" aria-hidden="true">${ICON.go}</span></button>`).join('')}</div>
     </div>
     <aside class="side-home">
-      <div class="countdown panel"><span class="big">${dl}</span><span>${dl===1?'dia':'dias'} para a prova<small>${examTarget().toLocaleDateString('pt-BR',{weekday:'short',day:'2-digit',month:'2-digit'})}</small><small class="warn-date">${EXAM_NOTE}</small></span></div>
       <div class="rings panel">${ring('CT','Técnicos',blockStats('EL'))}${ring('MAT','Matemática',blockStats('MT'))}${ring('POR','Português',blockStats('PT'))}${ring('CRD','Cartões',{done:mastered,n:DATA.cards.length},'dos cartões dominados')}</div>
-      <div class="corte panel"><b>Aprovação: 18 de 60 pontos (30%)</b><small>e ao menos 1 ponto em cada disciplina · desempate: Conhecimentos Técnicos, depois Matemática</small></div>
-      ${(()=>{ const ds=lastDays(14), v=ds.map(d=>S.act[d]||0), tot=v.reduce((a,b)=>a+b,0), dm=d=>d.slice(8)+'/'+d.slice(5,7);
-        return `<div class="panel ritmo"><div class="top"><span class="eyebrow">atividades por dia · 14 dias</span><b class="mono">${tot}</b></div>${sparkSvg(v,[dm(ds[0]),dm(ds[13])],`Atividades por dia nos últimos 14 dias: ${tot} no total, ${v[13]} hoje`)}</div>`; })()}
-      <div class="stats">
-        <div class="stat"><div class="n">${done}<span class="muted" style="font-size:var(--fs-3)">/${tot}</span></div><div class="l">questões feitas</div><div class="bar2"><i style="width:${pct(done,tot)}%"></i></div></div>
-        <div class="stat"><div class="n">${done?pct(ok,done)+'%':'—'}</div><div class="l">acerto de primeira</div></div>
-        <div class="stat"><div class="n">${el.done?pct(el.ok,el.done)+'%':'—'}</div><div class="l">Técnicos</div></div>
-        <div class="stat"><div class="n">${mt.done?pct(mt.ok,mt.done)+'%':'—'}</div><div class="l">Matemática</div></div>
-        <div class="stat"><div class="n">${pt.done?pct(pt.ok,pt.done)+'%':'—'}</div><div class="l">Português</div></div>
-        <div class="stat"><div class="n">${Object.keys(S.vf).length}<span class="muted" style="font-size:var(--fs-3)">/${DATA.vf.length}</span></div><div class="l">afirmações V ou F</div><div class="bar2"><i style="width:${pct(Object.keys(S.vf).length,DATA.vf.length)}%"></i></div></div>
-        <div class="stat"><div class="n">${mastered}<span class="muted" style="font-size:var(--fs-3)">/${DATA.cards.length}</span></div><div class="l">cartões dominados</div><div class="bar2"><i style="width:${pct(mastered,DATA.cards.length)}%"></i></div></div>
-      </div>
-      <div class="panel atalhos"><div class="eyebrow">atalhos</div>
-        <button class="at" data-at="aq">${atIc('aq')}Aquecimento de 10 questões</button><button class="at" data-at="sim">${atIc('sim')}Simulado</button><button class="at" data-at="err">${atIc('err')}Caderno de erros</button>
-        <button class="at" data-at="car">${atIc('car')}Cartões de véspera</button><button class="at" data-at="bib">${atIc('bib')}Biblioteca</button></div>
+      <div class="corte panel"><b>Aprovação: 18 de 60 pontos (30%)</b><small>e ao menos 1 ponto em cada disciplina · desempate: Conhecimentos Técnicos, depois Matemática</small><small class="warn-date">Prova: ${examTarget().toLocaleDateString('pt-BR',{weekday:'short',day:'2-digit',month:'2-digit'})} · ${EXAM_NOTE}</small></div>
     </aside>
   </section>
   <div class="sec-title"><h2>O mapa das linhas</h2><span class="eyebrow">${open.length} ${open.length===1?'estação':'estações'} · ${plural(DATA.questions.length,'questão','questões')} · ${plural(DATA.vf.length,'afirmação','afirmações')} V ou F</span></div>
   ${STUDY_LINES.map(L=>{const ls=lineStats(L); const mods=DATA.modules.filter(m=>m.line===L);
-    return `<div class="line lc-${L}"><div class="line-head"><span class="badge">${L}</span><h3>${LINES[L].name}</h3><span class="pct">${ls.done}/${ls.n} questões · ${ls.done?pct(ls.ok,ls.done)+'% de acerto':'sem respostas ainda'}</span></div>
+    return `<div class="line lc-${L}"><div class="line-head"><span class="badge">${L}</span><h3>${LINES[L].name}</h3></div>
       ${mods.length?`<div class="track"><div class="stations">${mods.map(m=>{ if(m.emBreve) return `<button class="st soon" data-m="${m.id}" data-soon="1" title="${esc(m.title)}: em breve"><span class="c"></span><span class="code">${m.id}</span><span class="t">em breve</span></button>`;
         const s=modStats(m.id); const cls=[s.done===s.n&&s.n?'done':(s.done||s.read?'part':''), s.done===s.n&&s.n?(s.ok/s.n<0.67?'weak':(s.ok===s.n?'strong':'')):''].join(' ');
         return `<button class="st ${cls}" data-m="${m.id}" title="${esc(m.title)}">${m.faixa==='A'?'<span class="fa">A</span>':''}<span class="c"></span><span class="code">${m.id}</span><span class="t">${esc(m.title.split(/[:(]/)[0])}</span>${(()=>{const r=modStatus(m.id); return moody.html(r.s,{sm:1,p:r.p,mod:m.id});})()}</button>`}).join('')}</div></div>`:'<p class="soon-line">Estações em breve.</p>'}</div>`}).join('')}
   <div class="legend mb-leg" role="group" aria-label="Estados das estações">${['novo','lido','treino','revisar','concluida','dominada'].map(k=>moody.html(k,{p:k==='treino'?.5:null})).join('')}<span><i style="box-shadow:0 0 0 2px var(--ok)"></i>anel verde: tudo certo</span><span><i style="box-shadow:0 0 0 2px var(--bad)"></i>anel vermelho: menos de 2 de 3</span><span><b class="chip A">A</b> pesa mais na prova</span></div>`;
   app.querySelectorAll('.task').forEach(b=>b.onclick=()=>tasks[+b.dataset.i].act());
   const nb=app.querySelector('[data-nx]'); if(nb) nb.onclick=()=>nx.act();
-  app.querySelectorAll('[data-at]').forEach(b=>b.onclick=()=>({aq:()=>{SIM=null;go('treino',{s:'sim',foco:'fracos',n:10});},sim:()=>{SIM=null;go('treino',{s:'sim'});},err:()=>go('treino',{s:'erros'}),car:()=>go('game',{g:'cards'}),ct:()=>go('biblioteca',{s:'contas'}),bib:()=>go('biblioteca')})[b.dataset.at]());
   app.querySelectorAll('.ptk').forEach(b=>b.onclick=()=>{ const g=taskGo(pday.tasks[+b.dataset.pt]); if(g) g(); });
   if($('#vPl')) $('#vPl').onclick=()=>go('plano');
   if(pday&&planDone(pday).done===pday.tasks.length&&!S.plan['fim|'+pday.d]){ S.plan['fim|'+pday.d]=true; save(); toast('Dia fechado. Bom trabalho.'); const h=app.querySelector('.hoje'); if(h) document.dispatchEvent(new CustomEvent('edo:celebrate',{detail:h})); }
@@ -1431,6 +1415,13 @@ function vPainel(){
     ${pr.map(x=>`<div class="pr ${x.ok?'ok':''}"><span class="ck" aria-hidden="true">${x.ok?'✓':'○'}</span><span><span class="sr">${x.ok?'Atingido: ':'Falta: '}</span>${x.t}<small class="muted" style="display:block">${x.v}</small></span></div>`).join('')}
     ${(()=>{ const c=chanceCortes(); return c?`<div class="pr ok"><span class="ck" aria-hidden="true">%</span><span>Chance estimada de passar, se a prova fosse com o seu acerto de hoje: <b>Aprovação (18 de 60 e ao menos 1 em cada disciplina) ${Math.round(c.t*100)}%</b><small class="muted" style="display:block">Conta binomial com o seu acerto de primeira, que costuma subestimar (a segunda tentativa não conta). Serve de termômetro, não de promessa.</small></span></div>`:`<div class="pr"><span class="ck" aria-hidden="true">%</span><span>Chance de passar nos cortes: responda pelo menos 15 questões de Conhecimentos Técnicos e 8 de cada uma das outras para a conta aparecer.</span></div>`; })()}
     <p class="muted" style="font-size:12.5px;margin:8px 0 0">Os critérios são visíveis e conferíveis; nenhum número garante aprovação. Conhecimentos Técnicos vale 30 das 60 questões e é o primeiro desempate depois da idade (60+), então não adianta ir bem em Português e Matemática e ficar fraco no Censo.</p></div>
+  ${(()=>{ const bank=Object.entries(S.ans).filter(([id])=>!isGen(id)).map(([,a])=>a), tot=DATA.questions.length, done=bank.length, ok=bank.filter(a=>a.ok).length, mastered=Object.values(S.cards).filter(c=>c.box>=3).length, nvf=Object.keys(S.vf).length;
+    return `<div class="stats pstats">
+    <div class="stat"><div class="n">${done}<span class="muted" style="font-size:var(--fs-3)">/${tot}</span></div><div class="l">questões feitas</div><div class="bar2"><i style="width:${pct(done,tot)}%"></i></div></div>
+    <div class="stat"><div class="n">${done?pct(ok,done)+'%':'—'}</div><div class="l">acerto de primeira</div></div>
+    <div class="stat"><div class="n">${nvf}<span class="muted" style="font-size:var(--fs-3)">/${DATA.vf.length}</span></div><div class="l">afirmações V ou F</div><div class="bar2"><i style="width:${pct(nvf,DATA.vf.length)}%"></i></div></div>
+    <div class="stat"><div class="n">${mastered}<span class="muted" style="font-size:var(--fs-3)">/${DATA.cards.length}</span></div><div class="l">cartões dominados</div><div class="bar2"><i style="width:${pct(mastered,DATA.cards.length)}%"></i></div></div>
+  </div>`; })()}
   <div class="grid2">
     <div class="panel"><div class="eyebrow">por bloco da prova</div><p class="muted" style="font-family:var(--read);font-size:14px">A aprovação vale 18 de 60 pontos (30%) no total, com ao menos 1 ponto em cada disciplina. A barra é o seu acerto de primeira aqui.</p>
       <div class="bars">${Object.entries(BLOCKS).map(([v,b])=>{ const st=volStats(v); return `<div class="brow lc-${b.lines[0]}"><span>${b.name}</span><span class="track2"><i style="width:${st.done?pct(st.ok,st.done):0}%"></i></span><span class="mono">${st.done?pct(st.ok,st.done)+'%':'—'}</span></div>`; }).join('')}</div>

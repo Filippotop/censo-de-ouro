@@ -128,6 +128,20 @@ for (const k of ['refazer', 'marcadas', 'estranhas', 'novos', 'recal']) { /* lin
   if (!ok) falha('go(treino,{s:' + k + '}) abriu vazio');
 }
 
+/* ---- G5: Início com um só resumo de progresso; números no Painel; checklist antes do plano na semana da prova ---- */
+const g5 = await page.evaluate(() => { go('linhas'); const q = s => document.querySelectorAll('#app ' + s).length;
+  return { countdown: q('.countdown'), atalhos: q('.atalhos'), stats: q('.stats'), ritmo: q('.ritmo'), pct: q('.line-head .pct'), rings: q('.rings'), tarefas: q('.tlist .task'), acoes: q('.mission [data-nx]'),
+    fundo: getComputedStyle(document.querySelector('.tlist .task')).backgroundColor, corte: document.querySelector('.corte').innerText }; });
+if (g5.countdown || g5.atalhos || g5.stats || g5.ritmo || g5.pct || g5.rings !== 1) falha('Início ainda repete progresso/atalhos: ' + JSON.stringify(g5));
+if (g5.acoes !== 1) falha('Início com ' + g5.acoes + ' botões principais');
+if (!/rgba\(0, 0, 0, 0\)|transparent/.test(g5.fundo)) falha('tarefas secundárias ainda são cartões: ' + g5.fundo);
+if (!/31\/01/.test(g5.corte)) falha('data da prova sumiu do Início');
+const pn = await page.evaluate(() => { go('painel'); return { stats: document.querySelectorAll('.pstats .stat').length, ritmo: !!document.querySelector('.week') }; });
+if (pn.stats !== 4 || !pn.ritmo) falha('Painel sem os números que saíram do Início: ' + JSON.stringify(pn));
+const sp = await page.evaluate(() => { const d = window.daysLeft; window.daysLeft = () => 5; go('linhas'); const t = document.querySelector('.tmin'), h = document.querySelector('.hoje');
+  const r = { tem: !!t, antes: !!(t && h && (t.compareDocumentPosition(h) & Node.DOCUMENT_POSITION_FOLLOWING)) || (t && !h), titulo: t ? t.querySelector('.hb').textContent : '' }; window.daysLeft = d; go('linhas'); return r; });
+if (!sp.tem || !sp.antes || !/de \d+ conferidos/.test(sp.titulo)) falha('semana da prova: ' + JSON.stringify(sp));
+
 await browser.close(); server.close();
 if (falhas.length) { console.error('estrutura FALHOU (' + falhas.length + '):' + String.fromCharCode(10) + '- ' + [...new Set(falhas)].join(String.fromCharCode(10) + '- ')); process.exit(1); }
-console.log(`estrutura OK: uma questão por vez (rolagem ${rol}px), foco depois do erro, teclado e posição mantida; cabeçalho ${g2.h}px e subabas em 1 linha; topo ${g3.h}px; simulado sem moldura (questão em y=${sim.q}); Treino com 3 subabas + Mais.`);
+console.log(`estrutura OK: uma questão por vez (rolagem ${rol}px), foco depois do erro, teclado e posição mantida; cabeçalho ${g2.h}px e subabas em 1 linha; topo ${g3.h}px; simulado sem moldura (questão em y=${sim.q}); Treino com 3 subabas + Mais; Início sem repetição.`);

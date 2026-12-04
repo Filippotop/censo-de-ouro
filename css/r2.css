@@ -73,3 +73,24 @@ body.sim-on .stage>.row:last-child .btn{padding-inline:12px;white-space:nowrap}
 .tseg{gap:6px}
 .tseg button{border:1px solid var(--rule);background:var(--surface);color:var(--ink);border-radius:999px;padding:6px 14px;cursor:pointer;font-weight:600;font-size:13px}
 .tseg button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+
+/* ---- G5: Início sem cartão dentro de cartão; tarefas secundárias como lista ---- */
+@media (max-width:1099px){
+  .mission{background:none;border:0;border-radius:0;padding:0;box-shadow:none}
+}
+.hoje .ptk{background:none;border:0;border-top:1px solid var(--rule);border-radius:0;padding:10px 2px}
+.hoje .ptk:disabled{background:none}
+.hoje .ptk.done{background:none}
+.depois-h{display:block;margin:18px 0 4px}
+.tasks.tlist{display:grid;gap:0}
+.tasks.tlist .task{background:none;border:0;border-top:1px solid var(--rule);border-radius:0;box-shadow:none;padding:10px 2px;grid-template-columns:28px 1fr auto;gap:10px}
+.tasks.tlist .task:last-child{border-bottom:1px solid var(--rule)}
+.tasks.tlist .task .ic{width:28px;height:28px;font-size:10.5px}
+.tasks.tlist .task b{font-size:14.5px;font-weight:560}
+.tasks.tlist .task small{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:12.5px}
+.tasks.tlist .task>span:nth-child(2){min-width:0}
+.tasks.tlist .task.done{background:none;box-shadow:none;opacity:.7}
+@media (hover:hover){.tasks.tlist .task:hover,.tasks.tlist .task:not(.done):hover{background:var(--sunk);box-shadow:none}}
+.corte .warn-date{display:block;margin-top:6px}
+.pstats{margin:0 0 14px}
+@media (min-width:1100px){ .mission .hoje{background:none;border:0;box-shadow:none;padding:0;border-radius:0} }
