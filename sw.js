@@ -1,7 +1,7 @@
 /* Censo de Ouro: service worker da raiz. Cobre o app e a Bancada (bancada/), que não tem service worker próprio.
    Mude VER a cada publicação: é o que faz os aparelhos baixarem a versão nova.
    Caches com prefixo cdo-: o o app de origem (mesma origem github.io) usa hdo- e apaga só os dele. */
-const VER='2026-12-04.1';
+const VER='2026-12-04.2';
 const SHELL='cdo-shell-'+VER, IMGS='cdo-provas-v1', RUNTIME='cdo-runtime-v1';
 const SHELL_FILES=["./","css/allo.css","css/ascii.css","css/bento.css","css/estacao.css","css/fx.css","css/grifo.css","css/moody.css","css/motion.css","css/polish.css","css/pro.css","css/revisao.css","css/tema.css","data/base.js","data/biblioteca.js","data/estacoes/CT1.js","data/estacoes/CT2.js","data/estacoes/CT3.js","data/estacoes/CT4.js","data/estacoes/CT5.js","data/estacoes/CT6.js","data/estacoes/CT7.js","data/estacoes/CT8.js","data/estacoes/MT1.js","data/estacoes/MT2.js","data/estacoes/MT3.js","data/estacoes/MT4.js","data/estacoes/MT5.js","data/estacoes/MT6.js","data/estacoes/PT1.js","data/estacoes/PT2.js","data/estacoes/PT3.js","data/estacoes/PT4.js","data/estacoes/PT5.js","data/fm.js","data/peso.js","data/plano.js","data/provas/p10.js","data/provas/p17.js","gist-sync.js","icons/apple-touch-icon.png","icons/icon-192.png","icons/icon-512.png","icons/icon-maskable-512.png","icons/icon.svg","index.html","js/ascii.js","js/calc.js","js/choreo.js","js/ger/mt1.js","js/ger/mt2.js","js/ger/mt3.js","js/ger/mt4.js","js/ger/mt5.js","js/ger/mt6.js","js/gerador.js","js/grifo.js","js/moody.js","js/motion.js","js/pill.js","js/revisao.js","manifest.webmanifest","merge.js","pwa.js","vendor/confetti.browser.min.js","vendor/geist/Geist.woff2","vendor/geist/GeistMono.woff2","vendor/gsap.min.js","vendor/lenis.min.js"];
 /* A Bancada inteira, para abrir sem internet depois da primeira visita ao app. */
@@ -14,7 +14,7 @@ const FM_FILES=["img/fm/00041ab5.svg","img/fm/0077febb.svg","img/fm/00afda48.svg
    o que já foi visto entra no cache na hora (fetch). Se o aparelho for desligado no meio, a próxima ativação continua de onde parou. */
 async function precacheFm(){ try{ const c=await caches.open(SHELL); const have=new Set((await c.keys()).map(r=>new URL(r.url).pathname)); const base=new URL(self.registration.scope).pathname; const todo=FM_FILES.filter(f=>!have.has(base+f)); for(let i=0;i<todo.length;i+=20){ await Promise.all(todo.slice(i,i+20).map(f=>fetch(f).then(r=>{ if(r.ok) return c.put(f,r); }).catch(()=>{}))); } }catch(e){} }
 
-self.addEventListener('install',e=>{ e.waitUntil(caches.open(SHELL).then(c=>c.addAll(SHELL_FILES.concat(BANCADA_FILES).map(u=>new Request(u,{cache:'reload'})))).then(()=>{ precacheFm(); return self.skipWaiting(); }))); });
+self.addEventListener('install',e=>{ e.waitUntil(caches.open(SHELL).then(c=>c.addAll(SHELL_FILES.concat(BANCADA_FILES).map(u=>new Request(u,{cache:'reload'})))).then(()=>{ precacheFm(); return self.skipWaiting(); })); });
 /* Caches da Bancada de quando ela morava na raiz (bancada-shell-*, bancada-runtime-v1): guardam index.html, manifest e
    ícones da raiz e não podem sobreviver. Só apaga os que têm URL neste escopo fora de bancada/; a cópia da Bancada no
    o app de origem (mesma origem, URLs em /outro-app/bancada/) fica intocada. */

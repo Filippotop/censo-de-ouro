@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "node tests/merge.test.mjs && node tests/biblioteca.test.mjs && node tools/build-conteudo.mjs --check && node tools/fm.mjs --check && node tests/geradores.test.mjs && node tests/vies.test.mjs && node tests/smoke.mjs && node tests/grifo.mjs && node tests/moody.mjs && node tests/revisao.mjs && node tests/sessao.mjs"
+    "test": "node --check sw.js && node tests/merge.test.mjs && node tests/biblioteca.test.mjs && node tools/build-conteudo.mjs --check && node tools/fm.mjs --check && node tests/geradores.test.mjs && node tests/vies.test.mjs && node tests/smoke.mjs && node tests/grifo.mjs && node tests/moody.mjs && node tests/revisao.mjs && node tests/sessao.mjs"
   },
   "devDependencies": {
     "mathjax-full": "^3.2.1",
