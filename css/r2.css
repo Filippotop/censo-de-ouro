@@ -1,0 +1,17 @@
+/* Rodada 2 (estrutural): uma questão por vez na estação, cabeçalho curto, topo enxuto, Treino com 3 subabas.
+   Carrega por último; tirar o <link> desfaz o visual (a lógica fica no index.html). Sem aninhamento CSS (iOS antigo). */
+
+/* ---- G1: Estação › Questões, uma por vez ---- */
+.qnavbar{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:0 0 8px}
+.qnavbar b{font-size:15px;font-weight:600}
+.qnavbar .mono{font-size:12px}
+.simnav.qnav{flex-wrap:nowrap;overflow-x:auto;position:relative;padding:3px;margin:0 -3px 12px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.simnav.qnav::-webkit-scrollbar{display:none}
+.simnav.qnav button{flex:none;width:44px;height:44px;color:var(--ink)}
+.simnav.qnav button.r{color:var(--ok)}
+.simnav.qnav button.w{color:var(--bad)}
+.simnav.qnav button.cur{outline:2px solid var(--ink);outline-offset:1px;font-weight:700}
+.qpn{justify-content:space-between;margin-top:12px}
+.qnote{font-size:13px;margin:18px 0 0;font-family:var(--read)}
+#qslot .q:focus{outline:none}
+#qslot .q:focus-visible{outline:2px solid var(--gold);outline-offset:3px}

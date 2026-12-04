@@ -1,0 +1,74 @@
+/* Rodada 2 (estrutural) no Chrome real a 390×844: estação com uma questão por vez, foco depois de errar, cabeçalho curto,
+   topo e barra escondidos no simulado, Treino com 3 subabas + Mais, Início sem repetição. Uso: CHROMIUM=... node tests/estrutura.mjs */
+import http from 'node:http';
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { createRequire } from 'node:module';
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const require = createRequire(import.meta.url);
+const { chromium } = require('playwright-core');
+const CHROME = process.env.CHROMIUM || process.env.CHROME;
+if (!CHROME) { console.error('defina CHROMIUM com o caminho do Chrome'); process.exit(2); }
+
+const MIME = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css', '.svg': 'image/svg+xml', '.png': 'image/png', '.webmanifest': 'application/manifest+json', '.json': 'application/json', '.woff2': 'font/woff2' };
+const server = http.createServer((req, res) => {
+  let p = decodeURIComponent(req.url.split('?')[0]); if (p.endsWith('/')) p += 'index.html';
+  const f = path.join(ROOT, p);
+  if (!f.startsWith(ROOT) || !fs.existsSync(f) || fs.statSync(f).isDirectory()) { res.writeHead(404); return res.end('404'); }
+  res.writeHead(200, { 'content-type': MIME[path.extname(f)] || 'application/octet-stream' }); fs.createReadStream(f).pipe(res);
+});
+await new Promise(r => server.listen(0, '127.0.0.1', r));
+const URL_ = `http://127.0.0.1:${server.address().port}/`;
+
+const falhas = [];
+const falha = m => { falhas.push(m); };
+const browser = await chromium.launch({ executablePath: CHROME });
+const page = await (await browser.newContext({ viewport: { width: 390, height: 844 }, serviceWorkers: 'block', reducedMotion: 'reduce' })).newPage();
+page.on('pageerror', e => falha('erro de página: ' + String(e.message).slice(0, 160)));
+page.on('console', m => { if (m.type() === 'error') falha('console: ' + m.text().slice(0, 160)); });
+await page.goto(URL_); await page.waitForTimeout(500);
+await page.evaluate(() => { localStorage.clear(); });
+await page.reload(); await page.waitForTimeout(500);
+
+/* ---- G1: Estação › Questões, uma por vez ---- */
+await page.evaluate(() => go('mod', { id: 'CT1', tab: 'q' })); await page.waitForTimeout(250);
+const g1 = await page.evaluate(() => ({ q: document.querySelectorAll('#modbody .q').length, nav: document.querySelectorAll('.qnav button').length, n: M.CT1.qs.length, pos: document.getElementById('qpos').textContent, pv: document.getElementById('qpv').disabled }));
+if (g1.q !== 1) falha(`estação mostra ${g1.q} questões de uma vez (esperado 1)`);
+if (g1.nav !== g1.n) falha(`grade com ${g1.nav} botões para ${g1.n} questões`);
+if (!/Questão 1 de/.test(g1.pos) || !g1.pv) falha('abre fora da 1ª questão ou com "anterior" ativo: ' + g1.pos);
+/* erro com tentativa restante: foco na 1ª alternativa ativa da MESMA questão e retorno na região viva */
+const e1 = await page.evaluate(async () => { const id = document.getElementById('qslot').dataset.qid, q = Q[id]; const w = 'ABCDE'.split('').find(k => k !== q.ans);
+  document.querySelector(`#qslot .alt[data-k="${w}"]`).click(); await new Promise(r => setTimeout(r, 150));
+  const a = document.activeElement; return { id, mesma: document.getElementById('qslot').contains(a) && a.classList.contains('alt') && !a.disabled, k: a.dataset.k, primeira: document.querySelector('#qslot .alt:not(:disabled)') === a, live: document.getElementById('qlive').textContent }; });
+if (!e1.mesma || !e1.primeira) falha('depois do 1º erro o foco não foi para a 1ª alternativa ativa da mesma questão: ' + JSON.stringify(e1));
+if (!e1.live) falha('retorno do 1º erro não foi para a região viva');
+/* 2ª tentativa encerra: foco no retorno, grade marca errada, "próxima" vira principal */
+const e2 = await page.evaluate(() => { const id = document.getElementById('qslot').dataset.qid; document.querySelector(`#qslot .alt[data-k="${Q[id].ans}"]`).click();
+  return { fb: document.activeElement.classList.contains('fb'), cls: document.querySelector('.qnav button[data-i="0"]').className, nx: document.getElementById('qnx').classList.contains('primary'), salvo: !!S.ans[id] }; });
+if (!e2.fb || !/\bw\b/.test(e2.cls) || !e2.nx || !e2.salvo) falha('depois de encerrar a questão: ' + JSON.stringify(e2));
+/* próxima pelo teclado (seta) e resposta pela letra */
+await page.evaluate(() => document.activeElement.blur());
+await page.keyboard.press('ArrowRight'); await page.waitForTimeout(150);
+const p2 = await page.evaluate(() => ({ pos: document.getElementById('qpos').textContent, id: document.getElementById('qslot').dataset.qid, foco: document.activeElement.classList.contains('q') }));
+if (!/Questão 2 de/.test(p2.pos) || !p2.foco) falha('seta → não levou à questão 2 com o foco nela: ' + JSON.stringify(p2));
+const letra = await page.evaluate(() => Q[document.getElementById('qslot').dataset.qid].ans.toLowerCase());
+await page.keyboard.press(letra); await page.waitForTimeout(150);
+const p3 = await page.evaluate(id => ({ ok: S.ans[id] && S.ans[id].ok, cls: document.querySelector('.qnav button[data-i="1"]').className }), p2.id);
+if (!p3.ok || !/\br\b/.test(p3.cls)) falha('resposta pela letra não gravou/pintou a grade: ' + JSON.stringify(p3));
+/* trocar de subaba e voltar mantém a posição; respostas antigas reaparecem resolvidas */
+await page.click('.subtabs button[data-t="teoria"]'); await page.waitForTimeout(150);
+await page.click('.subtabs button[data-t="q"]'); await page.waitForTimeout(150);
+if (!/Questão 2 de/.test(await page.textContent('#qpos'))) falha('voltar à subaba Questões perdeu a posição');
+await page.click('.qnav button[data-i="0"]'); await page.waitForTimeout(150);
+if (!(await page.$('#qslot .ex'))) falha('questão já respondida não reabre resolvida');
+/* reabrir a estação começa na 1ª sem resposta */
+await page.evaluate(() => go('mod', { id: 'CT1', tab: 'q' })); await page.waitForTimeout(150);
+if (!/Questão 3 de/.test(await page.textContent('#qpos'))) falha('reabrir não começou na 1ª questão sem resposta');
+const rol = await page.evaluate(() => document.documentElement.scrollHeight);
+if (rol > 6000) falha(`aba Questões ainda rola ${rol}px`);
+
+await browser.close(); server.close();
+if (falhas.length) { console.error('estrutura FALHOU (' + falhas.length + '):' + String.fromCharCode(10) + '- ' + [...new Set(falhas)].join(String.fromCharCode(10) + '- ')); process.exit(1); }
+console.log(`estrutura OK: uma questão por vez (rolagem ${rol}px), foco depois do erro, teclado e posição mantida.`);

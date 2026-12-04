@@ -614,6 +614,7 @@ select{font:inherit;padding:8px 12px;border-radius:10px;border:1px solid var(--r
 <link rel="stylesheet" href="css/grifo.css">
 <link rel="stylesheet" href="css/moody.css">
 <link rel="stylesheet" href="css/revisao.css">
+<link rel="stylesheet" href="css/r2.css">
 
 <header class="top">
   <div class="wrap">
@@ -646,6 +647,7 @@ select{font:inherit;padding:8px 12px;border-radius:10px;border:1px solid var(--r
 <button class="totop" id="totop" hidden aria-label="Voltar ao topo">↑ topo</button>
 <main class="wrap" id="app"></main>
 <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true" hidden></div>
+<div class="sr-only" id="qlive" role="status" aria-live="polite" aria-atomic="true"></div>
 
 <script src="data/base.js"></script>
 <!-- estacoes:inicio -->
@@ -785,6 +787,8 @@ function toast(t,o){ const el=$('#toast'), err=!!(o&&o.alert); if(!err&&!el.hidd
   if(err){ const b=document.createElement('button'); b.type='button'; b.className='toast-ok'; b.textContent='Ok'; b.onclick=()=>{ el.hidden=true; }; el.append(' ',b); }
   el.hidden=false;
   if(!err) toast.t=setTimeout(()=>el.hidden=true,Math.max(4000,String(t).length*60)); }
+/* Anúncio só para leitor de tela (região viva fixa, existe antes do texto): usado quando o foco fica numa alternativa e o retorno aparece em outro lugar. */
+function say(t){ const l=$('#qlive'); if(!l) return; l.textContent=''; clearTimeout(say.t); say.t=setTimeout(()=>{ l.textContent=String(t).replace(/\s+/g,' ').trim(); },80); }
 
 /* ---------- derived ---------- */
 /* Imagem de uma questão da prova. Os recortes largos (1531 px, como a 51 e a 56) ficam com texto de ~5 px no celular: tocar
@@ -1018,16 +1022,39 @@ function vMod(){
     body.innerHTML=`<p class="muted" style="font-family:var(--read);margin-top:0">Decida antes de tocar. As afirmações falsas usam as mesmas armadilhas das alternativas: termo oposto, unidade errada, fórmula trocada, exagero.</p><div class="vfl">${items.map(vfItem).join('')}</div><div class="row" style="margin-top:16px"><button class="btn primary" id="toQ2">${m.qs.length?'Fazer as questões →':nextNoQ[1]}</button></div>`;
     bindVF(body); $('#toQ2').onclick=()=>{param.tab=m.qs.length?'q':nextNoQ[0]; vMod(); window.scrollTo({top:0});};
   } else if(tab==='q'){
-    body.innerHTML='';
-    body.innerHTML=`<p class="muted" style="font-family:var(--read);margin-top:0">Questões inéditas no formato da prova da Cesgranrio, escritas para o app. Questões de provas reais ficam na aba Provas.</p>${m.qs.length?'':'<p class="empty">As questões desta estação chegam em breve. Por enquanto, faça os exercícios comentados no fim de cada seção da Teoria e o V ou F.</p>'}`;
+    const nota='<p class="muted qnote">Questões inéditas no formato da prova da Cesgranrio, escritas para o app. Questões de provas reais ficam na aba Provas.</p>';
+    if(!m.qs.length){ body.innerHTML=`<p class="empty">As questões desta estação chegam em breve. Por enquanto, faça os exercícios comentados no fim de cada seção da Teoria e o V ou F.</p>${nota}`; return; }
+    /* Uma questão por vez (rodada 2): contador, grade 1..N (a mesma .simnav do simulado) e anterior/próxima. Abre na primeira
+       ainda sem resposta; param.qi guarda a posição enquanto a estação está aberta (trocar de subaba e voltar não perde o lugar). */
+    const qs=m.qs, nQ=qs.length, prim=qs.findIndex(id=>!S.ans[id]);
+    let qi=Math.min(nQ-1,Math.max(0,Number.isInteger(param.qi)?param.qi:(prim>=0?prim:0)));
+    body.innerHTML=`<div class="qnavbar"><b id="qpos"></b><span class="muted mono" id="qdone"></span></div>
+      <nav class="simnav qnav" aria-label="Questões da estação">${qs.map((id,i)=>`<button type="button" data-i="${i}">${i+1}</button>`).join('')}</nav>
+      <div id="qslot"></div>
+      <div class="row qpn"><button type="button" class="btn" id="qpv">← anterior</button><button type="button" class="btn" id="qnx">próxima →</button></div>`;
     const ns=document.createElement('div');
     const showNext=()=>{ const s2=modStats(m.id); if(s2.done<s2.n){ ns.innerHTML=''; return; } const nx=nextModules(1)[0];
       ns.innerHTML=`<div class="nextstep"><b>Estação concluída: ${s2.ok} de ${s2.n} certas de primeira.</b><span style="font-family:var(--read)">${s2.ok/s2.n<0.6?'Abaixo de 60%: releia a teoria antes de seguir, e escreva no caderno de erros a regra de cada erro.':'Bom. Agora siga para a próxima estação da prioridade.'}</span><div class="row">${s2.ok/s2.n<0.6?'<button class="btn" id="nsT">Reler a teoria</button>':''}${nx&&nx.id!==m.id?`<button class="btn primary" id="nsN">Próxima: ${nx.id} · ${esc(nx.title)} →</button>`:''}<button class="btn" id="nsE">Caderno de erros</button></div></div>`;
       const a=$('#nsT'); if(a) a.onclick=()=>{param.tab='teoria'; vMod(); window.scrollTo({top:0});}; const b=$('#nsN'); if(b) b.onclick=()=>go('mod',{id:nx.id,tab:'teoria'}); $('#nsE').onclick=()=>go('treino',{s:'erros'}); };
     const nGen=window.GERADOR?GERADOR.daEstacao(m.id).length:0;
-    if(nGen){ const b=document.createElement('div'); b.className='callout'; b.style.margin='0 0 16px'; b.innerHTML=`<strong>Quer treinar as contas com outros números?</strong> Esta estação tem ${plural(nGen,'tipo de conta','tipos de conta')} com números sorteados na hora. <button class="btn" id="toGen" style="margin-top:8px">Questões com números novos →</button>`; body.appendChild(b); b.querySelector('#toGen').onclick=()=>go('treino',{s:'novos',gm:m.id}); }
-    m.qs.forEach(id=>{ const d=document.createElement('div'); body.appendChild(d); questionCard(d,Q[id],{onDone:()=>setTimeout(showNext,0)}); });
-    body.appendChild(ns); showNext();
+    body.appendChild(ns);
+    if(nGen){ const b=document.createElement('div'); b.className='callout'; b.style.margin='16px 0 0'; b.innerHTML=`<strong>Quer treinar as contas com outros números?</strong> Esta estação tem ${plural(nGen,'tipo de conta','tipos de conta')} com números sorteados na hora. <button class="btn" id="toGen" style="margin-top:8px">Questões com números novos →</button>`; body.appendChild(b); b.querySelector('#toGen').onclick=()=>go('treino',{s:'novos',gm:m.id}); }
+    body.insertAdjacentHTML('beforeend',nota);
+    const nav=body.querySelector('.qnav'), slot=$('#qslot'), pv=$('#qpv'), nx=$('#qnx');
+    const paintNav=()=>{ const s2=modStats(m.id);
+      nav.querySelectorAll('button').forEach((b,i)=>{ const a=S.ans[qs[i]]; b.className=(a?(a.ok?'r':'w'):'')+(i===qi?' cur':''); b.setAttribute('aria-label',`Questão ${i+1}${a?(a.ok?', certa de primeira':', errada de primeira'):''}`); if(i===qi) b.setAttribute('aria-current','true'); else b.removeAttribute('aria-current'); });
+      $('#qpos').textContent=`Questão ${qi+1} de ${nQ}`; $('#qdone').textContent=`${s2.done}/${s2.n} feitas`;
+      pv.disabled=qi===0; nx.disabled=qi===nQ-1; nx.classList.toggle('primary',!!S.ans[qs[qi]]&&qi<nQ-1);
+      const cb=nav.querySelector('.cur'); if(cb) nav.scrollLeft=Math.max(0,cb.offsetLeft-nav.clientWidth/2+cb.offsetWidth/2); };
+    const show=(i,scroll)=>{ const ae=document.activeElement, lost=!ae||ae===document.body||slot.contains(ae);
+      qi=i; param.qi=i; questionCard(slot,Q[qs[i]],{onDone:()=>{ paintNav(); setTimeout(showNext,0); }}); paintNav();
+      if(ae===nx&&nx.disabled) pv.focus(); else if(ae===pv&&pv.disabled) nx.focus(); /* chegou à ponta: o botão apertado ficou desativado */
+      if(scroll){ const bar=body.querySelector('.qnavbar'), hb=(()=>{ const h=document.querySelector('header.top'); if(!h) return 0; const p=getComputedStyle(h).position; return (p==='sticky'||p==='fixed')&&h.getBoundingClientRect().height<innerHeight/2?h.getBoundingClientRect().bottom:0; })();
+        if(bar.getBoundingClientRect().top<hb) window.scrollTo({top:Math.max(0,bar.getBoundingClientRect().top+scrollY-hb-8)}); }
+      if(scroll&&lost){ const q=slot.querySelector('.q'); if(q){ q.tabIndex=-1; q.focus({preventScroll:true}); } } }; /* o foco estava na questão que sumiu: vai para a nova */
+    nav.onclick=e=>{ const b=e.target.closest('button'); if(b) show(+b.dataset.i,true); };
+    pv.onclick=()=>{ if(qi>0) show(qi-1,true); }; nx.onclick=()=>{ if(qi<nQ-1) show(qi+1,true); };
+    show(qi,false); showNext();
   } else if(tab==='tutor'){
     body.innerHTML=`<div class="panel" style="max-width:760px"><p style="font-family:var(--read);margin-top:0">Pergunte qualquer coisa sobre <strong>${esc(m.title)}</strong>. O tutor responde com base na teoria desta estação e avisa quando a pergunta sai dela.</p>
       <textarea id="tq" placeholder="Ex.: qual a diferença entre potência ativa, reativa e aparente?"></textarea>
@@ -1106,7 +1133,10 @@ function questionCard(el,q,opts={}){
       const rg=fbz.querySelector('.regra textarea'); if(rg){ let tmr; rg.addEventListener('input',()=>{ clearTimeout(tmr); tmr=setTimeout(()=>{ S.notes[q.id]=rg.value.trim(); save(); },700); }); }
       const tb=fbz.querySelector('.tex'); if(tb) tb.onclick=()=>askTutor(fbz.querySelector('.tx'),`Você é um tutor para a prova do IBGE (Cesgranrio, Recenseador) falando com o estudante, em português do Brasil, texto simples sem markdown, até 150 palavras. Explique de um jeito diferente e mais concreto por que a alternativa ${q.ans} é a correta${first!==q.ans?` e por que a ${first}, que ele marcou, está errada`:''}. Confira as contas. Não invente fatos além do material.\n\nTexto-base: ${strip(q.base.join(' '))}\nFonte: ${strip(q.src)}\nComando: ${strip(q.cmd)}\nAlternativas: ${q.alts.map((a,i)=>L[i]+') '+strip(a)).join(' | ')}\nGabarito comentado: ${L.split('').map(k=>k+': '+strip(q.ex[k]||'')).join(' | ')}`);
     }
-    el.querySelectorAll('.alt:not(:disabled)').forEach(b=>b.onclick=()=>{ const k=b.dataset.k; if(st.cutMode){ if(st.cut.has(k)) st.cut.delete(k); else st.cut.add(k); paint(); const nb=el.querySelector(`.alt[data-k="${k}"]`); if(nb) nb.focus(); } else { pick(k); const fb=el.querySelector('.fb'); if(fb){ fb.scrollIntoView({block:'nearest',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}); fb.tabIndex=-1; fb.focus({preventScroll:true}); /* o botão clicado sumiu no repinte: o foco vai para o retorno, que é lido */ } } });
+    el.querySelectorAll('.alt:not(:disabled)').forEach(b=>b.onclick=()=>{ const k=b.dataset.k; if(st.cutMode){ if(st.cut.has(k)) st.cut.delete(k); else st.cut.add(k); paint(); const nb=el.querySelector(`.alt[data-k="${k}"]`); if(nb) nb.focus(); } else { pick(k); const fb=el.querySelector('.fb'); if(fb){ fb.scrollIntoView({block:'nearest',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+        const a1=st.locked?null:el.querySelector('.alt:not(:disabled)');
+        if(a1){ a1.focus({preventScroll:true}); say(fb.textContent); } /* ainda há tentativa: o foco fica na 1ª alternativa ativa da MESMA questão e o retorno é lido pela região viva */
+        else { fb.tabIndex=-1; fb.focus({preventScroll:true}); /* respondida: o foco vai para o retorno, que é lido */ } } } });
     const cb=el.querySelector('.cutb'); if(cb) cb.onclick=()=>{ st.cutMode=!st.cutMode; paint(); const b2=el.querySelector('.cutb'); if(b2) b2.focus(); };
     if(q.fig&&window.montarCalculadoras) montarCalculadoras(el); /* figura larga: botão "Ampliar a figura" no celular */
     fresh=false;
@@ -1795,8 +1825,8 @@ function popGoal(){
   $('#pc').onclick=closePop; $('#chg').onclick=()=>{ popKind=null; openPop('prefs'); }; $('#gp').onclick=()=>go('plano');
 }
 function popKeys(){
-  const rows=[['/','Buscar'],['?','Mostrar esta lista'],['A a E ou 1 a 5','Responder a questão em foco'],['V / F','Verdadeiro ou falso (Arena)'],['1 a 5','Escolher opção nos jogos'],['Enter','Próxima rodada ou questão'],['Espaço','Virar cartão'],['S / N','Sabia / não sabia (cartões)'],['← →','Questão anterior / próxima no simulado'],['Esc','Fechar este painel']];
-  $('#pop').innerHTML=`<h3>Atalhos de teclado</h3><table><tbody>${rows.map(([k,d])=>`<tr><td><kbd>${k}</kbd></td><td>${d}</td></tr>`).join('')}</tbody></table><p class="muted" style="font-size:12.5px;margin:0">Nas estações, a questão em foco é a primeira ainda sem resposta visível na tela; ela ganha um contorno tracejado. Os atalhos de uma tecla podem ser desligados em Aa${prefs.keys===false?' (agora estão desligados)':''}.</p><div class="row"><button class="btn" id="pc">Fechar</button></div>`;
+  const rows=[['/','Buscar'],['?','Mostrar esta lista'],['A a E ou 1 a 5','Responder a questão em foco'],['V / F','Verdadeiro ou falso (Arena)'],['1 a 5','Escolher opção nos jogos'],['Enter','Próxima rodada ou questão'],['Espaço','Virar cartão'],['S / N','Sabia / não sabia (cartões)'],['← →','Questão anterior / próxima (estação e simulado)'],['Esc','Fechar este painel']];
+  $('#pop').innerHTML=`<h3>Atalhos de teclado</h3><table><tbody>${rows.map(([k,d])=>`<tr><td><kbd>${k}</kbd></td><td>${d}</td></tr>`).join('')}</tbody></table><p class="muted" style="font-size:12.5px;margin:0">Nas estações, as questões vêm uma por vez; as letras respondem a que está na tela, que ganha um contorno tracejado. Os atalhos de uma tecla podem ser desligados em Aa${prefs.keys===false?' (agora estão desligados)':''}.</p><div class="row"><button class="btn" id="pc">Fechar</button></div>`;
   $('#pc').onclick=closePop;
 }
 
@@ -1988,6 +2018,8 @@ document.addEventListener('keydown',e=>{
   }
   // simulado
   if(view==='treino'&&SIM&&SIM.running){ if(k==='ArrowRight'){ const b=$('#nx'); if(b&&!b.disabled) b.click(); return; } if(k==='ArrowLeft'){ const b=$('#pv'); if(b&&!b.disabled) b.click(); return; } }
+  // estação, uma questão por vez: setas trocam de questão (fora de tabela larga e da grade, que rolam de lado)
+  if(view==='mod'&&param&&param.tab==='q'&&(k==='ArrowRight'||k==='ArrowLeft')&&!e.target.closest('.tw,.qnav')){ const b=$(k==='ArrowRight'?'#qnx':'#qpv'); if(b&&!b.disabled){ e.preventDefault(); b.click(); } return; }
   if(k==='Enter'){ const b=$('#rnx'); if(b&&!$('#rn').hidden){ b.click(); return; } }
   // questões
   let letter=null; if(/^[a-eA-E]$/.test(k)) letter=k.toUpperCase(); else if(/^[1-5]$/.test(k)) letter='ABCDE'[+k-1];
