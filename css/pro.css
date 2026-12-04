@@ -17,7 +17,7 @@
 @media (hover:hover){.task:not(.done):hover{background:var(--surface);border-color:var(--rule-strong)}.task.done:hover{border-color:var(--rule-strong)}.panel:hover,.stat:hover,.line:hover{border-color:var(--rule-strong)}}
 
 /* Tipografia: pesos mais baixos, rótulos técnicos */
-h1,h2,h3,.mission h2,.pagehead h1{font-weight:560}
+h1,h2,h3,.mission h2,.pagehead h1,.mod-head h1{font-weight:560}
 .mission h2{letter-spacing:-.035em}
 .stat .n,.countdown .big{font-weight:560;letter-spacing:-.04em}
 .countdown .big{color:var(--ink)}
