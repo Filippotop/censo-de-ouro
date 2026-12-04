@@ -142,6 +142,12 @@ const sp = await page.evaluate(() => { const d = window.daysLeft; window.daysLef
   const r = { tem: !!t, antes: !!(t && h && (t.compareDocumentPosition(h) & Node.DOCUMENT_POSITION_FOLLOWING)) || (t && !h), titulo: t ? t.querySelector('.hb').textContent : '' }; window.daysLeft = d; go('linhas'); return r; });
 if (!sp.tem || !sp.antes || !/de \d+ conferidos/.test(sp.titulo)) falha('semana da prova: ' + JSON.stringify(sp));
 
+/* ---- opcional (item 8): chips de 44 px e Começar visível sem rolar ---- */
+const g8 = await page.evaluate(() => { SIM = null; localStorage.removeItem('cdo-sim'); go('treino', { s: 'sim' }); scrollTo(0, 0); const b = document.getElementById('start').getBoundingClientRect();
+  return { fundo: Math.round(b.bottom), barra: Math.round(document.querySelector('nav.tabs').getBoundingClientRect().top), alvo: document.elementFromPoint(b.left + 8, b.top + 8) === document.getElementById('start'), chips: Math.min(...[...document.querySelectorAll('#cn button,#cf button,#cv button')].map(x => x.getBoundingClientRect().height)) }; });
+if (g8.fundo > g8.barra || !g8.alvo) falha('Começar fora da primeira tela ou coberto: ' + JSON.stringify(g8));
+if (g8.chips < 44) falha('chips do simulado com ' + g8.chips + 'px');
+
 await browser.close(); server.close();
 if (falhas.length) { console.error('estrutura FALHOU (' + falhas.length + '):' + String.fromCharCode(10) + '- ' + [...new Set(falhas)].join(String.fromCharCode(10) + '- ')); process.exit(1); }
 console.log(`estrutura OK: uma questão por vez (rolagem ${rol}px), foco depois do erro, teclado e posição mantida; cabeçalho ${g2.h}px e subabas em 1 linha; topo ${g3.h}px; simulado sem moldura (questão em y=${sim.q}); Treino com 3 subabas + Mais; Início sem repetição.`);

@@ -94,3 +94,10 @@ body.sim-on .stage>.row:last-child .btn{padding-inline:12px;white-space:nowrap}
 .corte .warn-date{display:block;margin-top:6px}
 .pstats{margin:0 0 14px}
 @media (min-width:1100px){ .mission .hoje{background:none;border:0;box-shadow:none;padding:0;border-radius:0} }
+
+/* ---- opcional (item 8): simulado com chips de 44 px e "Começar" à vista ---- */
+#cn button,#cf button,#cv button{min-height:44px}
+.simgo{position:sticky;bottom:calc(72px + env(safe-area-inset-bottom,0px));z-index:5;margin-top:16px;padding:10px 0;background:var(--surface);box-shadow:0 -1px 0 var(--rule)}
+@media (min-width:701px){ .simgo{bottom:0} }
+.simhow{margin-top:10px}
+.simhow summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}

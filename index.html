@@ -1277,15 +1277,14 @@ function vSim(){
   const cfg=Object.assign({n:15,foco:'tudo',nivel:'misto'},S.simcfg||{});
   host().innerHTML=`<div class="sec-title"><h2>Simulado relâmpago</h2><span class="eyebrow">4 minutos por questão, como no dia (60 questões em 4 h)</span></div>
   <div class="panel" style="max-width:760px">
-    <p style="font-family:var(--read);margin-top:0">Sem correção durante a prova. As questões vêm das estações na proporção estimada de cada assunto na prova, com pelo menos 1 de cada estação a partir de 30 questões. No fim, você vê o acerto por linha e por bloco (a aprovação é 18 de 60 pontos no total, com ao menos 1 ponto em cada disciplina), as questões fáceis que errou e os tipos de erro que te pegaram.</p>
     <div class="eyebrow" style="margin:14px 0 8px">Quantas questões</div>
     <div class="choice" id="cn">${[10,15,20,30,60].map(n=>`<button data-n="${n}" aria-pressed="${cfg.n===n}">${n} · ${n*4} min</button>`).join('')}</div>
     <div class="eyebrow" style="margin:16px 0 8px">Foco</div>
     <div class="choice" id="cf">${[['tudo','Todas as linhas (proporção da prova)'],['EL','Conhecimentos Técnicos'],['MT','Matemática'],['PT','Português'],['fracos','Meus pontos fracos'],['novas','Só questões que nunca fiz']].map(([k,l])=>`<button data-f="${k}" aria-pressed="${cfg.foco===k}">${l}</button>`).join('')}</div>
     <div class="eyebrow" style="margin:16px 0 8px">Nível</div>
     <div class="choice" id="cv">${[['misto','Misto'],['rampa','Do fácil ao difícil'],['fácil','Só fáceis'],['média','Só médias'],['difícil','Só difíceis']].map(([k,l])=>`<button data-v="${k}" aria-pressed="${cfg.nivel===k}">${l}</button>`).join('')}</div>
-    <div class="row" style="margin-top:18px"><button class="btn gold" id="start">Começar</button><span class="muted" id="avail"></span></div>
-    <p class="muted" id="dist" style="font-size:12.5px;margin:8px 0 0"></p>
+    <div class="row simgo"><button class="btn gold" id="start">Começar · ${cfg.n} questões, ${cfg.n*4} min</button><span class="muted" id="avail"></span></div>
+    <details class="simhow"><summary>Como funciona</summary><p style="font-family:var(--read)">Sem correção durante a prova. As questões vêm das estações na proporção estimada de cada assunto na prova, com pelo menos 1 de cada estação a partir de 30 questões. No fim, você vê o acerto por linha e por bloco (a aprovação é 18 de 60 pontos no total, com ao menos 1 ponto em cada disciplina), as questões fáceis que errou e os tipos de erro que te pegaram.</p><p class="muted" id="dist" style="font-size:12.5px;margin:8px 0 0"></p></details>
   </div>
   ${S.sims.length?`<div class="sec-title"><h2>Simulados anteriores</h2></div><div class="bars">${S.sims.slice(-6).reverse().map(s=>`<div class="brow"><span class="mono" style="font-size:12px">${new Date(s.t).toLocaleDateString('pt-BR')} · ${s.n}q</span><span class="track2"><i style="width:${pct(s.ok,s.n)}%"></i></span><span class="mono">${pct(s.ok,s.n)}%</span></div>`).join('')}</div>`:''}`;
   const pool=()=>{ let p=DATA.questions.slice();
