@@ -37,7 +37,7 @@
   try{ setSync('salvo neste aparelho'); }catch(e){}
 
   /* Toast de status */
-  const toast=document.createElement('div'); toast.id='pwaToast'; toast.hidden=true; toast.setAttribute('role','status'); document.body.appendChild(toast);
+  const toast=document.createElement('div'); toast.id='pwaToast'; toast.hidden=true; toast.setAttribute('role','status'); const top=document.querySelector('header.top'); if(top) top.after(toast); else document.body.appendChild(toast); /* na ordem do teclado logo após o topo, não no fim da página */
   let tt, sticky=false; function say(html,ms,stk){ if(sticky&&!stk) return; sticky=!!stk; toast.innerHTML=html; toast.hidden=false; clearTimeout(tt); if(ms) tt=setTimeout(()=>{ toast.hidden=true; sticky=false; },ms); }
   const unstick=()=>{ sticky=false; toast.hidden=true; };
 

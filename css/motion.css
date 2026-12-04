@@ -9,7 +9,8 @@ body{background-image:radial-gradient(color-mix(in srgb,var(--ink) 9%,transparen
 .next{position:relative;overflow:hidden;
   background:radial-gradient(60% 130% at 100% 0,color-mix(in srgb,var(--lc,var(--gold)) 50%,transparent),transparent 70%),var(--ink)}
 .next .cta svg{transition:transform .2s var(--ease)}
-.next:hover .cta svg,.next:focus-visible .cta svg{transform:translateX(4px)}
+.next:focus-visible .cta svg{transform:translateX(4px)}
+@media (hover:hover){.next:hover .cta svg{transform:translateX(4px)}}
 
 /* Estação concluída fica acesa (as que têm anel de acerto ou erro mantêm o anel). */
 .st.done:not(.weak):not(.strong) .c{box-shadow:0 0 0 4px color-mix(in srgb,var(--lc) 26%,transparent),0 0 14px color-mix(in srgb,var(--lc) 55%,transparent)}

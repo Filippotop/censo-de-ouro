@@ -37,7 +37,7 @@ p,li{text-wrap:pretty}
 /* ---------- Cabeçalho: sem linha, sem caixa ---------- */
 header.top{background:var(--bg);border-bottom:0}
 .brand{font-size:18px;font-weight:800;letter-spacing:-.04em}
-.brand em{color:var(--ink);font-style:normal;font-weight:800;opacity:.45}
+.brand em{color:color-mix(in srgb,var(--ink) 62%,var(--bg));font-style:normal;font-weight:800} /* era opacity:.45 (2,95:1); assim passa de 4,5:1 nos dois temas */
 .tool,.count{border:0;background:var(--surface);box-shadow:0 0 0 1px var(--ring);color:var(--ink);font-family:var(--display);font-weight:600;font-size:13px}
 .count{background:var(--sunk);box-shadow:none;font-family:var(--mono);font-size:12px}
 .tool.on{background:var(--ink);color:var(--bg);box-shadow:none}
@@ -69,7 +69,7 @@ nav.tabs button[aria-current="true"]:hover{color:var(--bg)}
 .panel,.stat,.line,.excard,.game,.err,.fc,.aula,.q{border-radius:var(--card-radius);box-shadow:var(--card-shadow);border-color:transparent}
 .panel{padding:22px}
 .task{border-radius:20px;padding:14px 16px;border-color:transparent;box-shadow:var(--card-shadow)}
-.task:hover{box-shadow:0 0 0 1px var(--ink)}
+@media (hover:hover){.task:hover{box-shadow:0 0 0 1px var(--ink)}}
 .task b{font-weight:700;letter-spacing:-.02em}
 .task .ic{border-radius:50%}
 .stat{padding:18px 20px}
@@ -78,7 +78,7 @@ nav.tabs button[aria-current="true"]:hover{color:var(--bg)}
 
 /* ---------- Botões: pílula, como Download / Copy / Visit ---------- */
 .btn,.chipbtn{border-radius:999px;border:0;background:var(--surface);box-shadow:0 0 0 1px var(--ring);font-weight:700;letter-spacing:-.01em;padding:11px 20px}
-.btn:hover,.chipbtn:hover{box-shadow:0 0 0 1px var(--ink)}
+@media (hover:hover){.btn:hover,.chipbtn:hover{box-shadow:0 0 0 1px var(--ink)}}
 .btn.primary{background:var(--ink);color:var(--bg);box-shadow:none}
 .btn.gold{background:var(--ink);color:var(--bg);box-shadow:none}
 :root[data-theme="dark"] .btn.gold{color:var(--bg)}

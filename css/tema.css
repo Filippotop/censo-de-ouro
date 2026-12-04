@@ -41,7 +41,7 @@ html[data-fx]:not([data-fx="off"]) .spark .dt{opacity:0;animation:cdo-fade .3s 1
 /* Atalhos: botões pequenos em fundo rebaixado, como os "links rápidos" do modelo. */
 .atalhos{display:grid;gap:6px}
 .atalhos .at{display:flex;align-items:center;gap:8px;width:100%;text-align:left;border:0;background:var(--sunk);color:var(--ink);border-radius:9px;padding:8px 10px;font-size:13.5px;font-weight:600;cursor:pointer;transition-property:background-color,transform;transition-duration:.15s}
-.atalhos .at:hover{background:color-mix(in srgb,var(--gold) 14%,var(--sunk))}
+@media (hover:hover){.atalhos .at:hover{background:color-mix(in srgb,var(--gold) 14%,var(--sunk))}}
 .atalhos .at svg{width:16px;height:16px;flex:none;color:var(--muted)}
 
 /* Ajustes: quatro anéis numa linha e fundo mais quieto no tema claro (as manchas de cor competiam com o papel). */

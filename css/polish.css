@@ -45,7 +45,7 @@
 .panel,.stat,.line,.task,.excard,.game,.err,.fc,.aula{border-color:transparent;border-radius:var(--card-radius);box-shadow:var(--card-shadow)}
 .task.done{box-shadow:0 0 0 1px var(--ring);background:var(--sunk)}
 .btn,.chipbtn{border-radius:8px;border-color:var(--rule);transition:border-color .15s,background-color .15s}
-.btn:hover,.chipbtn:hover{border-color:color-mix(in srgb,var(--ink) 40%,var(--rule))}
+@media (hover:hover){.btn:hover,.chipbtn:hover{border-color:color-mix(in srgb,var(--ink) 40%,var(--rule))}}
 .btn.gold{background:var(--gold);color:var(--surface);border-color:var(--gold)}
 :root[data-theme="dark"] .btn.gold{color:#17140A}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .btn.gold{color:#17140A}}
@@ -55,7 +55,7 @@
 .mission h2{letter-spacing:-.025em;line-height:1.06;font-weight:800}
 .mission p.lead{font-size:15.5px;line-height:1.55}
 .task{transition:box-shadow .16s,background-color .16s,transform .1s}
-.task:hover{transform:none;box-shadow:0 0 0 1px color-mix(in srgb,var(--lc,var(--gold)) 45%,var(--ring)),0 6px 16px -10px rgba(0,0,0,.18);background:var(--surface)}
+@media (hover:hover){.task:hover{transform:none;box-shadow:0 0 0 1px color-mix(in srgb,var(--lc,var(--gold)) 45%,var(--ring)),0 6px 16px -10px rgba(0,0,0,.18);background:var(--surface)}}
 .task .ic{width:32px;height:32px;background:color-mix(in srgb,var(--lc,var(--gold)) 13%,var(--surface));color:var(--lc,var(--gold));box-shadow:none}
 .task b{font-weight:700;letter-spacing:-.005em}
 
@@ -66,7 +66,7 @@
 .next small{color:var(--next-sub);opacity:1}
 .next .cta{color:var(--gold-bright);font-weight:700}
 .next .cta svg,.next .cta .go{transition:transform .16s}
-.next:hover .cta svg,.next:hover .cta .go{transform:translateX(3px)}
+@media (hover:hover){.next:hover .cta svg,.next:hover .cta .go{transform:translateX(3px)}}
 
 /* ---------- Abas: ativa em tom de superfície com marcador ouro, sem bloco preto ---------- */
 nav.tabs button{transition:background-color .15s,color .15s}

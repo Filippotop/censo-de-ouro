@@ -115,7 +115,7 @@
 .estacao .exq-o li{margin:0}
 .estacao .exq-o>li:not(:has(button)){padding:7px 10px;border:1px solid var(--rule);border-radius:8px;font-size:calc(15.5px*var(--scale))}
 .estacao .exq-b{display:grid;grid-template-columns:34px 1fr;gap:6px;width:100%;text-align:left;border:1px solid var(--rule);background:var(--surface);color:var(--ink);border-radius:8px;padding:8px 10px;cursor:pointer;font-family:var(--read);font-size:calc(15.5px*var(--scale));line-height:1.4}
-.estacao .exq-b:hover:not(:disabled){border-color:var(--ink)}
+@media (hover:hover){.estacao .exq-b:hover:not(:disabled){border-color:var(--ink)}}
 .estacao .exq-b:disabled{cursor:default}
 .estacao .exq-b.right{border-color:var(--ok);background:var(--ok-soft)}
 .estacao .exq-b.wrong{border-color:var(--bad);background:var(--bad-soft);text-decoration:line-through;text-decoration-color:var(--bad)}

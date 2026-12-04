@@ -7,5 +7,5 @@
 .rv-chip{display:inline-flex;align-items:baseline;gap:6px;padding:7px 12px;border:1px solid var(--rule);border-radius:999px;background:var(--bg);color:var(--ink);font:inherit;font-size:13.5px;cursor:pointer}
 .rv-chip b{font-family:var(--mono);font-size:14px}
 .rv-chip small{color:var(--muted);font-size:12px}
-.rv-chip:hover{border-color:var(--gold)}
+@media (hover:hover){.rv-chip:hover{border-color:var(--gold)}}
 .rv-chip:focus-visible{outline:2px solid var(--gold);outline-offset:2px}

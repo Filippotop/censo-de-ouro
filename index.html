@@ -72,14 +72,14 @@ nav.tabs{display:flex;gap:4px;overflow-x:auto;padding-bottom:8px;scrollbar-width
 nav.tabs::-webkit-scrollbar{display:none}
 nav.tabs button{border:0;background:none;padding:7px 12px;border-radius:999px;font-weight:600;color:var(--muted);white-space:nowrap;cursor:pointer}
 nav.tabs button[aria-current="true"]{background:var(--ink);color:var(--surface)}
-nav.tabs button:hover{color:var(--ink)}
+@media (hover:hover){nav.tabs button:hover{color:var(--ink)}}
 nav.tabs button[aria-current="true"]:hover{color:var(--surface)}
 main{padding-block:22px 80px}
 .sync{font-family:var(--mono);font-size:11px;color:var(--muted)}
 
 /* generic */
 .btn{border:1px solid var(--rule);background:var(--surface);padding:9px 14px;border-radius:999px;font-weight:600;cursor:pointer}
-.btn:hover{border-color:var(--ink)}
+@media (hover:hover){.btn:hover{border-color:var(--ink)}}
 .btn.primary{background:var(--ink);color:var(--surface);border-color:var(--ink)}
 .btn.gold{background:var(--gold);color:var(--bg);border-color:var(--gold)}
 .btn:disabled{background:var(--sunk);color:var(--muted);border-color:var(--rule);cursor:not-allowed}
@@ -119,7 +119,7 @@ main{padding-block:22px 80px}
 .mission p.lead{font-family:var(--read);font-size:16px;color:var(--muted);max-width:56ch;margin:8px 0 14px}
 .tasks{display:grid;gap:8px}
 .task{display:grid;grid-template-columns:34px 1fr auto;gap:12px;align-items:center;text-align:left;border:1px solid var(--rule);background:var(--surface);border-radius:var(--r);padding:12px 14px;cursor:pointer}
-.task:hover{border-color:var(--ink)}
+@media (hover:hover){.task:hover{border-color:var(--ink)}}
 .task .ic{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-family:var(--mono);font-weight:600;font-size:12px;color:var(--on-color);background:var(--lc,var(--gold))}
 .task b{display:block;font-size:15px}
 .task small{color:var(--muted);font-size:13px}
@@ -144,7 +144,7 @@ main{padding-block:22px 80px}
 .stations::before{content:"";position:absolute;left:44px;right:44px;top:22px;height:6px;border-radius:3px;background:var(--lc);opacity:.9}
 .st{position:relative;width:88px;display:flex;flex-direction:column;align-items:center;gap:6px;background:none;border:0;cursor:pointer;padding:0 2px 6px;text-align:center}
 .st .c{width:26px;height:26px;border-radius:50%;background:var(--surface);border:5px solid var(--lc);position:relative;z-index:1;transition:transform .15s}
-.st:hover .c{transform:scale(1.15)}
+@media (hover:hover){.st:hover .c{transform:scale(1.15)}}
 .st.part .c{background:linear-gradient(90deg,var(--lc) 50%,var(--surface) 50%)}
 .st.done .c{background:var(--lc)}
 .st.weak .c{box-shadow:0 0 0 3px var(--bad)}
@@ -211,7 +211,7 @@ td{border-bottom:1px solid var(--rule);padding:8px 10px;vertical-align:top}
 .layout2{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:28px;align-items:start}
 .side{position:sticky;top:120px;display:grid;gap:10px}
 .toc a{display:block;color:var(--muted);text-decoration:none;font-size:13px;padding:4px 0;border-left:2px solid var(--rule);padding-left:10px}
-.toc a:hover{color:var(--ink);border-color:var(--lc)}
+@media (hover:hover){.toc a:hover{color:var(--ink);border-color:var(--lc)}}
 
 /* resumo flip cards */
 .flipgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}
@@ -234,7 +234,7 @@ td{border-bottom:1px solid var(--rule);padding:8px 10px;vertical-align:top}
 .q .cmd{font-family:var(--read);font-size:calc(17px*var(--scale));font-weight:600;margin:0 0 12px;line-height:1.45}
 .alts{display:grid;gap:8px}
 .alt{display:grid;grid-template-columns:30px 1fr;gap:10px;align-items:start;text-align:left;border:1px solid var(--rule);background:var(--surface);border-radius:8px;padding:10px 12px;cursor:pointer;font-family:var(--read);font-size:calc(16px*var(--scale));line-height:1.4}
-.alt:hover:not(:disabled){border-color:var(--ink)}
+@media (hover:hover){.alt:hover:not(:disabled){border-color:var(--ink)}}
 .alt .L{font-family:var(--mono);font-weight:600;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:var(--sunk);font-size:13px}
 .alt:disabled{cursor:default}
 .alt.picked{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
@@ -269,7 +269,7 @@ textarea{width:100%;min-height:90px;font:inherit;font-family:var(--read);font-si
 /* arena */
 .games{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
 .game{text-align:left;border:1px solid var(--rule);background:var(--surface);border-radius:var(--r);padding:16px;cursor:pointer;display:flex;flex-direction:column;gap:8px;min-height:170px}
-.game:hover{border-color:var(--ink)}
+@media (hover:hover){.game:hover{border-color:var(--ink)}}
 .game .gi{font-family:var(--mono);font-size:12px;color:var(--gold)}
 .game h3{font-size:19px;font-weight:800}
 .game p{margin:0;color:var(--muted);font-size:14px;font-family:var(--read)}
@@ -281,7 +281,7 @@ textarea{width:100%;min-height:90px;font:inherit;font-family:var(--read);font-si
 .prompt .k{display:block;font-family:var(--display);font-size:12px;color:var(--muted);margin-bottom:8px}
 .opts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .opt{border:1px solid var(--rule);background:var(--surface);border-radius:8px;padding:14px;font-weight:600;cursor:pointer;text-align:left}
-.opt:hover:not(:disabled){border-color:var(--ink)}
+@media (hover:hover){.opt:hover:not(:disabled){border-color:var(--ink)}}
 .opt.right{background:var(--ok-soft);border-color:var(--ok)}
 .opt.wrong{background:var(--bad-soft);border-color:var(--bad)}
 .score{display:flex;justify-content:space-between;font-family:var(--mono);font-size:13px;color:var(--muted)}
@@ -339,7 +339,7 @@ form.search input{width:100%;font:inherit;font-size:16px;padding:7px 12px;border
 .tlr .e{font-family:var(--read);font-size:16px;line-height:1.4}
 .tlr .e small{display:block;font-family:var(--mono);font-size:11px;color:var(--muted)}
 .chipbtn{border:1px solid var(--rule);background:var(--surface);border-radius:999px;padding:3px 9px;font-family:var(--mono);font-size:12px;cursor:pointer;white-space:nowrap;min-height:44px;box-sizing:border-box;display:inline-flex;align-items:center}
-.chipbtn:hover{border-color:var(--ink)}
+@media (hover:hover){.chipbtn:hover{border-color:var(--ink)}}
 .filters{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px;align-items:center}
 .filters input{font:inherit;font-size:16px;padding:7px 12px;border-radius:999px;border:1px solid var(--rule);background:var(--surface);color:var(--ink);min-width:0;flex:1 1 200px;max-width:340px}
 .cards2{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
@@ -358,7 +358,7 @@ form.search input{width:100%;font:inherit;font-size:16px;padding:7px 12px;border
 .hb{font-size:17px;font-weight:800;letter-spacing:-.01em}
 .hoje .bar2{height:6px;border-radius:3px;background:var(--sunk);overflow:hidden}.hoje .bar2 i{display:block;height:100%;background:var(--gold)}
 .ptk{display:grid;grid-template-columns:22px 1fr;gap:10px;align-items:start;text-align:left;border:1px solid var(--rule);background:var(--surface);border-radius:var(--r-sm);padding:9px 11px;cursor:pointer;font-size:14.5px}
-.ptk:hover:not(:disabled){border-color:var(--ink)}.ptk:disabled{cursor:not-allowed;background:var(--sunk);color:var(--muted)}
+@media (hover:hover){.ptk:hover:not(:disabled){border-color:var(--ink)}}.ptk:disabled{cursor:not-allowed;background:var(--sunk);color:var(--muted)}
 .ck{width:20px;height:20px;border-radius:50%;border:2px solid var(--rule);display:grid;place-items:center;font-size:12px;font-weight:800;line-height:1}
 .ptk.done{background:var(--sunk)}.ptk.done .ck,.pr.ok .ck{background:var(--ok);border-color:var(--ok);color:var(--on-color)}
 .pr{display:grid;grid-template-columns:22px 1fr;gap:10px;align-items:start;font-size:14.5px}.pr .ck{border:0;color:var(--muted);font-size:16px}
@@ -377,7 +377,7 @@ form.search input{width:100%;font:inherit;font-size:16px;padding:7px 12px;border
 .ptask.done span.tx2{text-decoration:line-through;color:var(--muted)}
 .res{display:grid;gap:8px}
 .res button{text-align:left;border:1px solid var(--rule);background:var(--surface);border-radius:8px;padding:10px 12px;cursor:pointer;font-family:var(--read);font-size:15px;line-height:1.4}
-.res button:hover{border-color:var(--ink)}
+@media (hover:hover){.res button:hover{border-color:var(--ink)}}
 .res mark{background:var(--gold-soft);color:var(--gold-ink);border-radius:3px;padding:0 2px}
 .res small{display:block;font-family:var(--mono);font-size:11px;color:var(--muted);margin-bottom:2px}
 .orderopts{display:grid;gap:8px}
@@ -391,7 +391,7 @@ form.search input{width:100%;font:inherit;font-size:16px;padding:7px 12px;border
 .err .inner{padding:0 14px 14px}
 .tools{display:flex;gap:6px;align-items:center}
 .tool{border:1px solid var(--rule);background:var(--surface);border-radius:999px;padding:5px 10px;font-family:var(--mono);font-size:12px;cursor:pointer;white-space:nowrap;color:var(--ink);min-height:44px;min-width:44px;box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center}
-.tool:hover{border-color:var(--ink)}
+@media (hover:hover){.tool:hover{border-color:var(--ink)}}
 .tool.on{background:var(--gold);color:var(--bg);border-color:var(--gold)}
 .tool.done{background:var(--ok-soft);border-color:var(--ok);color:var(--ok)}
 .sbtn{display:none}
@@ -473,7 +473,7 @@ input:focus-visible,textarea:focus-visible,select:focus-visible{outline:2px soli
 .panel,.line,.task,.stat,.game,.q,.fc,.excard,.err,.vfi,.prompt,.res button{box-shadow:var(--shadow)}
 .panel,.line,.stat,.game,.q,.fc,.err{border-radius:var(--r)}
 .task,.game,.excard,.btn,.chipbtn,.st .c,.alt{transition:border-color .15s,transform .15s,box-shadow .15s,background .15s}
-.task:hover,.game:hover{transform:translateY(-1px)}
+@media (hover:hover){.task:hover,.game:hover{transform:translateY(-1px)}}
 .btn{border-radius:10px;padding:9px 15px}
 .btn.ghost{background:transparent}
 .sec-title h2{font-size:21px;letter-spacing:-.015em}
@@ -517,7 +517,7 @@ select{font:inherit;padding:8px 12px;border-radius:10px;border:1px solid var(--r
 .bubbles{display:flex;gap:12px;flex-wrap:wrap;margin-top:6px}
 .bub{position:relative}
 .bL{width:58px;height:58px;border-radius:50%;border:2px solid var(--ink);background:var(--surface);font-family:var(--mono);font-size:20px;font-weight:600;cursor:pointer;display:grid;place-items:center;color:var(--ink)}
-.bL:hover:not(:disabled){transform:scale(1.05)}
+@media (hover:hover){.bL:hover:not(:disabled){transform:scale(1.05)}}
 .bL.on{background:var(--ink);color:var(--surface)}
 .bL.right{background:var(--ok);border-color:var(--ok);color:var(--on-color)}
 .bL.wrong{background:var(--bad);border-color:var(--bad);color:var(--on-color)}
@@ -597,7 +597,7 @@ select{font:inherit;padding:8px 12px;border-radius:10px;border:1px solid var(--r
 .prow{display:grid;grid-template-columns:40px repeat(5,1fr);gap:5px;align-items:center;padding:3px 0;border-bottom:1px solid var(--rule)}
 .prow>span{font-size:13px;font-weight:600}
 .prow button{height:38px;border-radius:999px;border:1.5px solid var(--rule);background:var(--surface);color:var(--ink);font-family:var(--mono);font-weight:600;font-size:14px;cursor:pointer;transition:background .12s}
-.prow button:hover{border-color:var(--ink)}
+@media (hover:hover){.prow button:hover{border-color:var(--ink)}}
 .prow button[aria-pressed="true"]{background:var(--ink);color:var(--surface);border-color:var(--ink)}
 .ankip{margin-top:18px;display:grid;gap:10px}
 </style>
@@ -617,14 +617,14 @@ select{font:inherit;padding:8px 12px;border-radius:10px;border:1px solid var(--r
 <header class="top">
   <div class="wrap">
     <div class="bar">
-      <button class="brand" id="brand" aria-label="Início"><span class="dot"></span><span>Censo <em>de Ouro</em></span></button>
+      <button class="brand" id="brand" aria-label="Censo de Ouro, início"><span class="dot"></span><span>Censo <em>de Ouro</em></span></button>
       <span class="sync" id="sync">salvo neste aparelho</span>
       <form class="search" id="sform" role="search"><input id="sq" type="search" placeholder="Buscar no material…" aria-label="Buscar em todo o material"></form>
       <div class="tools">
-        <button class="tool" id="goalBtn" aria-label="Meta de hoje e sequência de dias"></button>
-        <button class="tool" id="pomoBtn" aria-label="Timer de foco">Foco</button>
-        <button class="tool" id="prefsBtn" aria-label="Preferências de leitura e atalhos">Aa</button>
-        <button class="tool sbtn" id="searchBtn" aria-label="Abrir a busca">Buscar</button>
+        <button class="tool" id="goalBtn" aria-label="hoje: meta e sequência de dias" aria-expanded="false" aria-controls="pop"></button>
+        <button class="tool" id="pomoBtn" aria-label="Foco: timer de estudo" aria-expanded="false" aria-controls="pop">Foco</button>
+        <button class="tool" id="prefsBtn" aria-label="Aa: preferências de leitura e atalhos" aria-expanded="false" aria-controls="pop">Aa</button>
+        <button class="tool sbtn" id="searchBtn">Buscar</button>
       </div>
       <span class="count" id="count"></span>
     </div>
@@ -644,7 +644,7 @@ select{font:inherit;padding:8px 12px;border-radius:10px;border:1px solid var(--r
 <button class="simpill" id="simpill" hidden></button>
 <button class="totop" id="totop" hidden aria-label="Voltar ao topo">↑ topo</button>
 <main class="wrap" id="app"></main>
-<div class="toast" id="toast" hidden></div>
+<div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true" hidden></div>
 
 <script src="data/base.js"></script>
 <!-- estacoes:inicio -->
@@ -747,7 +747,7 @@ window.EDO_FX={ get:k=>(S.fx&&S.fx[k])||null, set:(k,v)=>{ S.fx[k]={k:v,t:Date.n
 window.EDO_CT={ get:k=>(S.ct&&S.ct[k])||null, set:(k,v)=>{ S.ct[k]={s:v.s,n:v.n,b:v.b||0,due:v.due==null?null:v.due,t:Date.now()}; markDel(['ct',k],false); save(); } };
 function save(){
   S.updated=Date.now(); if(window.moody) setTimeout(moody.refresh,0);
-  try{ localStorage.setItem(KEY,JSON.stringify(S)); if(saveFail){ saveFail=false; setSync('salvo neste aparelho'); } }catch(e){ if(!saveFail){ saveFail=true; setSync(''); try{ toast('NÃO SALVO: a memória do navegador está cheia. Abra Aa → Copiar ou importar progresso e guarde o código.'); }catch(e2){} } }
+  try{ localStorage.setItem(KEY,JSON.stringify(S)); if(saveFail){ saveFail=false; setSync('salvo neste aparelho'); } }catch(e){ if(!saveFail){ saveFail=true; setSync(''); try{ toast('NÃO SALVO: a memória do navegador está cheia. Abra Aa → Copiar ou importar progresso e guarde o código.',{alert:true}); }catch(e2){} } }
   dirty=true; clearTimeout(saveTimer); saveTimer=setTimeout(flush,1200);
   if(window.onSaved) window.onSaved();
 }
@@ -777,7 +777,13 @@ try{ if(navigator.storage&&navigator.storage.persist) navigator.storage.persist(
 let sample=null;
 (async()=>{ try{ if(window.claude&&window.claude.use){ sample=await window.claude.use('sample'); document.body.classList.toggle('has-tutor',!!sample); } }catch(e){} })();
 
-function toast(t){ const el=$('#toast'); el.textContent=t; el.hidden=false; clearTimeout(toast.t); toast.t=setTimeout(()=>el.hidden=true,2200); }
+/* Aviso curto: anunciado ao leitor de tela (role=status) e fica o tempo de ler (mín. 4 s). Erro ({alert:true}): role=alert e só some no "Ok". */
+function toast(t,o){ const el=$('#toast'), err=!!(o&&o.alert); if(!err&&!el.hidden&&el.classList.contains('err')) return; /* não esconde um erro aberto */ clearTimeout(toast.t);
+  el.setAttribute('role',err?'alert':'status'); el.setAttribute('aria-live',err?'assertive':'polite'); el.classList.toggle('err',err);
+  el.textContent=t;
+  if(err){ const b=document.createElement('button'); b.type='button'; b.className='toast-ok'; b.textContent='Ok'; b.onclick=()=>{ el.hidden=true; }; el.append(' ',b); }
+  el.hidden=false;
+  if(!err) toast.t=setTimeout(()=>el.hidden=true,Math.max(4000,String(t).length*60)); }
 
 /* ---------- derived ---------- */
 /* Imagem de uma questão da prova. Os recortes largos (1531 px, como a 51 e a 56) ficam com texto de ~5 px no celular: tocar
@@ -832,7 +838,7 @@ function nextModules(k){ return DATA.modules.slice().sort((a,b)=>priority(b)-pri
 
 /* ---------- router ---------- */
 let view='linhas', param=null;
-function go(v,p){ view=v; param=p||null; if(v==='mod'&&param){ lsSet('cdo-last',{id:param.id,tab:param.tab||'teoria',t:Date.now()}); } closePop(); render(); window.scrollTo({top:0}); }
+function go(v,p){ view=v; param=p||null; if(v==='mod'&&param){ lsSet('cdo-last',{id:param.id,tab:param.tab||'teoria',t:Date.now()}); } closePop(false); render(); window.scrollTo({top:0}); focusView(); }
 $('#tabs').addEventListener('click',e=>{const b=e.target.closest('button'); if(!b) return; const f=()=>go(b.dataset.v), fx=document.documentElement.dataset.fx;
   /* troca de aba com fusão nativa (View Transitions) só por toque/mouse; teclado (detail 0), sem suporte ou com animações desligadas, troca direta.
      A aba ativa muda na hora (o cabeçalho é a camada viva cdo-top), sem esperar a captura da tela antiga. */
@@ -850,7 +856,21 @@ function render(){
   $('#readbar').hidden=true; updateGoal();
   const d=daysLeft(), dd=examTarget().toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit'}); $('#count').title='Prova: '+examTarget().toLocaleDateString('pt-BR')+' ('+EXAM_NOTE+')'; $('#count').innerHTML = d===1? `<span class="cl">falta </span>1 dia · ${dd}` : `<span class="cl">faltam </span>${d} dias · ${dd}`;
   ({linhas:vLinhas,mod:vMod,arena:vArena,game:vGame,biblioteca:vBib,treino:vTreino,plano:vPlano,painel:vPainel,busca:vBusca,provas:vProvas,prova:vProva,provares:vProvaRes,papel:vPapel}[view]||vLinhas)();
+  viewTitle();
 }
+/* Cada tela tem um h1 e o título da aba do navegador acompanha (WCAG 2.4.2 e 1.3.1). Sem h1 visível, entra um h1 só para leitor de tela. */
+function viewName(){ const h=app.querySelector('h1:not(.vt-h1)'); if(h) return h.textContent.replace(/\s+/g,' ').trim();
+  const t=document.querySelector('#tabs button[aria-current="true"]'); const tab=t?t.textContent.trim():'';
+  if(view==='mod'||view==='game'||view==='busca'||view==='prova'||view==='provares'||view==='papel'){ const h2=app.querySelector('h2'); if(h2) return h2.textContent.replace(/\s+/g,' ').trim(); }
+  return ({busca:'Busca'}[view])||tab||'Censo de Ouro'; }
+function viewTitle(){ let h=app.querySelector('h1');
+  const name=viewName();
+  if(!h){ h=document.createElement('h1'); h.className='sr-only vt-h1'; app.prepend(h); }
+  if(h.classList.contains('vt-h1')) h.textContent=name;
+  document.title=(name&&name!=='Censo de Ouro'?name+' · ':'')+'Censo de Ouro'; }
+/* Depois de trocar de tela, o foco vai para o título (o botão que abriu pode ter sumido). Não tira o foco de quem está digitando. */
+function focusView(){ const a=document.activeElement; if(a&&/^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName)) return;
+  const h=app.querySelector('h1'); if(!h) return; if(!h.hasAttribute('tabindex')) h.tabIndex=-1; h.focus({preventScroll:true}); }
 
 /* ---------- LINHAS ---------- */
 /* Ícones desenhados da tela inicial (caracteres de texto somem em alguns aparelhos). */
@@ -1059,16 +1079,17 @@ function questionCard(el,q,opts={}){
       <p class="cmd">${q.cmd}</p>
       ${reveal||opts.riscar===false?'':`<div class="cutbar"><button class="chipbtn cutb" aria-pressed="${st.cutMode}">${st.cutMode?'Riscando: toque no que está errado':'Riscar alternativas'}</button><span class="muted" style="font-size:12.5px">${st.cut.size?`${st.cut.size} riscada${st.cut.size>1?'s':''}. `:''}Na prova não há desconto por erro: elimine o que sabe que está errado e marque entre as que sobram.</span></div>`}
       <div class="alts">${q.alts.map((a,i)=>{const k=L[i]; let c=''; if(reveal){ c = k===q.ans?'right':(st.tries.includes(k)?'wrong':'dim'); } else if(st.tries.includes(k)) c='wrong'; else if(st.cut.has(k)) c='cut';
-        return `<button class="alt ${c}${fresh&&k===st.tries[st.tries.length-1]?' novo':''}" data-k="${k}" ${reveal||st.tries.includes(k)?'disabled':''}><span class="L">${k}</span><span>${a}</span></button>`}).join('')}</div>
+        const tag=c==='right'?'<span class="alt-st ok"> (correta)</span>':c==='wrong'?'<span class="alt-st no"> (sua resposta, errada)</span>':c==='cut'?'<span class="sr-only"> (riscada)</span>':''; /* estado em texto, não só em cor (WCAG 1.4.1) */
+        return `<button class="alt ${c}${fresh&&k===st.tries[st.tries.length-1]?' novo':''}" data-k="${k}" ${reveal||st.tries.includes(k)?'disabled':''}><span class="L">${k}</span><span>${a}${tag}</span></button>`}).join('')}</div>
       <div class="fbz"></div></div>`;
     const fbz=el.querySelector('.fbz');
     if(!reveal && st.tries.length===1){
       const k=st.tries[0], tr=q.traps[k];
-      fbz.innerHTML = tr ? `<div class="fb trap${fresh?' novo':''}"><strong>Armadilha: ${TRAPS[tr].name}.</strong> ${TRAPS[tr].tip} Você tem mais uma tentativa.</div>` : `<div class="fb no${fresh?' novo':''}"><strong>Ainda não.</strong> Releia o comando, traduza o texto numa frase sua e tente de novo. Você tem mais uma tentativa.</div>`;
+      fbz.innerHTML = tr ? `<div class="fb trap${fresh?' novo':''}" role="status"><strong>Armadilha: ${TRAPS[tr].name}.</strong> ${TRAPS[tr].tip} Você tem mais uma tentativa.</div>` : `<div class="fb no${fresh?' novo':''}" role="status"><strong>Ainda não.</strong> Releia o comando, traduza o texto numa frase sua e tente de novo. Você tem mais uma tentativa.</div>`;
     }
     if(reveal){
       const first=st.tries[0]; const okFirst=first===q.ans;
-      fbz.innerHTML=`<div class="fb ${okFirst?'ok':'no'}${fresh?' novo':''}"><strong>${okFirst?(q.dif==='difícil'?'Certa de primeira, e era difícil.':'Certa de primeira.'):(st.tries.includes(q.ans)?'Certa na segunda tentativa. Conta como erro na sua estatística.':'Gabarito: '+q.ans+'.')}</strong> ${okFirst?'':'Leia o porquê de cada alternativa.'}</div>
+      fbz.innerHTML=`<div class="fb ${okFirst?'ok':'no'}${fresh?' novo':''}" role="status"><strong>${okFirst?(q.dif==='difícil'?'Certa de primeira, e era difícil.':'Certa de primeira.'):(st.tries.includes(q.ans)?'Certa na segunda tentativa. Conta como erro na sua estatística.':'Gabarito: '+q.ans+'.')}</strong> ${okFirst?'':'Leia o porquê de cada alternativa.'}</div>
         ${qFigResp(q)}
         <div class="ex">${L.split('').map(k=>`<div class="${k===q.ans?'c':''}"><span class="L">${k}</span><span>${q.ex[k]||''}${q.erros&&q.erros[k]&&DATA.erros&&DATA.erros[q.erros[k]]?`<span class="tg">${esc(DATA.erros[q.erros[k]].n)}</span>`:q.traps[k]?`<span class="tg">${TRAPS[q.traps[k]].name}</span>`:''}</span></div>`).join('')}</div>
         ${elimLine(q)}${!okFirst&&opts.regra!==false?`<div class="regra"><label class="eyebrow" for="rg-${esc(q.id)}">a regra que teria evitado este erro (em uma frase, sua)</label><textarea id="rg-${esc(q.id)}" placeholder="Ex.: na escala, converter cm para m antes de multiplicar.">${esc(S.notes[q.id]||'')}</textarea></div>`:''}
@@ -1083,7 +1104,7 @@ function questionCard(el,q,opts={}){
       const rg=fbz.querySelector('.regra textarea'); if(rg){ let tmr; rg.addEventListener('input',()=>{ clearTimeout(tmr); tmr=setTimeout(()=>{ S.notes[q.id]=rg.value.trim(); save(); },700); }); }
       const tb=fbz.querySelector('.tex'); if(tb) tb.onclick=()=>askTutor(fbz.querySelector('.tx'),`Você é um tutor para a prova do IBGE (Cesgranrio, Recenseador) falando com o estudante, em português do Brasil, texto simples sem markdown, até 150 palavras. Explique de um jeito diferente e mais concreto por que a alternativa ${q.ans} é a correta${first!==q.ans?` e por que a ${first}, que ele marcou, está errada`:''}. Confira as contas. Não invente fatos além do material.\n\nTexto-base: ${strip(q.base.join(' '))}\nFonte: ${strip(q.src)}\nComando: ${strip(q.cmd)}\nAlternativas: ${q.alts.map((a,i)=>L[i]+') '+strip(a)).join(' | ')}\nGabarito comentado: ${L.split('').map(k=>k+': '+strip(q.ex[k]||'')).join(' | ')}`);
     }
-    el.querySelectorAll('.alt:not(:disabled)').forEach(b=>b.onclick=()=>{ const k=b.dataset.k; if(st.cutMode){ if(st.cut.has(k)) st.cut.delete(k); else st.cut.add(k); paint(); const nb=el.querySelector(`.alt[data-k="${k}"]`); if(nb) nb.focus(); } else { pick(k); const fb=el.querySelector('.fb'); if(fb) fb.scrollIntoView({block:'nearest',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}); } });
+    el.querySelectorAll('.alt:not(:disabled)').forEach(b=>b.onclick=()=>{ const k=b.dataset.k; if(st.cutMode){ if(st.cut.has(k)) st.cut.delete(k); else st.cut.add(k); paint(); const nb=el.querySelector(`.alt[data-k="${k}"]`); if(nb) nb.focus(); } else { pick(k); const fb=el.querySelector('.fb'); if(fb){ fb.scrollIntoView({block:'nearest',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}); fb.tabIndex=-1; fb.focus({preventScroll:true}); /* o botão clicado sumiu no repinte: o foco vai para o retorno, que é lido */ } } });
     const cb=el.querySelector('.cutb'); if(cb) cb.onclick=()=>{ st.cutMode=!st.cutMode; paint(); const b2=el.querySelector('.cutb'); if(b2) b2.focus(); };
     if(q.fig&&window.montarCalculadoras) montarCalculadoras(el); /* figura larga: botão "Ampliar a figura" no celular */
     fresh=false;
@@ -1675,7 +1696,7 @@ function errList(){
 }
 
 /* ---- preferências ---- */
-let prefs=Object.assign({scale:1,theme:'system',goal:20,sound:true,motion:'auto',bg:'off',smooth:'off'},lsGet('cdo-prefs')||{});
+let prefs=Object.assign({scale:1,theme:'system',goal:20,sound:true,motion:'auto',bg:'off',smooth:'off',keys:true},lsGet('cdo-prefs')||{});
 const hostTheme=document.documentElement.getAttribute('data-theme');
 function applyPrefs(){
   document.documentElement.style.setProperty('--scale',prefs.scale);
@@ -1697,17 +1718,23 @@ function addMinutes(x){ const m=lsGet('cdo-min')||{}; const d=isoToday(); m[d]=(
 function updateGoal(){
   const b=$('#goalBtn'); if(!b) return;
   const n=S.act[isoToday()]||0, g=prefs.goal||20, st=dayStreak();
-  b.textContent=`hoje ${n}/${g}${st>1?` · ${st} dias`:''}`;
+  b.textContent=`hoje ${n}/${g}${st>1?` · ${st} dias`:''}`; b.setAttribute('aria-label',b.textContent+': meta e sequência de dias'); /* nome começa pelo texto visível (WCAG 2.5.3) */
   b.classList.toggle('done',n>=g);
 }
 
 /* ---- popover ---- */
 let popKind=null;
-function closePop(){ const p=$('#pop'); if(p){ p.hidden=true; popKind=null; } }
+const POP_BTN={goal:'goalBtn',pomo:'pomoBtn',prefs:'prefsBtn',keys:'prefsBtn',sync:'prefsBtn'}; let popTrigger=null;
+function popExpanded(kind){ ['goalBtn','pomoBtn','prefsBtn'].forEach(id=>{ const b=document.getElementById(id); if(b) b.setAttribute('aria-expanded',String(!!kind&&POP_BTN[kind]===id)); }); }
+/* back=false: fecha sem devolver o foco (troca de tela, toque fora). Com o foco dentro do painel (Esc, Fechar), ele volta ao botão que abriu. */
+function closePop(back){ const p=$('#pop'); if(!p) return; const was=!p.hidden, a=document.activeElement; p.hidden=true; popKind=null; popExpanded(null);
+  if(was&&back!==false&&popTrigger&&(p.contains(a)||a===document.body||!a)) popTrigger.focus(); if(was) popTrigger=null; }
 function openPop(kind){
   if(popKind===kind){ closePop(); return; }
-  popKind=kind; const p=$('#pop'); p.hidden=false; const hb=document.querySelector('header.top .bar').getBoundingClientRect().bottom; p.style.top=(Math.max(0,hb)+8)+'px';
+  const p=$('#pop'); if(p.hidden) popTrigger=document.getElementById(POP_BTN[kind])||document.activeElement;
+  popKind=kind; p.hidden=false; const hb=document.querySelector('header.top .bar').getBoundingClientRect().bottom; p.style.top=(Math.max(0,hb)+8)+'px';
   if(kind==='prefs') popPrefs(); else if(kind==='goal') popGoal(); else if(kind==='pomo') popPomo(); else if(kind==='keys') popKeys(); else if(kind==='sync') popSync();
+  popExpanded(kind); const f=p.querySelector('button,input,select,textarea,a[href]'); if(f) f.focus({preventScroll:true});
 }
 function seg(name,opts,cur){ return `<div class="seg" data-seg="${name}">${opts.map(([v,l])=>`<button data-v="${v}" aria-pressed="${String(cur)===String(v)}">${l}</button>`).join('')}</div>`; }
 function popPrefs(){
@@ -1721,8 +1748,9 @@ function popPrefs(){
     <div><div class="eyebrow" style="margin-bottom:6px">rolagem suave (só com mouse)</div>${seg('smooth',[['off','Desligada'],['on','Ligada']],prefs.smooth)}<p class="muted" style="font-size:12.5px;margin:6px 0 0">Suaviza a roda do mouse. Se a rolagem travar, desligue.</p></div>
     <div><div class="eyebrow" style="margin-bottom:6px">fundo 3D (pesado)</div>${seg('bg',[['off','Desligado'],['on','Ligado']],prefs.bg)}<p class="muted" style="font-size:12.5px;margin:6px 0 0">Fluido colorido em WebGL, a meia resolução. Gasta bateria; não use em aparelho fraco.</p></div>
     <p class="muted" style="font-size:12.5px;margin:10px 0 0" id="verTxt">Versão do app: verificando…</p>
+    <div><div class="eyebrow" style="margin-bottom:6px">atalhos de uma tecla (A a E, 1 a 5, V/F, S/N, / e ?)</div>${seg('keys',[[true,'Ligados'],[false,'Desligados']],prefs.keys!==false)}<p class="muted" style="font-size:12.5px;margin:6px 0 0">Desligue se você usa comando de voz ou se uma tecla solta responde sem querer. Enter, Esc e as setas continuam.</p></div>
     <div class="row"><button class="btn" id="syncBtn">Copiar ou importar progresso</button><button class="btn" id="keysBtn">Ver atalhos de teclado</button><button class="btn" id="pc">Fechar</button></div>`;
-  p.querySelectorAll('[data-seg] button').forEach(b=>b.onclick=()=>{ const k=b.parentElement.dataset.seg; let v=b.dataset.v; if(k==='scale'||k==='goal') v=+v; if(k==='sound') v=v==='true'; prefs[k]=v; savePrefs(); updateGoal(); popPrefs(); });
+  p.querySelectorAll('[data-seg] button').forEach(b=>b.onclick=()=>{ const k=b.parentElement.dataset.seg; let v=b.dataset.v; if(k==='scale'||k==='goal') v=+v; if(k==='sound'||k==='keys') v=v==='true'; prefs[k]=v; savePrefs(); updateGoal(); popPrefs(); const nb=$('#pop').querySelector(`[data-seg="${k}"] button[data-v="${b.dataset.v}"]`); if(nb) nb.focus({preventScroll:true}); });
   (async()=>{ const v=$('#verTxt'); if(!v) return; try{ const ks=(await caches.keys()).filter(k=>k.startsWith('cdo-shell-')).map(k=>k.slice(10)).sort(); v.textContent='Versão do app instalada: '+(ks.pop()||'sem cache (primeira visita)'); }catch(e){ v.textContent='Versão do app: não disponível neste navegador'; } })();
   $('#keysBtn').onclick=()=>{ popKind=null; openPop('keys'); }; $('#pc').onclick=closePop;
   $('#syncBtn').onclick=()=>{ popKind=null; openPop('sync'); };
@@ -1766,7 +1794,7 @@ function popGoal(){
 }
 function popKeys(){
   const rows=[['/','Buscar'],['?','Mostrar esta lista'],['A a E ou 1 a 5','Responder a questão em foco'],['V / F','Verdadeiro ou falso (Arena)'],['1 a 5','Escolher opção nos jogos'],['Enter','Próxima rodada ou questão'],['Espaço','Virar cartão'],['S / N','Sabia / não sabia (cartões)'],['← →','Questão anterior / próxima no simulado'],['Esc','Fechar este painel']];
-  $('#pop').innerHTML=`<h3>Atalhos de teclado</h3><table><tbody>${rows.map(([k,d])=>`<tr><td><kbd>${k}</kbd></td><td>${d}</td></tr>`).join('')}</tbody></table><p class="muted" style="font-size:12.5px;margin:0">Nas estações, a questão em foco é a primeira ainda sem resposta visível na tela; ela ganha um contorno tracejado.</p><div class="row"><button class="btn" id="pc">Fechar</button></div>`;
+  $('#pop').innerHTML=`<h3>Atalhos de teclado</h3><table><tbody>${rows.map(([k,d])=>`<tr><td><kbd>${k}</kbd></td><td>${d}</td></tr>`).join('')}</tbody></table><p class="muted" style="font-size:12.5px;margin:0">Nas estações, a questão em foco é a primeira ainda sem resposta visível na tela; ela ganha um contorno tracejado. Os atalhos de uma tecla podem ser desligados em Aa${prefs.keys===false?' (agora estão desligados)':''}.</p><div class="row"><button class="btn" id="pc">Fechar</button></div>`;
   $('#pc').onclick=closePop;
 }
 
@@ -1930,7 +1958,7 @@ function buildReport(){
 /* ---- busca no celular ---- */
 $('#searchBtn').onclick=()=>{ const f=$('#sform'); f.classList.toggle('open'); if(f.classList.contains('open')) $('#sq').focus(); };
 $('#goalBtn').onclick=()=>openPop('goal'); $('#pomoBtn').onclick=()=>openPop('pomo'); $('#prefsBtn').onclick=()=>openPop('prefs');
-document.addEventListener('pointerdown',e=>{ const p=$('#pop'); if(!p.hidden && !p.contains(e.target) && !e.target.closest('.tool')) closePop(); });
+document.addEventListener('pointerdown',e=>{ const p=$('#pop'); if(!p.hidden && !p.contains(e.target) && !e.target.closest('.tool')) closePop(false); });
 
 /* ---- teclado ---- */
 function activeQuestion(){
@@ -1943,6 +1971,7 @@ document.addEventListener('keydown',e=>{
   const tag=(e.target.tagName||'').toLowerCase(); if(tag==='input'||tag==='textarea'||e.metaKey||e.ctrlKey||e.altKey) return;
   const k=e.key;
   if(k==='Escape'){ closePop(); return; }
+  if(prefs.keys===false&&k.length===1&&k!==' ') return; /* atalhos de uma tecla desligados em Aa (WCAG 2.1.4); Enter, Espaço, Esc e setas seguem */
   if(k==='/'){ e.preventDefault(); const f=$('#sform'); f.classList.add('open'); $('#sq').focus(); return; }
   if(k==='?'){ openPop('keys'); return; }
   // jogos
@@ -2242,7 +2271,8 @@ async function explainOfficial(out,id,n,his){
 }
 document.addEventListener('keydown',e=>{
   if(view!=='prova') return; const tag=(e.target.tagName||'').toLowerCase(); if(tag==='input'||tag==='textarea'||tag==='select') return;
-  const k=e.key; if(/^[a-eA-E]$/.test(k)){ const b=app.querySelector(`.bL[data-L="${k.toUpperCase()}"]:not(:disabled)`); if(b){ e.preventDefault(); b.click(); } }
+  const k=e.key; if(prefs.keys===false&&k.length===1) return;
+  if(/^[a-eA-E]$/.test(k)){ const b=app.querySelector(`.bL[data-L="${k.toUpperCase()}"]:not(:disabled)`); if(b){ e.preventDefault(); b.click(); } }
   else if(k==='ArrowRight'){ const b=$('#pvnext'); if(b&&!b.disabled) b.click(); } else if(k==='ArrowLeft'){ const b=$('#pvprev'); if(b&&!b.disabled) b.click(); }
   else if(k==='m'||k==='M'){ const b=$('#pvflag'); if(b) b.click(); }
 },true);
@@ -2254,7 +2284,9 @@ render();
 <style>
 #pwaToast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(76px + env(safe-area-inset-bottom));z-index:80;display:flex;gap:10px;align-items:center;flex-wrap:wrap;justify-content:center;max-width:min(560px,calc(100vw - 32px));padding:10px 14px;background:var(--surface);color:var(--ink);border:1px solid var(--rule);border-radius:12px;box-shadow:0 8px 28px rgba(0,0,0,.18);font-size:14px}
 #pwaToast[hidden]{display:none!important}
-#pwaToast .btn{padding:6px 12px}
+#pwaToast .btn{padding:6px 12px;min-height:44px}
+/* Nas telas de estudo o aviso não cobre o retorno da questão nem a barra de abas: volta a aparecer fora delas. */
+body:is([data-view="mod"],[data-view="prova"],[data-view="papel"],[data-view="treino"],[data-view="game"]) #pwaToast{display:none}
 @media (min-width:1024px){#pwaToast{bottom:24px}}
 .tutor-out.ext{white-space:normal}
 </style>
