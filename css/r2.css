@@ -61,3 +61,15 @@ body.sim-on .stage>.row:last-child{flex-wrap:nowrap;gap:6px}
 body.sim-on .stage>.row:last-child .btn{padding-inline:12px;white-space:nowrap}
 .simtop #clock.late{color:var(--bad)}
 .timer.qprog i{background:var(--ink);transition:none}
+
+/* ---- G4: Treino com 3 subabas + Mais ---- */
+.tsub .tmais-b{margin-left:auto}
+.tmais{display:flex;flex-wrap:wrap;gap:6px;margin:-6px 0 14px}
+.tmais[hidden]{display:none}
+.tmais .chipbtn{min-height:44px}
+.tmais .chipbtn[aria-current="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.tseg{margin:0 0 14px;display:flex;flex-wrap:wrap}
+.tseg button{min-height:44px}
+.tseg{gap:6px}
+.tseg button{border:1px solid var(--rule);background:var(--surface);color:var(--ink);border-radius:999px;padding:6px 14px;cursor:pointer;font-weight:600;font-size:13px}
+.tseg button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}

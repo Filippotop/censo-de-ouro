@@ -107,6 +107,27 @@ const fim = await page.evaluate(() => ({ topo: getComputedStyle(document.querySe
 if (!fim.topo || fim.abas !== 7) falha('depois de entregar o simulado o topo/abas não voltaram: ' + JSON.stringify(fim));
 await page.evaluate(() => { SIM = null; go('linhas'); });
 
+/* ---- G4: Treino com 3 subabas à vista + Mais; nada some ---- */
+await page.evaluate(() => { SIM = null; param = null; go('treino'); });
+const g4 = await page.evaluate(() => ({ abas: [...document.querySelectorAll('.tsub button')].map(b => b.dataset.t), mais: document.getElementById('tmais').hidden }));
+if (g4.abas.join() !== 'sessao,sim,erros,mais' || !g4.mais) falha('subabas do Treino: ' + JSON.stringify(g4));
+await page.click('.tsub [data-t="mais"]'); await page.waitForTimeout(80);
+const itensMais = await page.$$eval('#tmais [data-m]', b => b.map(x => x.dataset.m).join());
+if (itensMais !== 'novos,marcadas,estranhas') falha('Mais lista: ' + itensMais);
+for (const [k, sel] of [['novos', '#gq .alt'], ['marcadas', '#host'], ['estranhas', '#host']]) {
+  await page.click(`#tmais [data-m="${k}"]`); await page.waitForTimeout(120);
+  const r = await page.evaluate(([k, sel]) => ({ s: param.s, ok: !!document.querySelector(sel), mais: document.querySelector('.tsub [data-t="mais"]').getAttribute('aria-current'), foco: document.activeElement.dataset.m }), [k, sel]);
+  if (r.s !== k || !r.ok || r.mais !== 'true' || r.foco !== k) falha(`Mais › ${k}: ` + JSON.stringify(r));
+}
+await page.click('.tsub [data-t="erros"]'); await page.waitForTimeout(120);
+await page.click('.tseg [data-e="refazer"]'); await page.waitForTimeout(120);
+const rf = await page.evaluate(() => ({ s: param.s, cur: document.querySelector('.tsub [aria-current="true"]').dataset.t }));
+if (rf.s !== 'refazer' || rf.cur !== 'erros') falha('Refazer erros dentro de Erros: ' + JSON.stringify(rf));
+for (const k of ['refazer', 'marcadas', 'estranhas', 'novos', 'recal']) { /* links antigos (Revisão de hoje, Início) continuam abrindo */
+  const ok = await page.evaluate(k => { go('treino', { s: k }); return document.getElementById('host').innerHTML.length > 40; }, k);
+  if (!ok) falha('go(treino,{s:' + k + '}) abriu vazio');
+}
+
 await browser.close(); server.close();
 if (falhas.length) { console.error('estrutura FALHOU (' + falhas.length + '):' + String.fromCharCode(10) + '- ' + [...new Set(falhas)].join(String.fromCharCode(10) + '- ')); process.exit(1); }
-console.log(`estrutura OK: uma questão por vez (rolagem ${rol}px), foco depois do erro, teclado e posição mantida; cabeçalho ${g2.h}px e subabas em 1 linha; topo ${g3.h}px; simulado sem moldura (questão em y=${sim.q}).`);
+console.log(`estrutura OK: uma questão por vez (rolagem ${rol}px), foco depois do erro, teclado e posição mantida; cabeçalho ${g2.h}px e subabas em 1 linha; topo ${g3.h}px; simulado sem moldura (questão em y=${sim.q}); Treino com 3 subabas + Mais.`);

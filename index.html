@@ -1530,9 +1530,23 @@ function gUnid(){
 function vTreino(){
   param=param||{};
   const s=(param&&param.s)||'sessao';
-  const nErr=errList().length;
-  app.innerHTML=`<div class="sec-title"><h2>Treino</h2><span class="eyebrow">sessão curta, simulado, números novos e caderno de erros</span></div>
-    ${subtabs([['sessao','Sessão curta'],['sim','Simulado'],['novos','Números novos'],['erros',`Caderno de erros (${nErr})`],['refazer','Refazer erros'],['marcadas',`Revisar depois (${Object.keys(S.marks).filter(id=>Q[id]).length})`],['estranhas',`Estranhas (${Object.keys(flagGet()).filter(id=>Q[id]).length})`]],s,k=>{param=Object.assign(param||{},{s:k}); vTreino();})}<div id="host"></div>`;
+  const nErr=errList().length, nMk=Object.keys(S.marks).filter(id=>Q[id]).length, nFl=Object.keys(flagGet()).filter(id=>Q[id]).length;
+  /* Rodada 2: 3 subabas à vista (Sessão curta, Simulado, Erros) e "Mais" com o resto. Nada sumiu:
+     Refazer erros virou o 2º botão dentro de Erros; Números novos, Revisar depois e Estranhas moram em Mais. */
+  const MAIS=[['novos','Números novos'],['marcadas',`Revisar depois (${nMk})`],['estranhas',`Estranhas (${nFl})`]];
+  const emErros=s==='erros'||s==='refazer', emMais=MAIS.some(x=>x[0]===s), aberto=emMais||!!param.mais;
+  const tab=(k,l,cur)=>`<button data-t="${k}" aria-current="${cur}">${l}</button>`;
+  app.innerHTML=`<div class="sec-title"><h2>Treino</h2></div>
+    <div class="subtabs tsub">${tab('sessao','Sessão curta',s==='sessao')}${tab('sim','Simulado',s==='sim')}${tab('erros',`Erros (${nErr})`,emErros)}<button data-t="mais" class="tmais-b" aria-current="${emMais}" aria-expanded="${aberto}" aria-controls="tmais">Mais${emMais?`<span class="sr-only">: ${esc(MAIS.find(x=>x[0]===s)[1])}</span>`:''} <span aria-hidden="true">${aberto?'▴':'▾'}</span></button></div>
+    <div class="tmais" id="tmais" role="group" aria-label="Mais opções de treino"${aberto?'':' hidden'}>${MAIS.map(([k,l])=>`<button class="chipbtn" data-m="${k}" aria-current="${k===s}">${l}</button>`).join('')}</div>
+    ${emErros?`<div class="seg tseg" role="group" aria-label="Erros"><button data-e="erros" aria-pressed="${s==='erros'}">Caderno de erros (${nErr})</button><button data-e="refazer" aria-pressed="${s==='refazer'}">Refazer erros</button></div>`:''}<div id="host"></div>`;
+  const ir=(k,foco)=>{ param=Object.assign(param||{},{s:k}); if(foco!=='mais') delete param.mais; vTreino(); const b=foco==='mais'?app.querySelector(`.tmais [data-m="${k}"]`):foco==='seg'?app.querySelector(`.tseg [data-e="${k}"]`):null; if(b) b.focus({preventScroll:true}); else subtabFocus(); };
+  app.querySelectorAll('.tsub button[data-t]').forEach(b=>b.onclick=()=>{ const k=b.dataset.t;
+    if(k==='mais'){ const t=$('#tmais'), op=t.hidden; t.hidden=!op; param.mais=op; b.setAttribute('aria-expanded',String(op)); b.lastElementChild.textContent=op?'▴':'▾'; return; } /* disclosure: o foco fica no botão */
+    ir(k); });
+  app.querySelectorAll('.tmais [data-m]').forEach(b=>b.onclick=()=>{ param.mais=true; ir(b.dataset.m,'mais'); });
+  app.querySelectorAll('.tseg [data-e]').forEach(b=>b.onclick=()=>ir(b.dataset.e,'seg'));
+  subtabScroll();
   ({sessao:vSessao,estranhas:vEstranhas,sim:vSim,novos:vNovos,recal:vRecal,erros:vErros,refazer:vRefazer,marcadas:vMarcadas}[s]||vSim)();
 }
 /* ---- Números novos: as questões dos geradores (js/gerador.js), com números sorteados a cada vez ---- */
