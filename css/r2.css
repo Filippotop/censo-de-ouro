@@ -24,6 +24,7 @@
 .mod-head::before{display:none}
 .mod-head h1{font-size:clamp(22px,4.2vw,36px);line-height:1.12}
 .mh-data{margin:6px 0 0;font-family:var(--mono);font-size:11.5px;letter-spacing:.02em;text-transform:uppercase;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media (max-width:359px){ .mh-data{white-space:normal} }
 .mh-data .mh-c{color:var(--lc,var(--ink));font-weight:600}
 .mod-head .note{font-size:15px;margin-top:8px}
 .mh-itens{margin:4px 0 0;font-size:12.5px;color:var(--muted)}
@@ -52,13 +53,13 @@
 /* simulado em andamento: sem topo, sem barra de abas, sem título e subabas do Treino */
 body.sim-on header.top,body.sim-on nav.tabs,body.sim-on #app>.sec-title,body.sim-on #app>.subtabs{display:none}
 body.sim-on{padding-left:0}
-body.sim-on main{padding-bottom:32px}
+body.sim-on main{padding-bottom:calc(120px + env(safe-area-inset-bottom,0px))}
 body.sim-on #app{padding-top:8px}
 .simtop{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:4px}
 .simtop .back{margin:0;white-space:nowrap}
 .simtop #clock{font-size:14px;font-weight:600;color:var(--ink);white-space:nowrap}
-body.sim-on .stage>.row:last-child{flex-wrap:nowrap;gap:6px}
-body.sim-on .stage>.row:last-child .btn{padding-inline:12px;white-space:nowrap}
+body.sim-on .stage>.row:last-child{flex-wrap:wrap;gap:6px}
+body.sim-on .stage>.row:last-child .btn{padding-inline:12px;flex:1 1 auto;min-width:0}
 .simtop #clock.late{color:var(--bad)}
 .timer.qprog i{background:var(--ink);transition:none}
 
@@ -89,7 +90,8 @@ body.sim-on .stage>.row:last-child .btn{padding-inline:12px;white-space:nowrap}
 .tasks.tlist .task b{font-size:14.5px;font-weight:560}
 .tasks.tlist .task small{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:12.5px}
 .tasks.tlist .task>span:nth-child(2){min-width:0}
-.tasks.tlist .task.done{background:none;box-shadow:none;opacity:.7}
+.tasks.tlist .task.done{background:none;box-shadow:none}
+.tasks.tlist .task.done,.tasks.tlist .task.done small{color:var(--muted)}
 @media (hover:hover){.tasks.tlist .task:hover,.tasks.tlist .task:not(.done):hover{background:var(--sunk);box-shadow:none}}
 .corte .warn-date{display:block;margin-top:6px}
 .pstats{margin:0 0 14px}
@@ -99,5 +101,6 @@ body.sim-on .stage>.row:last-child .btn{padding-inline:12px;white-space:nowrap}
 #cn button,#cf button,#cv button{min-height:44px}
 .simgo{position:sticky;bottom:calc(72px + env(safe-area-inset-bottom,0px));z-index:5;margin-top:16px;padding:10px 0;background:var(--surface);box-shadow:0 -1px 0 var(--rule)}
 @media (min-width:701px){ .simgo{bottom:0} }
+html:has(.simgo){scroll-padding-bottom:190px}
 .simhow{margin-top:10px}
 .simhow summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}

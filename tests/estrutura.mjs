@@ -148,6 +148,26 @@ const g8 = await page.evaluate(() => { SIM = null; localStorage.removeItem('cdo-
 if (g8.fundo > g8.barra || !g8.alvo) falha('Começar fora da primeira tela ou coberto: ' + JSON.stringify(g8));
 if (g8.chips < 44) falha('chips do simulado com ' + g8.chips + 'px');
 
+/* ---- lacunas achadas na revisão: sair do simulado, atalhos desligados, setas em campo de texto ---- */
+const rv = await page.evaluate(async () => {
+  const w = ms => new Promise(r => setTimeout(r, ms)); const out = {};
+  go('treino', { s: 'sim' }); await w(150);
+  const start = document.getElementById('start'); if (start) { start.click(); await w(250); }
+  const sx = document.getElementById('simexit'); out.temSair = !!sx; if (sx) { sx.click(); await w(250); } out.viewDepoisSair = view;
+  out.abasVisiveis = getComputedStyle(document.querySelector('nav.tabs')).display !== 'none';
+  go('mod', { id: 'CT1', tab: 'q' }); await w(250);
+  prefs.keys = false; const antes = Object.keys(S.ans).length;
+  document.dispatchEvent(new KeyboardEvent('keydown', { key: 'a', bubbles: true })); await w(100);
+  out.atalhoOff = Object.keys(S.ans).length === antes; prefs.keys = true;
+  const pos = () => (document.getElementById('qpos') || {}).textContent || ''; const pos0 = pos();
+  const inp = document.createElement('input'); inp.type = 'text'; document.body.appendChild(inp); inp.focus();
+  inp.dispatchEvent(new KeyboardEvent('keydown', { key: 'ArrowRight', bubbles: true })); await w(100);
+  out.setaEmCampo = pos() === pos0; inp.remove();
+  return out; });
+if (!rv.temSair || rv.viewDepoisSair === 'treino' || !rv.abasVisiveis) falha('sair do simulado não leva ao Início com as abas de volta: ' + JSON.stringify(rv));
+if (!rv.atalhoOff) falha('atalho de uma tecla respondeu com os atalhos desligados em Aa');
+if (!rv.setaEmCampo) falha('seta dentro de campo de texto trocou a questão');
+
 await browser.close(); server.close();
 if (falhas.length) { console.error('estrutura FALHOU (' + falhas.length + '):' + String.fromCharCode(10) + '- ' + [...new Set(falhas)].join(String.fromCharCode(10) + '- ')); process.exit(1); }
 console.log(`estrutura OK: uma questão por vez (rolagem ${rol}px), foco depois do erro, teclado e posição mantida; cabeçalho ${g2.h}px e subabas em 1 linha; topo ${g3.h}px; simulado sem moldura (questão em y=${sim.q}); Treino com 3 subabas + Mais; Início sem repetição.`);

@@ -1129,7 +1129,7 @@ function questionCard(el,q,opts={}){
     }
     el.querySelectorAll('.alt:not(:disabled)').forEach(b=>b.onclick=()=>{ const k=b.dataset.k; if(st.cutMode){ if(st.cut.has(k)) st.cut.delete(k); else st.cut.add(k); paint(); const nb=el.querySelector(`.alt[data-k="${k}"]`); if(nb) nb.focus(); } else { pick(k); const fb=el.querySelector('.fb'); if(fb){ fb.scrollIntoView({block:'nearest',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
         const a1=st.locked?null:el.querySelector('.alt:not(:disabled)');
-        if(a1){ a1.focus({preventScroll:true}); say(fb.textContent); } /* ainda há tentativa: o foco fica na 1ª alternativa ativa da MESMA questão e o retorno é lido pela região viva */
+        if(a1){ a1.focus({preventScroll:true}); { const r=a1.getBoundingClientRect(); if(r.top<0||r.bottom>innerHeight) a1.scrollIntoView({block:'nearest'}); } say(fb.textContent); } /* ainda há tentativa: o foco fica na 1ª alternativa ativa da MESMA questão e o retorno é lido pela região viva */
         else { fb.tabIndex=-1; fb.focus({preventScroll:true}); /* respondida: o foco vai para o retorno, que é lido */ } } } });
     const cb=el.querySelector('.cutb'); if(cb) cb.onclick=()=>{ st.cutMode=!st.cutMode; paint(); const b2=el.querySelector('.cutb'); if(b2) b2.focus(); };
     if(q.fig&&window.montarCalculadoras) montarCalculadoras(el); /* figura larga: botão "Ampliar a figura" no celular */
@@ -2042,7 +2042,7 @@ document.addEventListener('keydown',e=>{
   // simulado
   if(view==='treino'&&SIM&&SIM.running){ if(k==='ArrowRight'){ const b=$('#nx'); if(b&&!b.disabled) b.click(); return; } if(k==='ArrowLeft'){ const b=$('#pv'); if(b&&!b.disabled) b.click(); return; } }
   // estação, uma questão por vez: setas trocam de questão (fora de tabela larga e da grade, que rolam de lado)
-  if(view==='mod'&&param&&param.tab==='q'&&(k==='ArrowRight'||k==='ArrowLeft')&&!e.target.closest('.tw,.qnav')){ const b=$(k==='ArrowRight'?'#qnx':'#qpv'); if(b&&!b.disabled){ e.preventDefault(); b.click(); } return; }
+  if(view==='mod'&&param&&param.tab==='q'&&(k==='ArrowRight'||k==='ArrowLeft')&&!e.target.closest('.tw,.qnav,.subtabs')){ const b=$(k==='ArrowRight'?'#qnx':'#qpv'); if(b&&!b.disabled){ e.preventDefault(); b.click(); } return; }
   if(k==='Enter'){ const b=$('#rnx'); if(b&&!$('#rn').hidden){ b.click(); return; } }
   // questões
   let letter=null; if(/^[a-eA-E]$/.test(k)) letter=k.toUpperCase(); else if(/^[1-5]$/.test(k)) letter='ABCDE'[+k-1];
