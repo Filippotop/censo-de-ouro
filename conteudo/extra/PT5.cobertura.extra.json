@@ -1,0 +1,314 @@
+{
+ "qs": [
+  {
+   "tag": "objetivo do texto",
+   "cmd": "Considerando o texto como um todo, o objetivo principal do autor é:",
+   "alts": [
+    "mostrar como o horário da coleta e o resfriamento do leite afetam produtores de tamanhos diferentes da cooperativa.",
+    "denunciar o motorista do caminhão, que se recusa a esperar os produtores atrasados na estrada de acesso às fazendas.",
+    "convencer os pequenos produtores a comprar tanques individuais de resfriamento para guardar o leite por mais tempo.",
+    "informar o valor pago pelo litro de leite e a margem de lucro da cooperativa nos últimos dois anos de atividade.",
+    "narrar a história da cooperativa desde a fundação, destacando os presidentes que decidiram comprar os tanques de resfriamento."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: o texto liga a coleta (horário apertado) e o resfriamento (tanques nas propriedades maiores) à situação de grandes e pequenos produtores.",
+    "B": "O motorista é apresentado como alguém que segue uma regra por causa do leite perecível. Não há denúncia contra ele.",
+    "C": "O texto fala de um tanque coletivo, e não de tanques individuais para os pequenos produtores. Não há tom de convencimento.",
+    "D": "Valores e lucro não aparecem no texto. A informação foi inventada a partir do tema “leite”.",
+    "E": "O texto não conta a fundação da cooperativa nem cita presidentes anteriores. Só menciona uma medida de dois anos atrás."
+   },
+   "traps": {
+    "B": "exagero",
+    "C": "detalhe",
+    "D": "conteudo",
+    "E": "exagero"
+   },
+   "src": "Interpretação de texto: resposta verificável no próprio texto-base (texto original do app); formato conforme a prova de Recenseador FGV 2017",
+   "dif": "média",
+   "base": [
+    "Na manhã de segunda-feira, o caminhão de coleta passou pelas fazendas da cooperativa antes das seis horas. O motorista sabe que o leite estraga rápido e, por isso, não espera quem se atrasa: os produtores que deixam os latões na estrada depois do horário ficam sem a coleta do dia.",
+    "Há dois anos, a cooperativa instalou tanques de resfriamento nas propriedades maiores. Com a medida, o leite passou a durar mais tempo, e a coleta, que era diária, tornou-se alternada. Os pequenos produtores, entretanto, ainda não têm tanque e dependem do horário apertado do caminhão. Segundo o presidente da cooperativa, o tanque coletivo, que deve ficar pronto no próximo ano, resolverá esse problema."
+   ]
+  },
+  {
+   "tag": "referente de termo",
+   "cmd": "No trecho “Com a medida, o leite passou a durar mais tempo”, a expressão “a medida” retoma:",
+   "alts": [
+    "a instalação de tanques de resfriamento nas propriedades maiores da cooperativa.",
+    "a mudança da coleta diária para a coleta alternada nas fazendas da região.",
+    "o horário apertado do caminhão, que passa antes das seis horas da manhã.",
+    "a decisão do presidente de construir um tanque coletivo para os pequenos.",
+    "a regra de deixar sem coleta os produtores que se atrasam para entregar os latões."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: a frase anterior diz que a cooperativa instalou tanques; a medida é essa instalação, e é ela que faz o leite durar mais.",
+    "B": "A coleta alternada é consequência da medida, e vem depois na frase. Não pode ser aquilo a que “a medida” se refere.",
+    "C": "O horário do caminhão pertence ao primeiro parágrafo e não tem relação com durar mais tempo.",
+    "D": "O tanque coletivo ainda não existe: só ficará pronto no próximo ano. Não pode ser a medida que já fez o leite durar mais.",
+    "E": "A regra de quem se atrasa não mudou a duração do leite e está no primeiro parágrafo."
+   },
+   "traps": {
+    "B": "oposto",
+    "C": "detalhe",
+    "D": "detalhe",
+    "E": "detalhe"
+   },
+   "src": "Interpretação de texto: resposta verificável no próprio texto-base (texto original do app); formato conforme a prova de Recenseador FGV 2017",
+   "dif": "média",
+   "base": [
+    "Na manhã de segunda-feira, o caminhão de coleta passou pelas fazendas da cooperativa antes das seis horas. O motorista sabe que o leite estraga rápido e, por isso, não espera quem se atrasa: os produtores que deixam os latões na estrada depois do horário ficam sem a coleta do dia.",
+    "Há dois anos, a cooperativa instalou tanques de resfriamento nas propriedades maiores. Com a medida, o leite passou a durar mais tempo, e a coleta, que era diária, tornou-se alternada. Os pequenos produtores, entretanto, ainda não têm tanque e dependem do horário apertado do caminhão. Segundo o presidente da cooperativa, o tanque coletivo, que deve ficar pronto no próximo ano, resolverá esse problema."
+   ]
+  },
+  {
+   "tag": "valor de “por isso”",
+   "cmd": "No trecho “o leite estraga rápido e, por isso, não espera quem se atrasa”, a expressão “por isso” introduz:",
+   "alts": [
+    "a consequência de o leite estragar rápido: o motorista não espera quem se atrasa.",
+    "a causa de o leite estragar rápido: o motorista não espera quem se atrasa.",
+    "uma oposição ao fato de o leite estragar rápido, em relação ao motorista.",
+    "uma finalidade da coleta, que é fazer o leite estragar mais devagar.",
+    "uma condição para que o motorista passe pelas fazendas da cooperativa."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: “por isso” retoma a ideia anterior (leite que estraga rápido) e apresenta o que decorre dela, a atitude do motorista.",
+    "B": "A relação está invertida: o leite estragar rápido é a causa, e a atitude do motorista é a consequência.",
+    "C": "Não há ideia de contraste: as duas informações caminham na mesma direção. Oposição seria marcada por “mas” ou “porém”.",
+    "D": "Finalidade se marcaria por “para” ou “a fim de”. O texto também não diz que a coleta torna o leite mais durável.",
+    "E": "Condição se marcaria por “se” ou “caso”. A passagem do caminhão não é condicionada ao estado do leite."
+   },
+   "traps": {
+    "B": "oposto",
+    "C": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "Interpretação de texto: resposta verificável no próprio texto-base (texto original do app); formato conforme a prova de Recenseador FGV 2017",
+   "dif": "média",
+   "base": [
+    "Na manhã de segunda-feira, o caminhão de coleta passou pelas fazendas da cooperativa antes das seis horas. O motorista sabe que o leite estraga rápido e, por isso, não espera quem se atrasa: os produtores que deixam os latões na estrada depois do horário ficam sem a coleta do dia.",
+    "Há dois anos, a cooperativa instalou tanques de resfriamento nas propriedades maiores. Com a medida, o leite passou a durar mais tempo, e a coleta, que era diária, tornou-se alternada. Os pequenos produtores, entretanto, ainda não têm tanque e dependem do horário apertado do caminhão. Segundo o presidente da cooperativa, o tanque coletivo, que deve ficar pronto no próximo ano, resolverá esse problema."
+   ]
+  },
+  {
+   "tag": "valor de “entretanto”",
+   "cmd": "No trecho “Os pequenos produtores, entretanto, ainda não têm tanque”, o conectivo “entretanto” indica que a informação:",
+   "alts": [
+    "contrasta com o benefício do tanque de resfriamento, que não chegou a todos os produtores.",
+    "confirma o benefício do tanque de resfriamento, que já chegou a todos os produtores.",
+    "explica por que o tanque de resfriamento foi instalado apenas nas propriedades maiores.",
+    "acrescenta uma segunda vantagem do tanque de resfriamento para os pequenos produtores.",
+    "conclui que o tanque coletivo vai resolver o problema dos produtores com mais propriedades."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: “entretanto” é adversativo. O texto mostra um benefício (tanques nas propriedades maiores) e contrapõe uma limitação (os pequenos ainda não têm tanque).",
+    "B": "O texto diz o contrário: o tanque não chegou aos pequenos. Além disso, “entretanto” não confirma, e sim contrapõe.",
+    "C": "Explicar causa seria “pois” ou “porque”. O texto não diz por que os tanques ficaram nas propriedades maiores.",
+    "D": "Acrescentar seria “além disso”. Os pequenos não têm o tanque e, portanto, não ganham vantagem alguma.",
+    "E": "A conclusão ficaria com “portanto”. O tanque coletivo é para os pequenos, e não para os que têm mais terra."
+   },
+   "traps": {
+    "B": "oposto",
+    "C": "conteudo",
+    "D": "conteudo",
+    "E": "detalhe"
+   },
+   "src": "Interpretação de texto: resposta verificável no próprio texto-base (texto original do app); formato conforme a prova de Recenseador FGV 2017",
+   "dif": "difícil",
+   "base": [
+    "Na manhã de segunda-feira, o caminhão de coleta passou pelas fazendas da cooperativa antes das seis horas. O motorista sabe que o leite estraga rápido e, por isso, não espera quem se atrasa: os produtores que deixam os latões na estrada depois do horário ficam sem a coleta do dia.",
+    "Há dois anos, a cooperativa instalou tanques de resfriamento nas propriedades maiores. Com a medida, o leite passou a durar mais tempo, e a coleta, que era diária, tornou-se alternada. Os pequenos produtores, entretanto, ainda não têm tanque e dependem do horário apertado do caminhão. Segundo o presidente da cooperativa, o tanque coletivo, que deve ficar pronto no próximo ano, resolverá esse problema."
+   ]
+  },
+  {
+   "tag": "fato e opinião atribuída",
+   "cmd": "Ao escrever “Segundo o presidente da cooperativa, o tanque coletivo [...] resolverá esse problema”, o texto apresenta a informação como:",
+   "alts": [
+    "a avaliação de quem ocupa o cargo, e não como um fato já comprovado.",
+    "um fato comprovado pelos resultados de outras cooperativas da região.",
+    "uma crítica do autor do texto à gestão da cooperativa na compra do tanque.",
+    "uma ordem do presidente para que os pequenos produtores usem o tanque.",
+    "uma dúvida do presidente sobre a utilidade do tanque coletivo para a cooperativa."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: “Segundo o presidente” atribui a afirmação a ele, e o futuro “resolverá” expressa uma expectativa. O texto não a apresenta como fato já comprovado.",
+    "B": "O texto não cita outras cooperativas nem resultados anteriores. A afirmação é uma previsão, e não um fato comprovado.",
+    "C": "O autor apenas relata o que o presidente disse e não faz crítica à gestão.",
+    "D": "Não há verbo de ordem nem dever imposto aos produtores. O trecho descreve uma expectativa.",
+    "E": "O presidente afirma que o tanque “resolverá” o problema. Isso exprime confiança, e não dúvida."
+   },
+   "traps": {
+    "B": "exagero",
+    "C": "conteudo",
+    "D": "conteudo",
+    "E": "oposto"
+   },
+   "src": "Interpretação de texto: resposta verificável no próprio texto-base (texto original do app); formato conforme a prova de Recenseador FGV 2017",
+   "dif": "difícil",
+   "base": [
+    "Na manhã de segunda-feira, o caminhão de coleta passou pelas fazendas da cooperativa antes das seis horas. O motorista sabe que o leite estraga rápido e, por isso, não espera quem se atrasa: os produtores que deixam os latões na estrada depois do horário ficam sem a coleta do dia.",
+    "Há dois anos, a cooperativa instalou tanques de resfriamento nas propriedades maiores. Com a medida, o leite passou a durar mais tempo, e a coleta, que era diária, tornou-se alternada. Os pequenos produtores, entretanto, ainda não têm tanque e dependem do horário apertado do caminhão. Segundo o presidente da cooperativa, o tanque coletivo, que deve ficar pronto no próximo ano, resolverá esse problema."
+   ]
+  },
+  {
+   "tag": "referente de termo",
+   "cmd": "No trecho “O atraso não causou vítimas”, a palavra “atraso” se refere:",
+   "alts": [
+    "à espera da ambulância pelo trator da prefeitura para atravessar o trecho alagado.",
+    "à demora da prefeitura em cascalhar os quinze quilômetros mais críticos da estrada.",
+    "ao tempo que os moradores passam sem conseguir sair de casa nos dias de chuva.",
+    "ao atraso dos vizinhos que combinam entre si para levar os doentes ao posto de saúde.",
+    "à chegada tardia do verão, que trouxe chuvas por vários dias seguidos ao município."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: a frase anterior relata que a ambulância precisou esperar o trator. A espera é o atraso que não deixou vítimas.",
+    "B": "A demora da prefeitura aparece no segundo parágrafo e não tem relação com a frase sobre vítimas.",
+    "C": "O texto não fala de moradores presos em casa. A palavra se refere ao episódio da ambulância.",
+    "D": "A solução entre vizinhos aparece depois, como alternativa ao problema, e não como atraso.",
+    "E": "O verão é só a época do episódio. Nada no texto fala de chegada tardia de estação."
+   },
+   "traps": {
+    "B": "detalhe",
+    "C": "detalhe",
+    "D": "detalhe",
+    "E": "conteudo"
+   },
+   "src": "Interpretação de texto: resposta verificável no próprio texto-base (texto original do app); formato conforme a prova de Recenseador FGV 2017",
+   "dif": "média",
+   "base": [
+    "No sul do município, as estradas de terra ficam intransitáveis quando chove por vários dias seguidos. Os moradores contam que, no último verão, uma ambulância precisou esperar o trator da prefeitura para atravessar um trecho alagado. O atraso não causou vítimas, mas deixou a comunidade em alerta.",
+    "A prefeitura prometeu cascalhar os quinze quilômetros mais críticos até março. Enquanto a obra não começa, os moradores combinam entre si: quem tem carro de tração nas quatro rodas leva os vizinhos ao posto de saúde. A solução improvisada funciona, mas não substitui a estrada, lembra a presidente da associação de moradores."
+   ]
+  },
+  {
+   "tag": "sentido de palavra",
+   "cmd": "No trecho “as estradas de terra ficam intransitáveis”, a palavra “intransitáveis” significa:",
+   "alts": [
+    "impossíveis de percorrer, por causa do estado em que ficam as estradas.",
+    "muito movimentadas, por causa do grande número de veículos que passam.",
+    "recém-construídas, por causa da obra que a prefeitura prometeu fazer.",
+    "perigosas apenas à noite, por causa da pouca iluminação nas estradas.",
+    "proibidas por lei, por causa da decisão da associação de moradores."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: o prefixo “in-” indica negação, e “transitável” é o que permite transitar. Intransitável é o que não permite passar, como estrada de terra com chuva.",
+    "B": "Movimentada é o oposto de vazia. O texto diz que a chuva impede o trânsito, e não que o aumenta.",
+    "C": "A obra é futura (“prometeu”). O adjetivo descreve o estado das estradas com a chuva.",
+    "D": "O texto fala da chuva por vários dias, e não da noite ou da iluminação.",
+    "E": "Não há proibição legal no texto. O impedimento é físico: o trecho alagado."
+   },
+   "traps": {
+    "B": "oposto",
+    "C": "detalhe",
+    "D": "detalhe",
+    "E": "exagero"
+   },
+   "src": "Interpretação de texto: resposta verificável no próprio texto-base (texto original do app); formato conforme a prova de Recenseador FGV 2017",
+   "dif": "fácil",
+   "base": [
+    "No sul do município, as estradas de terra ficam intransitáveis quando chove por vários dias seguidos. Os moradores contam que, no último verão, uma ambulância precisou esperar o trator da prefeitura para atravessar um trecho alagado. O atraso não causou vítimas, mas deixou a comunidade em alerta.",
+    "A prefeitura prometeu cascalhar os quinze quilômetros mais críticos até março. Enquanto a obra não começa, os moradores combinam entre si: quem tem carro de tração nas quatro rodas leva os vizinhos ao posto de saúde. A solução improvisada funciona, mas não substitui a estrada, lembra a presidente da associação de moradores."
+   ]
+  },
+  {
+   "tag": "valor de “mas”",
+   "cmd": "No trecho “O atraso não causou vítimas, mas deixou a comunidade em alerta”, a conjunção “mas” liga duas ideias que:",
+   "alts": [
+    "se opõem: o desfecho foi sem vítimas, e ainda assim a preocupação ficou.",
+    "se somam: o desfecho sem vítimas e a preocupação ocorreram juntos.",
+    "se explicam: a preocupação é a causa de o desfecho ter sido sem vítimas.",
+    "se alternam: ou o desfecho foi sem vítimas, ou a comunidade ficou em alerta.",
+    "se repetem: dizer que não houve vítimas e que houve alerta é dizer a mesma coisa."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: “mas” é adversativo. O alívio de não haver vítimas contrasta com a preocupação que o episódio deixou.",
+    "B": "Soma seria marcada por “e”. “Mas” traz contraste, e não adição.",
+    "C": "Explicação usaria “pois” ou “porque”. A preocupação veio depois do atraso e não causou o desfecho.",
+    "D": "Alternância usaria “ou”. As duas coisas aconteceram.",
+    "E": "As duas ideias são diferentes: uma trata dos fatos (sem vítimas) e a outra, do sentimento da comunidade (alerta)."
+   },
+   "traps": {
+    "B": "conteudo",
+    "C": "oposto",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "Interpretação de texto: resposta verificável no próprio texto-base (texto original do app); formato conforme a prova de Recenseador FGV 2017",
+   "dif": "média",
+   "base": [
+    "No sul do município, as estradas de terra ficam intransitáveis quando chove por vários dias seguidos. Os moradores contam que, no último verão, uma ambulância precisou esperar o trator da prefeitura para atravessar um trecho alagado. O atraso não causou vítimas, mas deixou a comunidade em alerta.",
+    "A prefeitura prometeu cascalhar os quinze quilômetros mais críticos até março. Enquanto a obra não começa, os moradores combinam entre si: quem tem carro de tração nas quatro rodas leva os vizinhos ao posto de saúde. A solução improvisada funciona, mas não substitui a estrada, lembra a presidente da associação de moradores."
+   ]
+  },
+  {
+   "tag": "avaliação do autor",
+   "cmd": "Ao afirmar “A solução improvisada funciona, mas não substitui a estrada”, a presidente da associação considera a ajuda entre vizinhos:",
+   "alts": [
+    "útil no momento, mas insuficiente como resposta definitiva ao problema.",
+    "inútil, porque os moradores continuam sem acesso ao posto de saúde.",
+    "melhor que a obra, porque dispensa a ajuda da prefeitura.",
+    "perigosa, porque depende de carros que podem quebrar no caminho.",
+    "suficiente, porque resolve o problema das estradas de terra no município."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: “funciona” reconhece o valor da ajuda, e “não substitui a estrada” mostra o limite. A solução é boa para agora e insuficiente a longo prazo.",
+    "B": "O texto diz que a solução “funciona”. A ressalva é que ela não substitui a obra.",
+    "C": "A presidente diz que a ajuda não substitui a estrada. Ela não a considera melhor que a obra.",
+    "D": "O texto não menciona risco nem quebra de carros. É uma ideia inventada.",
+    "E": "Se bastasse, não haveria ressalva. “Mas não substitui a estrada” indica insuficiência."
+   },
+   "traps": {
+    "B": "oposto",
+    "C": "oposto",
+    "D": "conteudo",
+    "E": "exagero"
+   },
+   "src": "Interpretação de texto: resposta verificável no próprio texto-base (texto original do app); formato conforme a prova de Recenseador FGV 2017",
+   "dif": "difícil",
+   "base": [
+    "No sul do município, as estradas de terra ficam intransitáveis quando chove por vários dias seguidos. Os moradores contam que, no último verão, uma ambulância precisou esperar o trator da prefeitura para atravessar um trecho alagado. O atraso não causou vítimas, mas deixou a comunidade em alerta.",
+    "A prefeitura prometeu cascalhar os quinze quilômetros mais críticos até março. Enquanto a obra não começa, os moradores combinam entre si: quem tem carro de tração nas quatro rodas leva os vizinhos ao posto de saúde. A solução improvisada funciona, mas não substitui a estrada, lembra a presidente da associação de moradores."
+   ]
+  },
+  {
+   "tag": "valor de “mais”",
+   "cmd": "No trecho “os quinze quilômetros mais críticos”, a palavra “mais” tem valor de:",
+   "alts": [
+    "intensidade, pois forma o grau superlativo do adjetivo “críticos”.",
+    "quantidade, pois indica que há mais de quinze quilômetros críticos.",
+    "tempo, pois indica que os trechos são os últimos a serem consertados.",
+    "adição, pois soma outros quilômetros aos quinze já citados.",
+    "negação, pois indica que os quilômetros não estão em estado crítico."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: “mais” antes de adjetivo compara e intensifica. “Os mais críticos” são os que estão em pior estado entre todos.",
+    "B": "Para indicar quantidade, “mais” viria ligado a um substantivo (“mais quilômetros”). Aqui acompanha o adjetivo “críticos”.",
+    "C": "Não há ideia de tempo ou ordem de conserto. O texto diz só até quando a obra foi prometida.",
+    "D": "Adição seria “mais quilômetros” ou “e mais”. Aqui não se somam trechos.",
+    "E": "A negação seria expressa por “não”. “Mais” aumenta a intensidade do adjetivo, e não a nega."
+   },
+   "traps": {
+    "B": "conteudo",
+    "C": "detalhe",
+    "D": "conteudo",
+    "E": "oposto"
+   },
+   "src": "Interpretação de texto: resposta verificável no próprio texto-base (texto original do app); formato conforme a prova de Recenseador FGV 2017",
+   "dif": "média",
+   "base": [
+    "No sul do município, as estradas de terra ficam intransitáveis quando chove por vários dias seguidos. Os moradores contam que, no último verão, uma ambulância precisou esperar o trator da prefeitura para atravessar um trecho alagado. O atraso não causou vítimas, mas deixou a comunidade em alerta.",
+    "A prefeitura prometeu cascalhar os quinze quilômetros mais críticos até março. Enquanto a obra não começa, os moradores combinam entre si: quem tem carro de tração nas quatro rodas leva os vizinhos ao posto de saúde. A solução improvisada funciona, mas não substitui a estrada, lembra a presidente da associação de moradores."
+   ]
+  }
+ ]
+}
