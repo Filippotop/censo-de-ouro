@@ -8,7 +8,7 @@
     "R$ 450,00",
     "R$ 600,00",
     "R$ 800,00",
-    "R$ 1 200,00"
+    "R$ 900,00"
    ],
    "ans": "D",
    "ex": {
@@ -16,13 +16,13 @@
     "B": "R$ 450,00 vem de dividir 1 800 por 4, o número de setores dele. Falta considerar que o total é repartido entre 2 + 3 + 4 = 9 partes.",
     "C": "R$ 600,00 é a divisão em partes iguais: 1 800 ÷ 3. A divisão é proporcional, e não igual.",
     "D": "Correto: 2 + 3 + 4 = 9 partes, e cada parte vale 1 800 ÷ 9 = 200. Quem percorreu 4 setores recebe 4 × 200 = R$ 800,00.",
-    "E": "R$ 1 200,00 vem de somar só 2 + 4 = 6 partes (esquecendo o 3): 1 800 ÷ 6 = 300 e 4 × 300 = 1 200."
+    "E": "R$ 900,00 é a metade do total, como se houvesse só dois recenseadores. São três, com partes diferentes."
    },
    "traps": {
     "A": "detalhe",
     "B": "formula",
     "C": "conteudo",
-    "E": "formula"
+    "E": "conteudo"
    },
    "src": "Anexo III do edital, Matemática III (divisão proporcional)",
    "dif": "difícil",

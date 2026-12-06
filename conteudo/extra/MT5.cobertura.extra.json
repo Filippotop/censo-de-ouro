@@ -88,23 +88,23 @@
    "tag": "Pictograma e legenda",
    "cmd": "Em um pictograma de produção de milho, a legenda diz que cada ícone representa 40 sacas. A cooperativa A tem 6 ícones e meio, e a cooperativa B tem 4 ícones. Quantas sacas a A produziu a mais que a B?",
    "alts": [
-    "2,5 sacas",
     "80 sacas",
     "100 sacas",
+    "120 sacas",
     "260 sacas",
     "420 sacas"
    ],
-   "ans": "C",
+   "ans": "B",
    "ex": {
-    "A": "2,5 é a diferença de ícones (6,5 − 4). Falta multiplicar pelo valor de cada ícone, dado na legenda.",
-    "B": "80 sacas vem de ignorar o meio ícone: 6 × 40 = 240, e 240 − 160 = 80.",
-    "C": "Correto: A tem 6,5 × 40 = 260 sacas, e B tem 4 × 40 = 160 sacas. A diferença é 260 − 160 = 100 sacas.",
+    "A": "80 sacas vem de ignorar o meio ícone: 6 × 40 = 240, e 240 − 160 = 80.",
+    "B": "Correto: A tem 6,5 × 40 = 260 sacas, e B tem 4 × 40 = 160 sacas. A diferença é 260 − 160 = 100 sacas.",
+    "C": "120 sacas vem de contar o meio ícone como um ícone inteiro: 7 × 40 = 280, e 280 − 160 = 120.",
     "D": "260 sacas é a produção de A. Falta descontar a produção de B.",
     "E": "420 sacas é a soma das produções (260 + 160). A pergunta é sobre a diferença."
    },
    "traps": {
-    "A": "unidade",
-    "B": "detalhe",
+    "A": "detalhe",
+    "C": "detalhe",
     "D": "detalhe",
     "E": "oposto"
    },

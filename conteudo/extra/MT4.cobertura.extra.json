@@ -4,7 +4,7 @@
    "tag": "Área do trapézio",
    "cmd": "Um lote tem forma de trapézio, com bases de 24 m e 16 m e altura de 15 m. Qual é a área do lote?",
    "alts": [
-    "35 m²",
+    "150 m²",
     "240 m²",
     "300 m²",
     "360 m²",
@@ -12,7 +12,7 @@
    ],
    "ans": "C",
    "ex": {
-    "A": "35 vem de somar a média das bases com a altura: 20 + 15. Área é produto, e não soma.",
+    "A": "150 m² vem de dividir por 4 em vez de por 2: (24 + 16) × 15 ÷ 4. A divisão do trapézio é por 2.",
     "B": "240 m² é 16 × 15: só a base menor foi usada, como se o lote fosse um retângulo.",
     "C": "Correto: área do trapézio = (base maior + base menor) × altura ÷ 2 = (24 + 16) × 15 ÷ 2 = 40 × 15 ÷ 2 = 600 ÷ 2 = 300 m².",
     "D": "360 m² é 24 × 15: só a base maior foi usada, como se o lote fosse um retângulo.",
@@ -64,7 +64,7 @@
     "20 m³",
     "30 m³",
     "60 m³",
-    "240 m³"
+    "120 m³"
    ],
    "ans": "D",
    "ex": {
@@ -72,7 +72,7 @@
     "B": "20 m³ é raio² × altura (4 × 5), sem o π.",
     "C": "30 m³ é π × raio × altura (3 × 2 × 5): o raio não foi elevado ao quadrado.",
     "D": "Correto: volume = π × raio² × altura = 3 × 2² × 5 = 3 × 4 × 5 = 60 m³ (área da base, 12 m², vezes a altura).",
-    "E": "240 m³ vem de usar o diâmetro, 4 m, no lugar do raio: 3 × 4² × 5 = 240."
+    "E": "120 m³ é o dobro: vem de misturar com a fórmula do comprimento da circunferência (2πr) e multiplicar por 2."
    },
    "traps": {
     "A": "formula",
