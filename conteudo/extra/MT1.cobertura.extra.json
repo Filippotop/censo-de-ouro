@@ -1,0 +1,116 @@
+{
+ "qs": [
+  {
+   "tag": "MMC em situação",
+   "cmd": "Um recenseador volta ao posto a cada 12 dias e outro, a cada 18 dias. Se hoje os dois estão no posto, daqui a quantos dias voltarão a se encontrar lá?",
+   "alts": [
+    "30 dias",
+    "36 dias",
+    "48 dias",
+    "54 dias",
+    "72 dias"
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "30 dias vem de somar 12 + 18. A soma dos intervalos não é o primeiro dia em que os dois ciclos coincidem.",
+    "B": "Correto: o encontro acontece no primeiro dia que é múltiplo de 12 e de 18 ao mesmo tempo, o MMC. 12 = 2² × 3 e 18 = 2 × 3², então MMC = 2² × 3² = 36 dias.",
+    "C": "48 dias é múltiplo de 12 (12 × 4), mas não de 18. Nesse dia só o primeiro recenseador está no posto.",
+    "D": "54 dias é múltiplo de 18 (18 × 3), mas não de 12. Nesse dia só o segundo recenseador está no posto.",
+    "E": "72 dias é um múltiplo comum de 12 e de 18 (o segundo encontro), mas não o menor. A pergunta quer o próximo encontro."
+   },
+   "traps": {
+    "A": "formula",
+    "C": "detalhe",
+    "D": "detalhe",
+    "E": "detalhe"
+   },
+   "src": "Anexo III do edital, Matemática I (múltiplos e divisores)",
+   "dif": "média",
+   "ordem": true
+  },
+  {
+   "tag": "Variação de temperatura",
+   "cmd": "Em uma estação de medição, a temperatura pela manhã era de −3 °C. À tarde subiu para 7 °C. Qual foi a variação de temperatura, da manhã para a tarde?",
+   "alts": [
+    "−10 °C",
+    "4 °C",
+    "7 °C",
+    "10 °C",
+    "21 °C"
+   ],
+   "ans": "D",
+   "ex": {
+    "A": "−10 °C é −3 − 7: inicial menos final. A variação se calcula como final menos inicial, e o sinal negativo indicaria uma queda, que não houve.",
+    "B": "4 °C vem de 7 − 3, tratando o −3 como se fosse 3. Subir de −3 a 0 já são 3 graus, e depois ainda faltam 7.",
+    "C": "7 °C é a temperatura da tarde, e não a variação. Falta contar os 3 graus que separam −3 de 0.",
+    "D": "Correto: variação = final − inicial = 7 − (−3) = 7 + 3 = 10 °C. De −3 a 0 são 3 graus, e de 0 a 7 são mais 7.",
+    "E": "21 °C vem de multiplicar 7 × 3. A variação é uma diferença, e não um produto."
+   },
+   "traps": {
+    "A": "oposto",
+    "B": "formula",
+    "C": "detalhe",
+    "E": "formula"
+   },
+   "src": "Anexo III do edital, Matemática II (números inteiros)",
+   "dif": "média",
+   "ordem": true
+  },
+  {
+   "tag": "Fração de fração",
+   "cmd": "De uma área de 240 hectares, 3/4 foram destinados à lavoura. Da parte da lavoura, 1/3 foi plantada com milho. Quantos hectares foram plantados com milho?",
+   "alts": [
+    "20 hectares",
+    "45 hectares",
+    "60 hectares",
+    "80 hectares",
+    "180 hectares"
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "20 hectares vem de aplicar 1/3 a uma parte já pequena: 1/3 de 60. A fração do milho incide uma vez só, sobre a área da lavoura.",
+    "B": "45 hectares vem de tomar 1/4 da lavoura (180 ÷ 4) em vez de 1/3. A fração do milho é 1/3 da lavoura.",
+    "C": "Correto: a lavoura tem 3/4 de 240 = 180 hectares, e o milho é 1/3 de 180 = 60 hectares. Em uma conta só: 3/4 × 1/3 = 1/4, e 1/4 de 240 = 60.",
+    "D": "80 hectares é 1/3 de 240. A fração do milho foi aplicada à área total, e não à parte da lavoura.",
+    "E": "180 hectares é a área da lavoura (3/4 de 240). Falta o segundo passo, tomar 1/3 dela."
+   },
+   "traps": {
+    "A": "formula",
+    "B": "formula",
+    "D": "formula",
+    "E": "detalhe"
+   },
+   "src": "Anexo III do edital, Matemática II (frações)",
+   "dif": "média",
+   "ordem": true
+  },
+  {
+   "tag": "Divisão com decimais",
+   "cmd": "Uma cooperativa dividiu 7,2 toneladas de feijão em lotes de 0,6 tonelada cada um. Quantos lotes foram formados?",
+   "alts": [
+    "1,2 lote",
+    "4,32 lotes",
+    "6,6 lotes",
+    "12 lotes",
+    "120 lotes"
+   ],
+   "ans": "D",
+   "ex": {
+    "A": "1,2 vem de dividir 7,2 por 6, esquecendo que o divisor é 0,6. Ao tirar a vírgula do divisor, é preciso tirar também a do dividendo.",
+    "B": "4,32 é o produto 7,2 × 0,6. A pergunta é quantas vezes 0,6 cabe em 7,2, o que pede divisão.",
+    "C": "6,6 vem de subtrair 7,2 − 0,6. Subtrair um lote só diz quanto sobra depois de tirar um lote.",
+    "D": "Correto: 7,2 ÷ 0,6 = 72 ÷ 6 = 12 (multiplicando os dois por 10). Conferindo: 12 × 0,6 = 7,2.",
+    "E": "120 vem de dividir 72 por 0,6: a vírgula do dividendo foi retirada, mas a do divisor ficou."
+   },
+   "traps": {
+    "A": "formula",
+    "B": "formula",
+    "C": "formula",
+    "E": "formula"
+   },
+   "src": "Anexo III do edital, Matemática II (decimais)",
+   "dif": "média",
+   "ordem": true
+  }
+ ]
+}

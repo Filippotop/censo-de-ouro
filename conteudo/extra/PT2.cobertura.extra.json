@@ -1,0 +1,85 @@
+{
+ "qs": [
+  {
+   "tag": "senão e se não",
+   "cmd": "Assinale a frase em que “se não” ou “senão” está empregado de acordo com a norma-padrão.",
+   "alts": [
+    "Termine o cadastro hoje, se não o sistema será bloqueado.",
+    "Se não houver erro no formulário, o envio será concluído.",
+    "Ele não buscava nada se não a verdade dos fatos.",
+    "O recenseador faria a visita, senão chovesse.",
+    "Senão for possível voltar amanhã, avise a supervisão."
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "Aqui o sentido é “caso contrário”, e a grafia é “senão”, em uma palavra: “Termine o cadastro hoje, senão o sistema será bloqueado”.",
+    "B": "Correto: “se” (condição) mais “não” (negação), em duas palavras. A frase equivale a “caso não haja erro”.",
+    "C": "O sentido é “a não ser, exceto”, e a grafia é “senão”, em uma palavra: “nada senão a verdade”.",
+    "D": "O sentido é de condição negativa, “caso não chovesse”, e a grafia é “se não”, em duas palavras.",
+    "E": "O sentido é de condição negativa, “caso não seja possível”, e a grafia é “Se não”, em duas palavras."
+   },
+   "traps": {
+    "A": "conteudo",
+    "C": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "Gramática normativa da língua portuguesa (Bechara; Cegalla; Cunha e Cintra)",
+   "dif": "média"
+  },
+  {
+   "tag": "acerca de, há cerca de e a cerca de",
+   "cmd": "Assinale a frase em que a expressão destacada está correta.",
+   "alts": [
+    "Conversamos há cerca do prazo de entrega.",
+    "Ele começou o trabalho a cerca de dois meses.",
+    "A sede fica a cerca de dois quilômetros do posto.",
+    "Trabalha no IBGE acerca de dois meses.",
+    "O supervisor opinou à cerca do roteiro."
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "“Falar sobre” se escreve “acerca de”, em uma palavra: “conversamos acerca do prazo”. “Há cerca de” marca tempo passado.",
+    "B": "Tempo já decorrido leva o verbo haver: “há cerca de dois meses”. “A cerca de” indica distância aproximada.",
+    "C": "Correto: “a cerca de” indica distância aproximada, e aqui mede a distância entre a sede e o posto.",
+    "D": "Tempo já decorrido leva “há cerca de dois meses”. “Acerca de” significa “a respeito de”.",
+    "E": "“À cerca de” não existe nesse sentido. “A respeito de” se escreve “acerca de”, em uma palavra."
+   },
+   "traps": {
+    "A": "conteudo",
+    "B": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "Mundo Educação, \"Acerca de, a cerca de ou há cerca de\" (conferido em 06/12/2026); Bechara; Cegalla",
+   "dif": "difícil"
+  },
+  {
+   "tag": "vírgula e sentido",
+   "cmd": "Os trechos “Os recenseadores que chegaram atrasados perderam o treinamento” e “Os recenseadores, que chegaram atrasados, perderam o treinamento” diferem quanto ao sentido porque:",
+   "alts": [
+    "no primeiro, só uma parte dos recenseadores chegou atrasada; no segundo, todos chegaram.",
+    "no primeiro, todos os recenseadores chegaram atrasados; no segundo, só uma parte chegou.",
+    "no segundo, o treinamento não foi perdido; no primeiro, o treinamento aconteceu.",
+    "não há diferença de sentido, porque a vírgula é apenas uma pausa na leitura.",
+    "no segundo, a vírgula separa o sujeito do verbo, o que é um erro de pontuação."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: sem vírgulas, a oração restringe o grupo (só os que chegaram atrasados). Entre vírgulas, ela apenas explica, e vale para todos.",
+    "B": "O sentido está invertido: a oração restritiva (sem vírgulas) delimita um subgrupo, e a explicativa (com vírgulas) vale para todos.",
+    "C": "Os dois trechos dizem que houve perda de treinamento. A vírgula muda o alcance de “que chegaram atrasados”, e não o fato.",
+    "D": "A vírgula pode mudar o sentido. Aqui ela transforma a oração restritiva em explicativa.",
+    "E": "A vírgula não separa o sujeito do verbo: ela isola a oração explicativa intercalada, o que é correto."
+   },
+   "traps": {
+    "B": "oposto",
+    "C": "detalhe",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "Gramática normativa da língua portuguesa (Bechara; Cegalla; Cunha e Cintra)",
+   "dif": "difícil"
+  }
+ ]
+}

@@ -6,31 +6,43 @@
  "itens": "Anexo III: Matemática VII e VIII",
  "faixa": "B",
  "note": "Tabelas de municípios, gráficos de produção e croquis aparecem em quase toda prova do censo. Quem lê o título, a unidade e o total antes da conta erra muito menos.",
- "html": "<section class=\"block\"><h2>Tabelas, gráficos e mapas</h2><p>Esta estação cobre os itens VII e VIII de Matemática do Anexo III do edital: a leitura e a interpretação de tabelas, gráficos e quadros informativos, e de mapas, croquis, esquemas e representações gráficas. Como o material desta estação é apresentado em texto, os dados aparecem como linhas organizadas, e você precisa tirar deles a resposta com cálculos simples.</p></section><section class=\"block\"><h2>Como ler uma tabela</h2><p>Antes de qualquer conta, leia três coisas: o título, que diz o que está sendo medido; a unidade, como estabelecimentos, hectares, sacas ou litros; e a linha de total, quando existir. Uma tabela de municípios, por exemplo, pode trazer uma linha para cada município e uma coluna com o número de estabelecimentos. Responder “quantos” é ler um valor. Responder “quanto a mais” é fazer uma subtração. Responder “em média” é dividir a soma pelo número de valores.</p></section><section class=\"block\"><h2>Como ler um gráfico</h2><p>Em um gráfico de barras, a altura de cada barra representa o valor. Em um gráfico de linhas, a inclinação mostra se a grandeza subiu ou caiu entre dois anos. Quando o gráfico vem descrito em texto, a leitura é a mesma: o valor de cada ano é o dado, e a variação é a comparação entre os dois anos que a pergunta indicar.</p><div class=\"box exemplo\"><b class=\"box-t\">Exemplo</b><p>Produção de sacas: 2022 com 400 sacas e 2023 com 480 sacas. A diferença é ⟦480 - 400 = 80⟧ sacas. O aumento percentual é ⟦80 \\div 400 = 0{,}2⟧, ou seja, 20%.</p></div></section><section class=\"block\"><h2>Porcentagem e variação</h2><p>A variação percentual é calculada assim: diferença entre o valor final e o inicial, dividida pelo valor inicial, multiplicada por 100. O valor inicial é sempre o denominador. Se a diferença for negativa, a variação é uma queda.</p><p>Para saber a participação de uma parte no total, divide-se a parte pelo total e multiplica-se por 100. Por exemplo, se a lavoura tem 300 estabelecimentos em um total de 500, a participação é ⟦300 \\div 500 = 0{,}6⟧, ou 60%.</p><div class=\"box pegadinha\"><b class=\"box-t\">Pegadinha</b><p>Dividir pelo valor final em vez do inicial dá um percentual diferente. Se a pergunta fala em aumento “de” um ano para outro, o ano-base é o inicial.</p></div></section><section class=\"block\"><h2>Média</h2><p>A média de vários valores é a soma de todos dividida pelo número de valores. Em geral ela não é o maior valor, nem o menor, nem o valor do meio, embora possa coincidir com algum deles. Para conferir, some os valores de novo e confirme se a divisão bate.</p></section><section class=\"block\"><h2>Mapas, croquis e escalas</h2><p>Nas questões, o croqui pode vir descrito em texto, com a distância e a direção de cada trecho. Quando o percurso passa por um ponto intermediário, a distância percorrida é a soma dos trechos. Já a distância em linha reta entre os pontos inicial e final é outra grandeza, e só será pedida quando o enunciado disser que é “em linha reta”.</p><p>Na escala de um mapa, uma medida no papel corresponde a uma medida no terreno. Na escala 1 cm para 1 km, cada centímetro do mapa vale 1 km no terreno. A escala também pode vir como ⟦1:100.000⟧: 1 cm no mapa equivale a 100.000 cm, ou 1 km, no terreno. A distância real é a medida no mapa vezes o denominador da escala.</p></section><section class=\"block\"><h2>Conversão de unidades</h2><p>Use as relações do sistema métrico: 1 km equivale a 1.000 m; 1 m³ equivale a 1.000 litros; 1 hectare equivale a 10.000 m². Converter errado é o erro mais comum: a conta está certa, mas a unidade do resultado não. Antes de responder, confira se a unidade pedida é a mesma da resposta que você calculou.</p><div class=\"box exemplo\"><b class=\"box-t\">Exemplo</b><p>Um tanque de 3.000 litros: ⟦3.000 \\div 1.000 = 3\\text{ m}^3⟧. Um terreno de 2,5 hectares: ⟦2{,}5 \\times 10.000 = 25.000\\text{ m}^2⟧.</p></div></section><section class=\"block\"><h2>Passo a passo</h2><ol><li>Leia o título, a unidade e o total.</li><li>Identifique o que a pergunta pede: valor, diferença, média, percentual ou distância.</li><li>Faça a conta com números redondos e confira o resultado refazendo a operação.</li><li>Confira a unidade antes de marcar a resposta.</li></ol></section>",
+ "html": "<section class=\"block\"><h2>Tabelas, gráficos e mapas</h2><p>Esta estação cobre os itens VII e VIII de Matemática do Anexo III do edital: a leitura e a interpretação de tabelas, gráficos e quadros informativos, e de mapas, croquis, esquemas e representações gráficas. Como o material desta estação é apresentado em texto, os dados aparecem como linhas organizadas, e você precisa tirar deles a resposta com cálculos simples.</p></section><section class=\"block\"><h2>Como ler uma tabela</h2><p>Antes de qualquer conta, leia três coisas: o título, que diz o que está sendo medido; a unidade, como estabelecimentos, hectares, sacas ou litros; e a linha de total, quando existir. Uma tabela de municípios, por exemplo, pode trazer uma linha para cada município e uma coluna com o número de estabelecimentos. Responder “quantos” é ler um valor. Responder “quanto a mais” é fazer uma subtração. Responder “em média” é dividir a soma pelo número de valores.</p><p>Em uma tabela de dupla entrada, cada valor está no cruzamento de uma linha com uma coluna. A soma de uma linha é o total daquela linha, e a soma de uma coluna é o total daquela coluna. Os dois conjuntos de totais devem dar o mesmo total geral, o que serve de conferência.</p><div class=\"box exemplo\"><b class=\"box-t\">Exemplo</b><p>Em um município, a lavoura tem 300 estabelecimentos e a pecuária, 200, num total de 500. A participação da lavoura é ⟦300 \\div 500 = 0{,}6⟧, ou 60%, e a da pecuária é 40%. As duas somam 100%.</p></div></section><section class=\"block\"><h2>Como ler um gráfico</h2><ul><li><b>Barras ou colunas:</b> comparam categorias. A altura (ou o comprimento) de cada barra é o valor.</li><li><b>Linhas:</b> mostram a evolução no tempo. A inclinação indica se a grandeza subiu ou caiu entre dois pontos, e a variação é a comparação entre os dois anos que a pergunta indicar.</li><li><b>Setores (pizza):</b> mostram as partes de um todo. Todos os setores somam 100%, que correspondem a 360°. Um setor de 25% tem ⟦0{,}25 \\times 360 = 90⟧ graus.</li><li><b>Pictograma:</b> usa símbolos, e a legenda diz quanto vale cada um. Se cada símbolo representa 50 sacas, 4 símbolos e meio são ⟦4{,}5 \\times 50 = 225⟧ sacas.</li></ul><p>Em qualquer gráfico, confira o título, a unidade, a legenda e a escala dos eixos. Um eixo que não começa em zero faz uma pequena diferença parecer enorme, então calcule a diferença com os valores lidos, e não pelo tamanho das barras.</p><div class=\"box exemplo\"><b class=\"box-t\">Exemplo</b><p>Produção de sacas: 2022 com 400 sacas e 2023 com 480 sacas. A diferença é ⟦480 - 400 = 80⟧ sacas. O aumento percentual é ⟦80 \\div 400 = 0{,}2⟧, ou seja, 20%.</p></div></section><section class=\"block\"><h2>Porcentagem e variação</h2><p>A variação percentual é calculada assim: diferença entre o valor final e o inicial, dividida pelo valor inicial, multiplicada por 100. O valor inicial é sempre o denominador. Se a diferença for negativa, a variação é uma queda. Para saber a participação de uma parte no total, divide-se a parte pelo total e multiplica-se por 100.</p><div class=\"box pegadinha\"><b class=\"box-t\">Pegadinha</b><p>Dividir pelo valor final em vez do inicial dá um percentual diferente. Se a pergunta fala em aumento “de” um ano “para” outro, o ano-base é o inicial.</p></div></section><section class=\"block\"><h2>Média, mediana e moda</h2><ul><li><b>Média:</b> a soma de todos os valores dividida pelo número de valores. Ela pode ser um número que nem aparece entre os dados.</li><li><b>Mediana:</b> o valor do meio, depois de colocar os dados em ordem crescente. Com quantidade ímpar de valores, é o valor central. Com quantidade par, é a média dos dois valores centrais.</li><li><b>Moda:</b> o valor que mais se repete. Pode não existir (se nenhum se repete) ou haver mais de uma.</li></ul><div class=\"box exemplo\"><b class=\"box-t\">Exemplo</b><p>Cinco recenseadores fizeram 10, 12, 14, 16 e 98 questionários. A média é ⟦150 \\div 5 = 30⟧, puxada pelo valor 98. A mediana, o terceiro valor em ordem, é 14, e representa melhor o grupo. Com quatro valores, 6, 8, 10 e 20, a mediana é ⟦(8 + 10) \\div 2 = 9⟧. Nos dados 5, 7, 7, 9, 7 e 3, a moda é 7, que aparece três vezes.</p></div><div class=\"box pegadinha\"><b class=\"box-t\">Pegadinha</b><p>A mediana exige ordenar os dados primeiro. Pegar o valor do meio da lista como veio, sem ordenar, é o erro mais comum.</p></div></section><section class=\"block\"><h2>Mapas, croquis e escalas</h2><p>Nas questões, o croqui pode vir descrito em texto, com a distância e a direção de cada trecho. Quando o percurso passa por um ponto intermediário, a distância percorrida é a soma dos trechos. Já a distância em linha reta entre os pontos inicial e final é outra grandeza, e só será pedida quando o enunciado disser que é “em linha reta”. Croqui é um desenho simplificado, sem medidas exatas; esquemas e fluxogramas mostram etapas ligadas por setas, que se leem na direção indicada.</p><h3>Legenda e rosa dos ventos</h3><p>A legenda explica o que cada símbolo, cor ou traço do mapa representa: uma estrada, um rio, uma sede, um setor. Sem ler a legenda, a leitura do mapa fica errada. A rosa dos ventos mostra a orientação: norte (N), sul (S), leste (L) e oeste (O), com as direções intermediárias nordeste (NE), noroeste (NO), sudeste (SE) e sudoeste (SO). Se um ponto está a leste de outro, ele fica à direita quando o norte aponta para cima.</p><h3>Escala</h3><p>Na escala de um mapa, uma medida no papel corresponde a uma medida no terreno. Na escala 1 cm para 1 km, cada centímetro do mapa vale 1 km no terreno. A escala também pode vir como ⟦1:100.000⟧: 1 cm no mapa equivale a 100.000 cm, ou 1 km, no terreno. A distância real é a medida no mapa vezes o denominador da escala; no caminho inverso, divide-se.</p><div class=\"box exemplo\"><b class=\"box-t\">Exemplo</b><p>Dois pontos estão a 3 cm no mapa, na escala ⟦1:50.000⟧. A distância real é ⟦3 \\times 50.000 = 150.000⟧ cm, que são 1.500 m, ou seja, 1,5 km. No caminho inverso, 4 km reais na escala ⟦1:200.000⟧ são 400.000 cm, que dividido por 200.000 dá ⟦400.000 \\div 200.000 = 2⟧ cm no mapa.</p></div><div class=\"box pegadinha\"><b class=\"box-t\">Pegadinha</b><p>Quanto menor o denominador, maior a escala e mais detalhe o mapa mostra: ⟦1:50.000⟧ é uma escala maior que ⟦1:100.000⟧. Escalas costumam cair em questões que misturam centímetro, metro e quilômetro; converta tudo para centímetros antes de calcular.</p></div></section><section class=\"block\"><h2>Conversão de unidades</h2><p>Use as relações do sistema métrico: 1 km equivale a 1.000 m; 1 m³ equivale a 1.000 litros; 1 hectare equivale a 10.000 m². Converter errado é o erro mais comum: a conta está certa, mas a unidade do resultado não. Antes de responder, confira se a unidade pedida é a mesma da resposta que você calculou.</p><div class=\"box exemplo\"><b class=\"box-t\">Exemplo</b><p>Um tanque de 3.000 litros: ⟦3.000 \\div 1.000 = 3\\text{ m}^3⟧. Um terreno de 2,5 hectares: ⟦2{,}5 \\times 10.000 = 25.000\\text{ m}^2⟧.</p></div></section><section class=\"block\"><h2>Passo a passo</h2><ol><li>Leia o título, a unidade, a legenda e o total.</li><li>Identifique o que a pergunta pede: valor, diferença, média, mediana, moda, percentual ou distância.</li><li>Faça a conta com números redondos e confira o resultado refazendo a operação.</li><li>Confira a unidade antes de marcar a resposta.</li></ol></section>",
  "resumo": [
   [
    "Leitura",
-   "<span>Título, unidade e linha de total antes de qualquer conta.</span>"
+   "<span>Título, unidade, legenda e total vêm antes de qualquer conta.</span>"
   ],
   [
    "Variação",
-   "<span>⟦(\\text{final} - \\text{inicial}) \\div \\text{inicial} \\times 100⟧; o inicial é o denominador.</span>"
+   "<span>(final − inicial) ÷ inicial. O valor inicial é o denominador.</span>"
   ],
   [
    "Participação",
-   "<span>⟦\\text{parte} \\div \\text{total} \\times 100⟧.</span>"
+   "<span>Parte ÷ total × 100. Todas as partes somam 100%.</span>"
   ],
   [
-   "Média",
-   "<span>⟦\\text{soma dos valores} \\div \\text{quantidade de valores}⟧.</span>"
+   "Média, mediana, moda",
+   "<span>Média: soma ÷ quantidade. Mediana: valor do meio, com os dados em ordem. Moda: o que mais se repete.</span>"
+  ],
+  [
+   "Gráfico de setores",
+   "<span>Soma 100% = 360°. Um setor de 25% tem 90°.</span>"
+  ],
+  [
+   "Escala",
+   "<span>Distância real = medida no mapa × denominador da escala. Converta tudo para cm.</span>"
+  ],
+  [
+   "Legenda e rosa dos ventos",
+   "<span>A legenda explica os símbolos; a rosa dos ventos dá N, S, L e O.</span>"
   ],
   [
    "Croqui",
-   "<span>percurso é soma dos trechos; linha reta é outra grandeza.</span>"
+   "<span>Percurso com paradas: soma dos trechos. Linha reta é outra grandeza.</span>"
   ],
   [
    "Conversões",
-   "<span>⟦1\\text{ km} = 1.000\\text{ m}⟧; ⟦1\\text{ m}^3 = 1.000\\text{ L}⟧; ⟦1\\text{ ha} = 10.000\\text{ m}^2⟧.</span>"
+   "<span>1 km = 1.000 m; 1 m³ = 1.000 litros; 1 ha = 10.000 m².</span>"
   ]
  ],
  "cartoes": [
@@ -73,6 +85,30 @@
   {
    "q": "Quando uma variação percentual é uma queda?",
    "a": "Quando o valor final é menor que o inicial."
+  },
+  {
+   "q": "Como se acha a mediana de um conjunto?",
+   "a": "Ordena os valores; é o do meio. Se a quantidade é par, é a média dos dois do meio."
+  },
+  {
+   "q": "O que é a moda?",
+   "a": "O valor que mais se repete nos dados."
+  },
+  {
+   "q": "Quantos graus tem um setor de 25% em um gráfico de pizza?",
+   "a": "90°, pois 25% de 360°."
+  },
+  {
+   "q": "O que a legenda de um mapa ou gráfico informa?",
+   "a": "O que cada símbolo, cor ou traço representa (e o valor de cada símbolo)."
+  },
+  {
+   "q": "Na escala 1:50.000, quantos km reais são 3 cm no mapa?",
+   "a": "1,5 km: 3 × 50.000 = 150.000 cm."
+  },
+  {
+   "q": "Por que a mediana pode representar melhor que a média?",
+   "a": "Porque um valor muito alto ou baixo puxa a média, mas pouco afeta a mediana."
   }
  ],
  "vf": [
@@ -120,6 +156,26 @@
    "s": "Para achar a distância real em um mapa, divide-se a distância do mapa pelo denominador da escala.",
    "v": false,
    "why": "A distância real é a do mapa multiplicada pelo denominador da escala."
+  },
+  {
+   "s": "Para achar a mediana, basta pegar o valor do meio da lista, mesmo sem ordenar.",
+   "v": false,
+   "why": "Os dados precisam estar em ordem crescente antes de se escolher o valor do meio."
+  },
+  {
+   "s": "Com 4 valores, a mediana é a média dos dois valores centrais.",
+   "v": true,
+   "why": "Com quantidade par não há valor central único, então tira-se a média dos dois do meio."
+  },
+  {
+   "s": "A escala 1:100.000 é maior que a escala 1:50.000.",
+   "v": false,
+   "why": "Quanto menor o denominador, maior a escala. A 1:50.000 é maior e mostra mais detalhe."
+  },
+  {
+   "s": "Em um gráfico de setores, os setores somam 100%, o que corresponde a 360°.",
+   "v": true,
+   "why": "O círculo todo representa o total."
   }
  ],
  "qs": [
@@ -506,6 +562,68 @@
    "src": "Anexo III do edital, Matemática VII e VIII",
    "dif": "difícil",
    "ordem": true
+  }
+ ],
+ "contas": [
+  {
+   "texto": "A participação da lavoura é ⟦300 \\div 500 = 0{,}6⟧",
+   "expr": "300/500",
+   "valor": 0.6
+  },
+  {
+   "texto": "Um setor de 25% tem ⟦0{,}25 \\times 360 = 90⟧ graus",
+   "expr": "0.25*360",
+   "valor": 90
+  },
+  {
+   "texto": "4 símbolos e meio são ⟦4{,}5 \\times 50 = 225⟧ sacas",
+   "expr": "4.5*50",
+   "valor": 225
+  },
+  {
+   "texto": "A diferença é ⟦480 - 400 = 80⟧ sacas",
+   "expr": "480-400",
+   "valor": 80
+  },
+  {
+   "texto": "O aumento percentual é ⟦80 \\div 400 = 0{,}2⟧",
+   "expr": "80/400",
+   "valor": 0.2
+  },
+  {
+   "texto": "A média é ⟦150 \\div 5 = 30⟧",
+   "expr": "(10+12+14+16+98)/5",
+   "valor": 30
+  },
+  {
+   "texto": "a mediana é ⟦(8 + 10) \\div 2 = 9⟧",
+   "expr": "(8+10)/2",
+   "valor": 9
+  },
+  {
+   "texto": "A distância real é ⟦3 \\times 50.000 = 150.000⟧ cm",
+   "expr": "3*50000",
+   "valor": 150000
+  },
+  {
+   "texto": "que são 1.500 m, ou seja, 1,5 km",
+   "expr": "150000/100/1000",
+   "valor": 1.5
+  },
+  {
+   "texto": "⟦400.000 \\div 200.000 = 2⟧ cm no mapa",
+   "expr": "4*100000/200000",
+   "valor": 2
+  },
+  {
+   "texto": "⟦3.000 \\div 1.000 = 3\\text{ m}^3⟧",
+   "expr": "3000/1000",
+   "valor": 3
+  },
+  {
+   "texto": "⟦2{,}5 \\times 10.000 = 25.000\\text{ m}^2⟧",
+   "expr": "2.5*10000",
+   "valor": 25000
   }
  ]
 }

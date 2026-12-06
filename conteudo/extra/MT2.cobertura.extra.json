@@ -1,0 +1,116 @@
+{
+ "qs": [
+  {
+   "tag": "Divisão proporcional",
+   "cmd": "Uma ajuda de custo de R$ 1 800,00 será dividida entre três recenseadores em partes proporcionais ao número de setores que cada um percorreu: 2, 3 e 4. Quanto recebe quem percorreu 4 setores?",
+   "alts": [
+    "R$ 400,00",
+    "R$ 450,00",
+    "R$ 600,00",
+    "R$ 800,00",
+    "R$ 900,00"
+   ],
+   "ans": "D",
+   "ex": {
+    "A": "R$ 400,00 é o valor de quem percorreu 2 setores (2 × 200). A pergunta é sobre o que percorreu 4.",
+    "B": "R$ 450,00 vem de dividir 1 800 por 4, o número de setores dele. Falta considerar que o total é repartido entre 2 + 3 + 4 = 9 partes.",
+    "C": "R$ 600,00 é a divisão em partes iguais: 1 800 ÷ 3. A divisão é proporcional, e não igual.",
+    "D": "Correto: 2 + 3 + 4 = 9 partes, e cada parte vale 1 800 ÷ 9 = 200. Quem percorreu 4 setores recebe 4 × 200 = R$ 800,00.",
+    "E": "R$ 900,00 é a metade do total, como se houvesse só dois recenseadores. São três, com partes diferentes."
+   },
+   "traps": {
+    "A": "detalhe",
+    "B": "formula",
+    "C": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "Anexo III do edital, Matemática III (divisão proporcional)",
+   "dif": "difícil",
+   "ordem": true
+  },
+  {
+   "tag": "Divisão inversamente proporcional",
+   "cmd": "Uma gratificação de R$ 1 200,00 será dividida entre dois recenseadores em partes inversamente proporcionais ao número de atrasos de cada um: 1 e 3. Quanto recebe quem teve 1 atraso?",
+   "alts": [
+    "R$ 300,00",
+    "R$ 400,00",
+    "R$ 600,00",
+    "R$ 900,00",
+    "R$ 1 200,00"
+   ],
+   "ans": "D",
+   "ex": {
+    "A": "R$ 300,00 é a parte de quem teve 3 atrasos. Na divisão inversa, quem tem menos atrasos recebe mais, e aqui os valores foram trocados.",
+    "B": "R$ 400,00 vem de dividir o total pelo número de atrasos do outro recenseador (1 200 ÷ 3). A divisão inversa usa os inversos 1 e 1/3 como pesos.",
+    "C": "R$ 600,00 é a divisão em partes iguais. Os atrasos são diferentes, então as partes também são.",
+    "D": "Correto: os inversos de 1 e 3 são 1 e 1/3, que ficam na razão 3 : 1. São 4 partes, e cada uma vale 1 200 ÷ 4 = 300. Quem teve 1 atraso recebe 3 × 300 = R$ 900,00.",
+    "E": "R$ 1 200,00 é o total. O outro recenseador também recebe uma parte, ainda que menor."
+   },
+   "traps": {
+    "A": "oposto",
+    "B": "formula",
+    "C": "conteudo",
+    "E": "detalhe"
+   },
+   "src": "Anexo III do edital, Matemática III (divisão proporcional)",
+   "dif": "difícil",
+   "ordem": true
+  },
+  {
+   "tag": "Regra de três inversa",
+   "cmd": "Seis recenseadores terminam a coleta de um setor em 12 dias de trabalho. Quantos dias levariam 9 recenseadores, no mesmo ritmo?",
+   "alts": [
+    "6 dias",
+    "8 dias",
+    "9 dias",
+    "15 dias",
+    "18 dias"
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "6 dias vem de dividir 12 por 2, como se a equipe dobrasse. Ela aumentou de 6 para 9, que é uma vez e meia.",
+    "B": "Correto: mais recenseadores, menos dias (relação inversa). O trabalho vale 6 × 12 = 72 recenseadores-dia, e 72 ÷ 9 = 8 dias.",
+    "C": "9 dias vem de subtrair 12 − 3, a diferença de pessoas. A relação não é aditiva, e sim proporcional inversa.",
+    "D": "15 dias vem de somar 12 + 3. Mais gente não faz o prazo aumentar.",
+    "E": "18 dias vem de usar regra de três direta: 12 × 9 ÷ 6. A relação é inversa, então o prazo cai."
+   },
+   "traps": {
+    "A": "conteudo",
+    "C": "formula",
+    "D": "oposto",
+    "E": "oposto"
+   },
+   "src": "Anexo III do edital, Matemática III (regra de três)",
+   "dif": "média",
+   "ordem": true
+  },
+  {
+   "tag": "Valor antes do aumento",
+   "cmd": "Depois de um aumento de 25%, o preço de uma saca de feijão passou a ser R$ 200,00. Qual era o preço antes do aumento?",
+   "alts": [
+    "R$ 150,00",
+    "R$ 160,00",
+    "R$ 175,00",
+    "R$ 225,00",
+    "R$ 250,00"
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "R$ 150,00 vem de tirar 25% de 200. Os 25% incidiram sobre o preço antigo, e não sobre o novo.",
+    "B": "Correto: o preço novo é 125% do antigo, ou seja, 1,25 vezes. Então o antigo é 200 ÷ 1,25 = R$ 160,00. Conferindo: 160 × 1,25 = 200.",
+    "C": "R$ 175,00 vem de subtrair 25 reais de 200, tratando 25% como se fossem 25 reais.",
+    "D": "R$ 225,00 vem de somar 25 reais a 200, o que também confunde a porcentagem com um valor em reais.",
+    "E": "R$ 250,00 é 200 × 1,25: o aumento foi aplicado de novo sobre o preço que já estava aumentado."
+   },
+   "traps": {
+    "A": "formula",
+    "C": "unidade",
+    "D": "unidade",
+    "E": "oposto"
+   },
+   "src": "Anexo III do edital, Matemática III (porcentagem)",
+   "dif": "média",
+   "ordem": true
+  }
+ ]
+}

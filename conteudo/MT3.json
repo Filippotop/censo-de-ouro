@@ -6,7 +6,7 @@
  "itens": "Anexo III: Matemática IV e V",
  "faixa": "B",
  "note": "Equações do 1º grau e conversões de medidas aparecem em problemas de campo: sacas, litros, hectares e distâncias. Errar a unidade é a causa mais comum de erro nessas questões.",
- "html": "<section class=\"block\"><h2>Equações do 1º grau e medidas</h2><p>Esta estação reúne dois assuntos que se encontram no campo: resolver equações do 1º grau em problemas simples e converter medidas de comprimento, superfície, volume, massa e tempo. O recenseador usa esses cálculos para conferir quantidades de sacas, litros, quilômetros e hectares que aparecem em formulários, tabelas de municípios e relatos de produtores. Na prova, esses temas vêm como problemas curtos, com números redondos e sem calculadora.</p></section><section class=\"block\"><h2>Equação do 1º grau</h2><p>Uma equação do 1º grau tem uma incógnita, geralmente x, com expoente 1 e nenhuma multiplicação entre incógnitas. Resolver significa descobrir o valor de x que torna a igualdade verdadeira. A regra básica é manter o equilíbrio: o que se faz de um lado da igualdade deve ser feito do outro.</p><ul><li>Ao passar um termo de um membro para o outro, troca-se o sinal dele. Em ⟦x + 5 = 12⟧, o 5 passa subtraindo: ⟦x = 12 - 5 = 7⟧.</li><li>Quando x está multiplicado por um número, dividem-se os dois lados por esse número. Em ⟦4x = 24⟧, ⟦x = 24 \\div 4 = 6⟧.</li></ul><div class=\"box exemplo\"><b class=\"box-t\">Exemplo</b><p>Em ⟦4x - 6 = 18⟧, primeiro some 6 aos dois lados: ⟦4x = 24⟧. Depois divida por 4: ⟦x = 6⟧. Para conferir, substitua na equação original: ⟦4 \\times 6 - 6 = 24 - 6 = 18⟧. Confere.</p></div></section><section class=\"block\"><h3>Problemas com equações</h3><p>No problema, o primeiro passo é chamar a quantidade desconhecida de x e montar a equação com os dados do texto. Se o enunciado diz que um valor é “o dobro” de outro, escreva ⟦2x⟧. Se diz que um valor é “12 a mais” que outro, escreva ⟦x + 12⟧. Depois resolva e confira se a resposta faz sentido no contexto.</p><div class=\"box exemplo\"><b class=\"box-t\">Exemplo</b><p>Uma cooperativa recebeu 90 sacas, divididas entre duas unidades. A segunda recebeu o dobro da primeira. Chamando a primeira de x: ⟦x + 2x = 90⟧, logo ⟦3x = 90⟧ e ⟦x = 30⟧. A primeira recebeu 30 sacas e a segunda, 60.</p></div></section><section class=\"block\"><h2>Sistema métrico decimal</h2><p>No sistema métrico decimal, cada unidade se relaciona com a vizinha por potências de 10. Os múltiplos são maiores que a unidade básica (quilômetro, hectômetro, decâmetro) e os submúltiplos são menores (decímetro, centímetro, milímetro). Na conversão de comprimento, cada passo do quilômetro ao milímetro multiplica ou divide por 10.</p><p>Duas regras evitam quase todos os erros de conversão:</p><ol><li>Converta para a unidade pedida antes de comparar ou somar. Comparar 3 km com 2.500 m sem converter leva a conclusões erradas.</li><li>Para ir de uma unidade maior para uma menor, multiplica-se. Para ir de uma menor para uma maior, divide-se.</li></ol></section><section class=\"block\"><h2>Comprimento, superfície, volume e massa</h2><p>Quatro conversões aparecem com frequência em provas e no campo:</p><ul><li><b>Comprimento:</b> ⟦1\\text{ km} = 1.000\\text{ m}⟧; ⟦1\\text{ m} = 100\\text{ cm}⟧.</li><li><b>Superfície:</b> ⟦1\\text{ hectare} = 10.000\\text{ m}^2⟧; ⟦1\\text{ km}^2 = 100\\text{ hectares}⟧.</li><li><b>Volume:</b> ⟦1\\text{ m}^3 = 1.000\\text{ litros}⟧; ⟦1\\text{ litro} = 1\\text{ dm}^3⟧.</li><li><b>Massa:</b> ⟦1\\text{ tonelada} = 1.000\\text{ kg}⟧; ⟦1\\text{ kg} = 1.000\\text{ g}⟧. A arroba, usada na pecuária, equivale a 15 kg.</li></ul><p>Para superfície, a conversão de hectare não é uma multiplicação por 100: 1 hectare são 10.000 m². Esse é o erro mais comum em problemas de terreno.</p><div class=\"box pegadinha\"><b class=\"box-t\">Pegadinha</b><p>Confundir hectare com metro quadrado, ou metro cúbico com litro, deixa a resposta 10.000 ou 1.000 vezes errada. Confira a unidade da resposta antes de marcá-la.</p></div></section><section class=\"block\"><h2>Tempo</h2><p>O tempo não segue a base 10. Uma hora tem 60 minutos e um minuto tem 60 segundos. Assim, 2 horas e 30 minutos equivalem a ⟦2 \\times 60 + 30 = 150⟧ minutos, e não a 230 minutos. Essa é outra pegadinha clássica.</p></section><section class=\"block\"><h2>Leitura de tabelas em texto</h2><p>Quando a prova apresenta uma tabela, leia primeiro o cabeçalho com as unidades. Numa tabela de municípios com distâncias em km e em m, converta tudo para a mesma unidade antes de comparar. A mesma atenção vale para litros e sacas.</p><div class=\"box exemplo\"><b class=\"box-t\">Exemplo</b><p>Município A: 3 km. Município B: 2.500 m. Município C: 4,2 km. Convertendo para metros: ⟦\\text{A} = 3.000\\text{ m}⟧, ⟦\\text{B} = 2.500\\text{ m}⟧, ⟦\\text{C} = 4.200\\text{ m}⟧. O maior trajeto é o do Município C.</p></div></section>",
+ "html": "<section class=\"block\"><h2>Equações do 1º grau e medidas</h2><p>Esta estação reúne dois assuntos que se encontram no campo: resolver equações do 1º grau em problemas simples e converter medidas de comprimento, superfície, volume, massa e tempo. O recenseador usa esses cálculos para conferir quantidades de sacas, litros, quilômetros e hectares que aparecem em formulários, tabelas de municípios e relatos de produtores. Na prova, esses temas vêm como problemas curtos, com números redondos e sem calculadora.</p></section><section class=\"block\"><h2>Equação do 1º grau</h2><p>Uma equação do 1º grau tem uma incógnita, geralmente x, com expoente 1 e nenhuma multiplicação entre incógnitas. Resolver significa descobrir o valor de x que torna a igualdade verdadeira. A regra básica é manter o equilíbrio: o que se faz de um lado da igualdade deve ser feito do outro.</p><p>Ao passar um termo de um membro para o outro, troca-se o sinal dele. Em ⟦x + 5 = 12⟧, o 5 passa subtraindo: ⟦x = 12 - 5 = 7⟧. Quando x está multiplicado por um número, dividem-se os dois lados por esse número. Em ⟦4x = 24⟧, ⟦x = 24 \\div 4 = 6⟧.</p><div class=\"box exemplo\"><b class=\"box-t\">Exemplo</b><p>Em ⟦4x - 6 = 18⟧, primeiro some 6 aos dois lados: ⟦4x = 24⟧. Depois divida por 4: ⟦x = 6⟧. Para conferir, substitua na equação original: ⟦4 \\times 6 - 6 = 24 - 6 = 18⟧. Confere.</p></div><h3>Parênteses, frações e incógnita nos dois lados</h3><ul><li><b>Parênteses:</b> aplique a distributiva primeiro. ⟦3(x - 2) = 15⟧ vira ⟦3x - 6 = 15⟧, depois ⟦3x = 21⟧ e ⟦x = 7⟧.</li><li><b>Frações:</b> multiplique todos os termos pelo MMC dos denominadores para eliminá-los. Em ⟦\\frac{x}{2} + \\frac{x}{3} = 10⟧, o MMC é 6: ⟦3x + 2x = 60⟧, logo ⟦5x = 60⟧ e ⟦x = 12⟧.</li><li><b>Incógnita dos dois lados:</b> junte os termos com x de um lado e os números do outro. ⟦5x - 8 = 2x + 7⟧ vira ⟦3x = 15⟧ e ⟦x = 5⟧.</li></ul><div class=\"box pegadinha\"><b class=\"box-t\">Pegadinha</b><p>Ao distribuir um sinal de menos sobre um parêntese, ele troca o sinal de todos os termos de dentro: ⟦10 - (x - 3)⟧ é ⟦10 - x + 3⟧, e não ⟦10 - x - 3⟧.</p></div></section><section class=\"block\"><h2>Problemas com equações</h2><p>No problema, o primeiro passo é chamar a quantidade desconhecida de x e montar a equação com os dados do texto. A tradução é quase literal:</p><ul><li>“o dobro de x” é ⟦2x⟧; “o triplo”, ⟦3x⟧; “a metade”, ⟦\\frac{x}{2}⟧;</li><li>“12 a mais que x” é ⟦x + 12⟧; “12 a menos”, ⟦x - 12⟧;</li><li>“juntos” ou “somados” indica soma; “é igual a” vira o sinal de igual.</li></ul><p>Depois resolva e confira se a resposta faz sentido no contexto: o número de pessoas não pode ser negativo nem fracionário.</p><div class=\"box exemplo\"><b class=\"box-t\">Exemplo</b><p>Uma cooperativa recebeu 90 sacas, divididas entre duas unidades. A segunda recebeu o dobro da primeira. Chamando a primeira de x: ⟦x + 2x = 90⟧, logo ⟦3x = 90⟧ e ⟦x = 30⟧. A primeira recebeu 30 sacas e a segunda, 60.</p></div><div class=\"box exemplo\"><b class=\"box-t\">Exemplo</b><p>O setor A tem 35 domicílios a mais que o setor B, e os dois juntos têm 195. Chamando B de x, A é ⟦x + 35⟧ e ⟦x + (x + 35) = 195⟧. Então ⟦2x = 160⟧ e ⟦x = 80⟧. O setor B tem 80 domicílios e o setor A, ⟦80 + 35 = 115⟧.</p></div><div class=\"box exemplo\"><b class=\"box-t\">Exemplo</b><p>A idade do pai é o triplo da idade do filho, e as duas somam 48 anos. Com a idade do filho igual a x: ⟦x + 3x = 48⟧, então ⟦4x = 48⟧ e ⟦x = 12⟧. O filho tem 12 anos e o pai, 36.</p></div></section><section class=\"block\"><h2>Sistema métrico decimal</h2><p>No sistema métrico decimal, cada unidade se relaciona com a vizinha por potências de 10. Os múltiplos são maiores que a unidade básica (quilômetro, hectômetro, decâmetro) e os submúltiplos são menores (decímetro, centímetro, milímetro). Duas regras evitam quase todos os erros de conversão:</p><ul><li>Converta para a unidade pedida antes de comparar ou somar. Comparar 3 km com 2.500 m sem converter leva a conclusões erradas.</li><li>Para ir de uma unidade maior para uma menor, multiplica-se. Para ir de uma menor para uma maior, divide-se.</li></ul><h3>Comprimento, superfície, volume, capacidade e massa</h3><ul><li><b>Comprimento:</b> cada passo da escada (km, hm, dam, m, dm, cm, mm) vale 10. ⟦1\\text{ km} = 1.000\\text{ m}⟧ e ⟦1\\text{ m} = 100\\text{ cm}⟧. Em medida mista, 3 km 250 m são 3.250 m.</li><li><b>Superfície:</b> cada passo vale 100. ⟦1\\text{ hectare} = 10.000\\text{ m}^2⟧ e ⟦1\\text{ km}^2 = 100\\text{ hectares}⟧.</li><li><b>Volume:</b> cada passo vale 1.000. ⟦1\\text{ m}^3 = 1.000\\text{ litros}⟧ e ⟦1\\text{ litro} = 1\\text{ dm}^3⟧.</li><li><b>Capacidade:</b> ⟦1\\text{ litro} = 1.000\\text{ mL}⟧, e ⟦1\\text{ cm}^3 = 1\\text{ mL}⟧.</li><li><b>Massa:</b> ⟦1\\text{ tonelada} = 1.000\\text{ kg}⟧ e ⟦1\\text{ kg} = 1.000\\text{ g}⟧. A arroba, usada na pecuária, equivale a 15 kg.</li></ul><div class=\"box pegadinha\"><b class=\"box-t\">Pegadinha</b><p>A conversão de hectare não é multiplicação por 100: 1 hectare são 10.000 m². Esse é o erro mais comum em problemas de terreno. Confundir hectare com metro quadrado, ou metro cúbico com litro, deixa a resposta 10.000 ou 1.000 vezes errada. Confira a unidade da resposta antes de marcar.</p></div><div class=\"box exemplo\"><b class=\"box-t\">Exemplo</b><p>Um terreno de 2,5 hectares tem ⟦2{,}5 \\times 10.000 = 25.000⟧ m². Uma área de 300 hectares equivale a ⟦300 \\div 100 = 3⟧ km². Um tanque de 3.000 litros tem ⟦3.000 \\div 1.000 = 3⟧ m³.</p></div></section><section class=\"block\"><h2>Medidas de tempo</h2><p>O tempo não segue a base 10. Uma hora tem 60 minutos, um minuto tem 60 segundos e um dia tem 24 horas. Assim, 2 horas e 30 minutos equivalem a ⟦2 \\times 60 + 30 = 150⟧ minutos, e não a 230 minutos. Essa é uma pegadinha clássica.</p><ul><li><b>Somar:</b> some horas com horas e minutos com minutos, e passe cada 60 minutos para 1 hora. ⟦2\\text{ h }45\\text{ min} + 1\\text{ h }30\\text{ min} = 3\\text{ h }75\\text{ min} = 4\\text{ h }15\\text{ min}⟧.</li><li><b>Subtrair:</b> se faltam minutos, empreste 1 hora (60 minutos). De 5 h 10 min tirando 2 h 40 min: 5 h 10 min vira 4 h 70 min, e a diferença é 2 h 30 min.</li><li><b>Fração de hora:</b> multiplique por 60. 2,5 h são 2 h 30 min, e ⟦\\frac{3}{4}⟧ de hora são 45 minutos.</li></ul><div class=\"box exemplo\"><b class=\"box-t\">Exemplo</b><p>Uma visita começou às 8 h 50 min e durou 1 h 25 min. O fim é ⟦8\\text{ h }50\\text{ min} + 1\\text{ h }25\\text{ min} = 9\\text{ h }75\\text{ min}⟧, ou seja, 10 h 15 min.</p></div></section><section class=\"block\"><h2>Leitura de tabelas em texto</h2><p>Quando a prova apresenta uma tabela, leia primeiro o cabeçalho com as unidades. Numa tabela de municípios com distâncias em km e em m, converta tudo para a mesma unidade antes de comparar. A mesma atenção vale para litros e sacas.</p><div class=\"box exemplo\"><b class=\"box-t\">Exemplo</b><p>Município A: 3 km. Município B: 2.500 m. Município C: 4,2 km. Convertendo para metros: ⟦\\text{A} = 3.000\\text{ m}⟧, ⟦\\text{B} = 2.500\\text{ m}⟧, ⟦\\text{C} = 4.200\\text{ m}⟧. O maior trajeto é o do Município C.</p></div></section>",
  "resumo": [
   [
    "Equação do 1º grau",
@@ -15,6 +15,10 @@
   [
    "Conferência",
    "<span>Substitua o valor na equação original; se a igualdade não fecha, refaça a conta.</span>"
+  ],
+  [
+   "Parênteses e frações",
+   "<span>Distribua primeiro. Com frações, multiplique tudo pelo MMC dos denominadores.</span>"
   ],
   [
    "Problemas",
@@ -34,7 +38,7 @@
   ],
   [
    "Tempo",
-   "<span>⟦1\\text{ h} = 60\\text{ min}⟧; ⟦2\\text{ h }30\\text{ min} = 150\\text{ min}⟧, e não 230.</span>"
+   "<span>⟦1\\text{ h} = 60\\text{ min}⟧; 2 h 30 min = 150 min, e não 230. Em somas, 60 min viram 1 h.</span>"
   ]
  ],
  "cartoes": [
@@ -77,6 +81,34 @@
   {
    "q": "Qual a diferença entre múltiplo e submúltiplo de uma unidade?",
    "a": "Múltiplo é maior que a unidade básica; submúltiplo é menor."
+  },
+  {
+   "q": "Como se resolve ⟦3(x - 2) = 15⟧?",
+   "a": "Distribui: ⟦3x - 6 = 15⟧; então ⟦3x = 21⟧ e ⟦x = 7⟧."
+  },
+  {
+   "q": "Como eliminar frações em uma equação?",
+   "a": "Multiplica todos os termos pelo MMC dos denominadores."
+  },
+  {
+   "q": "Como resolver ⟦5x - 8 = 2x + 7⟧?",
+   "a": "Junta os x de um lado: ⟦3x = 15⟧, então ⟦x = 5⟧."
+  },
+  {
+   "q": "Quanto é 4 h 70 min em horas e minutos?",
+   "a": "5 h 10 min, porque 60 minutos formam 1 hora."
+  },
+  {
+   "q": "Quantos minutos tem 0,25 hora?",
+   "a": "15 minutos: ⟦0{,}25 \\times 60⟧."
+  },
+  {
+   "q": "Quantos mL tem 1 litro?",
+   "a": "1.000 mL."
+  },
+  {
+   "q": "Quantos km² tem uma área de 300 hectares?",
+   "a": "3 km², pois 1 km² = 100 hectares."
   }
  ],
  "vf": [
@@ -124,6 +156,26 @@
    "s": "O litro é uma unidade de volume.",
    "v": true,
    "why": "O litro mede volume (capacidade); 1 litro equivale a 1 dm³."
+  },
+  {
+   "s": "Em ⟦10 - (x - 3)⟧, o resultado da distributiva é ⟦10 - x - 3⟧.",
+   "v": false,
+   "why": "O sinal de menos troca os dois termos de dentro: ⟦10 - x + 3⟧."
+  },
+  {
+   "s": "2 h 45 min mais 1 h 30 min dá 3 h 75 min, e não 4 h 15 min.",
+   "v": false,
+   "why": "75 minutos passam de 60: 3 h 75 min é 4 h 15 min."
+  },
+  {
+   "s": "1 cm³ equivale a 1 mL.",
+   "v": true,
+   "why": "1 litro = 1 dm³ = 1.000 cm³ = 1.000 mL, então 1 cm³ = 1 mL."
+  },
+  {
+   "s": "Em ⟦\\frac{x}{2} + \\frac{x}{3} = 10⟧, a solução é x = 12.",
+   "v": true,
+   "why": "Multiplicando por 6: 3x + 2x = 60, logo x = 12. Conferindo: 6 + 4 = 10."
   }
  ],
  "qs": [
@@ -508,6 +560,133 @@
     "E": "formula"
    },
    "src": "Anexo III do edital, Matemática V (sistema métrico decimal e tempo)"
+  }
+ ],
+ "contas": [
+  {
+   "texto": "o 5 passa subtraindo: ⟦x = 12 - 5 = 7⟧",
+   "expr": "12-5",
+   "valor": 7
+  },
+  {
+   "texto": "⟦x = 24 \\div 4 = 6⟧",
+   "expr": "24/4",
+   "valor": 6
+  },
+  {
+   "texto": "⟦4 \\times 6 - 6 = 24 - 6 = 18⟧",
+   "expr": "4*6-6",
+   "valor": 18
+  },
+  {
+   "texto": "depois ⟦3x = 21⟧ e ⟦x = 7⟧",
+   "expr": "(15+6)/3",
+   "valor": 7
+  },
+  {
+   "texto": "⟦3x + 2x = 60⟧, logo ⟦5x = 60⟧ e ⟦x = 12⟧",
+   "expr": "60/5",
+   "valor": 12
+  },
+  {
+   "texto": "⟦\\frac{x}{2} + \\frac{x}{3} = 10⟧, o MMC é 6",
+   "expr": "mmc(2,3)",
+   "valor": 6
+  },
+  {
+   "texto": "vira ⟦3x = 15⟧ e ⟦x = 5⟧",
+   "expr": "(7+8)/(5-2)",
+   "valor": 5
+  },
+  {
+   "texto": "⟦x + 2x = 90⟧, logo ⟦3x = 90⟧ e ⟦x = 30⟧",
+   "expr": "90/3",
+   "valor": 30
+  },
+  {
+   "texto": "A primeira recebeu 30 sacas e a segunda, 60",
+   "expr": "2*90/3",
+   "valor": 60
+  },
+  {
+   "texto": "Então ⟦2x = 160⟧ e ⟦x = 80⟧",
+   "expr": "(195-35)/2",
+   "valor": 80
+  },
+  {
+   "texto": "o setor A, ⟦80 + 35 = 115⟧",
+   "expr": "80+35",
+   "valor": 115
+  },
+  {
+   "texto": "⟦x + 3x = 48⟧, então ⟦4x = 48⟧ e ⟦x = 12⟧",
+   "expr": "48/4",
+   "valor": 12
+  },
+  {
+   "texto": "O filho tem 12 anos e o pai, 36",
+   "expr": "3*48/4",
+   "valor": 36
+  },
+  {
+   "texto": "3 km 250 m são 3.250 m",
+   "expr": "3*1000+250",
+   "valor": 3250
+  },
+  {
+   "texto": "Um terreno de 2,5 hectares tem ⟦2{,}5 \\times 10.000 = 25.000⟧ m²",
+   "expr": "2.5*10000",
+   "valor": 25000
+  },
+  {
+   "texto": "⟦300 \\div 100 = 3⟧ km²",
+   "expr": "300/100",
+   "valor": 3
+  },
+  {
+   "texto": "⟦3.000 \\div 1.000 = 3⟧ m³",
+   "expr": "3000/1000",
+   "valor": 3
+  },
+  {
+   "texto": "equivalem a ⟦2 \\times 60 + 30 = 150⟧ minutos",
+   "expr": "2*60+30",
+   "valor": 150
+  },
+  {
+   "texto": "⟦2\\text{ h }45\\text{ min} + 1\\text{ h }30\\text{ min} = 3\\text{ h }75\\text{ min} = 4\\text{ h }15\\text{ min}⟧",
+   "expr": "(2*60+45)+(1*60+30)",
+   "valor": 255
+  },
+  {
+   "texto": "a diferença é 2 h 30 min",
+   "expr": "(5*60+10)-(2*60+40)",
+   "valor": 150
+  },
+  {
+   "texto": "2,5 h são 2 h 30 min",
+   "expr": "2.5*60",
+   "valor": 150
+  },
+  {
+   "texto": "⟦\\frac{3}{4}⟧ de hora são 45 minutos",
+   "expr": "3/4*60",
+   "valor": 45
+  },
+  {
+   "texto": "⟦8\\text{ h }50\\text{ min} + 1\\text{ h }25\\text{ min} = 9\\text{ h }75\\text{ min}⟧",
+   "expr": "(8*60+50)+(1*60+25)",
+   "valor": 615
+  },
+  {
+   "texto": "⟦\\text{A} = 3.000\\text{ m}⟧",
+   "expr": "3*1000",
+   "valor": 3000
+  },
+  {
+   "texto": "⟦\\text{C} = 4.200\\text{ m}⟧",
+   "expr": "4.2*1000",
+   "valor": 4200
   }
  ]
 }

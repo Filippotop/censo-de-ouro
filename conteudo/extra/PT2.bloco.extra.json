@@ -1,0 +1,151 @@
+{
+ "qs": [
+  {
+   "tag": "vírgula de oração explicativa",
+   "cmd": "No trecho “O supervisor, que conhecia bem a região, orientou os recenseadores”, as vírgulas são empregadas para:",
+   "alts": [
+    "isolar uma oração explicativa, que apenas acrescenta informação sobre o supervisor.",
+    "separar o sujeito do verbo, o que a norma-padrão recomenda sempre.",
+    "indicar que só alguns supervisores conhecem bem a região.",
+    "marcar a omissão do verbo “orientar” no trecho em análise.",
+    "separar elementos de uma enumeração de supervisores."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: a oração entre vírgulas é explicativa e acrescenta um dado sobre o supervisor. Poderia ser retirada sem mudar o essencial da frase.",
+    "B": "Separar sujeito e verbo é, em regra, um erro. Aqui as vírgulas isolam uma oração intercalada.",
+    "C": "Para restringir (alguns supervisores), a oração viria sem vírgulas. Entre vírgulas ela se aplica ao supervisor citado.",
+    "D": "O verbo “orientou” está presente. Não há omissão a marcar.",
+    "E": "Não há enumeração: há um só supervisor."
+   },
+   "traps": {
+    "B": "exagero",
+    "C": "oposto",
+    "D": "detalhe",
+    "E": "detalhe"
+   },
+   "src": "Gramática normativa da língua portuguesa (Bechara; Cegalla; Cunha e Cintra); texto original do app, formato conforme a prova de Recenseador FGV 2017",
+   "dif": "média",
+   "base": [
+    "O supervisor, que conhecia bem a região, orientou os recenseadores sobre o horário das visitas. Os moradores, segundo ele, costumam estar em casa no fim da tarde, mas nem sempre atendem a porta, porque desconfiam de desconhecidos.",
+    "Por isso, o crachá deve ficar visível, e o recenseador precisa se apresentar logo no início da conversa. Quem se atrasar, avisou o supervisor, deve comunicar a equipe: o mau planejamento do dia prejudica todos."
+   ]
+  },
+  {
+   "tag": "vírgula de expressão intercalada",
+   "cmd": "No trecho “Os moradores, segundo ele, costumam estar em casa”, a expressão “segundo ele” aparece entre vírgulas porque:",
+   "alts": [
+    "é uma expressão intercalada, que informa de onde vem a afirmação.",
+    "é o sujeito da oração, e o sujeito sempre vem entre vírgulas.",
+    "é um vocativo, que chama a atenção dos moradores.",
+    "é um aposto, que explica quem são os moradores.",
+    "é uma oração adversativa, que contrapõe duas ideias do texto."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: “segundo ele” é uma expressão intercalada que atribui a informação ao supervisor, e por isso fica isolada por vírgulas.",
+    "B": "O sujeito é “os moradores”. Sujeito não vem entre vírgulas.",
+    "C": "Vocativo é a palavra com que se chama alguém. Aqui ninguém é chamado.",
+    "D": "Aposto explica um termo, e “segundo ele” indica a fonte. Não explica quem são os moradores.",
+    "E": "Adversativa vem com “mas” ou “porém”. A expressão apenas indica a fonte."
+   },
+   "traps": {
+    "B": "exagero",
+    "C": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "Gramática normativa da língua portuguesa (Bechara; Cegalla; Cunha e Cintra); texto original do app, formato conforme a prova de Recenseador FGV 2017",
+   "dif": "média",
+   "base": [
+    "O supervisor, que conhecia bem a região, orientou os recenseadores sobre o horário das visitas. Os moradores, segundo ele, costumam estar em casa no fim da tarde, mas nem sempre atendem a porta, porque desconfiam de desconhecidos.",
+    "Por isso, o crachá deve ficar visível, e o recenseador precisa se apresentar logo no início da conversa. Quem se atrasar, avisou o supervisor, deve comunicar a equipe: o mau planejamento do dia prejudica todos."
+   ]
+  },
+  {
+   "tag": "mau e mal",
+   "cmd": "No trecho “o mau planejamento do dia prejudica todos”, a grafia “mau” está correta porque a palavra:",
+   "alts": [
+    "é um adjetivo que qualifica “planejamento” e é o oposto de “bom”.",
+    "é um advérbio de modo e é o oposto de “bem”.",
+    "é um substantivo e significa “doença” ou “prejuízo”.",
+    "é uma conjunção que liga “planejamento” a “do dia”.",
+    "é um pronome que substitui o termo “planejamento”."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: “mau” é o contrário de “bom” e acompanha o substantivo: mau planejamento (bom planejamento).",
+    "B": "“Mal” é o advérbio, oposto de “bem” (“planejou mal”). Aqui a palavra acompanha um substantivo.",
+    "C": "“Mal” como substantivo é “doença” ou “prejuízo”. Aqui a palavra está ao lado do substantivo, e qualifica-o.",
+    "D": "“Mau” não liga orações ou termos. Conjunções são palavras como “e”, “mas” e “porque”.",
+    "E": "“Mau” não substitui nenhum termo. Ele acompanha e qualifica o substantivo."
+   },
+   "traps": {
+    "B": "conteudo",
+    "C": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "Gramática normativa da língua portuguesa (Bechara; Cegalla; Cunha e Cintra); texto original do app, formato conforme a prova de Recenseador FGV 2017",
+   "dif": "média",
+   "base": [
+    "O supervisor, que conhecia bem a região, orientou os recenseadores sobre o horário das visitas. Os moradores, segundo ele, costumam estar em casa no fim da tarde, mas nem sempre atendem a porta, porque desconfiam de desconhecidos.",
+    "Por isso, o crachá deve ficar visível, e o recenseador precisa se apresentar logo no início da conversa. Quem se atrasar, avisou o supervisor, deve comunicar a equipe: o mau planejamento do dia prejudica todos."
+   ]
+  },
+  {
+   "tag": "por que, porque, por quê e porquê",
+   "cmd": "Assinale a frase em que o termo está empregado corretamente.",
+   "alts": [
+    "Por que o recenseador chegou tão tarde ontem?",
+    "Não sei porque o morador não abriu a porta.",
+    "Ele voltou ao setor por que esqueceu o crachá.",
+    "O recenseador quer saber o por que da recusa.",
+    "A equipe se atrasou porque?"
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: no início de uma pergunta direta, “por que” se escreve separado e sem acento.",
+    "B": "Em pergunta indireta (“não sei por que…”), escreve-se “por que”, separado.",
+    "C": "Para indicar causa, usa-se “porque”, junto: “voltou porque esqueceu o crachá”.",
+    "D": "Substantivado, com artigo, é “porquê”, junto e com acento: “o porquê da recusa”.",
+    "E": "No fim da pergunta, antes do ponto, é “por quê”, separado e com acento."
+   },
+   "traps": {
+    "B": "conteudo",
+    "C": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "Gramática normativa da língua portuguesa (Bechara; Cegalla; Cunha e Cintra); texto original do app, formato conforme a prova de Recenseador FGV 2017",
+   "dif": "difícil"
+  },
+  {
+   "tag": "ortografia pelo Acordo",
+   "cmd": "Pelas regras do Acordo Ortográfico em vigor, a palavra grafada corretamente é:",
+   "alts": [
+    "ideia",
+    "idéia",
+    "vôo",
+    "européia",
+    "enjôo"
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: ditongo aberto “ei” em palavra paroxítona perde o acento: ideia, europeia.",
+    "B": "Com o Acordo, “idéia” perdeu o acento agudo do ditongo aberto “ei”.",
+    "C": "Com o Acordo, o circunflexo de “vôo” foi abolido: “voo”.",
+    "D": "Com o Acordo, “européia” perdeu o acento: “europeia”.",
+    "E": "Com o Acordo, “enjôo” perdeu o circunflexo: “enjoo”."
+   },
+   "traps": {
+    "B": "conteudo",
+    "C": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "Gramática normativa da língua portuguesa (Bechara; Cegalla; Cunha e Cintra); texto original do app, formato conforme a prova de Recenseador FGV 2017",
+   "dif": "fácil"
+  }
+ ]
+}
