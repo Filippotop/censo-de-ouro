@@ -1,0 +1,144 @@
+{
+ "qs": [
+  {
+   "tag": "Mediana",
+   "cmd": "Em cinco dias, uma equipe recenseou 18, 25, 12, 30 e 20 domicílios, nessa ordem. Qual é a mediana desses valores?",
+   "alts": [
+    "12",
+    "18",
+    "20",
+    "21",
+    "30"
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "12 é o valor do meio da lista como foi dada (18, 25, 12, 30, 20). A mediana exige colocar os dados em ordem antes.",
+    "B": "18 é a diferença entre o maior e o menor valor (30 − 12), chamada amplitude, e não a mediana.",
+    "C": "Correto: em ordem crescente, os valores são 12, 18, 20, 25 e 30. Com cinco valores, a mediana é o do meio: 20.",
+    "D": "21 é a média: (18 + 25 + 12 + 30 + 20) ÷ 5 = 105 ÷ 5. A média e a mediana são medidas diferentes.",
+    "E": "30 é o maior valor, e não o do meio."
+   },
+   "traps": {
+    "A": "detalhe",
+    "B": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "Anexo III do edital, Matemática VII (leitura de tabelas e quadros)",
+   "dif": "média",
+   "ordem": true
+  },
+  {
+   "tag": "Moda",
+   "cmd": "O número de moradores em oito domicílios visitados foi 2, 3, 3, 5, 3, 6, 7 e 5. Qual é a moda desse conjunto?",
+   "alts": [
+    "2",
+    "3",
+    "4",
+    "4,25",
+    "7"
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "2 é o menor valor do conjunto, e aparece uma vez só.",
+    "B": "Correto: a moda é o valor que mais se repete. O 3 aparece três vezes, mais que qualquer outro (o 5 aparece duas vezes).",
+    "C": "4 é a mediana: em ordem, 2, 3, 3, 3, 5, 5, 6, 7, e a média dos dois centrais é (3 + 5) ÷ 2 = 4.",
+    "D": "4,25 é a média: 34 ÷ 8 = 4,25.",
+    "E": "7 é o maior valor, e aparece uma vez só."
+   },
+   "traps": {
+    "A": "conteudo",
+    "C": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "Anexo III do edital, Matemática VII (leitura de tabelas e quadros)",
+   "dif": "média",
+   "ordem": true
+  },
+  {
+   "tag": "Gráfico de setores",
+   "cmd": "Em um gráfico de setores sobre os estabelecimentos de um município, a pecuária ocupa 30% do total. Qual é o ângulo do setor da pecuária?",
+   "alts": [
+    "30°",
+    "54°",
+    "108°",
+    "120°",
+    "330°"
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "30° trata a porcentagem como se fosse grau. O círculo inteiro tem 360°, e não 100°.",
+    "B": "54° vem de aplicar 30% sobre 180°, a metade do círculo, e não sobre 360°.",
+    "C": "Correto: o círculo inteiro (100%) tem 360°, então 30% correspondem a 0,30 × 360° = 108°.",
+    "D": "120° é um terço do círculo (360° ÷ 3). 30% é um pouco menos que um terço.",
+    "E": "330° vem de 360° − 30°: subtrair a porcentagem do total de graus não dá o ângulo do setor."
+   },
+   "traps": {
+    "A": "unidade",
+    "B": "formula",
+    "D": "detalhe",
+    "E": "formula"
+   },
+   "src": "Anexo III do edital, Matemática VII (gráficos)",
+   "dif": "média",
+   "ordem": true
+  },
+  {
+   "tag": "Pictograma e legenda",
+   "cmd": "Em um pictograma de produção de milho, a legenda diz que cada ícone representa 40 sacas. A cooperativa A tem 6 ícones e meio, e a cooperativa B tem 4 ícones. Quantas sacas a A produziu a mais que a B?",
+   "alts": [
+    "2,5 sacas",
+    "80 sacas",
+    "100 sacas",
+    "260 sacas",
+    "420 sacas"
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "2,5 é a diferença de ícones (6,5 − 4). Falta multiplicar pelo valor de cada ícone, dado na legenda.",
+    "B": "80 sacas vem de ignorar o meio ícone: 6 × 40 = 240, e 240 − 160 = 80.",
+    "C": "Correto: A tem 6,5 × 40 = 260 sacas, e B tem 4 × 40 = 160 sacas. A diferença é 260 − 160 = 100 sacas.",
+    "D": "260 sacas é a produção de A. Falta descontar a produção de B.",
+    "E": "420 sacas é a soma das produções (260 + 160). A pergunta é sobre a diferença."
+   },
+   "traps": {
+    "A": "unidade",
+    "B": "detalhe",
+    "D": "detalhe",
+    "E": "oposto"
+   },
+   "src": "Anexo III do edital, Matemática VII (gráficos e quadros)",
+   "dif": "média",
+   "ordem": true
+  },
+  {
+   "tag": "Escala do mapa",
+   "cmd": "Dois pontos de um setor estão a 6 km um do outro. Em um mapa na escala 1:200.000, qual deve ser a distância entre eles no papel?",
+   "alts": [
+    "0,3 cm",
+    "3 cm",
+    "6 cm",
+    "30 cm",
+    "1 200 000 cm"
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "0,3 cm tem um zero a mais na divisão: 6 km são 600.000 cm, e 600.000 ÷ 200.000 = 3, e não 0,3.",
+    "B": "Correto: 6 km = 600.000 cm. Na escala 1:200.000, cada centímetro do papel vale 200.000 cm no terreno, então 600.000 ÷ 200.000 = 3 cm.",
+    "C": "6 cm confunde o 6 km com a distância no papel, como se 1 cm valesse 1 km. Essa seria a escala 1:100.000.",
+    "D": "30 cm tem um zero a menos na divisão: 600.000 ÷ 20.000 = 30. O denominador da escala é 200.000.",
+    "E": "1 200 000 cm vem de multiplicar 6 por 200.000, que é o caminho inverso: do papel para o terreno se multiplica, e do terreno para o papel se divide."
+   },
+   "traps": {
+    "A": "unidade",
+    "C": "conteudo",
+    "D": "unidade",
+    "E": "oposto"
+   },
+   "src": "Anexo III do edital, Matemática VIII (escalas e mapas)",
+   "dif": "difícil",
+   "ordem": true
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "qs": [
+  {
+   "tag": "concordância com sujeito ligado por ou",
+   "cmd": "Na frase “O supervisor ou o coordenador ___ a chefia do posto, pois só um deles ocupará o cargo”, o verbo que completa corretamente a lacuna é:",
+   "alts": [
+    "assumirá, no singular, porque o “ou” indica exclusão.",
+    "assumirão, no plural, porque há dois sujeitos citados.",
+    "assumiram, no passado, porque o cargo já foi ocupado.",
+    "assumem, no plural, porque o sujeito é composto.",
+    "assumam, no subjuntivo, porque a frase exprime desejo."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: o “ou” indica exclusão, pois só um assumirá o cargo. Nesse caso o verbo concorda com um só sujeito, no singular.",
+    "B": "O plural vale quando o “ou” indica soma ou ideia de que ambos fazem a ação. Aqui só um assume.",
+    "C": "O tempo passado não combina com “ocupará” na oração seguinte, que está no futuro.",
+    "D": "O sujeito é composto, mas o “ou” de exclusão pede o verbo no singular, concordando com um só deles.",
+    "E": "A frase afirma um fato futuro, e não exprime desejo, então o subjuntivo não cabe."
+   },
+   "traps": {
+    "B": "conteudo",
+    "C": "detalhe",
+    "D": "conteudo",
+    "E": "detalhe"
+   },
+   "src": "Gramática normativa da língua portuguesa (Bechara; Cegalla; Cunha e Cintra)",
+   "dif": "difícil"
+  },
+  {
+   "tag": "verbos haver e fazer impessoais",
+   "cmd": "Assinale a frase em que a concordância verbal está de acordo com a norma-padrão.",
+   "alts": [
+    "Devem haver mais de vinte candidatos na sala.",
+    "Faziam dois anos que o setor não era recenseado.",
+    "Deve haver dúvidas entre os recenseadores sobre o prazo.",
+    "Existe muitas pessoas sem acesso à internet na região.",
+    "Haviam muitos formulários sobre a mesa."
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "“Haver” com sentido de existir é impessoal, e o auxiliar “dever” fica no singular: “deve haver mais de vinte candidatos”.",
+    "B": "“Fazer” indicando tempo decorrido é impessoal e fica no singular: “fazia dois anos”.",
+    "C": "Correto: “haver” é impessoal (existir), e o auxiliar “deve” fica no singular, mesmo com o complemento “dúvidas” no plural.",
+    "D": "“Existir” é verbo pessoal e concorda com o sujeito no plural: “existem muitas pessoas”.",
+    "E": "“Haver” com sentido de existir é impessoal e fica no singular: “havia muitos formulários”."
+   },
+   "traps": {
+    "A": "formula",
+    "B": "formula",
+    "D": "formula",
+    "E": "formula"
+   },
+   "src": "Gramática normativa da língua portuguesa (Bechara; Cegalla; Cunha e Cintra)",
+   "dif": "difícil"
+  },
+  {
+   "tag": "partícula se",
+   "cmd": "Assinale a frase em que o verbo concorda de acordo com a norma-padrão.",
+   "alts": [
+    "Precisam-se de recenseadores para a coleta.",
+    "Alugam-se salas para o treinamento.",
+    "Vende-se casas na região rural.",
+    "Necessitam-se de agentes de campo.",
+    "Tratam-se de questões simples."
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "“Precisar de” pede preposição, e o “se” indetermina o sujeito: o verbo fica no singular, “precisa-se de recenseadores”.",
+    "B": "Correto: “alugar” é transitivo direto, e o “se” é apassivador. O verbo concorda com “salas”, no plural.",
+    "C": "O verbo “vender” é transitivo direto, e o “se” é apassivador. O verbo deve ir ao plural: “vendem-se casas”.",
+    "D": "“Necessitar de” pede preposição, e o “se” indetermina o sujeito: o verbo fica no singular, “necessita-se de agentes”.",
+    "E": "“Tratar de” pede preposição, e o “se” indetermina o sujeito: o verbo fica no singular, “trata-se de questões”."
+   },
+   "traps": {
+    "A": "formula",
+    "C": "formula",
+    "D": "formula",
+    "E": "formula"
+   },
+   "src": "Gramática normativa da língua portuguesa (Bechara; Cegalla; Cunha e Cintra)",
+   "dif": "difícil"
+  }
+ ]
+}

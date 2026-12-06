@@ -1,0 +1,91 @@
+{
+ "qs": [
+  {
+   "tag": "futuro do subjuntivo de vir",
+   "cmd": "Na frase “Quando você ___ ao posto, traga o crachá”, a forma verbal que completa corretamente a lacuna é:",
+   "alts": [
+    "vir, futuro do subjuntivo do verbo ver.",
+    "vier, futuro do subjuntivo do verbo vir.",
+    "vem, presente do indicativo do verbo vir.",
+    "veio, pretérito perfeito do verbo vir.",
+    "vinha, pretérito imperfeito do verbo vir."
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "“Vir” é o futuro do subjuntivo de “ver” (“quando você vir”). O verbo da frase é “vir” (chegar), cuja forma é “vier”.",
+    "B": "Correto: o futuro do subjuntivo de “vir” se forma do pretérito perfeito “vieram”, trocando “-ram” por “-r”: vier.",
+    "C": "O presente do indicativo (“vem”) não pode ser usado depois de “quando” em frase que fala de um fato futuro.",
+    "D": "O pretérito perfeito (“veio”) indica fato já ocorrido. A frase fala do que vai acontecer.",
+    "E": "O pretérito imperfeito (“vinha”) indica hábito ou fato passado. A frase se refere ao futuro."
+   },
+   "traps": {
+    "A": "conteudo",
+    "C": "formula",
+    "D": "detalhe",
+    "E": "detalhe"
+   },
+   "src": "Gramática normativa da língua portuguesa (Bechara; Cegalla; Cunha e Cintra)",
+   "dif": "média",
+   "base": [
+    "O coordenador avisou aos recenseadores: “Quando você ___ ao posto, traga o crachá e o material de campo”. A orientação vale para o início da próxima etapa."
+   ]
+  },
+  {
+   "tag": "futuro do subjuntivo de ver",
+   "cmd": "Na frase “Se o morador ___ o crachá do recenseador, abrirá a porta”, a forma verbal que completa corretamente a lacuna é:",
+   "alts": [
+    "ver, infinitivo do verbo ver.",
+    "viu, pretérito perfeito do verbo ver.",
+    "vir, futuro do subjuntivo do verbo ver.",
+    "vier, futuro do subjuntivo do verbo vir.",
+    "veria, futuro do pretérito do verbo ver."
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "O infinitivo “ver” não completa a oração com “se”, que pede o verbo flexionado no futuro do subjuntivo.",
+    "B": "O pretérito perfeito (“viu”) indica fato passado, e aqui há uma condição para o futuro, já que “abrirá” está no futuro.",
+    "C": "Correto: o futuro do subjuntivo de “ver” é “vir”, formado de “viram” (“-ram” vira “-r”): “se o morador vir o crachá”.",
+    "D": "“Vier” é do verbo “vir” (chegar). O sentido da frase pede o verbo “ver” (enxergar).",
+    "E": "O futuro do pretérito (“veria”) não é usado depois de “se” para uma condição futura. Ele indica hipótese, o que não é o caso."
+   },
+   "traps": {
+    "A": "detalhe",
+    "B": "detalhe",
+    "D": "conteudo",
+    "E": "detalhe"
+   },
+   "src": "Gramática normativa da língua portuguesa (Bechara; Cegalla; Cunha e Cintra)",
+   "dif": "difícil",
+   "base": [
+    "O treinamento orienta o recenseador a se identificar com clareza. Se o morador ___ o crachá do recenseador, abrirá a porta com mais confiança."
+   ]
+  },
+  {
+   "tag": "acento em manter e vir",
+   "cmd": "Assinale a frase em que o verbo está empregado e acentuado de acordo com a norma-padrão.",
+   "alts": [
+    "Os recenseadores mantém o sigilo das respostas.",
+    "As equipes vem de ônibus até o posto.",
+    "Os recenseadores mantêm o sigilo das respostas.",
+    "Os supervisores contém a ansiedade da equipe.",
+    "Os coordenadores intervem na hora do problema."
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "Com sujeito no plural, “manter” leva acento circunflexo: “mantêm”. O acento agudo (“mantém”) é do singular.",
+    "B": "Com sujeito no plural, “vir” leva acento circunflexo: “vêm”. “Vem” sem acento é do singular.",
+    "C": "Correto: no plural, “manter” faz “mantêm”, com circunflexo. O singular é “mantém”, com acento agudo.",
+    "D": "Com sujeito no plural, “conter” leva acento circunflexo: “contêm”. O acento agudo (“contém”) é do singular.",
+    "E": "Com sujeito no plural, “intervir” leva acento circunflexo: “intervêm”. “Intervem” sem acento é inadequada."
+   },
+   "traps": {
+    "A": "detalhe",
+    "B": "detalhe",
+    "D": "detalhe",
+    "E": "detalhe"
+   },
+   "src": "Gramática normativa da língua portuguesa (Bechara; Cegalla; Cunha e Cintra)",
+   "dif": "média"
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "qs": [
+  {
+   "tag": "Área do trapézio",
+   "cmd": "Um lote tem forma de trapézio, com bases de 24 m e 16 m e altura de 15 m. Qual é a área do lote?",
+   "alts": [
+    "35 m²",
+    "240 m²",
+    "300 m²",
+    "360 m²",
+    "600 m²"
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "35 vem de somar a média das bases com a altura: 20 + 15. Área é produto, e não soma.",
+    "B": "240 m² é 16 × 15: só a base menor foi usada, como se o lote fosse um retângulo.",
+    "C": "Correto: área do trapézio = (base maior + base menor) × altura ÷ 2 = (24 + 16) × 15 ÷ 2 = 40 × 15 ÷ 2 = 600 ÷ 2 = 300 m².",
+    "D": "360 m² é 24 × 15: só a base maior foi usada, como se o lote fosse um retângulo.",
+    "E": "600 m² é (24 + 16) × 15, sem dividir por 2. A divisão por 2 é obrigatória no trapézio."
+   },
+   "traps": {
+    "A": "formula",
+    "B": "formula",
+    "D": "formula",
+    "E": "detalhe"
+   },
+   "src": "Anexo III do edital, Matemática VI (áreas)",
+   "dif": "média",
+   "ordem": true
+  },
+  {
+   "tag": "Circunferência e área",
+   "cmd": "Uma pista circular tem 48 m de comprimento. Considerando π = 3, qual é a área do círculo limitado pela pista?",
+   "alts": [
+    "24 m²",
+    "64 m²",
+    "192 m²",
+    "384 m²",
+    "768 m²"
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "24 m² é π × raio (3 × 8): o raio não foi elevado ao quadrado.",
+    "B": "64 m² é o raio ao quadrado (8²) sem multiplicar por π.",
+    "C": "Correto: 2 × π × raio = 48, então 6 × raio = 48 e raio = 8 m. Área = π × raio² = 3 × 8² = 3 × 64 = 192 m².",
+    "D": "384 m² é 2 × 3 × 64: mistura a fórmula do comprimento (2πr) com a da área (πr²).",
+    "E": "768 m² vem de usar o diâmetro, 16 m, no lugar do raio: 3 × 16² = 768."
+   },
+   "traps": {
+    "A": "formula",
+    "B": "formula",
+    "D": "formula",
+    "E": "formula"
+   },
+   "src": "Anexo III do edital, Matemática VI (áreas e perímetros)",
+   "dif": "difícil",
+   "ordem": true
+  },
+  {
+   "tag": "Volume do cilindro",
+   "cmd": "Um silo cilíndrico tem raio de 2 m e altura de 5 m. Considerando π = 3, qual é o volume do silo?",
+   "alts": [
+    "15 m³",
+    "20 m³",
+    "30 m³",
+    "60 m³",
+    "240 m³"
+   ],
+   "ans": "D",
+   "ex": {
+    "A": "15 m³ é π × altura (3 × 5): o raio foi esquecido.",
+    "B": "20 m³ é raio² × altura (4 × 5), sem o π.",
+    "C": "30 m³ é π × raio × altura (3 × 2 × 5): o raio não foi elevado ao quadrado.",
+    "D": "Correto: volume = π × raio² × altura = 3 × 2² × 5 = 3 × 4 × 5 = 60 m³ (área da base, 12 m², vezes a altura).",
+    "E": "240 m³ vem de usar o diâmetro, 4 m, no lugar do raio: 3 × 4² × 5 = 240."
+   },
+   "traps": {
+    "A": "formula",
+    "B": "formula",
+    "C": "formula",
+    "E": "formula"
+   },
+   "src": "Anexo III do edital, Matemática VI (volumes)",
+   "dif": "média",
+   "ordem": true
+  },
+  {
+   "tag": "Área com trecho vazado",
+   "cmd": "Um terreno retangular de 60 m por 45 m tem, em um canto, um quadrado de 15 m de lado reservado para a sede. Qual é a área do terreno sem a sede?",
+   "alts": [
+    "2 250 m²",
+    "2 475 m²",
+    "2 685 m²",
+    "2 700 m²",
+    "2 925 m²"
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "2 250 m² vem de subtrair a área da sede duas vezes: 2 700 − 2 × 225. A sede sai uma vez só.",
+    "B": "Correto: área do terreno = 60 × 45 = 2 700 m². Área da sede = 15 × 15 = 225 m². Sem a sede: 2 700 − 225 = 2 475 m².",
+    "C": "2 685 m² vem de subtrair o lado da sede (15) em vez da área (225).",
+    "D": "2 700 m² é a área do terreno inteiro, sem descontar a sede.",
+    "E": "2 925 m² vem de somar a área da sede à do terreno. Um trecho reservado se subtrai."
+   },
+   "traps": {
+    "A": "exagero",
+    "C": "unidade",
+    "D": "detalhe",
+    "E": "oposto"
+   },
+   "src": "Anexo III do edital, Matemática VI (figuras compostas)",
+   "dif": "difícil",
+   "ordem": true
+  }
+ ]
+}
