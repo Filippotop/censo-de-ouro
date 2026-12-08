@@ -1007,7 +1007,7 @@ function vMod(){
     body.querySelectorAll('.flip').forEach(f=>f.onclick=()=>f.classList.toggle('on'));
     $('#toQ').onclick=()=>{param.tab=m.qs.length?'q':'vf'; vMod();};
   } else if(tab==='notas'){
-    body.innerHTML=`<div class="panel" style="max-width:760px"><p style="font-family:var(--read);margin-top:0">Escreva com suas palavras o que ficou desta estação: um resumo, um macete, uma dúvida para levar ao tutor. Fica salvo e aparece na busca.</p><textarea id="snote" style="min-height:220px" placeholder="Ex.: Thévenin = tensão em aberto nos terminais + resistência vista com as fontes zeradas. Norton é o mesmo circuito com fonte de corrente.">${esc(S.snotes[m.id]||'')}</textarea><p class="muted mono" id="snst" style="font-size:12px;margin:8px 0 0">${S.snotes[m.id]?'salvo':''}</p></div>`;
+    body.innerHTML=`<div class="panel" style="max-width:760px"><p style="font-family:var(--read);margin-top:0">Escreva com suas palavras o que ficou desta estação: um resumo, um macete, uma dúvida para levar ao tutor. Fica salvo e aparece na busca.</p><textarea id="snote" style="min-height:220px" placeholder="Ex.: Setor censitário = área de trabalho do recenseador, com limites definidos no mapa.">${esc(S.snotes[m.id]||'')}</textarea><p class="muted mono" id="snst" style="font-size:12px;margin:8px 0 0">${S.snotes[m.id]?'salvo':''}</p></div>`;
     const ta=$('#snote'); let tm; ta.addEventListener('input',()=>{ $('#snst').textContent='digitando…'; clearTimeout(tm); tm=setTimeout(()=>{ const v=ta.value.trim(); if(v) S.snotes[m.id]=v; else delete S.snotes[m.id]; markDel(['snotes',m.id],!v); IDX=null; save(); $('#snst').textContent='salvo'; },700); });
   } else if(tab==='vf'){
     const items=DATA.vf.filter(v=>v.mod===m.id);
@@ -1051,7 +1051,7 @@ function vMod(){
     show(qi,false); showNext();
   } else if(tab==='tutor'){
     body.innerHTML=`<div class="panel" style="max-width:760px"><p style="font-family:var(--read);margin-top:0">Pergunte qualquer coisa sobre <strong>${esc(m.title)}</strong>. O tutor responde com base na teoria desta estação e avisa quando a pergunta sai dela.</p>
-      <textarea id="tq" placeholder="Ex.: qual a diferença entre potência ativa, reativa e aparente?"></textarea>
+      <textarea id="tq" placeholder="Ex.: o que é um estabelecimento agropecuário?"></textarea>
       <div class="row" style="margin-top:10px"><button class="btn gold" id="ask">Perguntar</button><button class="btn" id="quiz">Me faça uma pergunta de revisão</button></div>
       <div id="tout"></div></div>`;
     const ctx=strip(m.html).slice(0,9000);
@@ -1725,7 +1725,7 @@ function vBusca(){
   const order=['Teoria','Glossário','V ou F','Questões'];
   app.innerHTML=`<div class="sec-title"><h2>Busca: “${esc(q)}”</h2><span class="eyebrow">${hits.length} resultados</span></div>
     ${hits.length?order.filter(g=>groups[g]).map(g=>`<div class="sec-title" style="margin-top:18px"><h2 style="font-size:17px">${g}</h2><span class="eyebrow">${groups[g].length}</span></div><div class="res">${groups[g].slice(0,12).map((h,i)=>`<button data-g="${g}" data-i="${i}"><small>${esc(h.t)}</small>${snippet(h.txt.trim(),terms[0])}</button>`).join('')}</div>`).join('')
-    :`<p class="empty">Nada encontrado. Tente uma palavra só, sem acento ou no singular (ex.: "ohm", "fator", "contator").</p>`}`;
+    :`<p class="empty">Nada encontrado. Tente uma palavra só, sem acento ou no singular (ex.: "censo", "setor", "produtor").</p>`}`;
   app.querySelectorAll('.res button').forEach(b=>b.onclick=()=>groups[b.dataset.g][+b.dataset.i].act());
 }
 $('#sform').addEventListener('submit',e=>{ e.preventDefault(); const v=$('#sq').value.trim(); if(v) go('busca',{q:v}); });
