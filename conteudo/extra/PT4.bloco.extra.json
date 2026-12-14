@@ -1,0 +1,159 @@
+{
+ "qs": [
+  {
+   "tag": "complemento verbal",
+   "cmd": "No trecho “O recenseador mostrou-lhe o documento”, o pronome “lhe” exerce a função de:",
+   "alts": [
+    "objeto indireto, que representa a dona da casa.",
+    "objeto direto, que representa o documento.",
+    "sujeito, que representa o recenseador.",
+    "adjunto adverbial, que indica o lugar da ação.",
+    "predicativo, que qualifica o recenseador."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: quem mostra, mostra algo (o documento, objeto direto) a alguém. “Lhe” é o objeto indireto, e a pessoa é a dona da casa.",
+    "B": "O objeto direto é “o documento”. O pronome “lhe” não substitui coisa.",
+    "C": "O sujeito é “o recenseador”, que aparece antes do verbo.",
+    "D": "Adjunto adverbial indica circunstância. “Lhe” indica a pessoa a quem se mostra.",
+    "E": "Predicativo qualifica o sujeito ou o objeto. “Lhe” não qualifica ninguém."
+   },
+   "traps": {
+    "B": "conteudo",
+    "C": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "Gramática normativa da língua portuguesa (Bechara; Cegalla; Cunha e Cintra); texto original do app, formato conforme a prova de Recenseador FGV 2017",
+   "dif": "média",
+   "base": [
+    "O recenseador chegou ao sítio, apresentou-se à dona da casa e explicou que precisava de algumas informações. Ela o convidou para tomar um café e, antes de responder, perguntou se o crachá era verdadeiro. O recenseador mostrou-lhe o documento.",
+    "Se o morador preferir, ele pode ligar para a unidade local. Quando a equipe vier ao sítio na próxima semana, terá de conferir os dados que a família forneceu."
+   ]
+  },
+  {
+   "tag": "pronome oblíquo",
+   "cmd": "No trecho “Ela o convidou para tomar um café”, o pronome “o” representa:",
+   "alts": [
+    "o recenseador, e é objeto direto do verbo “convidar”.",
+    "o café, e é objeto direto do verbo “tomar”.",
+    "a dona da casa, e é sujeito do verbo “convidar”.",
+    "o sítio, e é adjunto adverbial de lugar.",
+    "o crachá, e é objeto indireto do verbo “convidar”."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: quem convida, convida alguém. O pronome “o” substitui “o recenseador” e é objeto direto.",
+    "B": "O objeto de “tomar” é “um café”. O “o” pertence à oração anterior.",
+    "C": "A dona da casa é o sujeito “Ela”. O pronome “o” é oblíquo e não funciona como sujeito.",
+    "D": "Adjunto adverbial de lugar não é pronome oblíquo, e o sítio já ficou para trás.",
+    "E": "O crachá só aparece na oração seguinte. O objeto de “convidou” é pessoa."
+   },
+   "traps": {
+    "B": "detalhe",
+    "C": "conteudo",
+    "D": "detalhe",
+    "E": "detalhe"
+   },
+   "src": "Gramática normativa da língua portuguesa (Bechara; Cegalla; Cunha e Cintra); texto original do app, formato conforme a prova de Recenseador FGV 2017",
+   "dif": "média",
+   "base": [
+    "O recenseador chegou ao sítio, apresentou-se à dona da casa e explicou que precisava de algumas informações. Ela o convidou para tomar um café e, antes de responder, perguntou se o crachá era verdadeiro. O recenseador mostrou-lhe o documento.",
+    "Se o morador preferir, ele pode ligar para a unidade local. Quando a equipe vier ao sítio na próxima semana, terá de conferir os dados que a família forneceu."
+   ]
+  },
+  {
+   "tag": "futuro do subjuntivo",
+   "cmd": "No trecho “Se o morador preferir, ele pode ligar”, a forma verbal “preferir” está:",
+   "alts": [
+    "no futuro do subjuntivo, que indica uma condição ainda por acontecer.",
+    "no infinitivo, e o sujeito do verbo é o morador.",
+    "no presente do indicativo, que indica um fato habitual.",
+    "no pretérito perfeito do indicativo, que indica um fato já ocorrido.",
+    "no imperativo, que dá uma ordem ao morador."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: depois de “se”, com sujeito próprio (“o morador”) e ideia de condição futura, a forma é o futuro do subjuntivo. Nos verbos regulares ela é igual ao infinitivo.",
+    "B": "A forma é igual à do infinitivo, mas está flexionada e ligada a “se”. É futuro do subjuntivo.",
+    "C": "O presente do indicativo seria “prefere”. A frase fala de uma condição futura.",
+    "D": "O pretérito perfeito seria “preferiu”. O fato não ocorreu.",
+    "E": "O imperativo seria “prefira”. A frase não dá ordem."
+   },
+   "traps": {
+    "B": "detalhe",
+    "C": "conteudo",
+    "D": "detalhe",
+    "E": "conteudo"
+   },
+   "src": "Gramática normativa da língua portuguesa (Bechara; Cegalla; Cunha e Cintra); texto original do app, formato conforme a prova de Recenseador FGV 2017",
+   "dif": "difícil",
+   "base": [
+    "O recenseador chegou ao sítio, apresentou-se à dona da casa e explicou que precisava de algumas informações. Ela o convidou para tomar um café e, antes de responder, perguntou se o crachá era verdadeiro. O recenseador mostrou-lhe o documento.",
+    "Se o morador preferir, ele pode ligar para a unidade local. Quando a equipe vier ao sítio na próxima semana, terá de conferir os dados que a família forneceu."
+   ]
+  },
+  {
+   "tag": "verbo vir",
+   "cmd": "No trecho “Quando a equipe vier ao sítio”, a forma “vier” pertence ao verbo:",
+   "alts": [
+    "vir, no futuro do subjuntivo.",
+    "ver, no futuro do subjuntivo.",
+    "vir, no pretérito perfeito do indicativo.",
+    "ver, no presente do indicativo.",
+    "vir, no presente do subjuntivo."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: “vier” é do verbo vir (chegar), e se forma de “vieram” trocando “-ram” por “-r”. Está no futuro do subjuntivo.",
+    "B": "O futuro do subjuntivo de “ver” é “vir”. “Vier” pertence ao verbo “vir”, e a equipe vai chegar ao sítio.",
+    "C": "O pretérito perfeito de “vir” é “veio” ou “vieram”. “Vier” se refere a um fato futuro.",
+    "D": "O presente de “ver” é “vê”, “veem”. Não existe “vier” no presente do indicativo.",
+    "E": "O presente do subjuntivo de “vir” é “venha”. “Vier” é futuro."
+   },
+   "traps": {
+    "B": "conteudo",
+    "C": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "Bechara; Cegalla; conjugacao.com.br e TRF3/EMAG, \"Quando eu ver ou quando eu vir\" (conferido em 06/12/2026)",
+   "dif": "média",
+   "base": [
+    "O recenseador chegou ao sítio, apresentou-se à dona da casa e explicou que precisava de algumas informações. Ela o convidou para tomar um café e, antes de responder, perguntou se o crachá era verdadeiro. O recenseador mostrou-lhe o documento.",
+    "Se o morador preferir, ele pode ligar para a unidade local. Quando a equipe vier ao sítio na próxima semana, terá de conferir os dados que a família forneceu."
+   ]
+  },
+  {
+   "tag": "função do pronome relativo",
+   "cmd": "No trecho “os dados que a família forneceu”, o pronome “que” exerce a função de:",
+   "alts": [
+    "objeto direto do verbo “forneceu”, e retoma “os dados”.",
+    "sujeito do verbo “forneceu”, e retoma “a família”.",
+    "objeto indireto do verbo “conferir”, e retoma “a equipe”.",
+    "adjunto adverbial de modo, e retoma “a próxima semana”.",
+    "predicativo do sujeito “a família”, e retoma “dados”."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: quem fornece, fornece algo. O “que” retoma “os dados”, que são o que a família forneceu: objeto direto.",
+    "B": "O sujeito de “forneceu” é “a família”, que vem logo depois do “que”. O pronome retoma “os dados”.",
+    "C": "O objeto de “conferir” é “os dados”, e é objeto direto. A equipe é o sujeito.",
+    "D": "O adjunto adverbial de modo não é retomado por “que” aqui, e “a próxima semana” indica tempo.",
+    "E": "Predicativo caracteriza o sujeito. Aqui o “que” é o complemento do verbo “forneceu”."
+   },
+   "traps": {
+    "B": "conteudo",
+    "C": "detalhe",
+    "D": "detalhe",
+    "E": "detalhe"
+   },
+   "src": "Gramática normativa da língua portuguesa (Bechara; Cegalla; Cunha e Cintra); texto original do app, formato conforme a prova de Recenseador FGV 2017",
+   "dif": "difícil",
+   "base": [
+    "O recenseador chegou ao sítio, apresentou-se à dona da casa e explicou que precisava de algumas informações. Ela o convidou para tomar um café e, antes de responder, perguntou se o crachá era verdadeiro. O recenseador mostrou-lhe o documento.",
+    "Se o morador preferir, ele pode ligar para a unidade local. Quando a equipe vier ao sítio na próxima semana, terá de conferir os dados que a família forneceu."
+   ]
+  }
+ ]
+}

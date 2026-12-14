@@ -6,31 +6,43 @@
  "itens": "Anexo III: Matemática I e II",
  "faixa": "A",
  "note": "Naturais, inteiros e racionais sustentam as contas de quase toda questão de Matemática. Quem erra um sinal ou uma fração perde pontos em problemas de saldo, de divisão de sacas e de área de terreno.",
- "html": "<section class=\"block\"><h2>Números naturais, inteiros e racionais</h2><p>Esta estação reúne a base das contas que aparecem em quase toda questão de Matemática da prova: contar, dividir, somar saldos e trabalhar com frações e decimais. Na prova não há calculadora, então o objetivo é fazer as contas com segurança no papel. Os exemplos usam números redondos do tipo que aparece em campo, como sacas, domicílios e hectares.</p></section><section class=\"block\"><h2>Números naturais</h2><p>O conjunto dos números naturais é formado por 0, 1, 2, 3 e assim por diante. Eles servem para contar domicílios, pessoas e questionários. Duas operações exigem atenção: a divisão, que pode deixar resto, e a subtração, que só dá natural quando o primeiro número é maior ou igual ao que se tira.</p><p>Algumas propriedades facilitam o cálculo:</p><ul><li><b>Comutativa:</b> ⟦a + b = b + a⟧ e ⟦a \\times b = b \\times a⟧.</li><li><b>Associativa:</b> ⟦(a + b) + c = a + (b + c)⟧.</li><li><b>Elemento neutro:</b> ⟦a + 0 = a⟧ e ⟦a \\times 1 = a⟧.</li><li><b>Distributiva:</b> ⟦a \\times (b + c) = a \\times b + a \\times c⟧. Vale também com a subtração: ⟦7 \\times 98 = 7 \\times 100 - 7 \\times 2 = 700 - 14 = 686⟧.</li></ul></section><section class=\"block\"><h2>Divisibilidade, múltiplos e divisores</h2><p>Um número é divisível por outro quando a divisão dá resto zero. Alguns atalhos ajudam: um número é divisível por 2 quando termina em 0, 2, 4, 6 ou 8; por 5, quando termina em 0 ou 5; por 3 e por 9, quando a soma dos seus algarismos é divisível por 3 ou por 9. Assim, 36 é divisível por 3 e por 9, mas não por 5.</p><p>Dois conceitos aparecem muito em problemas:</p><ul><li><b>MDC</b> (máximo divisor comum): o maior número que divide os dois. Serve para dividir coisas em grupos iguais, no maior tamanho possível. ⟦\\text{MDC}(48, 72) = 24⟧.</li><li><b>MMC</b> (mínimo múltiplo comum): o menor número que os dois dividem. Serve para descobrir quando dois ciclos coincidem. ⟦\\text{MMC}(12, 18) = 36⟧.</li></ul><div class=\"box exemplo\"><b class=\"box-t\">Exemplo</b><p>Uma cooperativa tem 48 sacas de feijão e 72 de milho e quer pacotes iguais, sem sobra, no maior número possível. A resposta é o MDC: 24 pacotes, cada um com 2 sacas de feijão e 3 de milho.</p></div></section><section class=\"block\"><h2>Números inteiros</h2><p>Os inteiros incluem os naturais e os seus opostos negativos: ..., -2, -1, 0, 1, 2, ... Em saldos e temperaturas, o sinal indica se o valor está acima ou abaixo de zero.</p><p>Na soma de números com sinais diferentes, subtraem-se os valores absolutos e fica o sinal do número de maior valor absoluto. Exemplo: ⟦-320 + 450 = 130⟧. Na multiplicação, sinais iguais dão positivo e sinais diferentes dão negativo: ⟦(-3) \\times (-4) = 12⟧ e ⟦(-3) \\times 4 = -12⟧.</p><div class=\"box pegadinha\"><b class=\"box-t\">Pegadinha</b><p>Zero não é positivo nem negativo, mas é natural e inteiro. Em prova, quem trata o zero como positivo erra questões sobre o conjunto dos naturais.</p></div></section><section class=\"block\"><h2>Números racionais</h2><p>Racional é todo número que pode ser escrito como fração ⟦\\frac{a}{b}⟧, com a e b inteiros e b diferente de zero. Isso inclui frações, decimais exatos (⟦0{,}75 = \\frac{3}{4}⟧) e dízimas periódicas (⟦\\frac{1}{3} = 0{,}333...⟧). Todo inteiro também é racional, pois pode ser escrito com denominador 1.</p><ul><li><b>Soma:</b> reduza ao mesmo denominador. ⟦\\frac{1}{2} + \\frac{1}{3} = \\frac{3}{6} + \\frac{2}{6} = \\frac{5}{6}⟧.</li><li><b>Multiplicação:</b> multiplique numeradores e denominadores. ⟦\\frac{2}{3} \\times \\frac{3}{4} = \\frac{6}{12} = \\frac{1}{2}⟧.</li><li><b>Divisão:</b> multiplique pelo inverso. ⟦\\frac{2}{3} \\div \\frac{4}{5} = \\frac{2}{3} \\times \\frac{5}{4}⟧ = ⟦\\frac{10}{12} = \\frac{5}{6}⟧.</li></ul><p>Em uma expressão, a ordem é: parênteses, depois multiplicações e divisões, por fim somas e subtrações. Assim, ⟦12 - 3 \\times (5 - 9) = 12 - 3 \\times (-4) = 12 + 12 = 24⟧.</p><div class=\"box exemplo\"><b class=\"box-t\">Exemplo</b><p>Um terreno de 1 200 m² teve ⟦\\frac{3}{4}⟧ da área plantada. A parte que sobrou é ⟦\\frac{1}{4} \\text{ de } 1\\,200⟧, ou seja, 300 m². Conta curta: ⟦1\\,200 \\div 4 = 300⟧.</p></div></section>",
+ "html": "<section class=\"block\"><h2>Números naturais, inteiros e racionais</h2><p>Esta estação reúne a base das contas que aparecem em quase toda questão de Matemática da prova: contar, dividir, somar saldos e trabalhar com frações e decimais. Na prova não há calculadora, então o objetivo é fazer as contas com segurança no papel. Os exemplos usam números redondos do tipo que aparece em campo, como sacas, domicílios e hectares.</p></section><section class=\"block\"><h2>Números naturais</h2><p>O conjunto dos números naturais é formado por 0, 1, 2, 3 e assim por diante. Eles servem para contar domicílios, pessoas e questionários. Duas operações exigem atenção: a divisão, que pode deixar resto, e a subtração, que só dá natural quando o primeiro número é maior ou igual ao que se tira.</p><p>Algumas propriedades facilitam o cálculo:</p><ul><li><b>Comutativa:</b> ⟦a + b = b + a⟧ e ⟦a \\times b = b \\times a⟧.</li><li><b>Associativa:</b> ⟦(a + b) + c = a + (b + c)⟧.</li><li><b>Elemento neutro:</b> ⟦a + 0 = a⟧ e ⟦a \\times 1 = a⟧.</li><li><b>Distributiva:</b> ⟦a \\times (b + c) = a \\times b + a \\times c⟧. Vale também com a subtração: ⟦7 \\times 98 = 7 \\times 100 - 7 \\times 2 = 700 - 14 = 686⟧.</li></ul><h3>Divisão com resto</h3><p>Em toda divisão de números naturais vale: dividendo = divisor × quociente + resto, e o resto é sempre menor que o divisor. Ao dividir 250 domicílios em equipes de 12, o quociente é 20 e o resto é 10, porque ⟦12 \\times 20 + 10 = 250⟧. São 20 equipes completas, e sobram 10 domicílios.</p><h3>Potência</h3><p>Potência é a multiplicação de fatores iguais: ⟦2^3 = 2 \\times 2 \\times 2 = 8⟧. Todo número elevado a 1 é ele mesmo, e todo número diferente de zero elevado a 0 vale 1.</p></section><section class=\"block\"><h2>Divisibilidade, múltiplos e divisores</h2><p>Um número é divisível por outro quando a divisão dá resto zero. Os critérios mais usados são:</p><ul><li>por 2: termina em 0, 2, 4, 6 ou 8;</li><li>por 3: a soma dos algarismos é divisível por 3;</li><li>por 5: termina em 0 ou 5;</li><li>por 6: é divisível por 2 e por 3 ao mesmo tempo;</li><li>por 9: a soma dos algarismos é divisível por 9;</li><li>por 10: termina em 0.</li></ul><p>Assim, 36 é divisível por 3 e por 9, mas não por 5. Já 252 tem soma de algarismos 9 e é par: é divisível por 2, 3, 6 e 9.</p><h3>Números primos e fatoração</h3><p>Número primo é o que tem exatamente dois divisores, o 1 e ele mesmo: 2, 3, 5, 7, 11, 13 e assim por diante. O 2 é o único primo par, e o 1 não é primo. Decompor em fatores primos é escrever o número como produto de primos: ⟦48 = 2^4 \\times 3⟧ e ⟦72 = 2^3 \\times 3^2⟧.</p><h3>MDC e MMC</h3><ul><li><b>MDC</b> (máximo divisor comum): o maior número que divide os dois. Na fatoração, multiplique os fatores comuns com o <b>menor</b> expoente: ⟦\\text{MDC}(48, 72) = 2^3 \\times 3 = 24⟧. Serve para dividir coisas em grupos iguais, no maior tamanho possível.</li><li><b>MMC</b> (mínimo múltiplo comum): o menor número que os dois dividem. Na fatoração, multiplique todos os fatores com o <b>maior</b> expoente: ⟦\\text{MMC}(48, 72) = 2^4 \\times 3^2 = 144⟧. Serve para descobrir quando dois ciclos coincidem.</li></ul><p>Para dois números, vale conferir: ⟦\\text{MDC} \\times \\text{MMC} = 24 \\times 144 = 3\\,456⟧, que é igual ao produto dos dois números, ⟦48 \\times 72 = 3\\,456⟧.</p><div class=\"box exemplo\"><b class=\"box-t\">Exemplo</b><p>Uma cooperativa tem 48 sacas de feijão e 72 de milho e quer pacotes iguais, sem sobra, no maior número possível. A resposta é o MDC: 24 pacotes, cada um com 2 sacas de feijão e 3 de milho.</p></div><div class=\"box exemplo\"><b class=\"box-t\">Exemplo</b><p>Dois recenseadores voltam ao posto, um a cada 12 dias e o outro a cada 18. Se hoje se encontraram, o próximo encontro é daqui a ⟦\\text{MMC}(12, 18) = 36⟧ dias, porque 36 é o menor número que 12 e 18 dividem.</p></div><div class=\"box pegadinha\"><b class=\"box-t\">Pegadinha</b><p>“Encontro” e “a cada” pedem MMC, que é sempre maior ou igual ao maior dos números. “Grupos iguais” e “sem sobra” pedem MDC, que é sempre menor ou igual ao menor deles. Se o seu MDC saiu maior que um dos números, a conta está errada.</p></div></section><section class=\"block\"><h2>Números inteiros</h2><p>Os inteiros incluem os naturais e os seus opostos negativos: ..., -2, -1, 0, 1, 2, ... Em saldos e temperaturas, o sinal indica se o valor está acima ou abaixo de zero. Na reta numérica, quanto mais à direita, maior o número: ⟦-2 > -5⟧. O módulo é a distância até o zero, então ⟦|-5| = 5⟧.</p><p>Na soma de números com sinais diferentes, subtraem-se os valores absolutos e fica o sinal do número de maior valor absoluto: ⟦-320 + 450 = 130⟧. Subtrair é somar o oposto: ⟦10 - (-4) = 10 + 4 = 14⟧. Na multiplicação e na divisão, sinais iguais dão positivo e sinais diferentes dão negativo: ⟦(-3) \\times (-4) = 12⟧, ⟦(-3) \\times 4 = -12⟧ e ⟦(-12) \\div 3 = -4⟧. Não existe divisão por zero.</p><div class=\"box exemplo\"><b class=\"box-t\">Exemplo</b><p>A temperatura subiu de -3 °C para 5 °C. A variação é o valor final menos o inicial: ⟦5 - (-3) = 8⟧ graus.</p></div><div class=\"box pegadinha\"><b class=\"box-t\">Pegadinha</b><p>Zero não é positivo nem negativo, mas é natural e inteiro. Em prova, quem trata o zero como positivo erra questões sobre o conjunto dos naturais.</p></div></section><section class=\"block\"><h2>Números racionais: frações</h2><p>Racional é todo número que pode ser escrito como fração ⟦\\frac{a}{b}⟧, com a e b inteiros e b diferente de zero. Isso inclui frações, decimais exatos (⟦0{,}75 = \\frac{3}{4}⟧) e dízimas periódicas (⟦\\frac{1}{3} = 0{,}333...⟧). Todo inteiro também é racional, pois pode ser escrito com denominador 1.</p><ul><li><b>Equivalência e simplificação:</b> multiplicar ou dividir numerador e denominador pelo mesmo número não muda a fração. Para simplificar de uma vez, divida pelo MDC: ⟦\\frac{12}{18} = \\frac{2}{3}⟧, pois o MDC de 12 e 18 é 6.</li><li><b>Número misto:</b> ⟦2\\frac{1}{2} = \\frac{2 \\times 2 + 1}{2} = \\frac{5}{2}⟧.</li><li><b>Comparação:</b> com o mesmo denominador, a maior fração tem o maior numerador. Com denominadores diferentes, multiplique em cruz: ⟦\\frac{3}{4}⟧ e ⟦\\frac{2}{3}⟧ dão ⟦3 \\times 3 = 9⟧ e ⟦2 \\times 4 = 8⟧, então ⟦\\frac{3}{4}⟧ é maior.</li><li><b>Soma e subtração:</b> reduza ao mesmo denominador, usando o MMC. ⟦\\frac{1}{2} + \\frac{1}{3} = \\frac{3}{6} + \\frac{2}{6} = \\frac{5}{6}⟧ e ⟦\\frac{3}{4} - \\frac{1}{6} = \\frac{9}{12} - \\frac{2}{12} = \\frac{7}{12}⟧.</li><li><b>Multiplicação:</b> multiplique numeradores e denominadores. ⟦\\frac{2}{3} \\times \\frac{3}{4} = \\frac{6}{12} = \\frac{1}{2}⟧. Para uma fração de uma quantidade, divida pelo denominador e multiplique pelo numerador: ⟦\\frac{3}{5} \\text{ de } 200 = 200 \\div 5 \\times 3 = 120⟧.</li><li><b>Divisão:</b> multiplique pelo inverso. ⟦\\frac{2}{3} \\div \\frac{4}{5} = \\frac{2}{3} \\times \\frac{5}{4} = \\frac{10}{12} = \\frac{5}{6}⟧.</li></ul><div class=\"box exemplo\"><b class=\"box-t\">Exemplo</b><p>Um terreno de 1 200 m² teve ⟦\\frac{3}{4}⟧ da área plantada. A parte que sobrou é ⟦\\frac{1}{4} \\text{ de } 1\\,200⟧, ou seja, 300 m². Conta curta: ⟦1\\,200 \\div 4 = 300⟧.</p></div></section><section class=\"block\"><h2>Números racionais: decimais</h2><p>Na soma e na subtração, alinhe a vírgula: ⟦12{,}5 + 3{,}75 = 16{,}25⟧. Na multiplicação, multiplique como inteiros e conte as casas depois da vírgula nos dois fatores: ⟦0{,}3 \\times 0{,}4⟧ vem de ⟦3 \\times 4 = 12⟧, com duas casas, e dá ⟦0{,}12⟧. Na divisão, multiplique os dois números pela mesma potência de 10 até o divisor ficar inteiro: ⟦7{,}2 \\div 0{,}6 = 72 \\div 6 = 12⟧.</p><p>Para passar de fração a decimal, divida o numerador pelo denominador: ⟦\\frac{3}{4} = 3 \\div 4 = 0{,}75⟧. Para o caminho de volta, leia o decimal como fração de denominador 10, 100, 1 000 e simplifique: ⟦0{,}6 = \\frac{6}{10} = \\frac{3}{5}⟧.</p><div class=\"box pegadinha\"><b class=\"box-t\">Pegadinha</b><p>Ao multiplicar decimais, o resultado tem tantas casas quanto a soma das casas dos fatores, e não tantas quanto o maior deles. Por isso ⟦0{,}3 \\times 0{,}4⟧ é 0,12, e não 1,2 nem 0,012.</p></div></section><section class=\"block\"><h2>Ordem das operações</h2><p>Em uma expressão, a ordem é: parênteses, depois potências, depois multiplicações e divisões <b>na ordem em que aparecem, da esquerda para a direita</b>, e por fim somas e subtrações. Assim, ⟦12 - 3 \\times (5 - 9) = 12 - 3 \\times (-4) = 12 + 12 = 24⟧. Multiplicar e dividir têm a mesma prioridade: ⟦24 \\div 4 \\times 3 = 6 \\times 3 = 18⟧, e não ⟦24 \\div 12 = 2⟧. E ⟦20 - 12 \\div 4 + 2 = 20 - 3 + 2 = 19⟧.</p></section>",
  "resumo": [
   [
-   "Naturais",
-   "<span>0, 1, 2, 3 e assim por diante; servem para contar. A divisão pode deixar resto.</span>"
+   "Divisão com resto",
+   "<span>dividendo = divisor × quociente + resto; o resto é menor que o divisor.</span>"
   ],
   [
    "Propriedades",
-   "<span>Comutativa, associativa, elemento neutro e distributiva (que vale com a subtração).</span>"
+   "<span>Comutativa, associativa, elemento neutro e distributiva (também com subtração).</span>"
+  ],
+  [
+   "Critérios",
+   "<span>Por 2: termina em par. Por 3 e 9: soma dos algarismos. Por 5: 0 ou 5. Por 6: por 2 e por 3. Por 10: termina em 0.</span>"
   ],
   [
    "MDC",
-   "<span>Maior divisor comum: dividir em grupos iguais do maior tamanho possível. ⟦\\text{MDC}(48, 72) = 24⟧.</span>"
+   "<span>Fatores comuns com o <b>menor</b> expoente. “Grupos iguais, sem sobra, maior possível.”</span>"
   ],
   [
    "MMC",
-   "<span>Menor múltiplo comum: quando dois ciclos coincidem. ⟦\\text{MMC}(12, 18) = 36⟧.</span>"
+   "<span>Todos os fatores com o <b>maior</b> expoente. “Encontro”, “a cada”.</span>"
   ],
   [
    "Inteiros",
-   "<span>Sinais diferentes: subtrai os valores absolutos e fica com o sinal do número de maior valor absoluto. ⟦-320 + 450 = 130⟧.</span>"
+   "<span>Sinais diferentes: subtrai e fica o sinal do maior módulo. Subtrair é somar o oposto.</span>"
   ],
   [
-   "Racionais",
-   "<span>Soma com denominador comum; divisão é multiplicar pelo inverso da segunda fração.</span>"
+   "Frações",
+   "<span>Soma: mesmo denominador (MMC). Produto: numerador com numerador. Divisão: inverte e multiplica.</span>"
+  ],
+  [
+   "Decimais",
+   "<span>Soma: alinhe a vírgula. Produto: some as casas. Divisão: tire a vírgula do divisor nos dois lados.</span>"
+  ],
+  [
+   "Ordem das operações",
+   "<span>Parênteses, potências, × e ÷ da esquerda para a direita, depois + e −.</span>"
   ]
  ],
  "cartoes": [
@@ -73,6 +85,38 @@
   {
    "q": "Qual propriedade justifica ⟦7 \\times 98 = 7 \\times 100 - 7 \\times 2⟧?",
    "a": "A distributiva."
+  },
+  {
+   "q": "Como se confere uma divisão com resto?",
+   "a": "dividendo = divisor × quociente + resto, com resto menor que o divisor."
+  },
+  {
+   "q": "O que é um número primo?",
+   "a": "O que tem exatamente dois divisores, 1 e ele mesmo. O 1 não é primo."
+  },
+  {
+   "q": "Como se acha o MDC pela fatoração?",
+   "a": "Multiplicam-se os fatores comuns, cada um com o menor expoente."
+  },
+  {
+   "q": "Como se acha o MMC pela fatoração?",
+   "a": "Multiplicam-se todos os fatores, cada um com o maior expoente."
+  },
+  {
+   "q": "Quando um número é divisível por 6?",
+   "a": "Quando é divisível por 2 e por 3 ao mesmo tempo."
+  },
+  {
+   "q": "Como se compara ⟦\\frac{3}{4}⟧ e ⟦\\frac{2}{3}⟧?",
+   "a": "Multiplica em cruz: 3×3 = 9 e 2×4 = 8, então ⟦\\frac{3}{4}⟧ é maior."
+  },
+  {
+   "q": "Quanto é ⟦0{,}3 \\times 0{,}4⟧?",
+   "a": "0,12: 3 × 4 = 12, com duas casas decimais."
+  },
+  {
+   "q": "Quanto é ⟦24 \\div 4 \\times 3⟧?",
+   "a": "18. Multiplicação e divisão seguem da esquerda para a direita."
   }
  ],
  "vf": [
@@ -125,6 +169,26 @@
    "s": "0,75 é igual a ⟦\\frac{3}{4}⟧.",
    "v": true,
    "why": "⟦0{,}75 = \\frac{75}{100} = \\frac{3}{4}⟧."
+  },
+  {
+   "s": "O MMC de dois números pode ser menor que um deles.",
+   "v": false,
+   "why": "O MMC é múltiplo dos dois, então é sempre maior ou igual ao maior deles."
+  },
+  {
+   "s": "O número 1 é primo, porque só é divisível por 1 e por ele mesmo.",
+   "v": false,
+   "why": "Primo tem exatamente dois divisores; o 1 tem só um. Por isso o 1 não é primo."
+  },
+  {
+   "s": "O número 252 é divisível por 6.",
+   "v": true,
+   "why": "É par (divisível por 2) e a soma dos algarismos, 2 + 5 + 2 = 9, é divisível por 3."
+  },
+  {
+   "s": "⟦24 \\div 4 \\times 3⟧ é igual a 2.",
+   "v": false,
+   "why": "Multiplicação e divisão seguem da esquerda para a direita: 24 ÷ 4 = 6 e 6 × 3 = 18."
   }
  ],
  "qs": [
@@ -486,6 +550,173 @@
    "src": "Anexo III do edital, Matemática I (divisão e problemas)",
    "dif": "média",
    "ordem": true
+  }
+ ],
+ "contas": [
+  {
+   "texto": "Ao dividir 250 domicílios em equipes de 12",
+   "expr": "12*20+10",
+   "valor": 250
+  },
+  {
+   "texto": "⟦2^3 = 2 \\times 2 \\times 2 = 8⟧",
+   "expr": "2*2*2",
+   "valor": 8
+  },
+  {
+   "texto": "⟦48 = 2^4 \\times 3⟧",
+   "expr": "2*2*2*2*3",
+   "valor": 48
+  },
+  {
+   "texto": "⟦72 = 2^3 \\times 3^2⟧",
+   "expr": "2*2*2*3*3",
+   "valor": 72
+  },
+  {
+   "texto": "⟦\\text{MDC}(48, 72) = 2^3 \\times 3 = 24⟧",
+   "expr": "mdc(48,72)",
+   "valor": 24
+  },
+  {
+   "texto": "⟦\\text{MMC}(48, 72) = 2^4 \\times 3^2 = 144⟧",
+   "expr": "mmc(48,72)",
+   "valor": 144
+  },
+  {
+   "texto": "⟦\\text{MDC} \\times \\text{MMC} = 24 \\times 144 = 3\\,456⟧",
+   "expr": "mdc(48,72)*mmc(48,72)",
+   "valor": 3456
+  },
+  {
+   "texto": "⟦48 \\times 72 = 3\\,456⟧",
+   "expr": "48*72",
+   "valor": 3456
+  },
+  {
+   "texto": "Uma cooperativa tem 48 sacas de feijão e 72 de milho",
+   "expr": "mdc(48,72)",
+   "valor": 24
+  },
+  {
+   "texto": "cada um com 2 sacas de feijão e 3 de milho",
+   "expr": "48/24",
+   "valor": 2
+  },
+  {
+   "texto": "cada um com 2 sacas de feijão e 3 de milho",
+   "expr": "72/24",
+   "valor": 3
+  },
+  {
+   "texto": "⟦\\text{MMC}(12, 18) = 36⟧",
+   "expr": "mmc(12,18)",
+   "valor": 36
+  },
+  {
+   "texto": "⟦-320 + 450 = 130⟧",
+   "expr": "-320+450",
+   "valor": 130
+  },
+  {
+   "texto": "⟦10 - (-4) = 10 + 4 = 14⟧",
+   "expr": "10-(-4)",
+   "valor": 14
+  },
+  {
+   "texto": "⟦(-3) \\times (-4) = 12⟧",
+   "expr": "(-3)*(-4)",
+   "valor": 12
+  },
+  {
+   "texto": "⟦(-12) \\div 3 = -4⟧",
+   "expr": "(-12)/3",
+   "valor": -4
+  },
+  {
+   "texto": "⟦5 - (-3) = 8⟧ graus",
+   "expr": "5-(-3)",
+   "valor": 8
+  },
+  {
+   "texto": "⟦\\frac{12}{18} = \\frac{2}{3}⟧, pois o MDC de 12 e 18 é 6",
+   "expr": "mdc(12,18)",
+   "valor": 6
+  },
+  {
+   "texto": "⟦\\frac{1}{2} + \\frac{1}{3} = \\frac{3}{6} + \\frac{2}{6} = \\frac{5}{6}⟧",
+   "expr": "1/2+1/3",
+   "valor": "5/6"
+  },
+  {
+   "texto": "⟦\\frac{3}{4} - \\frac{1}{6} = \\frac{9}{12} - \\frac{2}{12} = \\frac{7}{12}⟧",
+   "expr": "3/4-1/6",
+   "valor": "7/12"
+  },
+  {
+   "texto": "⟦\\frac{2}{3} \\times \\frac{3}{4} = \\frac{6}{12} = \\frac{1}{2}⟧",
+   "expr": "2/3*3/4",
+   "valor": "1/2"
+  },
+  {
+   "texto": "⟦\\frac{3}{5} \\text{ de } 200 = 200 \\div 5 \\times 3 = 120⟧",
+   "expr": "200/5*3",
+   "valor": 120
+  },
+  {
+   "texto": "⟦\\frac{2}{3} \\div \\frac{4}{5} = \\frac{2}{3} \\times \\frac{5}{4} = \\frac{10}{12} = \\frac{5}{6}⟧",
+   "expr": "(2/3)/(4/5)",
+   "valor": "5/6"
+  },
+  {
+   "texto": "Conta curta: ⟦1\\,200 \\div 4 = 300⟧",
+   "expr": "1200/4",
+   "valor": 300
+  },
+  {
+   "texto": "⟦12{,}5 + 3{,}75 = 16{,}25⟧",
+   "expr": "12.5+3.75",
+   "valor": 16.25
+  },
+  {
+   "texto": "vem de ⟦3 \\times 4 = 12⟧",
+   "expr": "0.3*0.4",
+   "valor": 0.12
+  },
+  {
+   "texto": "⟦7{,}2 \\div 0{,}6 = 72 \\div 6 = 12⟧",
+   "expr": "7.2/0.6",
+   "valor": 12
+  },
+  {
+   "texto": "⟦\\frac{3}{4} = 3 \\div 4 = 0{,}75⟧",
+   "expr": "3/4",
+   "valor": 0.75
+  },
+  {
+   "texto": "⟦0{,}6 = \\frac{6}{10} = \\frac{3}{5}⟧",
+   "expr": "6/10",
+   "valor": "3/5"
+  },
+  {
+   "texto": "⟦12 - 3 \\times (5 - 9) = 12 - 3 \\times (-4) = 12 + 12 = 24⟧",
+   "expr": "12-3*(5-9)",
+   "valor": 24
+  },
+  {
+   "texto": "⟦24 \\div 4 \\times 3 = 6 \\times 3 = 18⟧",
+   "expr": "24/4*3",
+   "valor": 18
+  },
+  {
+   "texto": "⟦20 - 12 \\div 4 + 2 = 20 - 3 + 2 = 19⟧",
+   "expr": "20-12/4+2",
+   "valor": 19
+  },
+  {
+   "texto": "⟦7 \\times 98 = 7 \\times 100 - 7 \\times 2 = 700 - 14 = 686⟧",
+   "expr": "7*100-7*2",
+   "valor": 686
   }
  ]
 }

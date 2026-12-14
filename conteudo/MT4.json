@@ -6,31 +6,35 @@
  "itens": "Anexo III: Matemática VI",
  "faixa": "B",
  "note": "Perímetro, área e volume aparecem em questões sobre terrenos, cercas e caixas-d'água. A maior parte dos erros vem de confundir as três grandezas ou de esquecer a conversão de unidades.",
- "html": "<section class=\"block\"><h2>Áreas, perímetros e volumes</h2><p>Esta estação trata das figuras que aparecem no trabalho de campo: terrenos, lotes, caixas-d'água e cercas. O recenseador precisa diferenciar perímetro, que é o contorno medido em metros, de área, que é a superfície medida em metros quadrados, e de volume, que é o espaço ocupado, medido em metros cúbicos. Confundir essas três grandezas é um dos erros mais frequentes em questões de prova.</p></section><section class=\"block\"><h2>Perímetro</h2><p>Perímetro é a soma das medidas de todos os lados de uma figura plana. Ele é expresso em unidades de comprimento, como metros e quilômetros.</p><ul><li><b>Quadrado:</b> ⟦4 \\times \\text{lado}⟧.</li><li><b>Retângulo:</b> ⟦2 \\times (\\text{base} + \\text{altura})⟧.</li><li><b>Triângulo:</b> soma dos três lados.</li></ul><p>Em cercas e divisas, o perímetro é a quantidade de cerca necessária para circundar o terreno.</p><div class=\"box exemplo\"><b class=\"box-t\">Exemplo</b><p>Um terreno retangular tem 40 m de frente e 25 m de fundo. O perímetro é ⟦2 \\times (40 + 25) = 2 \\times 65 = 130\\text{ m}⟧. Serão necessários 130 m de cerca.</p></div></section><section class=\"block\"><h2>Área</h2><p>Área é a medida da superfície, expressa em metros quadrados (m²). As fórmulas principais são:</p><ul><li><b>Quadrado:</b> ⟦\\text{lado} \\times \\text{lado}⟧.</li><li><b>Retângulo:</b> ⟦\\text{base} \\times \\text{altura}⟧.</li><li><b>Triângulo:</b> ⟦(\\text{base} \\times \\text{altura}) \\div 2⟧.</li><li><b>Círculo:</b> ⟦\\pi \\times \\text{raio}^2⟧. Quando o enunciado fornece ⟦\\pi = 3⟧, use ⟦3 \\times \\text{raio}^2⟧.</li></ul><div class=\"box pegadinha\"><b class=\"box-t\">Pegadinha</b><p>No triângulo, a divisão por 2 é obrigatória. Esquecê-la dobra a área. Somar base e altura, em vez de multiplicar, dá um valor sem sentido para área.</p></div></section><section class=\"block\"><h2>Hectare e conversões de área</h2><p>Para terrenos rurais, a unidade mais usada é o hectare (ha). Como ⟦1\\text{ ha} = 10.000\\text{ m}^2⟧, um terreno de 200 m por 150 m tem 30.000 m², ou seja, 3 ha (⟦30.000 \\div 10.000⟧). Para converter m² em hectares, divida por 10.000. Para converter hectares em m², multiplique por 10.000.</p><p>Lembre também que ⟦1\\text{ km}^2 = 100\\text{ ha} = 1.000.000\\text{ m}^2⟧. Um sítio de 1,2 ha, por exemplo, tem 12.000 m².</p></section><section class=\"block\"><h2>Áreas de figuras compostas</h2><p>Quando o terreno não é uma figura só, divida-o em retângulos ou triângulos, calcule a área de cada parte e some os resultados. Esse método evita erros grandes, porque uma figura irregular não tem fórmula direta na prova.</p><div class=\"box exemplo\"><b class=\"box-t\">Exemplo</b><p>Um terreno formado por um retângulo de ⟦20\\text{ m} \\times 30\\text{ m}⟧, com área de 600 m², mais um quadrado de 10 m de lado, com área de 100 m², tem área total de ⟦600 + 100 = 700\\text{ m}^2⟧.</p></div></section><section class=\"block\"><h2>Volume</h2><p>Volume é o espaço ocupado por um sólido, medido em metros cúbicos (m³) ou, para líquidos, em litros.</p><ul><li><b>Cubo:</b> ⟦\\text{aresta} \\times \\text{aresta} \\times \\text{aresta}⟧, ou ⟦\\text{aresta}^3⟧.</li><li><b>Paralelepípedo (caixa):</b> ⟦\\text{comprimento} \\times \\text{largura} \\times \\text{altura}⟧.</li></ul><p>A relação com litros é direta: ⟦1\\text{ m}^3 = 1.000\\text{ litros}⟧, e ⟦1\\text{ litro} = 1\\text{ dm}^3⟧. Uma caixa-d'água de ⟦2\\text{ m} \\times 1{,}5\\text{ m} \\times 1\\text{ m}⟧ tem ⟦2 \\times 1{,}5 \\times 1 = 3\\text{ m}^3⟧, ou seja, 3.000 litros.</p><div class=\"box pegadinha\"><b class=\"box-t\">Pegadinha</b><p>Volume, em m³, não é área, em m². Um cubo de aresta 2 cm tem volume de ⟦2^3 = 8\\text{ cm}^3⟧. Os 4 cm² são a área de uma face, e não o volume.</p></div></section><section class=\"block\"><h2>Como resolver na prova</h2><p>Antes de calcular, identifique a grandeza pedida: contorno, superfície ou espaço. Depois escolha a fórmula correta, faça as contas com números redondos, converta a unidade e confira a resposta. Uma conta de estimativa ajuda: se um quadrado tem 30 m de lado, a área deve ser de 900 m², e não 60 m² nem 3.000 m².</p></section>",
+ "html": "<section class=\"block\"><h2>Áreas, perímetros e volumes</h2><p>Esta estação trata das figuras que aparecem no trabalho de campo: terrenos, lotes, caixas-d'água e cercas. O recenseador precisa diferenciar perímetro, que é o contorno medido em metros, de área, que é a superfície medida em metros quadrados, e de volume, que é o espaço ocupado, medido em metros cúbicos. Confundir essas três grandezas é um dos erros mais frequentes em questões de prova. Quando a figura envolve o círculo, o enunciado informa o valor de π a usar (por exemplo, 3 ou 3,14): use exatamente esse valor.</p></section><section class=\"block\"><h2>Perímetro</h2><p>Perímetro é a soma das medidas de todos os lados de uma figura plana. Ele é expresso em unidades de comprimento, como metros e quilômetros.</p><ul><li>Quadrado: ⟦4 \\times \\text{lado}⟧.</li><li>Retângulo: ⟦2 \\times (\\text{base} + \\text{altura})⟧.</li><li>Triângulo: soma dos três lados.</li><li>Circunferência (contorno do círculo): ⟦C = 2 \\times \\pi \\times \\text{raio}⟧.</li></ul><p>Em cercas e divisas, o perímetro é a quantidade de cerca necessária para circundar o terreno. Em uma figura em L, que é um retângulo com um canto retirado, o perímetro é igual ao do retângulo maior que a envolve, pois o recorte só troca um trecho do contorno por outro de mesmo tamanho.</p><div class=\"box exemplo\"><b class=\"box-t\">Exemplo</b><p>Um terreno retangular tem 40 m de frente e 25 m de fundo. O perímetro é ⟦2 \\times (40 + 25) = 2 \\times 65 = 130\\text{ m}⟧. Serão necessários 130 m de cerca.</p></div><div class=\"box exemplo\"><b class=\"box-t\">Exemplo</b><p>Um canteiro circular tem raio de 6 m. Com ⟦\\pi = 3⟧, o contorno mede ⟦2 \\times 3 \\times 6 = 36\\text{ m}⟧.</p></div></section><section class=\"block\"><h2>Área</h2><p>Área é a medida da superfície, expressa em metros quadrados (m²). As fórmulas principais são:</p><ul><li>Quadrado: ⟦\\text{lado} \\times \\text{lado}⟧.</li><li>Retângulo e paralelogramo: ⟦\\text{base} \\times \\text{altura}⟧. No paralelogramo, a altura é perpendicular à base, e não o lado inclinado.</li><li>Triângulo: ⟦(\\text{base} \\times \\text{altura}) \\div 2⟧.</li><li>Losango: ⟦(D \\times d) \\div 2⟧, com D e d as diagonais.</li><li>Trapézio: ⟦(B + b) \\times h \\div 2⟧, com B a base maior, b a base menor e h a altura.</li><li>Círculo: ⟦\\pi \\times \\text{raio}^2⟧. Quando o enunciado fornece ⟦\\pi = 3⟧, use ⟦3 \\times \\text{raio}^2⟧.</li></ul><div class=\"box exemplo\"><b class=\"box-t\">Exemplo</b><p>Um lote em forma de trapézio tem bases de 30 m e 20 m e altura de 10 m. A área é ⟦(30 + 20) \\times 10 \\div 2 = 250\\text{ m}^2⟧.</p></div><div class=\"box exemplo\"><b class=\"box-t\">Exemplo</b><p>O canteiro circular de raio 6 m, com ⟦\\pi = 3⟧, tem área ⟦3 \\times 6^2 = 3 \\times 36 = 108\\text{ m}^2⟧. Repare que o contorno (36 m) e a área (108 m²) são grandezas diferentes, com unidades diferentes.</p></div><div class=\"box pegadinha\"><b class=\"box-t\">Pegadinha</b><p>No triângulo, no losango e no trapézio a divisão por 2 é obrigatória. Esquecê-la dobra a área. Somar base e altura, em vez de multiplicar, dá um valor sem sentido para área. No círculo, o raio é elevado ao quadrado antes de multiplicar por π; com o diâmetro dado, divida por 2 para achar o raio.</p></div></section><section class=\"block\"><h2>Hectare e conversões de área</h2><p>Para terrenos rurais, a unidade mais usada é o hectare (ha). Como ⟦1\\text{ ha} = 10.000\\text{ m}^2⟧, um terreno de 200 m por 150 m tem ⟦200 \\times 150 = 30.000⟧ m², ou seja, 3 ha. Para converter m² em hectares, divida por 10.000. Para converter hectares em m², multiplique por 10.000.</p><p>Lembre também que ⟦1\\text{ km}^2 = 100\\text{ ha} = 1.000.000\\text{ m}^2⟧. Um sítio de 1,2 ha, por exemplo, tem 12.000 m².</p></section><section class=\"block\"><h2>Áreas de figuras compostas</h2><p>Quando o terreno não é uma figura só, divida-o em retângulos, triângulos ou outras figuras, calcule a área de cada parte e some. Se houver um trecho vazado, como um lago ou uma construção, calcule a figura inteira e <b>subtraia</b> a parte que não conta. Esse método evita erros grandes, porque uma figura irregular não tem fórmula direta na prova.</p><div class=\"box exemplo\"><b class=\"box-t\">Exemplo</b><p>Um terreno formado por um retângulo de ⟦20\\text{ m} \\times 30\\text{ m}⟧, com área de 600 m², mais um quadrado de 10 m de lado, com área de 100 m², tem área total de ⟦600 + 100 = 700\\text{ m}^2⟧.</p></div><div class=\"box exemplo\"><b class=\"box-t\">Exemplo</b><p>Um terreno de 50 m por 40 m tem um açude quadrado de 10 m de lado. A área aproveitável é ⟦50 \\times 40 - 10 \\times 10 = 2.000 - 100 = 1.900\\text{ m}^2⟧.</p></div></section><section class=\"block\"><h2>Volume</h2><p>Volume é o espaço ocupado por um sólido, medido em metros cúbicos (m³) ou, para líquidos, em litros. Para os sólidos de lados retos e para o cilindro, o volume é a <b>área da base vezes a altura</b>.</p><ul><li>Cubo: ⟦\\text{aresta} \\times \\text{aresta} \\times \\text{aresta}⟧, ou ⟦\\text{aresta}^3⟧.</li><li>Paralelepípedo (caixa): ⟦\\text{comprimento} \\times \\text{largura} \\times \\text{altura}⟧.</li><li>Cilindro (tanque, silo, tambor): ⟦\\pi \\times \\text{raio}^2 \\times \\text{altura}⟧.</li></ul><p>A relação com litros é direta: ⟦1\\text{ m}^3 = 1.000\\text{ litros}⟧, e ⟦1\\text{ litro} = 1\\text{ dm}^3⟧. Uma caixa-d'água de ⟦2\\text{ m} \\times 1{,}5\\text{ m} \\times 1\\text{ m}⟧ tem ⟦2 \\times 1{,}5 \\times 1 = 3\\text{ m}^3⟧, ou seja, 3.000 litros.</p><div class=\"box exemplo\"><b class=\"box-t\">Exemplo</b><p>Um tanque cilíndrico tem raio de 1 m e altura de 2 m. Com ⟦\\pi = 3⟧, o volume é ⟦3 \\times 1^2 \\times 2 = 6\\text{ m}^3⟧, que equivalem a 6.000 litros.</p></div><div class=\"box pegadinha\"><b class=\"box-t\">Pegadinha</b><p>Volume, em m³, não é área, em m². Um cubo de aresta 2 cm tem volume de ⟦2^3 = 8\\text{ cm}^3⟧. Os 4 cm² são a área de uma face, e não o volume.</p></div></section><section class=\"block\"><h2>Como resolver na prova</h2><p>Antes de calcular, identifique a grandeza pedida: contorno, superfície ou espaço. Depois escolha a fórmula correta, faça as contas com números redondos, converta a unidade e confira a resposta. Uma conta de estimativa ajuda: se um quadrado tem 30 m de lado, a área deve ser de 900 m², e não 60 m² nem 3.000 m².</p></section>",
  "resumo": [
   [
    "Perímetro",
-   "<span>Soma dos lados, medida em metros (m).</span>"
+   "<span>Soma dos lados. Retângulo: ⟦2 \\times (b + h)⟧. Circunferência: ⟦2 \\times \\pi \\times r⟧.</span>"
   ],
   [
-   "Área",
-   "<span>Superfície, medida em metros quadrados (m²); no triângulo, divida o produto por 2.</span>"
+   "Áreas planas",
+   "<span>Retângulo e paralelogramo: base × altura. Triângulo e losango: ÷ 2. Trapézio: ⟦(B + b) \\times h \\div 2⟧.</span>"
+  ],
+  [
+   "Círculo",
+   "<span>Área ⟦\\pi \\times r^2⟧; contorno ⟦2 \\times \\pi \\times r⟧. Use o π que o enunciado der.</span>"
   ],
   [
    "Hectare",
    "<span>⟦1\\text{ ha} = 10.000\\text{ m}^2⟧; ⟦1\\text{ km}^2 = 100\\text{ ha}⟧.</span>"
   ],
   [
-   "Círculo",
-   "<span>⟦\\pi \\times \\text{raio}^2⟧; com ⟦\\pi = 3⟧, é ⟦3 \\times \\text{raio}^2⟧.</span>"
+   "Figuras compostas",
+   "<span>Divida e some; se houver trecho vazado, calcule o todo e subtraia.</span>"
   ],
   [
    "Volume",
-   "<span>Espaço ocupado, medido em m³; ⟦1\\text{ m}^3 = 1.000\\text{ litros}⟧.</span>"
+   "<span>Área da base × altura. Cilindro: ⟦\\pi \\times r^2 \\times h⟧. ⟦1\\text{ m}^3 = 1.000\\text{ litros}⟧.</span>"
   ],
   [
-   "Figura composta",
-   "<span>Divida o terreno em partes, calcule cada área e some os resultados.</span>"
+   "Grandezas",
+   "<span>Perímetro em m, área em m², volume em m³. Confira a unidade da resposta.</span>"
   ]
  ],
  "cartoes": [
@@ -73,6 +77,30 @@
   {
    "q": "Quantos metros quadrados tem 1 km²?",
    "a": "1.000.000 m² (ou 100 hectares)."
+  },
+  {
+   "q": "Qual é a área do trapézio?",
+   "a": "⟦(B + b) \\times h \\div 2⟧, com B a base maior, b a menor e h a altura."
+  },
+  {
+   "q": "Qual é a área do losango?",
+   "a": "⟦(D \\times d) \\div 2⟧, com D e d as diagonais."
+  },
+  {
+   "q": "Qual é o comprimento da circunferência?",
+   "a": "⟦C = 2 \\times \\pi \\times \\text{raio}⟧."
+  },
+  {
+   "q": "Qual é o volume do cilindro?",
+   "a": "⟦\\pi \\times \\text{raio}^2 \\times \\text{altura}⟧: área da base vezes altura."
+  },
+  {
+   "q": "Como calcular a área de um terreno com um açude dentro?",
+   "a": "Calcula a área toda e subtrai a área do açude."
+  },
+  {
+   "q": "Quanto vale o perímetro de uma figura em L?",
+   "a": "O mesmo que o do retângulo maior que a envolve."
   }
  ],
  "vf": [
@@ -120,6 +148,26 @@
    "s": "A área de um círculo de raio 2 m, com ⟦\\pi = 3⟧, é 12 m².",
    "v": true,
    "why": "⟦3 \\times 2^2 = 3 \\times 4 = 12\\text{ m}^2⟧."
+  },
+  {
+   "s": "A área de um trapézio de bases 30 m e 20 m e altura 10 m é 500 m².",
+   "v": false,
+   "why": "Falta dividir por 2: (30 + 20) × 10 ÷ 2 = 250 m². Os 500 m² vêm de esquecer a divisão."
+  },
+  {
+   "s": "Um tanque cilíndrico de raio 1 m e altura 2 m, com π = 3, comporta 6.000 litros.",
+   "v": true,
+   "why": "V = 3 × 1² × 2 = 6 m³, e 1 m³ = 1.000 litros."
+  },
+  {
+   "s": "O contorno de um círculo de raio 6 m, com π = 3, mede 108 m.",
+   "v": false,
+   "why": "108 é a área em m². O contorno é 2 × 3 × 6 = 36 m."
+  },
+  {
+   "s": "Em um terreno com um açude, a área aproveitável é a área total menos a área do açude.",
+   "v": true,
+   "why": "Parte vazada se subtrai da figura inteira."
   }
  ],
  "qs": [
@@ -479,6 +527,88 @@
    },
    "src": "",
    "dif": "difícil"
+  }
+ ],
+ "contas": [
+  {
+   "texto": "O perímetro é ⟦2 \\times (40 + 25) = 2 \\times 65 = 130\\text{ m}⟧",
+   "expr": "2*(40+25)",
+   "valor": 130
+  },
+  {
+   "texto": "o contorno mede ⟦2 \\times 3 \\times 6 = 36\\text{ m}⟧",
+   "expr": "2*3*6",
+   "valor": 36
+  },
+  {
+   "texto": "A área é ⟦(30 + 20) \\times 10 \\div 2 = 250\\text{ m}^2⟧",
+   "expr": "(30+20)*10/2",
+   "valor": 250
+  },
+  {
+   "texto": "tem área ⟦3 \\times 6^2 = 3 \\times 36 = 108\\text{ m}^2⟧",
+   "expr": "3*6*6",
+   "valor": 108
+  },
+  {
+   "texto": "um terreno de 200 m por 150 m tem ⟦200 \\times 150 = 30.000⟧ m²",
+   "expr": "200*150",
+   "valor": 30000
+  },
+  {
+   "texto": "m², ou seja, 3 ha",
+   "expr": "30000/10000",
+   "valor": 3
+  },
+  {
+   "texto": "Um sítio de 1,2 ha, por exemplo, tem 12.000 m²",
+   "expr": "1.2*10000",
+   "valor": 12000
+  },
+  {
+   "texto": "⟦20\\text{ m} \\times 30\\text{ m}⟧, com área de 600 m²",
+   "expr": "20*30",
+   "valor": 600
+  },
+  {
+   "texto": "quadrado de 10 m de lado, com área de 100 m²",
+   "expr": "10*10",
+   "valor": 100
+  },
+  {
+   "texto": "tem área total de ⟦600 + 100 = 700\\text{ m}^2⟧",
+   "expr": "600+100",
+   "valor": 700
+  },
+  {
+   "texto": "⟦50 \\times 40 - 10 \\times 10 = 2.000 - 100 = 1.900\\text{ m}^2⟧",
+   "expr": "50*40-10*10",
+   "valor": 1900
+  },
+  {
+   "texto": "⟦2 \\times 1{,}5 \\times 1 = 3\\text{ m}^3⟧, ou seja, 3.000 litros",
+   "expr": "2*1.5*1*1000",
+   "valor": 3000
+  },
+  {
+   "texto": "o volume é ⟦3 \\times 1^2 \\times 2 = 6\\text{ m}^3⟧, que equivalem a 6.000 litros",
+   "expr": "3*1*1*2*1000",
+   "valor": 6000
+  },
+  {
+   "texto": "⟦2^3 = 8\\text{ cm}^3⟧",
+   "expr": "2*2*2",
+   "valor": 8
+  },
+  {
+   "texto": "Os 4 cm² são a área de uma face",
+   "expr": "2*2",
+   "valor": 4
+  },
+  {
+   "texto": "se um quadrado tem 30 m de lado, a área deve ser de 900 m²",
+   "expr": "30*30",
+   "valor": 900
   }
  ]
 }

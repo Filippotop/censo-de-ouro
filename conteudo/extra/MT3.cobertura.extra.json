@@ -1,0 +1,88 @@
+{
+ "qs": [
+  {
+   "tag": "Equação com parênteses",
+   "cmd": "Um recenseador pensou em um número x. Ao multiplicar por 3 a diferença entre x e 4, ele obteve 18. Qual é o valor de x?",
+   "alts": [
+    "2",
+    "6",
+    "10",
+    "14",
+    "22"
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "2 vem de dividir 18 por 3 e depois subtrair 4 (6 − 4). O 4 está dentro da diferença: x − 4 = 6, e o 4 deve ser somado de volta.",
+    "B": "6 é o valor de x − 4. O passo final, somar 4 para achar x, foi esquecido.",
+    "C": "Correto: 3 × (x − 4) = 18, então x − 4 = 6 e x = 10. Conferindo: 3 × (10 − 4) = 3 × 6 = 18.",
+    "D": "14 vem de 18 − 4, sem dividir por 3. O fator 3 multiplica toda a diferença.",
+    "E": "22 vem de 18 + 4, também sem dividir por 3."
+   },
+   "traps": {
+    "A": "formula",
+    "B": "detalhe",
+    "D": "formula",
+    "E": "formula"
+   },
+   "src": "Anexo III do edital, Matemática IV (equações do 1º grau)",
+   "dif": "média",
+   "ordem": true
+  },
+  {
+   "tag": "Equação com frações",
+   "cmd": "Em uma cooperativa, metade dos associados planta milho e um terço planta feijão. Os outros 20 associados plantam hortaliças. Quantos associados tem a cooperativa?",
+   "alts": [
+    "40",
+    "60",
+    "100",
+    "120",
+    "240"
+   ],
+   "ans": "D",
+   "ex": {
+    "A": "40 vem de 2 × 20, como se os 20 associados fossem metade do total. Eles são o que sobra depois da metade e do terço.",
+    "B": "60 vem de 3 × 20, como se os 20 fossem um terço do total.",
+    "C": "100 vem de usar 5/6 no lugar de 1/6: 5 × 20. A fração dos 20 associados é 1/6, e não 5/6.",
+    "D": "Correto: com x associados, x/2 + x/3 + 20 = x. Como 1/2 + 1/3 = 5/6, sobra 1/6 para as hortaliças: x/6 = 20 e x = 120. Conferindo: 60 + 40 + 20 = 120.",
+    "E": "240 é o dobro da resposta correta: vem de tomar 20 como 1/12 do total."
+   },
+   "traps": {
+    "A": "formula",
+    "B": "formula",
+    "C": "formula",
+    "E": "formula"
+   },
+   "src": "Anexo III do edital, Matemática IV (equações do 1º grau)",
+   "dif": "difícil",
+   "ordem": true
+  },
+  {
+   "tag": "Duração entre horários",
+   "cmd": "Uma visita começou às 8 h 50 min e terminou às 11 h 20 min. Quanto tempo durou a visita?",
+   "alts": [
+    "2 h 20 min",
+    "2 h 30 min",
+    "3 h 10 min",
+    "3 h 30 min",
+    "4 h 10 min"
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "2 h 20 min vem de pegar só os minutos do horário final (20) e ignorar os 50 do início. Falta descontar os minutos da hora de partida.",
+    "B": "Correto: de 8 h 50 min até 9 h são 10 min; de 9 h até 11 h são 2 h; de 11 h até 11 h 20 min são 20 min. Total: 10 + 120 + 20 = 150 min = 2 h 30 min.",
+    "C": "3 h 10 min vem de pedir emprestada 1 hora como se valesse 100 minutos: 2 h 70 min, que é 3 h 10 min. Uma hora tem 60 minutos.",
+    "D": "3 h 30 min vem de subtrair os minutos na ordem trocada (50 − 20 = 30) e acrescentar às 3 horas de diferença entre 11 e 8.",
+    "E": "4 h 10 min vem de somar os minutos (50 + 20 = 70) em vez de subtrair: 3 h 70 min, que é 4 h 10 min."
+   },
+   "traps": {
+    "A": "detalhe",
+    "C": "unidade",
+    "D": "formula",
+    "E": "formula"
+   },
+   "src": "Anexo III do edital, Matemática V (medidas de tempo)",
+   "dif": "média",
+   "ordem": true
+  }
+ ]
+}

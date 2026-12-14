@@ -1,0 +1,124 @@
+{
+ "qs": [
+  {
+   "tag": "sinônimo em contexto",
+   "cmd": "No trecho “o prazo foi prorrogado por mais cinco dias”, a palavra “prorrogado” pode ser substituída, sem mudar o sentido, por:",
+   "alts": [
+    "encerrado antes da data prevista, com redução do tempo.",
+    "estendido para além da data antes fixada, com mais tempo.",
+    "antecipado para um dia anterior, com saída mais cedo.",
+    "cancelado por decisão da coordenação, sem nova data.",
+    "dispensado para os que já entregaram, sem cobrança."
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "Encerrar antes é o contrário de prorrogar: prorrogar dá mais tempo, e não menos.",
+    "B": "Correto: prorrogar é estender, prolongar um prazo além da data fixada. “Mais cinco dias” confirma o acréscimo de tempo.",
+    "C": "Antecipar é trazer para antes. O texto fala em “mais cinco dias”, ou seja, um prazo que cresce.",
+    "D": "Cancelar acaba com o prazo. O texto diz que o prazo continua, com cinco dias a mais.",
+    "E": "Dispensar é libertar de uma obrigação. O texto não diz que alguém ficou isento da entrega."
+   },
+   "traps": {
+    "A": "oposto",
+    "C": "oposto",
+    "D": "exagero",
+    "E": "detalhe"
+   },
+   "src": "Gramática normativa da língua portuguesa (Bechara; Cegalla; Cunha e Cintra)",
+   "dif": "média",
+   "base": [
+    "A coordenação informou, em nota, que o prazo foi prorrogado por mais cinco dias para a entrega dos formulários, em razão das chuvas que atingiram parte da região e dificultaram o deslocamento das equipes."
+   ]
+  },
+  {
+   "tag": "antônimo em contexto",
+   "cmd": "No trecho “nos setores rurais, o acesso à internet é escasso; nos centros urbanos, é farto”, a palavra “escasso” tem como antônimo, no texto, a palavra:",
+   "alts": [
+    "rara, que indica algo difícil de encontrar.",
+    "limitada, que indica algo restrito em quantidade.",
+    "abundante, que indica algo existente em grande quantidade.",
+    "fraca, que indica algo de pouca intensidade ou força.",
+    "lenta, que indica algo de pouca velocidade."
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "Raro é quase sinônimo de escasso: ambos indicam pouca quantidade. A questão pede o oposto.",
+    "B": "Limitado também indica pouca quantidade. É sinônimo aproximado de escasso, e não o contrário.",
+    "C": "Correto: escasso é o que existe em pouca quantidade, e o texto o opõe a “farto”. O contrário é abundante, o que existe em grande quantidade.",
+    "D": "Fraco fala de intensidade ou força, e não de quantidade. A palavra foge do eixo de sentido do texto.",
+    "E": "Lento fala de velocidade. O texto compara a quantidade de acesso entre áreas, e não a rapidez."
+   },
+   "traps": {
+    "A": "oposto",
+    "B": "oposto",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "Gramática normativa da língua portuguesa (Bechara; Cegalla; Cunha e Cintra)",
+   "dif": "média",
+   "base": [
+    "Os dados do último levantamento mostram uma desigualdade clara: nos setores rurais, o acesso à internet é escasso; nos centros urbanos, é farto. A diferença interfere na forma como cada equipe organiza a coleta."
+   ]
+  },
+  {
+   "tag": "parônimos",
+   "cmd": "No trecho “o supervisor percebeu um erro no endereço e decidiu retificar a informação”, o verbo “retificar” significa:",
+   "alts": [
+    "confirmar o que já está certo, com a mesma redação.",
+    "corrigir o que está errado, para deixá-lo exato.",
+    "apagar o registro por inteiro, sem substituí-lo.",
+    "repetir a informação em outro formulário da pesquisa.",
+    "transferir a tarefa para outro recenseador da equipe."
+   ],
+   "ans": "B",
+   "ex": {
+    "A": "Confirmar é o sentido de “ratificar”, parônimo de retificar. Aqui há um erro a ser consertado, e não algo certo a validar.",
+    "B": "Correto: retificar é corrigir, tornar reto, exato. O texto menciona um erro, e a correção é o que se segue.",
+    "C": "Apagar tudo seria cancelar ou excluir. Retificar corrige e mantém a informação, já ajustada.",
+    "D": "Repetir não corrige o erro. A palavra “retificar” não traz a ideia de duplicar o registro.",
+    "E": "Transferir a tarefa não tem relação com o verbo. O texto fala da informação, e não de quem a executa."
+   },
+   "traps": {
+    "A": "conteudo",
+    "C": "exagero",
+    "D": "detalhe",
+    "E": "conteudo"
+   },
+   "src": "Gramática normativa da língua portuguesa (Bechara; Cegalla; Cunha e Cintra)",
+   "dif": "difícil",
+   "base": [
+    "Ao conferir o formulário, o supervisor percebeu um erro no endereço e decidiu retificar a informação antes de enviar o material à coordenação. A medida evitou que a visita fosse feita ao domicílio errado."
+   ]
+  },
+  {
+   "tag": "coesão e conectivos",
+   "cmd": "No trecho “Choveu muito na região; ___, a equipe concluiu o trabalho no prazo”, o conectivo que mantém o sentido do texto é:",
+   "alts": [
+    "portanto, que indica conclusão do que foi dito antes.",
+    "porque, que indica a causa do que foi dito antes.",
+    "no entanto, que indica oposição ao que foi dito antes.",
+    "além disso, que indica soma ao que foi dito antes.",
+    "logo, que indica consequência do que foi dito antes."
+   ],
+   "ans": "C",
+   "ex": {
+    "A": "“Portanto” introduz conclusão. Que a equipe tenha concluído o trabalho não decorre da chuva, e sim a despeito dela.",
+    "B": "“Porque” introduz causa, e a chuva não explica o fato de a equipe ter concluído o trabalho. A relação seria incoerente.",
+    "C": "Correto: a chuva atrapalharia o trabalho, e a equipe concluiu mesmo assim. A relação é de oposição, e “no entanto” a expressa.",
+    "D": "“Além disso” acrescenta uma informação do mesmo sentido. Aqui as duas ideias vão em direções contrárias.",
+    "E": "“Logo” introduz consequência. Concluir o trabalho não é consequência normal de chuva forte."
+   },
+   "traps": {
+    "A": "oposto",
+    "B": "oposto",
+    "D": "conteudo",
+    "E": "oposto"
+   },
+   "src": "Gramática normativa da língua portuguesa (Bechara; Cegalla; Cunha e Cintra)",
+   "dif": "média",
+   "base": [
+    "As equipes de campo enfrentaram dificuldades no deslocamento. Choveu muito na região; ___, a equipe concluiu o trabalho no prazo."
+   ]
+  }
+ ]
+}

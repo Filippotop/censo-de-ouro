@@ -36,6 +36,33 @@ function permuta(q, alvo, de) {
   return { ...q, alts, ex, traps, ans: LETRAS[alvo] };
 }
 
+/* Contas dos exemplos resolvidos (AGENTS.md: "toda conta de exemplo resolvido entra em contas e é recalculada por teste").
+   Cada item de `contas` na estação: {"texto": trecho que aparece no html, "expr": aritmética pura (ou mdc(a,b), mmc(a,b)), "valor": número ou "a/b"}.
+   O --check recalcula `expr`, compara com `valor` e confere que `texto` está no html. Em Matemática, todo
+   <div class="box exemplo"> precisa conter o `texto` de ao menos uma conta registrada. */
+const mdc = (a, b) => (b ? mdc(b, a % b) : a), mmc = (a, b) => (a / mdc(a, b)) * b;
+const calcula = e => {
+  if (typeof e !== 'string' || !/^[0-9+\-*/().,\s]+$/.test(e.replace(/\b(?:mdc|mmc)\(/g, '('))) return NaN; /* só números, + - * / ( ) e as funções mdc(a,b) e mmc(a,b) */
+  try { return Function('mdc', 'mmc', '"use strict"; return (' + e + ')')(mdc, mmc); } catch { return NaN; }
+};
+const igual = (a, b) => Number.isFinite(a) && Number.isFinite(b) && Math.abs(a - b) <= 1e-9 * Math.max(1, Math.abs(b));
+const sem = s => String(s).replace(/\s+/g, ' ').trim();
+function validaContas(c, id) {
+  if (c.contas !== undefined && !Array.isArray(c.contas)) return err(id, 'contas deve ser uma lista');
+  const lista = c.contas || [], html = sem(c.html || ''), plano = sem(semTags(c.html || ''));
+  lista.forEach((k, i) => {
+    const w = `contas[${i}]`;
+    if (!k || !txt(k.texto) || !txt(k.expr) || !(typeof k.valor === 'number' || (typeof k.valor === 'string' && txt(k.valor)))) return err(id, `${w}: precisa de texto, expr e valor`);
+    const v = calcula(k.expr), esperado = typeof k.valor === 'number' ? k.valor : calcula(k.valor);
+    if (!igual(v, esperado)) err(id, `${w}: "${k.expr}" dá ${v}, e o texto registra ${k.valor}`);
+    if (!html.includes(sem(k.texto)) && !plano.includes(sem(k.texto))) err(id, `${w}: o trecho "${k.texto}" não aparece no html da estação`);
+  });
+  if (c.line === 'X') {
+    const caixas = [...(c.html || '').matchAll(/<div class="box exemplo">([\s\S]*?)<\/div>/g)].map(m => sem(m[1]));
+    caixas.forEach((b, i) => { if (!lista.some(k => txt(k && k.texto) && (b.includes(sem(k.texto)) || sem(semTags(b)).includes(sem(k.texto))))) err(id, `exemplo ${i + 1} ("${sem(semTags(b)).slice(0, 50)}…") sem conta registrada em contas`); });
+  }
+}
+
 function valida(c, id) {
   const L = c.line;
   if (!LINHAS[L]) return err(id, `line deve ser E, X ou P (veio ${c.line})`);
@@ -45,6 +72,7 @@ function valida(c, id) {
   if (!['A', 'B', 'C'].includes(c.faixa)) err(id, 'faixa deve ser A, B ou C');
   if (/<script|<iframe|javascript:|onerror=|onclick=/i.test(c.html || '')) err(id, 'html com script ou evento');
   if ((semTags(c.html || '').match(/\S+/g) || []).length < 250) err(id, 'html curto demais (mínimo 250 palavras)');
+  validaContas(c, id);
   const m = MIN[L];
   if (!Array.isArray(c.resumo) || c.resumo.length < m.resumo || c.resumo.some(r => !Array.isArray(r) || r.length !== 2 || !txt(r[0]) || !txt(r[1]))) err(id, `resumo: ao menos ${m.resumo} pares [título, html]`);
   if (!Array.isArray(c.cartoes) || c.cartoes.length < m.cartoes || c.cartoes.some(x => !txt(x.q) || !txt(x.a))) err(id, `cartoes: ao menos ${m.cartoes} com q e a`);
@@ -82,7 +110,7 @@ function monta(c) {
     const p = q.ordem ? { ...q } : permuta(q, alvo, LETRAS.indexOf(q.ans));
     return { id: `${mod}-q${i + 1}`, n: i + 1, vol: c.vol, mod, tag: p.tag, dif: p.dif || 'média', base: p.base || [], cmd: p.cmd, alts: p.alts, ans: p.ans, ex: p.ex, traps: p.traps, ...(p.src ? { src: p.src } : {}) };
   });
-  const m = { id: mod, vol: c.vol, line: c.line, title: c.title, itens: c.itens, faixa: c.faixa, peso2023: 0, note: c.note, html: c.html, resumo: c.resumo, formulas: c.formulas || [], qs: qs.map(q => q.id), contas: [], cartoes: [] };
+  const m = { id: mod, vol: c.vol, line: c.line, title: c.title, itens: c.itens, faixa: c.faixa, peso2023: 0, note: c.note, html: c.html, resumo: c.resumo, formulas: c.formulas || [], qs: qs.map(q => q.id), contas: (c.contas || []).map(k => ({ expr: k.expr, valor: k.valor, onde: k.texto })), cartoes: [] };
   const cards = c.cartoes.map((x, i) => ({ id: `${mod}-c${i + 1}`, vol: c.vol, q: x.q, a: x.a }));
   const vf = c.vf.map((x, i) => ({ id: `vf-${mod}-${i + 1}`, mod, s: x.s, v: x.v, why: x.why }));
   return `/* ${mod} · ${c.title}\n   Gerado por tools/build-conteudo.mjs a partir de conteudo/${mod}.json. Não edite à mão: mude o JSON e gere de novo. */\n(function (D) {\n  var m = ${JSON.stringify(m)};\n  var i = D.modules.findIndex(function (x) { return x.id === m.id; });\n  if (i >= 0) D.modules[i] = m; else D.modules.push(m);\n  var qs = ${JSON.stringify(qs)};\n  D.questions = D.questions.filter(function (q) { return qs.every(function (n) { return n.id !== q.id; }); }).concat(qs);\n  D.cards = D.cards.filter(function (c) { return c.id.indexOf(m.id + '-c') !== 0; }).concat(${JSON.stringify(cards)});\n  D.vf = D.vf.filter(function (v) { return v.mod !== m.id; }).concat(${JSON.stringify(vf)});\n})(window.DATA);\n`;

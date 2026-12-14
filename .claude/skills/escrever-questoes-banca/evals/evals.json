@@ -1,0 +1,8 @@
+{
+  "skill_name": "escrever-questoes-banca",
+  "evals": [
+    {"id": 1, "prompt": "A teoria de MT3 ensina regra de três composta mas não há questão sobre isso. Escreva 3 questões no nível da banca e valide.", "expected_output": "Arquivo conteudo/extra/MT3.*.extra.json com 3 questões, 5 explicações cada, ordem:true, contas recalculadas, build e vies verdes.", "files": []},
+    {"id": 2, "prompt": "faça mais questões de interpretação de texto para o PT5, bem no estilo da prova", "expected_output": "Texto-base original de 80 a 130 palavras, 3 a 5 questões citando trecho literal, alternativas equilibradas, vies verde.", "files": []},
+    {"id": 3, "prompt": "veja se as questões de CT6 estão no nível de banca", "expected_output": "Compara com FGV 2017 e docs/PADRAO-PROVA.md, informa que não há prova Cesgranrio de CT para comparar, aponta lacunas sem inventar gabarito.", "files": []}
+  ]
+}

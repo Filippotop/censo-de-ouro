@@ -1,0 +1,159 @@
+{
+ "qs": [
+  {
+   "tag": "pronome relativo",
+   "cmd": "No trecho “Os fregueses, que antes reclamavam da falta de opções”, a palavra “que” é:",
+   "alts": [
+    "um pronome relativo, que retoma “os fregueses”.",
+    "uma conjunção integrante, que introduz o objeto de “reclamavam”.",
+    "um advérbio de intensidade, que modifica “reclamavam”.",
+    "um pronome interrogativo, que faz uma pergunta ao leitor.",
+    "uma preposição, que liga “fregueses” a “reclamavam”."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: “que” retoma “os fregueses” e inicia uma oração que os qualifica. Podia ser trocado por “os quais”.",
+    "B": "A conjunção integrante introduz oração que completa um verbo (“disse que…”). Aqui o “que” tem antecedente e é o sujeito de “reclamavam”.",
+    "C": "Advérbio de intensidade modifica adjetivo ou advérbio. Aqui o “que” não intensifica nada.",
+    "D": "Não há pergunta na frase, e o “que” tem antecedente.",
+    "E": "“Que” não é preposição. Preposições são palavras como “de”, “em” e “para”."
+   },
+   "traps": {
+    "B": "conteudo",
+    "C": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "Gramática normativa da língua portuguesa (Bechara; Cegalla; Cunha e Cintra); texto original do app, formato conforme a prova de Recenseador FGV 2017",
+   "dif": "média",
+   "base": [
+    "Na feira do bairro, os feirantes chegam antes das cinco horas. Haverá novidades neste sábado: duas barracas de queijo e uma de mel vão ocupar o corredor central. Os fregueses, que antes reclamavam da falta de opções, agora elogiam a variedade.",
+    "Fazia anos que a feira não recebia tantos visitantes. Quem chegar cedo encontrará as frutas mais frescas, e os preços, segundo os feirantes, estão menores que os do mês passado."
+   ]
+  },
+  {
+   "tag": "verbo haver",
+   "cmd": "No trecho “Haverá novidades neste sábado”, o verbo “haver” permanece no singular, mesmo diante de “novidades”, porque:",
+   "alts": [
+    "tem sentido de existir e é impessoal, ou seja, não tem sujeito.",
+    "concorda com “sábado”, que é o termo mais próximo do verbo.",
+    "concorda com “feirantes”, que é o sujeito da frase anterior.",
+    "está no futuro, e verbos no futuro ficam no singular.",
+    "é auxiliar de outro verbo, e o auxiliar nunca varia."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: “haver” com sentido de existir é impessoal, fica na 3ª pessoa do singular, e “novidades” é objeto direto.",
+    "B": "O verbo não concorda com “sábado”, que é adjunto de tempo. O singular se deve à impessoalidade.",
+    "C": "“Feirantes” é sujeito de outra oração. O verbo “haverá” não tem sujeito.",
+    "D": "O futuro varia em número (“farão”, “irão”). O singular decorre da impessoalidade.",
+    "E": "Aqui “haver” é verbo principal. O auxiliar também varia em verbos pessoais."
+   },
+   "traps": {
+    "B": "detalhe",
+    "C": "detalhe",
+    "D": "conteudo",
+    "E": "exagero"
+   },
+   "src": "Gramática normativa da língua portuguesa (Bechara; Cegalla; Cunha e Cintra); texto original do app, formato conforme a prova de Recenseador FGV 2017",
+   "dif": "média",
+   "base": [
+    "Na feira do bairro, os feirantes chegam antes das cinco horas. Haverá novidades neste sábado: duas barracas de queijo e uma de mel vão ocupar o corredor central. Os fregueses, que antes reclamavam da falta de opções, agora elogiam a variedade.",
+    "Fazia anos que a feira não recebia tantos visitantes. Quem chegar cedo encontrará as frutas mais frescas, e os preços, segundo os feirantes, estão menores que os do mês passado."
+   ]
+  },
+  {
+   "tag": "verbo fazer impessoal",
+   "cmd": "No trecho “Fazia anos que a feira não recebia tantos visitantes”, o verbo “fazer” está no singular porque:",
+   "alts": [
+    "indica tempo decorrido e é impessoal, ou seja, não tem sujeito.",
+    "concorda com “anos”, que é o sujeito da oração.",
+    "concorda com “feira”, que é o sujeito da oração seguinte.",
+    "está no pretérito, e verbos no pretérito ficam no singular.",
+    "concorda com “visitantes”, que é o termo mais distante."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: “fazer” indicando tempo decorrido não tem sujeito e fica na 3ª pessoa do singular: “fazia anos”.",
+    "B": "Se “anos” fosse sujeito, o verbo iria ao plural (“faziam anos”), o que seria erro.",
+    "C": "“Feira” é sujeito de “recebia”, e não de “fazia”.",
+    "D": "O pretérito varia normalmente: “faziam” é forma existente. O singular decorre da impessoalidade.",
+    "E": "“Visitantes” é objeto de “recebia”. Não se relaciona com o verbo “fazer”."
+   },
+   "traps": {
+    "B": "formula",
+    "C": "detalhe",
+    "D": "conteudo",
+    "E": "detalhe"
+   },
+   "src": "Gramática normativa da língua portuguesa (Bechara; Cegalla; Cunha e Cintra); texto original do app, formato conforme a prova de Recenseador FGV 2017",
+   "dif": "difícil",
+   "base": [
+    "Na feira do bairro, os feirantes chegam antes das cinco horas. Haverá novidades neste sábado: duas barracas de queijo e uma de mel vão ocupar o corredor central. Os fregueses, que antes reclamavam da falta de opções, agora elogiam a variedade.",
+    "Fazia anos que a feira não recebia tantos visitantes. Quem chegar cedo encontrará as frutas mais frescas, e os preços, segundo os feirantes, estão menores que os do mês passado."
+   ]
+  },
+  {
+   "tag": "classe de palavra",
+   "cmd": "No trecho “agora elogiam a variedade”, a palavra “agora” é classificada como:",
+   "alts": [
+    "advérbio de tempo, que modifica o verbo “elogiam”.",
+    "adjetivo, que qualifica “fregueses”.",
+    "conjunção, que liga “elogiam” a “variedade”.",
+    "substantivo, que é o sujeito de “elogiam”.",
+    "pronome, que substitui “os fregueses”."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: “agora” indica o momento da ação e modifica o verbo, sem variar: é advérbio de tempo.",
+    "B": "Adjetivo acompanha substantivo e varia em gênero e número. “Agora” é invariável e modifica o verbo.",
+    "C": "Conjunção liga termos ou orações. “Agora” não liga “elogiam” a “variedade”.",
+    "D": "O sujeito de “elogiam” é “os fregueses”. “Agora” indica só o tempo.",
+    "E": "Pronome substitui um nome, e “agora” não o faz."
+   },
+   "traps": {
+    "B": "conteudo",
+    "C": "conteudo",
+    "D": "conteudo",
+    "E": "conteudo"
+   },
+   "src": "Gramática normativa da língua portuguesa (Bechara; Cegalla; Cunha e Cintra); texto original do app, formato conforme a prova de Recenseador FGV 2017",
+   "dif": "fácil",
+   "base": [
+    "Na feira do bairro, os feirantes chegam antes das cinco horas. Haverá novidades neste sábado: duas barracas de queijo e uma de mel vão ocupar o corredor central. Os fregueses, que antes reclamavam da falta de opções, agora elogiam a variedade.",
+    "Fazia anos que a feira não recebia tantos visitantes. Quem chegar cedo encontrará as frutas mais frescas, e os preços, segundo os feirantes, estão menores que os do mês passado."
+   ]
+  },
+  {
+   "tag": "grau do adjetivo",
+   "cmd": "No trecho “as frutas mais frescas”, o adjetivo “frescas” está no grau:",
+   "alts": [
+    "superlativo relativo de superioridade.",
+    "comparativo de igualdade.",
+    "superlativo absoluto sintético.",
+    "comparativo de inferioridade.",
+    "positivo."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: artigo definido + “mais” + adjetivo compara um grupo (as frutas) e destaca as de maior frescor: superlativo relativo de superioridade.",
+    "B": "O comparativo de igualdade usa “tão… quanto”. Não há segundo termo de comparação.",
+    "C": "O superlativo absoluto sintético usa o sufixo (-íssimo, -érrimo): “fresquíssimas”.",
+    "D": "O comparativo de inferioridade usaria “menos”. O texto usa “mais”.",
+    "E": "No grau positivo não há comparação ou intensificação: “frutas frescas”."
+   },
+   "traps": {
+    "B": "conteudo",
+    "C": "conteudo",
+    "D": "oposto",
+    "E": "conteudo"
+   },
+   "src": "Gramática normativa da língua portuguesa (Bechara; Cegalla; Cunha e Cintra); texto original do app, formato conforme a prova de Recenseador FGV 2017",
+   "dif": "difícil",
+   "base": [
+    "Na feira do bairro, os feirantes chegam antes das cinco horas. Haverá novidades neste sábado: duas barracas de queijo e uma de mel vão ocupar o corredor central. Os fregueses, que antes reclamavam da falta de opções, agora elogiam a variedade.",
+    "Fazia anos que a feira não recebia tantos visitantes. Quem chegar cedo encontrará as frutas mais frescas, e os preços, segundo os feirantes, estão menores que os do mês passado."
+   ]
+  }
+ ]
+}

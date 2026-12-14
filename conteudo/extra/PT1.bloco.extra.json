@@ -1,0 +1,159 @@
+{
+ "qs": [
+  {
+   "tag": "ideia central",
+   "cmd": "O assunto principal do texto é:",
+   "alts": [
+    "o funcionamento da biblioteca itinerante e o tipo de leitor que ela atende no povoado.",
+    "a falta de livrarias na cidade e a decisão da prefeitura de fechar a biblioteca.",
+    "a história pessoal da bibliotecária Rosana desde que ela começou a trabalhar com crianças.",
+    "o preço dos livros infantis e dos manuais de plantio vendidos pela van nos povoados.",
+    "a proposta de construir uma biblioteca fixa na praça do povoado para atender os adultos."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: o primeiro parágrafo apresenta a biblioteca (van, praça, famílias) e o segundo, o público e o acervo.",
+    "B": "O texto diz que a prefeitura mantém a biblioteca. Não fala em fechá-la, nem em lojas da cidade.",
+    "C": "Rosana é fonte das informações, mas o texto não conta a trajetória dela. O foco é a biblioteca.",
+    "D": "Os livros são emprestados, e não vendidos. Preços não aparecem no texto.",
+    "E": "Não há proposta de biblioteca fixa. Só se lamenta o acervo pequeno e o pouco tempo da van na praça."
+   },
+   "traps": {
+    "B": "conteudo",
+    "C": "exagero",
+    "D": "conteudo",
+    "E": "detalhe"
+   },
+   "src": "Gramática normativa da língua portuguesa (Bechara; Cegalla; Cunha e Cintra); texto original do app, formato conforme a prova de Recenseador FGV 2017",
+   "dif": "média",
+   "base": [
+    "Todo primeiro sábado do mês, uma van azul chega à praça do povoado de São Miguel carregada de livros. A biblioteca itinerante, mantida pela prefeitura, atende cerca de oitenta famílias que moram longe da cidade e nunca tiveram uma livraria por perto.",
+    "A bibliotecária Rosana conta que o público mais assíduo é o infantil. As crianças escolhem os títulos pelas ilustrações e, na visita seguinte, devolvem o livro e contam a história aos colegas. Já os adultos preferem receitas e manuais de plantio, que levam para a roça. Rosana lamenta apenas que o acervo seja pequeno: com mais títulos, diz ela, a van poderia ficar um dia inteiro na praça."
+   ]
+  },
+  {
+   "tag": "sinônimo em contexto",
+   "cmd": "No trecho “o público mais assíduo é o infantil”, a palavra “assíduo” pode ser substituída, sem prejuízo do sentido, por:",
+   "alts": [
+    "frequente, que comparece com regularidade.",
+    "recente, que apareceu há pouco tempo.",
+    "ocasional, que comparece de vez em quando.",
+    "ausente, que não comparece às visitas.",
+    "numeroso, que reúne muitas pessoas."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: assíduo é quem comparece com constância. É o público que mais vai à praça.",
+    "B": "Recente indica pouco tempo de presença. Assíduo indica regularidade, que é outra ideia.",
+    "C": "Ocasional é o contrário de assíduo: quem aparece raramente.",
+    "D": "Ausente é quem não comparece, o oposto do que o texto diz do público infantil.",
+    "E": "Numeroso fala de quantidade de pessoas. Assíduo fala da frequência com que vão."
+   },
+   "traps": {
+    "B": "conteudo",
+    "C": "oposto",
+    "D": "oposto",
+    "E": "detalhe"
+   },
+   "src": "Gramática normativa da língua portuguesa (Bechara; Cegalla; Cunha e Cintra); texto original do app, formato conforme a prova de Recenseador FGV 2017",
+   "dif": "média",
+   "base": [
+    "Todo primeiro sábado do mês, uma van azul chega à praça do povoado de São Miguel carregada de livros. A biblioteca itinerante, mantida pela prefeitura, atende cerca de oitenta famílias que moram longe da cidade e nunca tiveram uma livraria por perto.",
+    "A bibliotecária Rosana conta que o público mais assíduo é o infantil. As crianças escolhem os títulos pelas ilustrações e, na visita seguinte, devolvem o livro e contam a história aos colegas. Já os adultos preferem receitas e manuais de plantio, que levam para a roça. Rosana lamenta apenas que o acervo seja pequeno: com mais títulos, diz ela, a van poderia ficar um dia inteiro na praça."
+   ]
+  },
+  {
+   "tag": "valor de “já”",
+   "cmd": "No trecho “Já os adultos preferem receitas e manuais de plantio”, a palavra “Já” estabelece entre as informações uma relação de:",
+   "alts": [
+    "contraste entre o gosto das crianças e o dos adultos.",
+    "tempo, indicando que os adultos chegam antes das crianças.",
+    "causa, indicando por que as crianças escolhem pelas ilustrações.",
+    "conclusão, indicando o que se deduz do gosto das crianças.",
+    "finalidade, indicando para que os adultos levam os manuais."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: “Já” aqui opõe os dois públicos: as crianças escolhem pelas ilustrações, e os adultos procuram receitas e manuais.",
+    "B": "O “Já” não marca tempo nesse trecho, e o texto não diz quem chega primeiro.",
+    "C": "Nada no trecho explica a escolha das crianças. “Já” compara, e não explica.",
+    "D": "Os adultos não são uma conclusão do gosto das crianças. Eles são outro público, com outro gosto.",
+    "E": "A finalidade, que é levar para a roça, está na oração com “que”, e não no “Já”."
+   },
+   "traps": {
+    "B": "detalhe",
+    "C": "oposto",
+    "D": "conteudo",
+    "E": "detalhe"
+   },
+   "src": "Gramática normativa da língua portuguesa (Bechara; Cegalla; Cunha e Cintra); texto original do app, formato conforme a prova de Recenseador FGV 2017",
+   "dif": "difícil",
+   "base": [
+    "Todo primeiro sábado do mês, uma van azul chega à praça do povoado de São Miguel carregada de livros. A biblioteca itinerante, mantida pela prefeitura, atende cerca de oitenta famílias que moram longe da cidade e nunca tiveram uma livraria por perto.",
+    "A bibliotecária Rosana conta que o público mais assíduo é o infantil. As crianças escolhem os títulos pelas ilustrações e, na visita seguinte, devolvem o livro e contam a história aos colegas. Já os adultos preferem receitas e manuais de plantio, que levam para a roça. Rosana lamenta apenas que o acervo seja pequeno: com mais títulos, diz ela, a van poderia ficar um dia inteiro na praça."
+   ]
+  },
+  {
+   "tag": "inferência",
+   "cmd": "Pelas informações do primeiro parágrafo, é possível concluir que, para muitas famílias do povoado, a biblioteca itinerante:",
+   "alts": [
+    "é uma das poucas formas de ter acesso a livros.",
+    "substitui a escola, porque oferece aulas aos moradores.",
+    "foi criada pelos moradores, que pagam a manutenção da van.",
+    "atrapalha a rotina do povoado, porque ocupa a praça inteira.",
+    "só atende os moradores que vivem perto da cidade."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: as famílias “moram longe da cidade e nunca tiveram uma livraria por perto”. Logo, a van é um dos poucos caminhos até os livros.",
+    "B": "O texto não fala de aulas. A van empresta livros, e isso não é o mesmo que ensinar.",
+    "C": "Quem mantém a biblioteca é a prefeitura, e não os moradores.",
+    "D": "O texto não registra incômodo. A van chega uma vez por mês e é bem recebida.",
+    "E": "O contrário é dito: ela atende quem mora longe da cidade."
+   },
+   "traps": {
+    "B": "exagero",
+    "C": "conteudo",
+    "D": "conteudo",
+    "E": "oposto"
+   },
+   "src": "Gramática normativa da língua portuguesa (Bechara; Cegalla; Cunha e Cintra); texto original do app, formato conforme a prova de Recenseador FGV 2017",
+   "dif": "difícil",
+   "base": [
+    "Todo primeiro sábado do mês, uma van azul chega à praça do povoado de São Miguel carregada de livros. A biblioteca itinerante, mantida pela prefeitura, atende cerca de oitenta famílias que moram longe da cidade e nunca tiveram uma livraria por perto.",
+    "A bibliotecária Rosana conta que o público mais assíduo é o infantil. As crianças escolhem os títulos pelas ilustrações e, na visita seguinte, devolvem o livro e contam a história aos colegas. Já os adultos preferem receitas e manuais de plantio, que levam para a roça. Rosana lamenta apenas que o acervo seja pequeno: com mais títulos, diz ela, a van poderia ficar um dia inteiro na praça."
+   ]
+  },
+  {
+   "tag": "referente de termo",
+   "cmd": "No trecho “receitas e manuais de plantio, que levam para a roça”, o pronome “que” retoma:",
+   "alts": [
+    "“receitas e manuais de plantio”, que os adultos levam emprestados.",
+    "“os adultos”, que preferem os livros de receitas da biblioteca.",
+    "“a roça”, que fica longe da praça onde a van estaciona.",
+    "“o acervo”, que Rosana considera pequeno para o público.",
+    "“os títulos”, que as crianças escolhem pelas ilustrações."
+   ],
+   "ans": "A",
+   "ex": {
+    "A": "Correto: “que” está logo depois de “receitas e manuais de plantio” e é o que os adultos levam para a roça.",
+    "B": "Os adultos são o sujeito de “levam”, e não o termo retomado pelo “que”.",
+    "C": "A roça é o destino dos livros, e não o que se leva. O “que” retoma o objeto levado.",
+    "D": "O acervo é citado só na frase final, bem depois do trecho.",
+    "E": "Os títulos escolhidos pelas crianças estão em outra frase do texto e se referem a outro público."
+   },
+   "traps": {
+    "B": "detalhe",
+    "C": "detalhe",
+    "D": "detalhe",
+    "E": "detalhe"
+   },
+   "src": "Gramática normativa da língua portuguesa (Bechara; Cegalla; Cunha e Cintra); texto original do app, formato conforme a prova de Recenseador FGV 2017",
+   "dif": "média",
+   "base": [
+    "Todo primeiro sábado do mês, uma van azul chega à praça do povoado de São Miguel carregada de livros. A biblioteca itinerante, mantida pela prefeitura, atende cerca de oitenta famílias que moram longe da cidade e nunca tiveram uma livraria por perto.",
+    "A bibliotecária Rosana conta que o público mais assíduo é o infantil. As crianças escolhem os títulos pelas ilustrações e, na visita seguinte, devolvem o livro e contam a história aos colegas. Já os adultos preferem receitas e manuais de plantio, que levam para a roça. Rosana lamenta apenas que o acervo seja pequeno: com mais títulos, diz ela, a van poderia ficar um dia inteiro na praça."
+   ]
+  }
+ ]
+}
